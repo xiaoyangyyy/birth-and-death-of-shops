@@ -1,0 +1,525 @@
+location_id,source,country_code,region,locality,postcode,address,unit,latitude,longitude,geometry_basis,identity_basis,address_key
+LZ12:1,LZ12,DE,Sachsen,Leipzig,,Aeußere Hallische Straße 22,,51.3593256,12.3755723,ETRS89_UTM33N_reprojected,directory_house_id,87d8b3f3d3d569fd801bfa07
+LZ12:100,LZ12,DE,Sachsen,Leipzig,,Carolinenstraße 17,,51.3303347,12.3838163,ETRS89_UTM33N_reprojected,directory_house_id,560989475936790a10a1c65c
+LZ12:101,LZ12,DE,Sachsen,Leipzig,,Carolinenstraße 22,,51.3299258,12.3856205,ETRS89_UTM33N_reprojected,directory_house_id,cf5c845e0ceb8169ab99c732
+LZ12:1013,LZ12,DE,Sachsen,Leipzig,,Bernhardstraße 34,,51.3402828,12.4117204,ETRS89_UTM33N_reprojected,directory_house_id,810cae8a1cb1c8f27420e069
+LZ12:103,LZ12,DE,Sachsen,Leipzig,,Charlottenstraße 25,,51.3355129,12.3989928,ETRS89_UTM33N_reprojected,directory_house_id,81ec1e689e903c60d2ac4ac1
+LZ12:104,LZ12,DE,Sachsen,Leipzig,,Comeniusstraße 8,,51.3409486,12.4006505,ETRS89_UTM33N_reprojected,directory_house_id,3c0e91aa6cecc47a2217a3be
+LZ12:1041,LZ12,DE,Sachsen,Leipzig,,Gerichtsweg 12,,51.337867,12.3945865,ETRS89_UTM33N_reprojected,directory_house_id,9a8bf5a8b62ad6be18983fe4
+LZ12:105,LZ12,DE,Sachsen,Leipzig,,Comeniusstraße 17,,51.3423114,12.4020195,ETRS89_UTM33N_reprojected,directory_house_id,7f1e6e16384edde26bf8c05b
+LZ12:107,LZ12,DE,Sachsen,Leipzig,,Cöthner Straße 51,,51.3650468,12.3594006,ETRS89_UTM33N_reprojected,directory_house_id,e7be4708e03e7da28940811d
+LZ12:108,LZ12,DE,Sachsen,Leipzig,,Crusiusstraße 4-6,,51.3362368,12.397704,ETRS89_UTM33N_reprojected,directory_house_id,5b3bcf9fec9944a2440370df
+LZ12:11,LZ12,DE,Sachsen,Leipzig,,Albertstraße 15,,51.3306314,12.3787154,ETRS89_UTM33N_reprojected,directory_house_id,68358836a6c443f07c4cb086
+LZ12:110,LZ12,DE,Sachsen,Leipzig,,Crusiusstraße 12,,51.3373747,12.3980769,ETRS89_UTM33N_reprojected,directory_house_id,1110bfb16df56192031b2d24
+LZ12:111,LZ12,DE,Sachsen,Leipzig,,Crusiusstraße 15,,51.338758,12.3979466,ETRS89_UTM33N_reprojected,directory_house_id,977b00584381068d1cf379c4
+LZ12:115,LZ12,DE,Sachsen,Leipzig,,Döllnitzer Straße 3,,51.3523545,12.372403,ETRS89_UTM33N_reprojected,directory_house_id,8e3566ef2b15392f916bf059
+LZ12:1153,LZ12,DE,Sachsen,Leipzig,,Markgrafenstraße 6,,51.3371275,12.3734913,ETRS89_UTM33N_reprojected,directory_house_id,cd3a64ec0c7218d132c8aa19
+LZ12:1154,LZ12,DE,Sachsen,Leipzig,,Untere Münsterstraße 33,,51.3370126,12.4060767,ETRS89_UTM33N_reprojected,directory_house_id,28c1ee2f81fd181e9d0793bd
+LZ12:116,LZ12,DE,Sachsen,Leipzig,,Dorotheenplatz 2,,51.337874,12.3678921,ETRS89_UTM33N_reprojected,directory_house_id,5a76daa3c3cd8186affcbca4
+LZ12:1163,LZ12,DE,Sachsen,Leipzig,,Mühlstraße 10b,,51.330101,12.4000371,ETRS89_UTM33N_reprojected,directory_house_id,6cf13f1807d25d03441c1cb5
+LZ12:1164,LZ12,DE,Sachsen,Leipzig,,Gustav-Adolf-Straße 57,,51.3428539,12.357474,ETRS89_UTM33N_reprojected,directory_house_id,51d6ad55c49ed489e77a1d16
+LZ12:1165,LZ12,DE,Sachsen,Leipzig,,Probstheidaer Straße 9,,51.3022117,12.3818823,ETRS89_UTM33N_reprojected,directory_house_id,3eb571b25bce0c0058212982
+LZ12:1171,LZ12,DE,Sachsen,Leipzig,,Kurprinzstraße 13,,51.3338361,12.3780333,ETRS89_UTM33N_reprojected,directory_house_id,f9380ba4a45619aca6cf6a13
+LZ12:1177,LZ12,DE,Sachsen,Leipzig,,Kregelstraße 3.5,,,,,directory_house_id,8af50e64e0c89655fcc36073
+LZ12:1180,LZ12,DE,Sachsen,Leipzig,,Czermaks Garten 12,,51.3420084,12.3873767,ETRS89_UTM33N_reprojected,directory_house_id,aac576636b2d50d0ab78475b
+LZ12:1182,LZ12,DE,Sachsen,Leipzig,,Czermaks Garten 8,,51.3417336,12.3869022,ETRS89_UTM33N_reprojected,directory_house_id,b54c5819457279929b533b3d
+LZ12:1184,LZ12,DE,Sachsen,Leipzig,,Mittelstraße 2.4,,51.3438708,12.3905916,ETRS89_UTM33N_reprojected,directory_house_id,3675d3e03cc0a72b0f0b110a
+LZ12:1188,LZ12,DE,Sachsen,Leipzig,,Härtelstraße 23,,51.3327515,12.374616,ETRS89_UTM33N_reprojected,directory_house_id,639b14e62ba29072fc0fdc10
+LZ12:1189,LZ12,DE,Sachsen,Leipzig,,Stötteritzer Straße 19,,51.3287537,12.4006649,ETRS89_UTM33N_reprojected,directory_house_id,2b87e9be1fd5c5a49970391d
+LZ12:119,LZ12,DE,Sachsen,Leipzig,,Dörrienstraße 13,,51.3412181,12.3871557,ETRS89_UTM33N_reprojected,directory_house_id,17ad7dded4544a7b589bdfa8
+LZ12:1198,LZ12,DE,Sachsen,Leipzig,,Hospitalstraße 11a,,51.3339633,12.3929281,ETRS89_UTM33N_reprojected,directory_house_id,8c81733590efbd7d541209a5
+LZ12:12,LZ12,DE,Sachsen,Leipzig,,Albertstraße 31,,51.3312061,12.373028,ETRS89_UTM33N_reprojected,directory_house_id,626658309a441bafac7173e7
+LZ12:120,LZ12,DE,Sachsen,Leipzig,,Dörrienstraße 16,,51.3409268,12.3881753,ETRS89_UTM33N_reprojected,directory_house_id,49861235d9c1608123539b74
+LZ12:1211,LZ12,DE,Sachsen,Leipzig,,Crusiusstraße 7,,51.3379768,12.3977355,ETRS89_UTM33N_reprojected,directory_house_id,df2a35fbb9b57b8583d25bea
+LZ12:1212,LZ12,DE,Sachsen,Leipzig,,Hauptstraße 43a,,51.3462853,12.317114,ETRS89_UTM33N_reprojected,directory_house_id,c5ce1d1112afd02a17920617
+LZ12:1213,LZ12,DE,Sachsen,Leipzig,,Crusiusstraße 1b,,51.3369306,12.3975469,ETRS89_UTM33N_reprojected,directory_house_id,636481a33044d768ffc7d010
+LZ12:122,LZ12,DE,Sachsen,Leipzig,,Dreilindenstraße 28,,51.3361932,12.3388521,ETRS89_UTM33N_reprojected,directory_house_id,ca25e2408c5f68f9a75ce689
+LZ12:1226,LZ12,DE,Sachsen,Leipzig,,Königstraße 22,,51.3726694,12.3255608,ETRS89_UTM33N_reprojected,directory_house_id,18d99d5315b238c3c91bd6df
+LZ12:1227,LZ12,DE,Sachsen,Leipzig,,Schloßgasse 12-14,,51.3372837,12.3740906,ETRS89_UTM33N_reprojected,directory_house_id,eca2671afc9b341937726d1c
+LZ12:123,LZ12,DE,Sachsen,Leipzig,,Dresdner Straße 1,,51.3384657,12.3885488,ETRS89_UTM33N_reprojected,directory_house_id,8ca571b607dba7f8db2d7ffd
+LZ12:1230,LZ12,DE,Sachsen,Leipzig,,Hauptstraße 51,,51.3754322,12.4173138,ETRS89_UTM33N_reprojected,directory_house_id,b0122954190ad5ad78148fae
+LZ12:124,LZ12,DE,Sachsen,Leipzig,,Dresdner Straße 3,,51.3385392,12.3889433,ETRS89_UTM33N_reprojected,directory_house_id,83f9ba5a77aa3d5c8ace8b6a
+LZ12:1242,LZ12,DE,Sachsen,Leipzig,,Dieskaustraße 5,,51.3197349,12.3296717,ETRS89_UTM33N_reprojected,directory_house_id,9d43f6da606255c843ae6473
+LZ12:1244,LZ12,DE,Sachsen,Leipzig,,Ranstädter Steinweg 5,,51.3439471,12.3695133,ETRS89_UTM33N_reprojected,directory_house_id,66a1aa4e69e9a287c843b030
+LZ12:1247,LZ12,DE,Sachsen,Leipzig,,Könneritzstraße 34,,51.3256188,12.3444926,ETRS89_UTM33N_reprojected,directory_house_id,7aece62ebab898923850e10a
+LZ12:125,LZ12,DE,Sachsen,Leipzig,,Dresdner Straße 5,,51.3386727,12.3896435,ETRS89_UTM33N_reprojected,directory_house_id,b5812b2c950412ca01654c89
+LZ12:1254,LZ12,DE,Sachsen,Leipzig,,Bayersche Straße 64,,51.3252167,12.3787793,ETRS89_UTM33N_reprojected,directory_house_id,856846fc2dd896742c8579b4
+LZ12:1260,LZ12,DE,Sachsen,Leipzig,,Petersstraße 22,,51.3386962,12.3744375,ETRS89_UTM33N_reprojected,directory_house_id,f18bee23c267bda9fba4fdd1
+LZ12:1266,LZ12,DE,Sachsen,Leipzig,,Bayersche Straße 79,,51.322354,12.3786933,ETRS89_UTM33N_reprojected,directory_house_id,3b25b9c0610b05055eff727b
+LZ12:127,LZ12,DE,Sachsen,Leipzig,,Dresdner Straße 17,,51.3392017,12.3930852,ETRS89_UTM33N_reprojected,directory_house_id,4ffad29819761a68430086b6
+LZ12:1273,LZ12,DE,Sachsen,Leipzig,,Leipziger Straße 1,,51.2888294,12.3714818,ETRS89_UTM33N_reprojected,directory_house_id,346359b09986a8e42e596a10
+LZ12:1275,LZ12,DE,Sachsen,Leipzig,,König-Johann-Straße 18,,51.344996,12.360853,ETRS89_UTM33N_reprojected,directory_house_id,036077dbff8e87256f89c420
+LZ12:128,LZ12,DE,Sachsen,Leipzig,,Dresdner Straße 24,,51.3389807,12.3954133,ETRS89_UTM33N_reprojected,directory_house_id,68cb540f731d2c3ddde9ca7c
+LZ12:1284,LZ12,DE,Sachsen,Leipzig,,Kantstraße 41,,51.3159682,12.3725315,ETRS89_UTM33N_reprojected,directory_house_id,e1131acb7efd0f120b2a971d
+LZ12:129,LZ12,DE,Sachsen,Leipzig,,Dresdner Straße 34,,51.3389432,12.3973802,ETRS89_UTM33N_reprojected,directory_house_id,ffdc969cd00c3c488e7efd3d
+LZ12:13,LZ12,DE,Sachsen,Leipzig,,An der alten Elster 14,,51.344342,12.3552419,ETRS89_UTM33N_reprojected,directory_house_id,04ffe7693337de2f83a7603e
+LZ12:130,LZ12,DE,Sachsen,Leipzig,,Dresdner Straße 74,,51.3382242,12.4040738,ETRS89_UTM33N_reprojected,directory_house_id,a38ec9893a21035aaa69c23c
+LZ12:131,LZ12,DE,Sachsen,Leipzig,,Dresdner Straße 74/76,,51.3380552,12.4041355,ETRS89_UTM33N_reprojected,directory_house_id,3af64a4a9a5f9a4c15c5fb47
+LZ12:132,LZ12,DE,Sachsen,Leipzig,,Dresdner Straße 63,,51.3385222,12.4041659,ETRS89_UTM33N_reprojected,directory_house_id,c6200057a0428b87a285ebb1
+LZ12:133,LZ12,DE,Sachsen,Leipzig,,Dufourstraße 16,,51.3276144,12.3702995,ETRS89_UTM33N_reprojected,directory_house_id,bd4e2e865e42da748b287c2a
+LZ12:134,LZ12,DE,Sachsen,Leipzig,,Dufourstraße 18,,51.3272637,12.3703101,ETRS89_UTM33N_reprojected,directory_house_id,8f3fe1415819aa0ea6c9ac41
+LZ12:135,LZ12,DE,Sachsen,Leipzig,,Dufourstraße 19,,51.3274795,12.3706491,ETRS89_UTM33N_reprojected,directory_house_id,0dbb4f73f522e4eddc9628aa
+LZ12:14,LZ12,DE,Sachsen,Leipzig,,An der alten Elster 16,,51.346406,12.3523775,ETRS89_UTM33N_reprojected,directory_house_id,f688e4ed6a3911c5f73f7312
+LZ12:140,LZ12,DE,Sachsen,Leipzig,,Eichstädtstraße 33,,51.3201606,12.4169144,ETRS89_UTM33N_reprojected,directory_house_id,c34bc7cfe098bf6f1c7d7dbc
+LZ12:141,LZ12,DE,Sachsen,Leipzig,,Eigenheimstraße 16,,51.2846226,12.4030287,ETRS89_UTM33N_reprojected,directory_house_id,c6b18c5966ca9072f6da8dba
+LZ12:143,LZ12,DE,Sachsen,Leipzig,,Eilenburger Straße 7,,51.3341284,12.3960442,ETRS89_UTM33N_reprojected,directory_house_id,2c6524d18e01168cf049c954
+LZ12:144,LZ12,DE,Sachsen,Leipzig,,Eilenburger Straße 4.5,,51.3341759,12.3953957,ETRS89_UTM33N_reprojected,directory_house_id,a78a43456e9b75f7df12b9fc
+LZ12:146,LZ12,DE,Sachsen,Leipzig,,Eilenburger Straße 10,,51.3339391,12.3976623,ETRS89_UTM33N_reprojected,directory_house_id,8a0419265a69c24ff7770761
+LZ12:147,LZ12,DE,Sachsen,Leipzig,,Eilenburger Straße 11,,51.3339261,12.397907,ETRS89_UTM33N_reprojected,directory_house_id,2be14acff2a51c07d88339b8
+LZ12:149,LZ12,DE,Sachsen,Leipzig,,Eilenburger Straße 10.11,,51.3339465,12.3979235,ETRS89_UTM33N_reprojected,directory_house_id,76d45b36b9e4e995248a1bf1
+LZ12:15,LZ12,DE,Sachsen,Leipzig,,An der Milchinsel 1,,51.3426399,12.3913664,ETRS89_UTM33N_reprojected,directory_house_id,a601335f3267cc0f28a37b06
+LZ12:150,LZ12,DE,Sachsen,Leipzig,,Eilenburger Straße 22,,51.3323054,12.4066738,ETRS89_UTM33N_reprojected,directory_house_id,911a8b33a0cdca544c383062
+LZ12:151,LZ12,DE,Sachsen,Leipzig,,Eilenburger Straße 25,,51.3324807,12.4067936,ETRS89_UTM33N_reprojected,directory_house_id,6a40c232e2773df0323894b7
+LZ12:153,LZ12,DE,Sachsen,Leipzig,,Eisenbahnstraße 19,,51.3460709,12.3977425,ETRS89_UTM33N_reprojected,directory_house_id,bd27ca2779a73b93bf6cf316
+LZ12:156,LZ12,DE,Sachsen,Leipzig,,Eisenbahnstraße 115,,51.345282,12.4125781,ETRS89_UTM33N_reprojected,directory_house_id,1a4cb480ac3ffcfadd239d3f
+LZ12:159,LZ12,DE,Sachsen,Leipzig,,Elisenstraße 71,,51.3248001,12.3770811,ETRS89_UTM33N_reprojected,directory_house_id,c3f72bc898e310da8f22e349
+LZ12:16,LZ12,DE,Sachsen,Leipzig,,Antonienstraße 43,,51.3202671,12.3250833,ETRS89_UTM33N_reprojected,directory_house_id,41702b5c903e8ad73c5f4726
+LZ12:160,LZ12,DE,Sachsen,Leipzig,,Elisenstraße 78,,51.3208624,12.3765691,ETRS89_UTM33N_reprojected,directory_house_id,52ef0b0f41e52807b43ee5ec
+LZ12:161,LZ12,DE,Sachsen,Leipzig,,Elisenstraße 97,,51.3194071,12.376937,ETRS89_UTM33N_reprojected,directory_house_id,97dbeb275b1d8215282aed74
+LZ12:162,LZ12,DE,Sachsen,Leipzig,,Elisenstraße 103,,51.3187425,12.3769066,ETRS89_UTM33N_reprojected,directory_house_id,b38579629e9ecd1c333d3c8d
+LZ12:164,LZ12,DE,Sachsen,Leipzig,,Elsässer Straße 16,,51.3469481,12.3537534,ETRS89_UTM33N_reprojected,directory_house_id,21454348eb77165a48a7d30e
+LZ12:166,LZ12,DE,Sachsen,Leipzig,,Elsterstraße 16,,51.3399851,12.3653162,ETRS89_UTM33N_reprojected,directory_house_id,9cc52d779044b6f99cc52b7e
+LZ12:167,LZ12,DE,Sachsen,Leipzig,,Emilienstraße 3,,51.3318379,12.3743621,ETRS89_UTM33N_reprojected,directory_house_id,5e40c95265015615e657770b
+LZ12:171,LZ12,DE,Sachsen,Leipzig,,Ferdinand-Rhode-Straße 14,,51.3309283,12.3659521,ETRS89_UTM33N_reprojected,directory_house_id,71b7b9201a1329c9b5d431aa
+LZ12:172,LZ12,DE,Sachsen,Leipzig,,Fichtestraße 43,,51.3166834,12.3792259,ETRS89_UTM33N_reprojected,directory_house_id,b8f0e960b0f6330333ce1b02
+LZ12:173,LZ12,DE,Sachsen,Leipzig,,Fichtestraße 36,,51.3165438,12.3759961,ETRS89_UTM33N_reprojected,directory_house_id,5c27a1041746a150b2c5300c
+LZ12:175,LZ12,DE,Sachsen,Leipzig,,Floßplatz 24,,51.3293616,12.3709898,ETRS89_UTM33N_reprojected,directory_house_id,5f2b0b041f45ed97989ca47a
+LZ12:176,LZ12,DE,Sachsen,Leipzig,,Fockestraße 27,,51.3199561,12.3659656,ETRS89_UTM33N_reprojected,directory_house_id,1903d2047cff5921b0458a0a
+LZ12:178,LZ12,DE,Sachsen,Leipzig,,Frankfurter Straße 22,,51.3422856,12.3601979,ETRS89_UTM33N_reprojected,directory_house_id,f0130b95f0b5ca76de0b8349
+LZ12:179,LZ12,DE,Sachsen,Leipzig,,Frankfurter Straße 43,,51.3377692,12.3410934,ETRS89_UTM33N_reprojected,directory_house_id,79deadc12300b80de5323332
+LZ12:18,LZ12,DE,Sachsen,Leipzig,,Antonstraße 21,,51.3374271,12.3936057,ETRS89_UTM33N_reprojected,directory_house_id,9e756fb7848b5157b6457a41
+LZ12:184,LZ12,DE,Sachsen,Leipzig,,Fröbelstraße 8,,51.3312885,12.3392292,ETRS89_UTM33N_reprojected,directory_house_id,610a05dd820df0652db8b844
+LZ12:185,LZ12,DE,Sachsen,Leipzig,,Frommannstraße 2a,,51.3375913,12.3963337,ETRS89_UTM33N_reprojected,directory_house_id,50748ba522521130e6608caf
+LZ12:186,LZ12,DE,Sachsen,Leipzig,,Frommannstraße 4,,51.3375296,12.3970894,ETRS89_UTM33N_reprojected,directory_house_id,6a21f955bf609d7377c76457
+LZ12:187,LZ12,DE,Sachsen,Leipzig,,Frommannstraße 5,,51.3377001,12.3971519,ETRS89_UTM33N_reprojected,directory_house_id,257351ed72a78b06d12654f9
+LZ12:188,LZ12,DE,Sachsen,Leipzig,,Frommannstraße 6,,51.3374884,12.3975338,ETRS89_UTM33N_reprojected,directory_house_id,bf979c47d0942af40e92dd55
+LZ12:190,LZ12,DE,Sachsen,Leipzig,,Funkenburgstraße 2,,51.3430254,12.3632928,ETRS89_UTM33N_reprojected,directory_house_id,e1bdc26736f357cb6dbfbedc
+LZ12:191,LZ12,DE,Sachsen,Leipzig,,Funkenburgstraße 9,,51.3441954,12.3624028,ETRS89_UTM33N_reprojected,directory_house_id,db3270eb90a4eaed875de5d8
+LZ12:193,LZ12,DE,Sachsen,Leipzig,,Gabelsbergerstraße 4,,51.3397649,12.3962216,ETRS89_UTM33N_reprojected,directory_house_id,c78b2ad515f68bcccb9bbd88
+LZ12:196,LZ12,DE,Sachsen,Leipzig,,Garnisonstraße 11,,51.3697459,12.362585,ETRS89_UTM33N_reprojected,directory_house_id,7defb6add53227c59fafbcd8
+LZ12:197,LZ12,DE,Sachsen,Leipzig,,Geibelstraße 11,,51.3620153,12.3786816,ETRS89_UTM33N_reprojected,directory_house_id,14d90bfa9fdb30bb903f8e03
+LZ12:198,LZ12,DE,Sachsen,Leipzig,,Gellertstraße 14,,51.3410515,12.3846367,ETRS89_UTM33N_reprojected,directory_house_id,ede0cf4c4d793e3cd91d1692
+LZ12:199,LZ12,DE,Sachsen,Leipzig,,Gellertstraße 7-9,,51.3412581,12.3844558,ETRS89_UTM33N_reprojected,directory_house_id,108a923f22ed6c109b9012c5
+LZ12:20,LZ12,DE,Sachsen,Leipzig,,Arnoldstraße 22,,51.3212272,12.4188098,ETRS89_UTM33N_reprojected,directory_house_id,fde32ce96035210842e19f12
+LZ12:201,LZ12,DE,Sachsen,Leipzig,,Georgiring 5e,,51.3406513,12.3837951,ETRS89_UTM33N_reprojected,directory_house_id,2d07ddac434b6a5cbc4b9c66
+LZ12:202,LZ12,DE,Sachsen,Leipzig,,Georgiring 14,,51.3440596,12.382385,ETRS89_UTM33N_reprojected,directory_house_id,3f0e2f3bab82911b9412d80e
+LZ12:205,LZ12,DE,Sachsen,Leipzig,,Gerichtsweg 3,,51.3387791,12.3952265,ETRS89_UTM33N_reprojected,directory_house_id,e0856752181a87699b281a2b
+LZ12:206,LZ12,DE,Sachsen,Leipzig,,Gerichtsweg 10,,51.338045,12.3946681,ETRS89_UTM33N_reprojected,directory_house_id,8a74347a2454175d0304e231
+LZ12:208,LZ12,DE,Sachsen,Leipzig,,Glockenstraße 11,,51.3331989,12.3838474,ETRS89_UTM33N_reprojected,directory_house_id,1cdaeef1220d3e352f83183a
+LZ12:209,LZ12,DE,Sachsen,Leipzig,,Goethestraße 8,,51.341504,12.3805898,ETRS89_UTM33N_reprojected,directory_house_id,95007d864055e6e703ad2f94
+LZ12:21,LZ12,DE,Sachsen,Leipzig,,Augustenstraße 13,,51.3375028,12.4001099,ETRS89_UTM33N_reprojected,directory_house_id,713bb0b7777632153f98fd43
+LZ12:210,LZ12,DE,Sachsen,Leipzig,,Göschenstraße 1,,51.3361158,12.3960241,ETRS89_UTM33N_reprojected,directory_house_id,e05dd9df8f53d95f69d58320
+LZ12:212,LZ12,DE,Sachsen,Leipzig,,Göschenstraße 15,,51.3383646,12.3968274,ETRS89_UTM33N_reprojected,directory_house_id,aa560296bb6439cfd2cfd483
+LZ12:213,LZ12,DE,Sachsen,Leipzig,,Göschenstraße 16,,51.3383804,12.3971931,ETRS89_UTM33N_reprojected,directory_house_id,15a7376829bcaa6cdc6142c2
+LZ12:214,LZ12,DE,Sachsen,Leipzig,,Göschenstraße 17,,51.3385556,12.3968546,ETRS89_UTM33N_reprojected,directory_house_id,bd40851db9376db68edbd69d
+LZ12:215,LZ12,DE,Sachsen,Leipzig,,Göschenstraße 22,,51.3389901,12.3973998,ETRS89_UTM33N_reprojected,directory_house_id,815a27484bc6a08c260ef27e
+LZ12:216,LZ12,DE,Sachsen,Leipzig,,Gothaer Straße 4,,51.361234,12.3694116,ETRS89_UTM33N_reprojected,directory_house_id,3eca3f61b50f667353347a2a
+LZ12:217,LZ12,DE,Sachsen,Leipzig,,Gottschedstraße 25,,51.3401421,12.3701469,ETRS89_UTM33N_reprojected,directory_house_id,7b0a271161650421016893e9
+LZ12:219,LZ12,DE,Sachsen,Leipzig,,Grassistraße 22,,51.3303884,12.3678645,ETRS89_UTM33N_reprojected,directory_house_id,f708636df6c246bac47d1cdd
+LZ12:22,LZ12,DE,Sachsen,Leipzig,,Augustenstraße 22,,51.3385883,12.4006677,ETRS89_UTM33N_reprojected,directory_house_id,b6b2a2a016013f06f4def0e8
+LZ12:222,LZ12,DE,Sachsen,Leipzig,,Grimmaischer Steinweg 2,,51.3386095,12.382698,ETRS89_UTM33N_reprojected,directory_house_id,57aeed9727cc2598e9df3c19
+LZ12:223,LZ12,DE,Sachsen,Leipzig,,Grimmaischer Steinweg 10,,51.3384432,12.3835054,ETRS89_UTM33N_reprojected,directory_house_id,f24c97c3c7b7b44c4dead4b8
+LZ12:224,LZ12,DE,Sachsen,Leipzig,,Grimmaischer Steinweg 11,,51.3385527,12.383909,ETRS89_UTM33N_reprojected,directory_house_id,52cd5ad5244e884504ac7795
+LZ12:225,LZ12,DE,Sachsen,Leipzig,,Grimmaischer Steinweg 17,,51.3384794,12.3844905,ETRS89_UTM33N_reprojected,directory_house_id,2ae8b6d60e3fb314127ad665
+LZ12:226,LZ12,DE,Sachsen,Leipzig,,Grimmaischer Steinweg 20,,51.3381934,12.3845739,ETRS89_UTM33N_reprojected,directory_house_id,e2c91343ebaa7c101c131259
+LZ12:228,LZ12,DE,Sachsen,Leipzig,,Großmannstraße 14,,51.3411509,12.3215311,ETRS89_UTM33N_reprojected,directory_house_id,123401fe6d76b7f0dca6ebb4
+LZ12:229,LZ12,DE,Sachsen,Leipzig,,Güntherstraße 6,,51.3427573,12.3242728,ETRS89_UTM33N_reprojected,directory_house_id,a449f390801e8146181e139b
+LZ12:23,LZ12,DE,Sachsen,Leipzig,,Bauhofstraße 4,,51.3335305,12.3816137,ETRS89_UTM33N_reprojected,directory_house_id,06aaf70c22057d0da6a1b5e9
+LZ12:230,LZ12,DE,Sachsen,Leipzig,,Gutenbergstraße 2,,51.3333769,12.3940699,ETRS89_UTM33N_reprojected,directory_house_id,0d891494f7bff174a3d428b3
+LZ12:232,LZ12,DE,Sachsen,Leipzig,,Gutenbergstraße 5,,51.333525,12.3945247,ETRS89_UTM33N_reprojected,directory_house_id,0aaf18ca0939145639b52c4d
+LZ12:233,LZ12,DE,Sachsen,Leipzig,,Gutenbergstraße 6,,51.3337696,12.3943573,ETRS89_UTM33N_reprojected,directory_house_id,99abc4c3eb42c9cfa5aa75f3
+LZ12:234,LZ12,DE,Sachsen,Leipzig,,Gutenbergstraße 7,,51.3337047,12.3945849,ETRS89_UTM33N_reprojected,directory_house_id,21ed8180e261175b70eb35ed
+LZ12:238,LZ12,DE,Sachsen,Leipzig,,Hallische Straße 7,,51.3437035,12.3767576,ETRS89_UTM33N_reprojected,directory_house_id,fca41d877ea35dfed6c2c5a4
+LZ12:24,LZ12,DE,Sachsen,Leipzig,,Bayersche Straße 17,,51.3277817,12.3798022,ETRS89_UTM33N_reprojected,directory_house_id,dfd16e59319358b2760c9889
+LZ12:240,LZ12,DE,Sachsen,Leipzig,,Harkortstraße 7,,51.3341842,12.3710647,ETRS89_UTM33N_reprojected,directory_house_id,fd4d31180f9acc97d66ee100
+LZ12:241,LZ12,DE,Sachsen,Leipzig,,Harkortstraße 8,,51.3319912,12.3712204,ETRS89_UTM33N_reprojected,directory_house_id,7b06d220f306e6bdd3ee9210
+LZ12:242,LZ12,DE,Sachsen,Leipzig,,Härtelstraße 9,,51.3326862,12.3764376,ETRS89_UTM33N_reprojected,directory_house_id,cc3658b9fcc828014c45a7f2
+LZ12:243,LZ12,DE,Sachsen,Leipzig,,Hauptstraße 19,,51.2824115,12.3740676,ETRS89_UTM33N_reprojected,directory_house_id,904accf92c8ce24073f533b4
+LZ12:244,LZ12,DE,Sachsen,Leipzig,,Hauptzollamtstraße 1,,51.3503119,12.3761242,ETRS89_UTM33N_reprojected,directory_house_id,f7e3810ccc55c2126f968e25
+LZ12:246,LZ12,DE,Sachsen,Leipzig,,Henricistraße 16,,51.3375592,12.3368028,ETRS89_UTM33N_reprojected,directory_house_id,2612238274e4be600d589ad3
+LZ12:247,LZ12,DE,Sachsen,Leipzig,,Henricistraße 25b,,51.3388016,12.3361439,ETRS89_UTM33N_reprojected,directory_house_id,9020582b5913475cd40cd688
+LZ12:248,LZ12,DE,Sachsen,Leipzig,,Herloßsohnstraße 7c,,51.3599248,12.3553964,ETRS89_UTM33N_reprojected,directory_house_id,70204f6f36487ad1a015be85
+LZ12:249,LZ12,DE,Sachsen,Leipzig,,Hildegardstraße 15,,51.3429044,12.4068707,ETRS89_UTM33N_reprojected,directory_house_id,01bfda685a75c5b8c5cb1fdc
+LZ12:25,LZ12,DE,Sachsen,Leipzig,,Bayerscher Platz 2,,51.329456,12.3811147,ETRS89_UTM33N_reprojected,directory_house_id,f00d474633e927fef754becb
+LZ12:251,LZ12,DE,Sachsen,Leipzig,,Hofmeisterstraße 10,,51.3447169,12.3875251,ETRS89_UTM33N_reprojected,directory_house_id,fa541e01b6f475db786939f5
+LZ12:255,LZ12,DE,Sachsen,Leipzig,,Hohenzollernstraße 5,,51.332621,12.3979945,ETRS89_UTM33N_reprojected,directory_house_id,4a4fde90eff166959167b614
+LZ12:26,LZ12,DE,Sachsen,Leipzig,,Bayersche Straße 4,,51.3302327,12.3801968,ETRS89_UTM33N_reprojected,directory_house_id,4b31b7a52f7feab28b2381dc
+LZ12:260,LZ12,DE,Sachsen,Leipzig,,Holsteinstraße 13,,51.3303243,12.4110456,ETRS89_UTM33N_reprojected,directory_house_id,f3de549daade1b4fe8e3eb34
+LZ12:261,LZ12,DE,Sachsen,Leipzig,,Hospitalstraße 2,,51.3365325,12.3877589,ETRS89_UTM33N_reprojected,directory_house_id,903b16633b5941cce7645aa0
+LZ12:262,LZ12,DE,Sachsen,Leipzig,,Hospitalstraße 10,,51.3355729,12.3896726,ETRS89_UTM33N_reprojected,directory_house_id,d34c694d9bc1028156bcfd1b
+LZ12:266,LZ12,DE,Sachsen,Leipzig,,Hospitalstraße 25,,51.3328886,12.394547,ETRS89_UTM33N_reprojected,directory_house_id,5e15070f2f6c45342191ea6d
+LZ12:267,LZ12,DE,Sachsen,Leipzig,,Hospitalstraße 27,,51.3325781,12.3948815,ETRS89_UTM33N_reprojected,directory_house_id,d09b6bc181cc239a9966a367
+LZ12:268,LZ12,DE,Sachsen,Leipzig,,Hospitalstraße 13/15,,51.333813,12.3933093,ETRS89_UTM33N_reprojected,directory_house_id,47d738b90e8e36c62bd4ce4f
+LZ12:269,LZ12,DE,Sachsen,Leipzig,,Humboldtstraße 10,,51.3460898,12.3705751,ETRS89_UTM33N_reprojected,directory_house_id,c296b31d4cd555e609a26075
+LZ12:270,LZ12,DE,Sachsen,Leipzig,,Inselstraße 4,,51.3391746,12.3909764,ETRS89_UTM33N_reprojected,directory_house_id,10200209eebc2e64b615b25b
+LZ12:271,LZ12,DE,Sachsen,Leipzig,,Inselstraße 10,,51.3396091,12.3911415,ETRS89_UTM33N_reprojected,directory_house_id,48358a608cc2618f445d3f38
+LZ12:272,LZ12,DE,Sachsen,Leipzig,,Inselstraße 11,,51.3399815,12.3905345,ETRS89_UTM33N_reprojected,directory_house_id,78005a348205785f5577b11e
+LZ12:274,LZ12,DE,Sachsen,Leipzig,,Inselstraße 14,,51.3401422,12.3911416,ETRS89_UTM33N_reprojected,directory_house_id,19fdd01426b410eadae7efb8
+LZ12:275,LZ12,DE,Sachsen,Leipzig,,Inselstraße 20,,51.3408212,12.3910869,ETRS89_UTM33N_reprojected,directory_house_id,07208a3c0f1168a6c74cc435
+LZ12:276,LZ12,DE,Sachsen,Leipzig,,Inselstraße 22,,51.3413026,12.3910863,ETRS89_UTM33N_reprojected,directory_house_id,dd46d616ab35be89f5b7e110
+LZ12:277,LZ12,DE,Sachsen,Leipzig,,Inselstraße 25,,51.3416726,12.3906213,ETRS89_UTM33N_reprojected,directory_house_id,eecb11bf3b5c106b2b4f39a2
+LZ12:278,LZ12,DE,Sachsen,Leipzig,,Inselstraße 27,,51.3420508,12.3906322,ETRS89_UTM33N_reprojected,directory_house_id,d6291ac2be3c43b2ea5e99ca
+LZ12:279,LZ12,DE,Sachsen,Leipzig,,Inselstraße 22/24,,51.3414751,12.3910724,ETRS89_UTM33N_reprojected,directory_house_id,7f89b8d01124004ca8b330aa
+LZ12:28,LZ12,DE,Sachsen,Leipzig,,Bayersche Straße 12,,51.3294488,12.3799946,ETRS89_UTM33N_reprojected,directory_house_id,28711ecca48d72bc8c167a93
+LZ12:282,LZ12,DE,Sachsen,Leipzig,,Johannisgasse 1-3,,51.3379285,12.3823754,ETRS89_UTM33N_reprojected,directory_house_id,286d7b39ff02fbe1e4550816
+LZ12:285,LZ12,DE,Sachsen,Leipzig,,Johannisgasse 14,,51.3373747,12.3837232,ETRS89_UTM33N_reprojected,directory_house_id,85c671c55a77e144b1c35b26
+LZ12:287,LZ12,DE,Sachsen,Leipzig,,Johannisgasse 16,,51.3372999,12.3840284,ETRS89_UTM33N_reprojected,directory_house_id,46902dd5928e9914a5919261
+LZ12:288,LZ12,DE,Sachsen,Leipzig,,Johannisgasse 18,,51.337241,12.3843522,ETRS89_UTM33N_reprojected,directory_house_id,7e43a4a72f28c1d41970ea79
+LZ12:29,LZ12,DE,Sachsen,Leipzig,,Bayersche Straße 22,,51.3286586,12.3797738,ETRS89_UTM33N_reprojected,directory_house_id,59c4eed5d64cc82b78229159
+LZ12:290,LZ12,DE,Sachsen,Leipzig,,Johannisplatz 3,,51.3388482,12.3868093,ETRS89_UTM33N_reprojected,directory_house_id,43a33fb7dd88c60c19133c4b
+LZ12:291,LZ12,DE,Sachsen,Leipzig,,Johannisplatz 8,,51.3378747,12.3874219,ETRS89_UTM33N_reprojected,directory_house_id,c47e774737d73485fe822e7c
+LZ12:293,LZ12,DE,Sachsen,Leipzig,,Johannisplatz 4.5,,51.3383702,12.3861685,ETRS89_UTM33N_reprojected,directory_house_id,0bd9278ea375adf3785172cb
+LZ12:294,LZ12,DE,Sachsen,Leipzig,,Johannisplatz 11,,51.3369419,12.3867112,ETRS89_UTM33N_reprojected,directory_house_id,6fd9359c9f1a2427ed9778f6
+LZ12:295,LZ12,DE,Sachsen,Leipzig,,Johannisplatz 13,,51.3368773,12.3861963,ETRS89_UTM33N_reprojected,directory_house_id,9c36c5673d99d377d09f4fc8
+LZ12:297,LZ12,DE,Sachsen,Leipzig,,Josephinenstraße 33,,51.330833,12.3990383,ETRS89_UTM33N_reprojected,directory_house_id,28e5f09944cd1f56818fb3ba
+LZ12:300,LZ12,DE,Sachsen,Leipzig,,Kaiserin-Augusta-Straße 29,,51.3150016,12.3717066,ETRS89_UTM33N_reprojected,directory_house_id,a63fa81fb7bc3ac183c7d720
+LZ12:301,LZ12,DE,Sachsen,Leipzig,,Kaiserstraße 41,,51.3325285,12.3267391,ETRS89_UTM33N_reprojected,directory_house_id,56077895ea4a9daf82bb2b43
+LZ12:302,LZ12,DE,Sachsen,Leipzig,,Kantstraße 12,,51.3159095,12.3672578,ETRS89_UTM33N_reprojected,directory_house_id,54b064be032ef1b4cf21fe2f
+LZ12:305,LZ12,DE,Sachsen,Leipzig,,Karl-Heine-Straße 110,,51.3287943,12.3231816,ETRS89_UTM33N_reprojected,directory_house_id,6ca5397ec18a71550e99e2ea
+LZ12:306,LZ12,DE,Sachsen,Leipzig,,Karlstraße 20,,51.3427924,12.3877243,ETRS89_UTM33N_reprojected,directory_house_id,ead291bd9a94a6439ab6a8d9
+LZ12:307,LZ12,DE,Sachsen,Leipzig,,Karlstraße 24/26,,51.3428104,12.3882656,ETRS89_UTM33N_reprojected,directory_house_id,8b2440fc0a89ab7d517cea40
+LZ12:308,LZ12,DE,Sachsen,Leipzig,,Katharinenstraße 18,,51.3423568,12.3751346,ETRS89_UTM33N_reprojected,directory_house_id,2085bfbeb5893c6e6e338c2d
+LZ12:314,LZ12,DE,Sachsen,Leipzig,,Knopstraße 11,,51.3685397,12.3399911,ETRS89_UTM33N_reprojected,directory_house_id,16aa271a81a35c4f4cb80a41
+LZ12:315,LZ12,DE,Sachsen,Leipzig,,Kochstraße 57,,51.3161104,12.3715551,ETRS89_UTM33N_reprojected,directory_house_id,3e9a6a5e057d36c4d2675a18
+LZ12:316,LZ12,DE,Sachsen,Leipzig,,Kochstraße 76,,51.315566,12.3711937,ETRS89_UTM33N_reprojected,directory_house_id,a63fe6dcfc0f88289a8ca976
+LZ12:317,LZ12,DE,Sachsen,Leipzig,,Kohlenstraße 20,,51.3267682,12.3816283,ETRS89_UTM33N_reprojected,directory_house_id,b92afaa0acfcbad8903a706d
+LZ12:318,LZ12,DE,Sachsen,Leipzig,,Kohlgartenstraße 10,,51.3434185,12.3950209,ETRS89_UTM33N_reprojected,directory_house_id,c5b3f827626be8f055b92883
+LZ12:32,LZ12,DE,Sachsen,Leipzig,,Bayersche Straße 47,,51.3254898,12.3791712,ETRS89_UTM33N_reprojected,directory_house_id,24126084368323e295067056
+LZ12:320,LZ12,DE,Sachsen,Leipzig,,Kohlgartenstraße 17,,51.3438144,12.3948421,ETRS89_UTM33N_reprojected,directory_house_id,e97cc20bdc2de4b0fe87de26
+LZ12:322,LZ12,DE,Sachsen,Leipzig,,Kohlgartenstraße 27,,51.3433032,12.3961578,ETRS89_UTM33N_reprojected,directory_house_id,2fdd6c5d939d46e595a7e90d
+LZ12:324,LZ12,DE,Sachsen,Leipzig,,Kohlgartenstraße 48,,51.3407857,12.4010905,ETRS89_UTM33N_reprojected,directory_house_id,c37cb0904f853595ecc309fa
+LZ12:327,LZ12,DE,Sachsen,Leipzig,,Kohlgartenstraße 57,,51.3411682,12.4019055,ETRS89_UTM33N_reprojected,directory_house_id,f63089436dd7eac4c33eb338
+LZ12:330,LZ12,DE,Sachsen,Leipzig,,König-Johann-Straße 30,,51.3463506,12.360108,ETRS89_UTM33N_reprojected,directory_house_id,a0eeccb7b358ee3c8fd3c6d4
+LZ12:331,LZ12,DE,Sachsen,Leipzig,,Königstraße 25,,51.3359862,12.3854599,ETRS89_UTM33N_reprojected,directory_house_id,58a11b132f020502931faff2
+LZ12:332,LZ12,DE,Sachsen,Leipzig,,Königstraße 1,,51.3367523,12.3819731,ETRS89_UTM33N_reprojected,directory_house_id,122cec88358d53594d4c6950
+LZ12:333,LZ12,DE,Sachsen,Leipzig,,Königstraße 2,,51.336534,12.3815753,ETRS89_UTM33N_reprojected,directory_house_id,cd9bdd3e5f657a7cc42f8b9d
+LZ12:334,LZ12,DE,Sachsen,Leipzig,,Königstraße 3,,51.3366742,12.3823119,ETRS89_UTM33N_reprojected,directory_house_id,b2b52bd7ec961d17e0a8f2a6
+LZ12:335,LZ12,DE,Sachsen,Leipzig,,Königstraße 6,,51.3364606,12.3821265,ETRS89_UTM33N_reprojected,directory_house_id,3b8b2a4a189cd6c002f05232
+LZ12:337,LZ12,DE,Sachsen,Leipzig,,Königstraße 9,,51.3365523,12.3830057,ETRS89_UTM33N_reprojected,directory_house_id,8b5a760e44683c0bd18546f9
+LZ12:338,LZ12,DE,Sachsen,Leipzig,,Königstraße 10,,51.33635,12.3827103,ETRS89_UTM33N_reprojected,directory_house_id,91745d91857571d38e6cf90d
+LZ12:339,LZ12,DE,Sachsen,Leipzig,,Königstraße 5.7,,51.3366151,12.3826496,ETRS89_UTM33N_reprojected,directory_house_id,6bde4bd2c058fa8a8c830dde
+LZ12:340,LZ12,DE,Sachsen,Leipzig,,Königstraße 12,,51.3362905,12.3830328,ETRS89_UTM33N_reprojected,directory_house_id,71d64f3b28e1f49b7f515f9b
+LZ12:341,LZ12,DE,Sachsen,Leipzig,,Königstraße 13,,51.3363483,12.3836361,ETRS89_UTM33N_reprojected,directory_house_id,1090db2f42c7026f2fa31f12
+LZ12:342,LZ12,DE,Sachsen,Leipzig,,Königstraße 16,,51.3359993,12.3845243,ETRS89_UTM33N_reprojected,directory_house_id,863235cc8720c71e1e366ee6
+LZ12:344,LZ12,DE,Sachsen,Leipzig,,Königstraße 19,,51.3361805,12.3849234,ETRS89_UTM33N_reprojected,directory_house_id,77f9685e0c34294e65ab1466
+LZ12:345,LZ12,DE,Sachsen,Leipzig,,Königstraße 9.11,,51.3365041,12.3832181,ETRS89_UTM33N_reprojected,directory_house_id,b5bbae53f6ae4e8ec17a07c5
+LZ12:346,LZ12,DE,Sachsen,Leipzig,,Königstraße 23,,51.3360306,12.3852349,ETRS89_UTM33N_reprojected,directory_house_id,a34033cfb3976661328600b2
+LZ12:349,LZ12,DE,Sachsen,Leipzig,,Königstraße 27,,51.3359536,12.3856287,ETRS89_UTM33N_reprojected,directory_house_id,592f31b089f53a0b9f259f77
+LZ12:35,LZ12,DE,Sachsen,Leipzig,,Bayersche Straße 84,,51.3211613,12.3782967,ETRS89_UTM33N_reprojected,directory_house_id,dbb0a06e8e19139c2c1d4fbd
+LZ12:350,LZ12,DE,Sachsen,Leipzig,,Königstraße 29,,51.3359033,12.3858785,ETRS89_UTM33N_reprojected,directory_house_id,015eb1411da9596877e61584
+LZ12:352,LZ12,DE,Sachsen,Leipzig,,Königstraße 37,,51.3345182,12.3901846,ETRS89_UTM33N_reprojected,directory_house_id,7363d83c57ae79688acb32a5
+LZ12:353,LZ12,DE,Sachsen,Leipzig,,Hospitalstraße 10,,51.334896,12.3897206,ETRS89_UTM33N_reprojected,directory_house_id,d34c694d9bc1028156bcfd1b
+LZ12:354,LZ12,DE,Sachsen,Leipzig,,Könneritzstraße 3,,51.328786,12.3466077,ETRS89_UTM33N_reprojected,directory_house_id,d3fe5bdeb99f495e5a2585a3
+LZ12:355,LZ12,DE,Sachsen,Leipzig,,Könneritzstraße 85,,51.3204407,12.3420894,ETRS89_UTM33N_reprojected,directory_house_id,dfa87c3f162da4f8b523831e
+LZ12:356,LZ12,DE,Sachsen,Leipzig,,Konradstraße 24,,51.3446832,12.4035669,ETRS89_UTM33N_reprojected,directory_house_id,e8173cc4be92ace9e8bcea86
+LZ12:357,LZ12,DE,Sachsen,Leipzig,,Körnerplatz 6,,51.3258503,12.375865,ETRS89_UTM33N_reprojected,directory_house_id,84bfbc5c1aceed619c559315
+LZ12:358,LZ12,DE,Sachsen,Leipzig,,Körnerstraße 7,,51.325497,12.3711515,ETRS89_UTM33N_reprojected,directory_house_id,ed3b0706ada09139e4e109f6
+LZ12:36,LZ12,DE,Sachsen,Leipzig,,Bayersche Straße 116,,51.3160403,12.3781727,ETRS89_UTM33N_reprojected,directory_house_id,f61f78e61625772408d2daa4
+LZ12:360,LZ12,DE,Sachsen,Leipzig,,Kreuzstraße 1a,,51.341262,12.3892163,ETRS89_UTM33N_reprojected,directory_house_id,5d331748dec48f496376ad53
+LZ12:361,LZ12,DE,Sachsen,Leipzig,,Kreuzstraße 1c,,51.3412401,12.3898331,ETRS89_UTM33N_reprojected,directory_house_id,8ed1a070e56f14b62c68d739
+LZ12:365,LZ12,DE,Sachsen,Leipzig,,Kreuzstraße 12,,51.3409754,12.3914131,ETRS89_UTM33N_reprojected,directory_house_id,09617c6d6cac9bc00a986656
+LZ12:367,LZ12,DE,Sachsen,Leipzig,,Kreuzstraße 14,,51.3409751,12.3919218,ETRS89_UTM33N_reprojected,directory_house_id,0fe405080a4a6d9b388fb8dd
+LZ12:368,LZ12,DE,Sachsen,Leipzig,,Kreuzstraße 20,,51.3410024,12.3929234,ETRS89_UTM33N_reprojected,directory_house_id,0616c8be9327f33e621938ef
+LZ12:369,LZ12,DE,Sachsen,Leipzig,,Kreuzstraße 27,,51.3411579,12.3946305,ETRS89_UTM33N_reprojected,directory_house_id,8428fa0f6f23f1a21c744bc4
+LZ12:37,LZ12,DE,Sachsen,Leipzig,,Bennigsenstraße 30,,51.347163,12.4141249,ETRS89_UTM33N_reprojected,directory_house_id,9456a5488cc90982399b7799
+LZ12:372,LZ12,DE,Sachsen,Leipzig,,Kreuzstraße 44,,51.3409923,12.3965037,ETRS89_UTM33N_reprojected,directory_house_id,7183b5b6038d69a477034daa
+LZ12:374,LZ12,DE,Sachsen,Leipzig,,Kronprinzstraße 22,,51.3206085,12.3701551,ETRS89_UTM33N_reprojected,directory_house_id,c90ac38caee510dfec924f67
+LZ12:375,LZ12,DE,Sachsen,Leipzig,,Kronprinzstraße 31,,51.3208576,12.3720132,ETRS89_UTM33N_reprojected,directory_house_id,cb915c97384757d7346e3b62
+LZ12:378,LZ12,DE,Sachsen,Leipzig,,Kuhturmstraße 9,,51.3368979,12.3370722,ETRS89_UTM33N_reprojected,directory_house_id,440729b79037b1539d957be6
+LZ12:379,LZ12,DE,Sachsen,Leipzig,,Kurprinzstraße 2,,51.3353249,12.3786101,ETRS89_UTM33N_reprojected,directory_house_id,87cb473eba6ea0f6e452e7db
+LZ12:38,LZ12,DE,Sachsen,Leipzig,,Bergstraße 9,,51.3408909,12.402524,ETRS89_UTM33N_reprojected,directory_house_id,ad87c3fc551defef2eb311bf
+LZ12:380,LZ12,DE,Sachsen,Leipzig,,Kurprinzstraße 3,,51.3350914,12.3788258,ETRS89_UTM33N_reprojected,directory_house_id,6d49780706a01398cebbd78e
+LZ12:381,LZ12,DE,Sachsen,Leipzig,,Kurprinzstraße 6,,51.3348729,12.378351,ETRS89_UTM33N_reprojected,directory_house_id,b291fcc3346d49c217b3b043
+LZ12:382,LZ12,DE,Sachsen,Leipzig,,Kurprinzstraße 10,,51.3345835,12.3781775,ETRS89_UTM33N_reprojected,directory_house_id,61fd983e00a24c742197027d
+LZ12:384,LZ12,DE,Sachsen,Leipzig,,Kurze Straße 2,,51.3384926,12.391992,ETRS89_UTM33N_reprojected,directory_house_id,08891b59374a2bbf489c296d
+LZ12:385,LZ12,DE,Sachsen,Leipzig,,Kurze Straße 3,,51.3383736,12.3924699,ETRS89_UTM33N_reprojected,directory_house_id,e327068c69dd1aa2796ca90b
+LZ12:387,LZ12,DE,Sachsen,Leipzig,,Kurze Straße 7,,51.3380507,12.3925114,ETRS89_UTM33N_reprojected,directory_house_id,2420862fb5f776df3ef93d2b
+LZ12:388,LZ12,DE,Sachsen,Leipzig,,Kurze Straße 8,,51.3379465,12.3917016,ETRS89_UTM33N_reprojected,directory_house_id,1a82cf1d51922d4fc3023ce1
+LZ12:389,LZ12,DE,Sachsen,Leipzig,,Kurze Straße 9,,51.3378689,12.3926733,ETRS89_UTM33N_reprojected,directory_house_id,4020723b8ee75496ed9b2b1b
+LZ12:391,LZ12,DE,Sachsen,Leipzig,,Lampestraße 8,,51.3304937,12.3699766,ETRS89_UTM33N_reprojected,directory_house_id,68b3115c50c0c30986ca0568
+LZ12:392,LZ12,DE,Sachsen,Leipzig,,Lange Straße 8,,51.3399886,12.3939061,ETRS89_UTM33N_reprojected,directory_house_id,42915f48506b1dae01800147
+LZ12:393,LZ12,DE,Sachsen,Leipzig,,Lange Straße 29,,51.3421214,12.393554,ETRS89_UTM33N_reprojected,directory_house_id,81d08bf6103944f5bd66a30a
+LZ12:394,LZ12,DE,Sachsen,Leipzig,,Lange Straße 14,,51.3404478,12.393885,ETRS89_UTM33N_reprojected,directory_house_id,c1929e18bc49dd473f33ce2a
+LZ12:395,LZ12,DE,Sachsen,Leipzig,,Lange Straße 15,,51.3404379,12.3936689,ETRS89_UTM33N_reprojected,directory_house_id,4fcc71df56423dbfddea857e
+LZ12:396,LZ12,DE,Sachsen,Leipzig,,Lange Straße 22,,51.3415529,12.3938146,ETRS89_UTM33N_reprojected,directory_house_id,743dc3b1a69d5e5f98acbde5
+LZ12:397,LZ12,DE,Sachsen,Leipzig,,Lange Straße 27,,51.3419083,12.3935673,ETRS89_UTM33N_reprojected,directory_house_id,987a7413a68e5b6f7af4e4e0
+LZ12:398,LZ12,DE,Sachsen,Leipzig,,Lange Straße 28,,51.3420566,12.3937776,ETRS89_UTM33N_reprojected,directory_house_id,f611f32f36167ae4f4de6aab
+LZ12:399,LZ12,DE,Sachsen,Leipzig,,Lange Straße 32a,,51.3425213,12.3938648,ETRS89_UTM33N_reprojected,directory_house_id,bb124e543b229114d0fec27a
+LZ12:40,LZ12,DE,Sachsen,Leipzig,,Bergstraße 26,,51.3416763,12.404721,ETRS89_UTM33N_reprojected,directory_house_id,51a0b93f7ec633e426db06d8
+LZ12:400,LZ12,DE,Sachsen,Leipzig,,Lange Straße 44,,51.3438613,12.3937659,ETRS89_UTM33N_reprojected,directory_house_id,76be93ed07013140b9daa921
+LZ12:402,LZ12,DE,Sachsen,Leipzig,,Lessingstraße 12,,51.3422428,12.3662657,ETRS89_UTM33N_reprojected,directory_house_id,cfc19ce28808971d75119c25
+LZ12:403,LZ12,DE,Sachsen,Leipzig,,Liebigstraße 1b,,51.3319645,12.3796072,ETRS89_UTM33N_reprojected,directory_house_id,b3851cb5ae518e803546f338
+LZ12:404,LZ12,DE,Sachsen,Leipzig,,Liebigstraße 2,,51.3317362,12.3802508,ETRS89_UTM33N_reprojected,directory_house_id,23240359769261d2cfee9a16
+LZ12:405,LZ12,DE,Sachsen,Leipzig,,Liebigstraße 6,,51.3317032,12.380906,ETRS89_UTM33N_reprojected,directory_house_id,2ea9fae0751b83969a77a890
+LZ12:406,LZ12,DE,Sachsen,Leipzig,,Liebigstraße 8,,51.3316686,12.3812727,ETRS89_UTM33N_reprojected,directory_house_id,4f3ed33d2cb55b38e407e7a0
+LZ12:407,LZ12,DE,Sachsen,Leipzig,,Liebigstraße 9,,51.3318966,12.3810393,ETRS89_UTM33N_reprojected,directory_house_id,4950be81a9bd81bd54d09ef7
+LZ12:410,LZ12,DE,Sachsen,Leipzig,,Lindenstraße 4,,51.3353535,12.3842485,ETRS89_UTM33N_reprojected,directory_house_id,001926d450f253cbc12914bf
+LZ12:411,LZ12,DE,Sachsen,Leipzig,,Lindenstraße 14,,51.3351999,12.3849658,ETRS89_UTM33N_reprojected,directory_house_id,30bccd17cfb32dfda8e7e922
+LZ12:412,LZ12,DE,Sachsen,Leipzig,,Lindenstraße 18,,51.3351198,12.3855008,ETRS89_UTM33N_reprojected,directory_house_id,f00fddaa96d9d91657b60ebc
+LZ12:413,LZ12,DE,Sachsen,Leipzig,,Lindenstraße 20,,51.335072,12.3857446,ETRS89_UTM33N_reprojected,directory_house_id,f82afc43a7b7dbeaf6dde428
+LZ12:415,LZ12,DE,Sachsen,Leipzig,,Lindenthaler Straße 22,,51.3621908,12.3655156,ETRS89_UTM33N_reprojected,directory_house_id,6ff82ada8c604b12c856719a
+LZ12:417,LZ12,DE,Sachsen,Leipzig,,Löhrstraße 33,,51.3492056,12.3728042,ETRS89_UTM33N_reprojected,directory_house_id,23062acdd39ca36574fd8b4f
+LZ12:418,LZ12,DE,Sachsen,Leipzig,,Lorckstraße 3,,51.3301653,12.405881,ETRS89_UTM33N_reprojected,directory_house_id,e8b5d453782abc0a551f171b
+LZ12:419,LZ12,DE,Sachsen,Leipzig,,Lortzingstraße 11,,51.3456469,12.3698918,ETRS89_UTM33N_reprojected,directory_house_id,98d96c376aee299fc53f87d7
+LZ12:422,LZ12,DE,Sachsen,Leipzig,,Lüderstraße 4,,51.35995,12.3636291,ETRS89_UTM33N_reprojected,directory_house_id,c0d62777b36ea4c470126031
+LZ12:423,LZ12,DE,Sachsen,Leipzig,,Ludwigstraße 34/36/38,,51.3464258,12.4016218,ETRS89_UTM33N_reprojected,directory_house_id,4cbcf51fc6353a21c3a324d4
+LZ12:425,LZ12,DE,Sachsen,Leipzig,,Ludwigstraße 3,,51.3468946,12.3969735,ETRS89_UTM33N_reprojected,directory_house_id,0b8ebc97259f7788afa549a6
+LZ12:426,LZ12,DE,Sachsen,Leipzig,,Ludwigstraße 5,,51.3468285,12.3972587,ETRS89_UTM33N_reprojected,directory_house_id,155bd7f3d6bbaa28d527e5dc
+LZ12:428,LZ12,DE,Sachsen,Leipzig,,Ludwigstraße 75,,51.3463854,12.4053948,ETRS89_UTM33N_reprojected,directory_house_id,cc8dd4d930230aaee023cc7d
+LZ12:429,LZ12,DE,Sachsen,Leipzig,,Ludwigstraße 91,,51.3462397,12.4081129,ETRS89_UTM33N_reprojected,directory_house_id,81568848d1f93df8c1be3978
+LZ12:430,LZ12,DE,Sachsen,Leipzig,,Ludwigstraße 111,,51.3461031,12.4106192,ETRS89_UTM33N_reprojected,directory_house_id,8b3ba819086503cbcf0facec
+LZ12:431,LZ12,DE,Sachsen,Leipzig,,Lutherstraße 1,,51.3457908,12.3951447,ETRS89_UTM33N_reprojected,directory_house_id,d727ba939e04b576f2ac494d
+LZ12:434,LZ12,DE,Sachsen,Leipzig,,Mahlmannstraße 13,,51.3253211,12.3690151,ETRS89_UTM33N_reprojected,directory_house_id,34a3e41d439d391eac53dcd0
+LZ12:436,LZ12,DE,Sachsen,Leipzig,,Mariannenstraße 36,,51.3469964,12.4021726,ETRS89_UTM33N_reprojected,directory_house_id,ff68bd5d199d9e1ff3cefdef
+LZ12:437,LZ12,DE,Sachsen,Leipzig,,Marienplatz 2,,51.3429954,12.3927112,ETRS89_UTM33N_reprojected,directory_house_id,49be3001bf12d4b6f750f38d
+LZ12:438,LZ12,DE,Sachsen,Leipzig,,Marienstraße 7,,51.3433066,12.3879241,ETRS89_UTM33N_reprojected,directory_house_id,7695c5d8beffe21b889211dd
+LZ12:439,LZ12,DE,Sachsen,Leipzig,,Markgrafenstraße 4,,51.3369449,12.3738663,ETRS89_UTM33N_reprojected,directory_house_id,c7b6a33d80b68d57982a26b9
+LZ12:44,LZ12,DE,Sachsen,Leipzig,,Biedermannstraße 51,,51.3053749,12.3789536,ETRS89_UTM33N_reprojected,directory_house_id,c4b23202cf144e6c2a29ba52
+LZ12:440,LZ12,DE,Sachsen,Leipzig,,Markt 2,,51.3409272,12.3753219,ETRS89_UTM33N_reprojected,directory_house_id,f8d7199648dbd74a8ce491c8
+LZ12:441,LZ12,DE,Sachsen,Leipzig,,Markt 3,,51.3411755,12.3753622,ETRS89_UTM33N_reprojected,directory_house_id,1067da14b994d55d9c5c0eab
+LZ12:442,LZ12,DE,Sachsen,Leipzig,,Markt 12,,51.3401915,12.3741818,ETRS89_UTM33N_reprojected,directory_house_id,000fe1a81159b5a45f276798
+LZ12:443,LZ12,DE,Sachsen,Leipzig,,Markt 1,,51.3404729,12.3752094,ETRS89_UTM33N_reprojected,directory_house_id,17ce4b851950c8366d2ee00a
+LZ12:445,LZ12,DE,Sachsen,Leipzig,,Meißnerstraße 17,,51.3477765,12.4021262,ETRS89_UTM33N_reprojected,directory_house_id,f4f7476bffa45f9d528b6d18
+LZ12:447,LZ12,DE,Sachsen,Leipzig,,Melanchthonstraße 6,,51.3455987,12.3955339,ETRS89_UTM33N_reprojected,directory_house_id,7b3bf5cb7439dbfbc9b98b18
+LZ12:449,LZ12,DE,Sachsen,Leipzig,,Merseburger Straße 77,,51.3358494,12.3296633,ETRS89_UTM33N_reprojected,directory_house_id,c3313f80751cc17f5922dba7
+LZ12:45,LZ12,DE,Sachsen,Leipzig,,Blücherstraße 11,,51.3461447,12.378483,ETRS89_UTM33N_reprojected,directory_house_id,cfc272b1255a50c71ba7a0ac
+LZ12:450,LZ12,DE,Sachsen,Leipzig,,Metzer Straße 7,,51.3665014,12.3718907,ETRS89_UTM33N_reprojected,directory_house_id,9764bac321be68893f7aa67d
+LZ12:451,LZ12,DE,Sachsen,Leipzig,,Metzer Straße 10,,51.3656596,12.3719716,ETRS89_UTM33N_reprojected,directory_house_id,01f6668b666464d867652aad
+LZ12:455,LZ12,DE,Sachsen,Leipzig,,Mittelstraße 18,,51.3451733,12.3894875,ETRS89_UTM33N_reprojected,directory_house_id,e266970f34b42dfcf29d4d85
+LZ12:458,LZ12,DE,Sachsen,Leipzig,,Naunhofer Straße 33,,51.3150398,12.4203788,ETRS89_UTM33N_reprojected,directory_house_id,b0afc74c1739fd292d2de336
+LZ12:459,LZ12,DE,Sachsen,Leipzig,,Naunhofer Straße 47,,51.3138117,12.4223847,ETRS89_UTM33N_reprojected,directory_house_id,12dc39572db42f5c14f730c7
+LZ12:46,LZ12,DE,Sachsen,Leipzig,,Blücherstraße 33,,51.3474808,12.3779587,ETRS89_UTM33N_reprojected,directory_house_id,eba75dd637da8f05eeee5c1a
+LZ12:460,LZ12,DE,Sachsen,Leipzig,,Neumarkt 7b,,51.3389309,12.3765365,ETRS89_UTM33N_reprojected,directory_house_id,8191b59cd3aabbc8145547f9
+LZ12:461,LZ12,DE,Sachsen,Leipzig,,Neumarkt 14,,51.3389736,12.3762656,ETRS89_UTM33N_reprojected,directory_house_id,cd062d2d8a5e7770a4766d40
+LZ12:462,LZ12,DE,Sachsen,Leipzig,,Neumarkt 38,,51.3376924,12.3761003,ETRS89_UTM33N_reprojected,directory_house_id,9ccb87b01c7d9fa60a9f4b84
+LZ12:468,LZ12,DE,Sachsen,Leipzig,,Nordstraße 30,,51.3476025,12.3748649,ETRS89_UTM33N_reprojected,directory_house_id,3f8e7f609b8a7e5221164a8b
+LZ12:469,LZ12,DE,Sachsen,Leipzig,,Nordstraße 44,,51.3492266,12.3746566,ETRS89_UTM33N_reprojected,directory_house_id,d222d8123885227646144ef6
+LZ12:47,LZ12,DE,Sachsen,Leipzig,,Blücherstraße 45,,51.3484773,12.3775755,ETRS89_UTM33N_reprojected,directory_house_id,8603e8264831da879c796903
+LZ12:470,LZ12,DE,Sachsen,Leipzig,,Nostitzstraße 5,,51.3361135,12.3950561,ETRS89_UTM33N_reprojected,directory_house_id,af2bd6e0aaa312ff8943a007
+LZ12:472,LZ12,DE,Sachsen,Leipzig,,Nostitzstraße 9,,51.336022,12.3955334,ETRS89_UTM33N_reprojected,directory_house_id,a423d0845462cd2a64cb3682
+LZ12:473,LZ12,DE,Sachsen,Leipzig,,Nostitzstraße 15,,51.3351396,12.3983974,ETRS89_UTM33N_reprojected,directory_house_id,4bda8c4eb4ce82fe167bdf89
+LZ12:477,LZ12,DE,Sachsen,Leipzig,,Nürnberger Straße 6,,51.3375468,12.3846317,ETRS89_UTM33N_reprojected,directory_house_id,b2b5d45006939bc48ce90fe0
+LZ12:478,LZ12,DE,Sachsen,Leipzig,,Nürnberger Straße 10,,51.3371282,12.3844276,ETRS89_UTM33N_reprojected,directory_house_id,3fa1074a519e48677b068887
+LZ12:479,LZ12,DE,Sachsen,Leipzig,,Nürnberger Straße 11,,51.336712,12.3844396,ETRS89_UTM33N_reprojected,directory_house_id,067f1335a5b2b6dde643c1ca
+LZ12:48,LZ12,DE,Sachsen,Leipzig,,Blumengasse 2,,51.3393659,12.392804,ETRS89_UTM33N_reprojected,directory_house_id,1b0980a9f50a23d8f95ead2f
+LZ12:480,LZ12,DE,Sachsen,Leipzig,,Nürnberger Straße 12,,51.3369397,12.3839768,ETRS89_UTM33N_reprojected,directory_house_id,9db74d434510f9c0f1d265db
+LZ12:481,LZ12,DE,Sachsen,Leipzig,,Nürnberger Straße 19,,51.3364971,12.3852557,ETRS89_UTM33N_reprojected,directory_house_id,866cd5040546fd26a78c35ba
+LZ12:484,LZ12,DE,Sachsen,Leipzig,,Nürnberger Straße 35,,51.3350021,12.3837286,ETRS89_UTM33N_reprojected,directory_house_id,a33186851d40688289e288bf
+LZ12:485,LZ12,DE,Sachsen,Leipzig,,Nürnberger Straße 46,,51.3327978,12.3819928,ETRS89_UTM33N_reprojected,directory_house_id,45bb6d53880b81bace00dbc4
+LZ12:486,LZ12,DE,Sachsen,Leipzig,,Nürnberger Straße 48,,51.3324993,12.3818427,ETRS89_UTM33N_reprojected,directory_house_id,a7968b50be00f92cf57242f8
+LZ12:487,LZ12,DE,Sachsen,Leipzig,,Nürnberger Straße 51,,51.3335135,12.3828841,ETRS89_UTM33N_reprojected,directory_house_id,8111d12cf79addfdf30031b0
+LZ12:488,LZ12,DE,Sachsen,Leipzig,,Nürnberger Straße 54,,51.331963,12.3815479,ETRS89_UTM33N_reprojected,directory_house_id,82327416b8b7e1c73d12c199
+LZ12:489,LZ12,DE,Sachsen,Leipzig,,Nürnberger Straße 36/38,,51.3338533,12.3825969,ETRS89_UTM33N_reprojected,directory_house_id,cc6b93557e2f088bacecfa36
+LZ12:49,LZ12,DE,Sachsen,Leipzig,,Blumengasse 7,,51.3401366,12.3920783,ETRS89_UTM33N_reprojected,directory_house_id,84aa206cb5e475c63df1cc38
+LZ12:490,LZ12,DE,Sachsen,Leipzig,,Nürnberger Straße 49,,51.3336968,12.382942,ETRS89_UTM33N_reprojected,directory_house_id,13b358175fb63fe3d731c9db
+LZ12:492,LZ12,DE,Sachsen,Leipzig,,Oeserstraße 18,,51.3196406,12.3418702,ETRS89_UTM33N_reprojected,directory_house_id,bda858a601877812e186dbc8
+LZ12:495,LZ12,DE,Sachsen,Leipzig,,Ostplatz 5,,51.3323657,12.395611,ETRS89_UTM33N_reprojected,directory_house_id,6d9ff6ba4b8c3fc3c317a9d2
+LZ12:496,LZ12,DE,Sachsen,Leipzig,,Oststraße 9,,51.3322808,12.3973295,ETRS89_UTM33N_reprojected,directory_house_id,48153e771c90424455062afd
+LZ12:498,LZ12,DE,Sachsen,Leipzig,,Oststraße 85,,51.3310317,12.4122631,ETRS89_UTM33N_reprojected,directory_house_id,c52d72acd53045507bed0346
+LZ12:499,LZ12,DE,Sachsen,Leipzig,,Oststraße 102,,51.3308261,12.4124574,ETRS89_UTM33N_reprojected,directory_house_id,0cbb24d5218d6c8d512101ae
+LZ12:50,LZ12,DE,Sachsen,Leipzig,,Blumengasse 12,,51.3403639,12.3922803,ETRS89_UTM33N_reprojected,directory_house_id,296bcad64a2bb85e8da6452d
+LZ12:500,LZ12,DE,Sachsen,Leipzig,,Otto-Schill-Straße 1,,51.3381032,12.3705174,ETRS89_UTM33N_reprojected,directory_house_id,74be6bf56c9a9f45361f8390
+LZ12:501,LZ12,DE,Sachsen,Leipzig,,Otto-Schill-Straße 6,,51.3383002,12.3695291,ETRS89_UTM33N_reprojected,directory_house_id,a98389424f38d51a934f6e22
+LZ12:502,LZ12,DE,Sachsen,Leipzig,,Packhofstraße 9,,51.3450472,12.3759496,ETRS89_UTM33N_reprojected,directory_house_id,4cfbc32691198c502da86e2b
+LZ12:503,LZ12,DE,Sachsen,Leipzig,,Papiermühlstraße 9,,51.3245597,12.4133609,ETRS89_UTM33N_reprojected,directory_house_id,219bddbe14fc3ed849cc9209
+LZ12:504,LZ12,DE,Sachsen,Leipzig,,Papiermühlstraße 67,,51.322754,12.4209336,ETRS89_UTM33N_reprojected,directory_house_id,89896e7eaa9c598ae6c0db17
+LZ12:505,LZ12,DE,Sachsen,Leipzig,,Peilickestraße 3,,51.3378872,12.4169605,ETRS89_UTM33N_reprojected,directory_house_id,e6eef61146375c5297035d73
+LZ12:506,LZ12,DE,Sachsen,Leipzig,,Perthestraße 6,,51.3380352,12.3960828,ETRS89_UTM33N_reprojected,directory_house_id,28064be31482e13641c75918
+LZ12:507,LZ12,DE,Sachsen,Leipzig,,Perthestraße 10,,51.3383141,12.3961483,ETRS89_UTM33N_reprojected,directory_house_id,619fce52d770d8cfc4703b64
+LZ12:508,LZ12,DE,Sachsen,Leipzig,,Perthestraße 12,,51.3384606,12.3961831,ETRS89_UTM33N_reprojected,directory_house_id,6ad9588ae13d787602ca69fb
+LZ12:509,LZ12,DE,Sachsen,Leipzig,,Perthestraße 16,,51.3387425,12.3962507,ETRS89_UTM33N_reprojected,directory_house_id,d2a32b81d8213efdc897071c
+LZ12:510,LZ12,DE,Sachsen,Leipzig,,Perthestraße 8,,51.3381795,12.3961168,ETRS89_UTM33N_reprojected,directory_house_id,e42f2ec6bd170ee2940b9b1a
+LZ12:511,LZ12,DE,Sachsen,Leipzig,,Petersstraße 11,,51.3390926,12.3747228,ETRS89_UTM33N_reprojected,directory_house_id,6494ee04d7df0b3c2d100980
+LZ12:517,LZ12,DE,Sachsen,Leipzig,,Petersstraße 44,,51.3374083,12.3747904,ETRS89_UTM33N_reprojected,directory_house_id,7583153efc45ae04ea57608d
+LZ12:52,LZ12,DE,Sachsen,Leipzig,,Blumengasse 20,,51.3409491,12.3922539,ETRS89_UTM33N_reprojected,directory_house_id,459e235b89501b38986fbfc1
+LZ12:522,LZ12,DE,Sachsen,Leipzig,,Pölitzstraße 13,,51.3599289,12.3585875,ETRS89_UTM33N_reprojected,directory_house_id,6ab392ff2b405a04662d8f14
+LZ12:523,LZ12,DE,Sachsen,Leipzig,,Poniatowskistraße 1b,,51.3412505,12.3645504,ETRS89_UTM33N_reprojected,directory_house_id,9235b146ff56746d020117cb
+LZ12:524,LZ12,DE,Sachsen,Leipzig,,Poststraße 3,,51.3397614,12.3831576,ETRS89_UTM33N_reprojected,directory_house_id,647374bad2eed79e912aba65
+LZ12:526,LZ12,DE,Sachsen,Leipzig,,Poststraße 14,,51.3393247,12.3844729,ETRS89_UTM33N_reprojected,directory_house_id,5fe1e7c8a89c756636fe5403
+LZ12:527,LZ12,DE,Sachsen,Leipzig,,Prendelstraße 9,,51.3539013,12.3730048,ETRS89_UTM33N_reprojected,directory_house_id,6f2557620bd744e63369a420
+LZ12:528,LZ12,DE,Sachsen,Leipzig,,Promenadenstraße 10,,51.3413355,12.3675424,ETRS89_UTM33N_reprojected,directory_house_id,bfd31dce529e3f6b3539bd1b
+LZ12:53,LZ12,DE,Sachsen,Leipzig,,Blumenstraße 10,,51.3591893,12.3775337,ETRS89_UTM33N_reprojected,directory_house_id,d02db2f9cd3da2a9ab3b6e09
+LZ12:530,LZ12,DE,Sachsen,Leipzig,,Querstraße 2,,51.3387927,12.3852121,ETRS89_UTM33N_reprojected,directory_house_id,69cef6be5c40908983856067
+LZ12:532,LZ12,DE,Sachsen,Leipzig,,Querstraße 6,,51.3393534,12.3853853,ETRS89_UTM33N_reprojected,directory_house_id,0d6ed7fd15af1e84894b9dcf
+LZ12:534,LZ12,DE,Sachsen,Leipzig,,Querstraße 4.6,,51.3392444,12.3853004,ETRS89_UTM33N_reprojected,directory_house_id,831ee34667344033b3091b8f
+LZ12:535,LZ12,DE,Sachsen,Leipzig,,Querstraße 13,,51.339966,12.3851126,ETRS89_UTM33N_reprojected,directory_house_id,6c550e9f927755ff55ab0a22
+LZ12:536,LZ12,DE,Sachsen,Leipzig,,Querstraße 14,,51.3402767,12.3854923,ETRS89_UTM33N_reprojected,directory_house_id,d1fbbc4e050b7a5d02252760
+LZ12:537,LZ12,DE,Sachsen,Leipzig,,Querstraße 16,,51.340663,12.3855906,ETRS89_UTM33N_reprojected,directory_house_id,72cc9090ae891cf779dfd147
+LZ12:538,LZ12,DE,Sachsen,Leipzig,,Querstraße 15/17,,51.3402424,12.385114,ETRS89_UTM33N_reprojected,directory_house_id,58d29abb6becfc1fd5655f66
+LZ12:539,LZ12,DE,Sachsen,Leipzig,,Querstraße 21,,51.340779,12.3851795,ETRS89_UTM33N_reprojected,directory_house_id,f2f3bc3b2b2da0c0ce5176fd
+LZ12:540,LZ12,DE,Sachsen,Leipzig,,Querstraße 10.12,,51.3399253,12.3854212,ETRS89_UTM33N_reprojected,directory_house_id,821fbeda485810c3b9e74b2d
+LZ12:541,LZ12,DE,Sachsen,Leipzig,,Querstraße 23,,51.3409696,12.3851907,ETRS89_UTM33N_reprojected,directory_house_id,e85d27fd7506d41e9f2d3749
+LZ12:542,LZ12,DE,Sachsen,Leipzig,,Querstraße 27,,51.3417974,12.3851503,ETRS89_UTM33N_reprojected,directory_house_id,c2049d3ff438e42ef9491b59
+LZ12:544,LZ12,DE,Sachsen,Leipzig,,Querstraße 31,,51.3421584,12.3850827,ETRS89_UTM33N_reprojected,directory_house_id,2c1c3815576838658f866e76
+LZ12:545,LZ12,DE,Sachsen,Leipzig,,Querstraße 21/23,,51.3406869,12.3852289,ETRS89_UTM33N_reprojected,directory_house_id,7bfff7b152198cc02939a4c0
+LZ12:546,LZ12,DE,Sachsen,Leipzig,,Querstraße 26/28,,51.3422721,12.3853201,ETRS89_UTM33N_reprojected,directory_house_id,3e09617b6181252c694a312f
+LZ12:547,LZ12,DE,Sachsen,Leipzig,,Rabensteinplatz 2,,51.3380125,12.3906665,ETRS89_UTM33N_reprojected,directory_house_id,042ecf37b9157d83aa619065
+LZ12:548,LZ12,DE,Sachsen,Leipzig,,Rabenerstraße 2,,51.3377332,12.335755,ETRS89_UTM33N_reprojected,directory_house_id,c8a99b0ca0516f3c3b26c7f2
+LZ12:55,LZ12,DE,Sachsen,Leipzig,,Böhmestraße 11,,51.361295,12.3727496,ETRS89_UTM33N_reprojected,directory_house_id,dcb775d63aea1e8c90a571e2
+LZ12:550,LZ12,DE,Sachsen,Leipzig,,Ranftsche Gasse 3,,51.3427916,12.3943864,ETRS89_UTM33N_reprojected,directory_house_id,7b92d0fda5e18bddf3de89e6
+LZ12:551,LZ12,DE,Sachsen,Leipzig,,Ranftsche Gasse 14,,51.3428999,12.3961746,ETRS89_UTM33N_reprojected,directory_house_id,68e008cdf4de672e74ac425f
+LZ12:554,LZ12,DE,Sachsen,Leipzig,,Ranstädter Steinweg 42,,51.3440044,12.365202,ETRS89_UTM33N_reprojected,directory_house_id,d5d879ad8b85f2d600081fd8
+LZ12:556,LZ12,DE,Sachsen,Leipzig,,Reginenstraße 1,,51.3622871,12.3671575,ETRS89_UTM33N_reprojected,directory_house_id,bf0c939936175ab8585d8aa0
+LZ12:560,LZ12,DE,Sachsen,Leipzig,,Reichsstraße 16,,51.3413146,12.3768322,ETRS89_UTM33N_reprojected,directory_house_id,77aa390bb946fcbdf3d6658e
+LZ12:563,LZ12,DE,Sachsen,Leipzig,,Reitzenhainer Straße 9,,51.3312487,12.3968893,ETRS89_UTM33N_reprojected,directory_house_id,1b07b038b2d2e46d237ffe1a
+LZ12:564,LZ12,DE,Sachsen,Leipzig,,Reitzenhainer Straße 37,,51.3292391,12.3993178,ETRS89_UTM33N_reprojected,directory_house_id,42bfbe5f79f0bdeff49a8576
+LZ12:565,LZ12,DE,Sachsen,Leipzig,,Reudnitzer Straße 1/3/5/7,,51.3439552,12.3915368,ETRS89_UTM33N_reprojected,directory_house_id,3f38995fc5ccb4cdb9fecdeb
+LZ12:566,LZ12,DE,Sachsen,Leipzig,,Reudnitzer Straße 9,,51.3441349,12.3921629,ETRS89_UTM33N_reprojected,directory_house_id,f508f21415636a9e59daa65e
+LZ12:568,LZ12,DE,Sachsen,Leipzig,,Reudnitzer Straße 21,,51.3445318,12.393294,ETRS89_UTM33N_reprojected,directory_house_id,f42f736eea024f7cd51691ae
+LZ12:569,LZ12,DE,Sachsen,Leipzig,,Riebeckstraße 17,,51.3295572,12.4048104,ETRS89_UTM33N_reprojected,directory_house_id,f6e7fd167743cea8d8cb3e6e
+LZ12:57,LZ12,DE,Sachsen,Leipzig,,Bornaische Straße 37,,51.3071242,12.3802496,ETRS89_UTM33N_reprojected,directory_house_id,72d045a384fa1904baac89db
+LZ12:572,LZ12,DE,Sachsen,Leipzig,,Ritterstraße 4,,51.3398586,12.3791631,ETRS89_UTM33N_reprojected,directory_house_id,2f95fc0fd8e678d23d0b0d1e
+LZ12:574,LZ12,DE,Sachsen,Leipzig,,Robert-Volkmann-Straße 1,,51.3318125,12.4076572,ETRS89_UTM33N_reprojected,directory_house_id,68da41924a80e283fd75b7d8
+LZ12:575,LZ12,DE,Sachsen,Leipzig,,Roßplatz 14,,51.3368658,12.3816766,ETRS89_UTM33N_reprojected,directory_house_id,c753590605e4a1f49099f4f1
+LZ12:576,LZ12,DE,Sachsen,Leipzig,,Roßstraße 6,,51.3357987,12.3812467,ETRS89_UTM33N_reprojected,directory_house_id,ffad4ce2fa0184c1b47642fc
+LZ12:577,LZ12,DE,Sachsen,Leipzig,,Roßstraße 7,,51.3359105,12.3819304,ETRS89_UTM33N_reprojected,directory_house_id,d915080cb30d6f4c0436a21a
+LZ12:578,LZ12,DE,Sachsen,Leipzig,,Roßstraße 10,,51.3356498,12.3821411,ETRS89_UTM33N_reprojected,directory_house_id,020e6bde23e6bdf61482150e
+LZ12:579,LZ12,DE,Sachsen,Leipzig,,Roßstraße 11,,51.3357703,12.3823915,ETRS89_UTM33N_reprojected,directory_house_id,80ddef0af5e48dab871d7eab
+LZ12:58,LZ12,DE,Sachsen,Leipzig,,Bornaische Straße 41,,51.3067919,12.380647,ETRS89_UTM33N_reprojected,directory_house_id,f1a73d4954479459196b9846
+LZ12:580,LZ12,DE,Sachsen,Leipzig,,Roßstraße 5.7,,51.3359319,12.3816823,ETRS89_UTM33N_reprojected,directory_house_id,67fde0f7d340beab721c8fe9
+LZ12:581,LZ12,DE,Sachsen,Leipzig,,Roßstraße 16,,51.3355257,12.3828434,ETRS89_UTM33N_reprojected,directory_house_id,78648bd261adca08aab2a8f6
+LZ12:582,LZ12,DE,Sachsen,Leipzig,,Roßstraße 18,,51.3354931,12.3829942,ETRS89_UTM33N_reprojected,directory_house_id,f323c665feead7e116c1d347
+LZ12:583,LZ12,DE,Sachsen,Leipzig,,Rudolphstraße 3,,51.3365275,12.3689216,ETRS89_UTM33N_reprojected,directory_house_id,abc7aeaa6403a35382b8aef0
+LZ12:584,LZ12,DE,Sachsen,Leipzig,,Rudolphstraße 4,,51.3366941,12.3693451,ETRS89_UTM33N_reprojected,directory_house_id,a6e86e2af8dd0418735c50fe
+LZ12:586,LZ12,DE,Sachsen,Leipzig,,Salomonstraße 6,,51.3393117,12.3885297,ETRS89_UTM33N_reprojected,directory_house_id,49ee9e34d3e41549488800ee
+LZ12:587,LZ12,DE,Sachsen,Leipzig,,Salomonstraße 8,,51.339469,12.3884588,ETRS89_UTM33N_reprojected,directory_house_id,6d64e1050c5930a3df9bd076
+LZ12:588,LZ12,DE,Sachsen,Leipzig,,Salomonstraße 10,,51.3396717,12.3885448,ETRS89_UTM33N_reprojected,directory_house_id,88c318e38c7095dbe0452a1e
+LZ12:589,LZ12,DE,Sachsen,Leipzig,,Salomonstraße 13,,51.3397404,12.3876233,ETRS89_UTM33N_reprojected,directory_house_id,2bd5029c64e1deb6f8fdf42b
+LZ12:590,LZ12,DE,Sachsen,Leipzig,,Salomonstraße 15,,51.3399877,12.3880996,ETRS89_UTM33N_reprojected,directory_house_id,31871a24eeedb4f192b12141
+LZ12:591,LZ12,DE,Sachsen,Leipzig,,Salomonstraße 16,,51.3402989,12.3886654,ETRS89_UTM33N_reprojected,directory_house_id,49f83a6f0d1877e255c2c74e
+LZ12:592,LZ12,DE,Sachsen,Leipzig,,Salomonstraße 18,,51.340564,12.3887074,ETRS89_UTM33N_reprojected,directory_house_id,c7dd628f6d8e1a41a61636a7
+LZ12:593,LZ12,DE,Sachsen,Leipzig,,Salomonstraße 18b,,51.3409924,12.3887685,ETRS89_UTM33N_reprojected,directory_house_id,1c788a659756a71908c1de99
+LZ12:595,LZ12,DE,Sachsen,Leipzig,,Salomonstraße 20,,51.3415399,12.3887401,ETRS89_UTM33N_reprojected,directory_house_id,5f16ea2f1a1dd8022c5cb188
+LZ12:597,LZ12,DE,Sachsen,Leipzig,,Salomonstraße 28,,51.3428429,12.3889424,ETRS89_UTM33N_reprojected,directory_house_id,0f96d4060c198e5dc3007199
+LZ12:598,LZ12,DE,Sachsen,Leipzig,,Scharnhorststraße 16,,51.3195959,12.3711053,ETRS89_UTM33N_reprojected,directory_house_id,dc2d597bd6eb4b475d15d797
+LZ12:599,LZ12,DE,Sachsen,Leipzig,,Schenkendorfstraße 35,,51.3243122,12.3762714,ETRS89_UTM33N_reprojected,directory_house_id,c2709ee3ae65cf9722af14b2
+LZ12:6,LZ12,DE,Sachsen,Leipzig,,Aeußere Hallische Straße 248,,51.3700766,12.3370875,ETRS89_UTM33N_reprojected,directory_house_id,69b5c978df5de09b42627285
+LZ12:60,LZ12,DE,Sachsen,Leipzig,,Bornaische Straße 108,,51.3011017,12.3839667,ETRS89_UTM33N_reprojected,directory_house_id,1f872a0e021ab9bf157528db
+LZ12:600,LZ12,DE,Sachsen,Leipzig,,Schenkendorfstraße 62,,51.3240616,12.3806691,ETRS89_UTM33N_reprojected,directory_house_id,75e6ca6c730d73f95175881d
+LZ12:601,LZ12,DE,Sachsen,Leipzig,,Schillerweg 20/22,,51.3583394,12.363682,ETRS89_UTM33N_reprojected,directory_house_id,09468afc04e9d3dd60a6df4f
+LZ12:603,LZ12,DE,Sachsen,Leipzig,,Schirmerstraße 31,,51.333968,12.4078417,ETRS89_UTM33N_reprojected,directory_house_id,56bf24028c02b406366f2bef
+LZ12:604,LZ12,DE,Sachsen,Leipzig,,Schloßgasse 9,,51.3372623,12.3737727,ETRS89_UTM33N_reprojected,directory_house_id,80ba1bc2c7ede3218ad71470
+LZ12:605,LZ12,DE,Sachsen,Leipzig,,Schloßgasse 7-9,,51.3370953,12.3739646,ETRS89_UTM33N_reprojected,directory_house_id,6d509b79f417f3b017bc4fa3
+LZ12:606,LZ12,DE,Sachsen,Leipzig,,Schloßweg 16,,51.3160894,12.3292004,ETRS89_UTM33N_reprojected,directory_house_id,65a3d5741dfcad82a56d85df
+LZ12:607,LZ12,DE,Sachsen,Leipzig,,Schönbachstraße 10,,51.3159011,12.4133134,ETRS89_UTM33N_reprojected,directory_house_id,613f8119625c1ba2a7e8e352
+LZ12:608,LZ12,DE,Sachsen,Leipzig,,Schönbachstraße 77,,51.3247592,12.4130377,ETRS89_UTM33N_reprojected,directory_house_id,565a44f6bcfa71bea756ed6e
+LZ12:609,LZ12,DE,Sachsen,Leipzig,,Schulstraße 1,,51.3375452,12.3727765,ETRS89_UTM33N_reprojected,directory_house_id,d15bef477a6a10fe42775c9e
+LZ12:61,LZ12,DE,Sachsen,Leipzig,,Bosestraße 3,,51.3400384,12.3686091,ETRS89_UTM33N_reprojected,directory_house_id,3a3b330fbb1e7f9fdc637f70
+LZ12:610,LZ12,DE,Sachsen,Leipzig,,Schulstraße 10,,51.3380557,12.3720045,ETRS89_UTM33N_reprojected,directory_house_id,8f80dcf2eed69f8f78ebcda6
+LZ12:612,LZ12,DE,Sachsen,Leipzig,,Seeburgstraße 55/57/59,,51.3342154,12.3872537,ETRS89_UTM33N_reprojected,directory_house_id,30811c3e7a6e0dbecc2e908f
+LZ12:615,LZ12,DE,Sachsen,Leipzig,,Seeburgstraße 51,,51.3343186,12.3865577,ETRS89_UTM33N_reprojected,directory_house_id,c49125cfec55001425f80c87
+LZ12:616,LZ12,DE,Sachsen,Leipzig,,Seeburgstraße 53,,51.3342992,12.3868585,ETRS89_UTM33N_reprojected,directory_house_id,3313ce27aed1e59449bbc627
+LZ12:617,LZ12,DE,Sachsen,Leipzig,,Seeburgstraße 57,,51.3341819,12.3874478,ETRS89_UTM33N_reprojected,directory_house_id,f581203ed52033347d89b30c
+LZ12:618,LZ12,DE,Sachsen,Leipzig,,Seeburgstraße 94,,51.3341498,12.3866449,ETRS89_UTM33N_reprojected,directory_house_id,722cb4e6bd731a32ddbc7843
+LZ12:619,LZ12,DE,Sachsen,Leipzig,,Seeburgstraße 96,,51.3341002,12.38694,ETRS89_UTM33N_reprojected,directory_house_id,7cbabf400dcd6fba6f5a7103
+LZ12:62,LZ12,DE,Sachsen,Leipzig,,Brandenburger Straße 14/16,,51.3463321,12.3895208,ETRS89_UTM33N_reprojected,directory_house_id,5e1948df2f08159b40d44ace
+LZ12:620,LZ12,DE,Sachsen,Leipzig,,Seeburgstraße 100,,51.3340108,12.387443,ETRS89_UTM33N_reprojected,directory_house_id,9f2f674e729cd3d3f2567cc8
+LZ12:621,LZ12,DE,Sachsen,Leipzig,,Senefelderstraße 13/15/17,,51.3404313,12.3970598,ETRS89_UTM33N_reprojected,directory_house_id,07a0a6ddffca64a0c99a3ed2
+LZ12:622,LZ12,DE,Sachsen,Leipzig,,Senefelderstraße 16/18/20,,51.3405263,12.3973204,ETRS89_UTM33N_reprojected,directory_house_id,a99eed03861b0c930a23e318
+LZ12:623,LZ12,DE,Sachsen,Leipzig,,Senefelderstraße 4,,51.3398486,12.3973559,ETRS89_UTM33N_reprojected,directory_house_id,fb7fbfc58b30c1428e1c8ef1
+LZ12:625,LZ12,DE,Sachsen,Leipzig,,Senefelderstraße 9,,51.3400418,12.3970562,ETRS89_UTM33N_reprojected,directory_house_id,45af7feef6515730e17e4980
+LZ12:629,LZ12,DE,Sachsen,Leipzig,,Sidonienstraße 51,,51.3284863,12.3730392,ETRS89_UTM33N_reprojected,directory_house_id,718e78f996cadea6761f2c0e
+LZ12:630,LZ12,DE,Sachsen,Leipzig,,Sidonienstraße 42,,51.3286047,12.3748354,ETRS89_UTM33N_reprojected,directory_house_id,71f3a01fe5364dc0b41bb20a
+LZ12:632,LZ12,DE,Sachsen,Leipzig,,Simildenstraße 6,,51.3078829,12.372492,ETRS89_UTM33N_reprojected,directory_house_id,997d32824287866d93b9e5ad
+LZ12:634,LZ12,DE,Sachsen,Leipzig,,Sommerfelder Straße 42,,51.3207904,12.4277979,ETRS89_UTM33N_reprojected,directory_house_id,9bc931b2a5e06e67e267cab6
+LZ12:635,LZ12,DE,Sachsen,Leipzig,,Sophienplatz 10,,51.3271132,12.3756535,ETRS89_UTM33N_reprojected,directory_house_id,6f7504b7fdd1592f317b3c52
+LZ12:636,LZ12,DE,Sachsen,Leipzig,,Sophienstraße 4,,51.326696,12.3745872,ETRS89_UTM33N_reprojected,directory_house_id,808c3710709d87e2b35e4e78
+LZ12:637,LZ12,DE,Sachsen,Leipzig,,Steinstraße 29,,51.3177892,12.3716506,ETRS89_UTM33N_reprojected,directory_house_id,10164801b7ebe9aacaa642ba
+LZ12:639,LZ12,DE,Sachsen,Leipzig,,Stephanstraße 8,,51.3345679,12.3881533,ETRS89_UTM33N_reprojected,directory_house_id,a7a8d104cb810c1960a6bbfe
+LZ12:64,LZ12,DE,Sachsen,Leipzig,,Brandvorwerkstraße 22,,51.3232123,12.3676495,ETRS89_UTM33N_reprojected,directory_house_id,094839422fcaa20d6ae83a58
+LZ12:640,LZ12,DE,Sachsen,Leipzig,,Stephanstraße 12,,51.3341717,12.3879611,ETRS89_UTM33N_reprojected,directory_house_id,3114c4925bcd3c8db80a7dac
+LZ12:641,LZ12,DE,Sachsen,Leipzig,,Stephanstraße 20,,51.3328073,12.3873064,ETRS89_UTM33N_reprojected,directory_house_id,0e50560b13e74c4fdcb84632
+LZ12:642,LZ12,DE,Sachsen,Leipzig,,Stephanstraße 22,,51.3326391,12.3872277,ETRS89_UTM33N_reprojected,directory_house_id,8639582eb4d6278eedfdd87e
+LZ12:643,LZ12,DE,Sachsen,Leipzig,,Sternwartenstraße 15-21,,51.3350228,12.3804985,ETRS89_UTM33N_reprojected,directory_house_id,455071a5b84af7c27ffea46d
+LZ12:645,LZ12,DE,Sachsen,Leipzig,,Sternwartenstraße 24,,51.3340245,12.3834222,ETRS89_UTM33N_reprojected,directory_house_id,83667d12d57499508ee49d55
+LZ12:646,LZ12,DE,Sachsen,Leipzig,,Sternwartenstraße 30,,51.3339563,12.3837998,ETRS89_UTM33N_reprojected,directory_house_id,3275140e4e63e27c0c4c6132
+LZ12:647,LZ12,DE,Sachsen,Leipzig,,Sternwartenstraße 40,,51.3334563,12.3862412,ETRS89_UTM33N_reprojected,directory_house_id,2168292533ea2b550f8661a3
+LZ12:649,LZ12,DE,Sachsen,Leipzig,,Sternwartenstraße 46,,51.333316,12.3870832,ETRS89_UTM33N_reprojected,directory_house_id,6f92fc782f64c22af7e7871d
+LZ12:65,LZ12,DE,Sachsen,Leipzig,,Brandvorwerkstraße 38,,51.3214358,12.367416,ETRS89_UTM33N_reprojected,directory_house_id,375d1519b95184c29ec077b0
+LZ12:651,LZ12,DE,Sachsen,Leipzig,,Sternwartenstraße 57,,51.3341093,12.3841768,ETRS89_UTM33N_reprojected,directory_house_id,13c5d1e7a30de0646ac3fd90
+LZ12:653,LZ12,DE,Sachsen,Leipzig,,Straßburger Straße 4,,51.3656202,12.3749386,ETRS89_UTM33N_reprojected,directory_house_id,4986a24c5dd1ae129fb146c5
+LZ12:654,LZ12,DE,Sachsen,Leipzig,,Südplatz 8,,51.3247005,12.3732535,ETRS89_UTM33N_reprojected,directory_house_id,d0b11f2d3f47385f2d59d918
+LZ12:655,LZ12,DE,Sachsen,Leipzig,,Südstraße 47,,51.3179864,12.373696,ETRS89_UTM33N_reprojected,directory_house_id,d235675f9d443496cf32a73f
+LZ12:656,LZ12,DE,Sachsen,Leipzig,,Talstraße 2,,51.3366608,12.3868246,ETRS89_UTM33N_reprojected,directory_house_id,ebb54a93bbbcc0633878eda2
+LZ12:657,LZ12,DE,Sachsen,Leipzig,,Talstraße 3,,51.3364486,12.3871254,ETRS89_UTM33N_reprojected,directory_house_id,567e7264838c53437043078b
+LZ12:658,LZ12,DE,Sachsen,Leipzig,,Talstraße 5,,51.3362364,12.3870007,ETRS89_UTM33N_reprojected,directory_house_id,2a67b29f5cdde0d3d622fb21
+LZ12:659,LZ12,DE,Sachsen,Leipzig,,Talstraße 6,,51.3363048,12.3866209,ETRS89_UTM33N_reprojected,directory_house_id,cfdbf0529798444b0584eb90
+LZ12:66,LZ12,DE,Sachsen,Leipzig,,Brandvorwerkstraße 69,,51.3172656,12.3672658,ETRS89_UTM33N_reprojected,directory_house_id,d78798f75420fe312ef115ad
+LZ12:660,LZ12,DE,Sachsen,Leipzig,,Talstraße 7,,51.3359267,12.3867964,ETRS89_UTM33N_reprojected,directory_house_id,b1d2dcbcd787fbcc255b1e3a
+LZ12:661,LZ12,DE,Sachsen,Leipzig,,Talstraße 12,,51.3347571,12.3860092,ETRS89_UTM33N_reprojected,directory_house_id,fb194ef8f6f0f701181426db
+LZ12:662,LZ12,DE,Sachsen,Leipzig,,Talstraße 12b,,51.3345768,12.385881,ETRS89_UTM33N_reprojected,directory_house_id,40a24e8a7f20614b95e7fc18
+LZ12:663,LZ12,DE,Sachsen,Leipzig,,Talstraße 13,,51.3351075,12.3864777,ETRS89_UTM33N_reprojected,directory_house_id,c009337de217a7bd57e6c924
+LZ12:664,LZ12,DE,Sachsen,Leipzig,,Talstraße 15,,51.3347781,12.3863566,ETRS89_UTM33N_reprojected,directory_house_id,26dda3030371eccbb9cad782
+LZ12:666,LZ12,DE,Sachsen,Leipzig,,Talstraße 19,,51.3341591,12.3860804,ETRS89_UTM33N_reprojected,directory_house_id,d9d5aa53d3128a0c18653954
+LZ12:667,LZ12,DE,Sachsen,Leipzig,,Talstraße 29,,51.3331421,12.3856876,ETRS89_UTM33N_reprojected,directory_house_id,c21b824ca7a371235d10ddea
+LZ12:668,LZ12,DE,Sachsen,Leipzig,,Täubchenweg 3,,51.3377649,12.3911817,ETRS89_UTM33N_reprojected,directory_house_id,e250baf99a0ab5be6edaf94b
+LZ12:669,LZ12,DE,Sachsen,Leipzig,,Täubchenweg 10,,51.3366387,12.3950052,ETRS89_UTM33N_reprojected,directory_house_id,5ea2212ccadc9a9e30dbf18b
+LZ12:67,LZ12,DE,Sachsen,Leipzig,,Braustraße 7,,51.3268317,12.3706881,ETRS89_UTM33N_reprojected,directory_house_id,3270a6a5f22398bb0980c25a
+LZ12:670,LZ12,DE,Sachsen,Leipzig,,Täubchenweg 17,,51.3368291,12.3950274,ETRS89_UTM33N_reprojected,directory_house_id,44ac6539ac971e3b2736d022
+LZ12:671,LZ12,DE,Sachsen,Leipzig,,Täubchenweg 19/21,,51.3367897,12.3961312,ETRS89_UTM33N_reprojected,directory_house_id,8d5cf97dfdcb1df97ea34cab
+LZ12:673,LZ12,DE,Sachsen,Leipzig,,Täubchenweg 26,,51.3361478,12.400129,ETRS89_UTM33N_reprojected,directory_house_id,0b108a75f9908abc1f696219
+LZ12:677,LZ12,DE,Sachsen,Leipzig,,Täubchenweg 92,,51.335633,12.4074251,ETRS89_UTM33N_reprojected,directory_house_id,66a9e3ce829f02ed3cfb5786
+LZ12:681,LZ12,DE,Sachsen,Leipzig,,Tauchaer Straße 54,,51.3475248,12.3980737,ETRS89_UTM33N_reprojected,directory_house_id,e661826fef77b66e302c38ee
+LZ12:682,LZ12,DE,Sachsen,Leipzig,,Teubnerstraße 11,,51.3335938,12.3956158,ETRS89_UTM33N_reprojected,directory_house_id,be1e5d944c9fd7b9b48b1b2a
+LZ12:683,LZ12,DE,Sachsen,Leipzig,,Teubnerstraße 16,,51.3339489,12.3963774,ETRS89_UTM33N_reprojected,directory_house_id,6e65bf9bd3bfc236ad5b44af
+LZ12:686,LZ12,DE,Sachsen,Leipzig,,Thomaskirchhof 16,,51.3388461,12.3722995,ETRS89_UTM33N_reprojected,directory_house_id,40fa84a4da31eb221f14b1f1
+LZ12:687,LZ12,DE,Sachsen,Leipzig,,Thomasring 1,,51.3386315,12.3706427,ETRS89_UTM33N_reprojected,directory_house_id,732d89fa8b0e8f04304a4302
+LZ12:688,LZ12,DE,Sachsen,Leipzig,,Thomasring 11,,51.3394147,12.3707677,ETRS89_UTM33N_reprojected,directory_house_id,98e4ffceec95a50eb06c62bb
+LZ12:691,LZ12,DE,Sachsen,Leipzig,,Torgauer Straße 64,,51.346829,12.4176437,ETRS89_UTM33N_reprojected,directory_house_id,267e2922db6fee68e26f8579
+LZ12:692,LZ12,DE,Sachsen,Leipzig,,Tröndlinring 1,,51.3440359,12.3758893,ETRS89_UTM33N_reprojected,directory_house_id,7ec17aa13a5d7d5d8d70a81e
+LZ12:693,LZ12,DE,Sachsen,Leipzig,,Universitätsstraße 1,,51.3394354,12.3780225,ETRS89_UTM33N_reprojected,directory_house_id,9f646235665f69d6c29bd3bc
+LZ12:694,LZ12,DE,Sachsen,Leipzig,,Universitätsstraße 3,,51.3389422,12.3780404,ETRS89_UTM33N_reprojected,directory_house_id,dcc96e11e0f4e2a3f6a2b2e9
+LZ12:695,LZ12,DE,Sachsen,Leipzig,,Universitätsstraße 3.5,,51.3390988,12.3779381,ETRS89_UTM33N_reprojected,directory_house_id,eacb6a98eac3aff5f48289e8
+LZ12:696,LZ12,DE,Sachsen,Leipzig,,Universitätsstraße 10,,51.3389979,12.3775791,ETRS89_UTM33N_reprojected,directory_house_id,4b98b01f6c18d15bdf14b30f
+LZ12:697,LZ12,DE,Sachsen,Leipzig,,Universitätsstraße 11,,51.3380601,12.3777808,ETRS89_UTM33N_reprojected,directory_house_id,7dc2d0ba5704c12239dd70a8
+LZ12:698,LZ12,DE,Sachsen,Leipzig,,Universitätsstraße 15,,51.3374464,12.3781122,ETRS89_UTM33N_reprojected,directory_house_id,7d2a7f198795885b75f3bfd3
+LZ12:699,LZ12,DE,Sachsen,Leipzig,,Universitätsstraße 26,,51.3373318,12.3778357,ETRS89_UTM33N_reprojected,directory_house_id,d11f82c60a0e12f03cdcd257
+LZ12:7,LZ12,DE,Sachsen,Leipzig,,Aeußere Hallische Straße 49,,51.3614105,12.3696834,ETRS89_UTM33N_reprojected,directory_house_id,7bede5bd9d8e2d07999b9e2f
+LZ12:700,LZ12,DE,Sachsen,Leipzig,,Universitätsstraße 22/24,,51.3376646,12.3776552,ETRS89_UTM33N_reprojected,directory_house_id,89d22d4e1f50be06bdfd671e
+LZ12:701,LZ12,DE,Sachsen,Leipzig,,Untere Münsterstraße 8a,,51.3352087,12.4059413,ETRS89_UTM33N_reprojected,directory_house_id,ad1bf3e23dfff0721f06493a
+LZ12:702,LZ12,DE,Sachsen,Leipzig,,Untere Münsterstraße 13,,51.3348775,12.4055133,ETRS89_UTM33N_reprojected,directory_house_id,88705de50d2e113b3c751ba7
+LZ12:708,LZ12,DE,Sachsen,Leipzig,,Wasserturmstraße 22,,51.3224367,12.4147665,ETRS89_UTM33N_reprojected,directory_house_id,67a393ea61f53d83e561c20a
+LZ12:709,LZ12,DE,Sachsen,Leipzig,,Wasserturmstraße 40,,51.3203355,12.4151919,ETRS89_UTM33N_reprojected,directory_house_id,f7089004a32f2e41f9521727
+LZ12:710,LZ12,DE,Sachsen,Leipzig,,Weidmannstraße 4,,51.3399816,12.4005546,ETRS89_UTM33N_reprojected,directory_house_id,8de808bc983de1bff90f30c4
+LZ12:711,LZ12,DE,Sachsen,Leipzig,,Weißenburgstraße 30,,51.3341116,12.4234138,ETRS89_UTM33N_reprojected,directory_house_id,408b326c37ae7c215f6b6aa0
+LZ12:713,LZ12,DE,Sachsen,Leipzig,,Weststraße 9,,51.3359164,12.3685436,ETRS89_UTM33N_reprojected,directory_house_id,845aa9898e474dde39d4fae9
+LZ12:715,LZ12,DE,Sachsen,Leipzig,,Weststraße 33,,51.3375845,12.3638668,ETRS89_UTM33N_reprojected,directory_house_id,9eb4d2b23eb1f3fd6b3ac324
+LZ12:717,LZ12,DE,Sachsen,Leipzig,,Weststraße 58,,51.3397549,12.3614991,ETRS89_UTM33N_reprojected,directory_house_id,be1aaa4b642cbd294aada77c
+LZ12:718,LZ12,DE,Sachsen,Leipzig,,Weststraße 74,,51.3410863,12.3597749,ETRS89_UTM33N_reprojected,directory_house_id,02ec1412877df4ddb1a2d321
+LZ12:72,LZ12,DE,Sachsen,Leipzig,,Breitkopfstraße 24,,51.3378861,12.3993278,ETRS89_UTM33N_reprojected,directory_house_id,11880f6559bb1f334c7fd6ee
+LZ12:720,LZ12,DE,Sachsen,Leipzig,,Wettinerstraße 24,,51.3465822,12.3545469,ETRS89_UTM33N_reprojected,directory_house_id,bd482b8e5a7a26605c6b08ab
+LZ12:721,LZ12,DE,Sachsen,Leipzig,,Wiederitzscher Straße 26,,51.3645757,12.3587596,ETRS89_UTM33N_reprojected,directory_house_id,fb447fdea87ff75150d11e55
+LZ12:722,LZ12,DE,Sachsen,Leipzig,,Wittenberger Straße 23,,51.3591363,12.3865599,ETRS89_UTM33N_reprojected,directory_house_id,d8c2b976d2063a9db4f55054
+LZ12:724,LZ12,DE,Sachsen,Leipzig,,Windmühlenstraße 22,,51.3332457,12.3768048,ETRS89_UTM33N_reprojected,directory_house_id,bfd3b141ea7ede3db5fafd3a
+LZ12:729,LZ12,DE,Sachsen,Leipzig,,Windmühlenstraße 44,,51.3316311,12.3791484,ETRS89_UTM33N_reprojected,directory_house_id,f0ce5751ca9d8ad5dc858652
+LZ12:73,LZ12,DE,Sachsen,Leipzig,,Breitkopfstraße 26,,51.3381019,12.399401,ETRS89_UTM33N_reprojected,directory_house_id,ac48380b35cad29ff021c83d
+LZ12:730,LZ12,DE,Sachsen,Leipzig,,Windmühlenweg 3,,51.3296003,12.3842313,ETRS89_UTM33N_reprojected,directory_house_id,333fce8ea23ca849438a2588
+LZ12:731,LZ12,DE,Sachsen,Leipzig,,Windmühlenweg 6a,,51.3289578,12.3858209,ETRS89_UTM33N_reprojected,directory_house_id,7f2bacffa6cc1868553be0b4
+LZ12:733,LZ12,DE,Sachsen,Leipzig,,Wintergartenstraße 4,,51.3432884,12.3839757,ETRS89_UTM33N_reprojected,directory_house_id,5e0ff493217542ffa0e3ce6d
+LZ12:734,LZ12,DE,Sachsen,Leipzig,,Wintergartenstraße 6,,51.3432272,12.384264,ETRS89_UTM33N_reprojected,directory_house_id,0ff8d283e1a6cf39df92dcfa
+LZ12:737,LZ12,DE,Sachsen,Leipzig,,Wittenberger Straße 49,,51.3617987,12.3859471,ETRS89_UTM33N_reprojected,directory_house_id,7cc03db12234351c0b1b8e7f
+LZ12:738,LZ12,DE,Sachsen,Leipzig,,Wurzner Straße 106,,51.343272,12.4167128,ETRS89_UTM33N_reprojected,directory_house_id,7981ed13b3386770259660df
+LZ12:739,LZ12,DE,Sachsen,Leipzig,,Zehmischstraße 3,,51.2973098,12.3895881,ETRS89_UTM33N_reprojected,directory_house_id,11f5ac8e1ea535f7a2ecb002
+LZ12:74,LZ12,DE,Sachsen,Leipzig,,Brockhausstraße 25,,51.3237152,12.3415239,ETRS89_UTM33N_reprojected,directory_house_id,33c9dc58679f9b4bb61ffe1e
+LZ12:744,LZ12,DE,Sachsen,Leipzig,,Zschochersche Straße 10,,51.3341022,12.3392874,ETRS89_UTM33N_reprojected,directory_house_id,c6bd9a59b8cc7fdc3c470ea1
+LZ12:745,LZ12,DE,Sachsen,Leipzig,,Könneritzstraße 49,,51.3242723,12.3441628,ETRS89_UTM33N_reprojected,directory_house_id,20f739148cb4a891144a66a0
+LZ12:75,LZ12,DE,Sachsen,Leipzig,,Brockhausstraße 34,,51.3241999,12.3415335,ETRS89_UTM33N_reprojected,directory_house_id,9538d58ddcfce4134f24791d
+LZ12:76,LZ12,DE,Sachsen,Leipzig,,Brüderstraße 1,,51.3339722,12.3785514,ETRS89_UTM33N_reprojected,directory_house_id,7ea4022059201e3824f55df7
+LZ12:79,LZ12,DE,Sachsen,Leipzig,,Brüderstraße 15,,51.3331737,12.3803838,ETRS89_UTM33N_reprojected,directory_house_id,671569a6bc657a58861d8c68
+LZ12:8,LZ12,DE,Sachsen,Leipzig,,Aeußere Hallische Straße 205,,51.3664466,12.3475632,ETRS89_UTM33N_reprojected,directory_house_id,91dce1986a913488d78e22fd
+LZ12:80,LZ12,DE,Sachsen,Leipzig,,Brüderstraße 19,,51.3329956,12.381139,ETRS89_UTM33N_reprojected,directory_house_id,ab333bf397c7ab33360b9988
+LZ12:83,LZ12,DE,Sachsen,Leipzig,,Brüderstraße 61,,51.3326431,12.3866026,ETRS89_UTM33N_reprojected,directory_house_id,5c1e65d8828d5a56710777bc
+LZ12:84,LZ12,DE,Sachsen,Leipzig,,Brüderstraße 63,,51.3326118,12.3867894,ETRS89_UTM33N_reprojected,directory_house_id,eb132c6900c4fd37a5af9778
+LZ12:850,LZ12,DE,Sachsen,Leipzig,,Elsterstraße 53,,51.3414826,12.3611717,ETRS89_UTM33N_reprojected,directory_house_id,a91c79de5980c27c0819c97d
+LZ12:86,LZ12,DE,Sachsen,Leipzig,,Brühl 35,,51.3430838,12.3773758,ETRS89_UTM33N_reprojected,directory_house_id,520b42716b15ef9cef551f6f
+LZ12:871,LZ12,DE,Sachsen,Leipzig,,Zeitzer Straße 6b,,51.3306983,12.3733499,ETRS89_UTM33N_reprojected,directory_house_id,5ec20b71d83aa44902406841
+LZ12:88,LZ12,DE,Sachsen,Leipzig,,Brühl 65,,51.3426394,12.3790027,ETRS89_UTM33N_reprojected,directory_house_id,05cbfba6184bc2c0024f803d
+LZ12:89,LZ12,DE,Sachsen,Leipzig,,Burgauenstraße 2,,51.3391798,12.3318443,ETRS89_UTM33N_reprojected,directory_house_id,5e75cc4414c3e58293216ee6
+LZ12:9,LZ12,DE,Sachsen,Leipzig,,Albertinerstraße 29,,51.3405956,12.3334786,ETRS89_UTM33N_reprojected,directory_house_id,1b5320e179faf69ff1e0fb43
+LZ12:90,LZ12,DE,Sachsen,Leipzig,,Burgauenstraße 5,,51.3390692,12.3316741,ETRS89_UTM33N_reprojected,directory_house_id,d63da1abd573ad9098116bff
+LZ12:91,LZ12,DE,Sachsen,Leipzig,,Burgauenstraße 6,,51.3393715,12.3315967,ETRS89_UTM33N_reprojected,directory_house_id,4420b8325da03eed56b552a0
+LZ12:92,LZ12,DE,Sachsen,Leipzig,,Burgstraße 1-5,,51.3390222,12.3731588,ETRS89_UTM33N_reprojected,directory_house_id,2228e86295ec2b9d1954566e
+LZ12:94,LZ12,DE,Sachsen,Leipzig,,Burgstraße 22/24,,51.3378494,12.3732022,ETRS89_UTM33N_reprojected,directory_house_id,98f430aa5023a3dc80e0793e
+LZ12:95,LZ12,DE,Sachsen,Leipzig,,Bussestraße 4,,51.3465218,12.397672,ETRS89_UTM33N_reprojected,directory_house_id,0f23cf5f7de01c6d91ae5a76
+LZ12:959,LZ12,DE,Sachsen,Leipzig,,Querstraße 12,,51.3400374,12.3854866,ETRS89_UTM33N_reprojected,directory_house_id,f4403261aef422fd6328dab1
+LZ12:97,LZ12,DE,Sachsen,Leipzig,,Cäcilienstraße 23,,51.3285044,12.4017585,ETRS89_UTM33N_reprojected,directory_house_id,9e70b1c84e6088d339da6aa2

@@ -1,0 +1,813 @@
+establishment_id,location_id,source,source_id,operator_id,name,brand,brand_id,category_code,category_raw,first_observed,last_observed,identity_basis
+LZ12:1:157,LZ12:1,LZ12,157,LZ12:firm:157,"Fischer & Co., Verlag",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:100:225,LZ12:100,LZ12,225,LZ12:firm:225,Verlag der Evangel. Luth. Mission,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:101:1118,LZ12:101,LZ12,1118,LZ12:firm:1118,"Hilmar Klasing, Verlagsbuchhandlung",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:101:226,LZ12:101,LZ12,226,LZ12:firm:226,Paul List,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:101:227,LZ12:101,LZ12,227,LZ12:firm:227,List & von Bressensdorf,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:101:228,LZ12:101,LZ12,228,LZ12:firm:228,"G. Freytag, G.m.b.H.",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:1013:1534,LZ12:1013,LZ12,1534,LZ12:firm:1534,G. Brauns jun.,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:103:230,LZ12:103,LZ12,230,LZ12:firm:230,Ed. Wartig's Verlag Ernst Hoppe,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:103:231,LZ12:103,LZ12,231,LZ12:firm:231,Artur Giegler,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:103:232,LZ12:103,LZ12,232,LZ12:firm:232,Freund & Wittig,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:103:233,LZ12:103,LZ12,233,LZ12:firm:233,Herm. Beyer,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:103:234,LZ12:103,LZ12,234,LZ12:firm:234,C. Bange,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:104:236,LZ12:104,LZ12,236,LZ12:firm:236,Paul Th. Steiner,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:104:237,LZ12:104,LZ12,237,LZ12:firm:237,Jacobi & Quillet,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:1041:1570,LZ12:1041,LZ12,1570,LZ12:firm:1570,"Görtitz Nachf., Richard",,,10,Musik- u. Theaterbuchhandlung,1912,1912,firm_and_house
+LZ12:105:235,LZ12:105,LZ12,235,LZ12:firm:235,M. Schmitz,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:107:238,LZ12:107,LZ12,238,LZ12:firm:238,Carl Bach,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:108:242,LZ12:108,LZ12,242,LZ12:firm:242,Buchverlag fürs Deutsche Haus Georg Hösemann,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:11:163,LZ12:11,LZ12,163,LZ12:firm:163,A. Kupfer's Nachfolger,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:110:239,LZ12:110,LZ12,239,LZ12:firm:239,G. Strübig's Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:110:240,LZ12:110,LZ12,240,LZ12:firm:240,Max Altmann,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:111:241,LZ12:111,LZ12,241,LZ12:firm:241,Paul Stiehl,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:115:243,LZ12:115,LZ12,243,LZ12:firm:243,Leo Jolowicz,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:1153:758,LZ12:1153,LZ12,758,LZ12:firm:758,"Gustav Fock, Buchhandlung, G.m.b.H.",,,10,"Buch- und Musikalienhandlung, Antiquariatsbuchhandlung",1912,1912,firm_and_house
+LZ12:1154:1107,LZ12:1154,LZ12,1107,LZ12:firm:1107,Gutberlet & Co.,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:116:244,LZ12:116,LZ12,244,LZ12:firm:244,Albert Bernhard Schön,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:1163:1768,LZ12:1163,LZ12,1768,LZ12:firm:1768,Max Anders,,,10,Versandbuchhandlung,1912,1912,firm_and_house
+LZ12:1164:1769,LZ12:1164,LZ12,1769,LZ12:firm:1769,Hilmar Apian-Bennewitz Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:1165:1770,LZ12:1165,LZ12,1770,LZ12:firm:1770,A. Apitzsch,,,10,Buchhandlung,1912,1912,firm_and_house
+LZ12:1171:1779,LZ12:1171,LZ12,1779,LZ12:firm:1779,M. Brause,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:1177:1788,LZ12:1177,LZ12,1788,LZ12:firm:1788,Felix Dietrich,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:1180:287,LZ12:1180,LZ12,287,LZ12:firm:287,Josef Ardel,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:1182:1283,LZ12:1182,LZ12,1283,LZ12:firm:1283,Alexander Schwarzenberg,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:1184:697,LZ12:1184,LZ12,697,LZ12:firm:697,Wilhelm Engelmann,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:1188:1799,LZ12:1188,LZ12,1799,LZ12:firm:1799,Albert Friedemann,,,10,Buchhandlung,1912,1912,firm_and_house
+LZ12:1189:1800,LZ12:1189,LZ12,1800,LZ12:firm:1800,Felix Gärtner Nachf.,,,10,"Buch-, Papier- u. Schreibwarenhandlung",1912,1912,firm_and_house
+LZ12:119:1606,LZ12:119,LZ12,1606,LZ12:firm:1606,E. W. Fritzsch,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:119:247,LZ12:119,LZ12,247,LZ12:firm:247,M. Heinsius Nachf.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:119:248,LZ12:119,LZ12,248,LZ12:firm:248,Hachmeister & Thal,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:1198:368,LZ12:1198,LZ12,368,LZ12:firm:368,Otto Wigand Verlagsbuchhandlung und Buchdruckerei m.b.H.,,,10,Buchdruckerei und Verlagsbuchhandlung|Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:1198:382,LZ12:1198,LZ12,382,LZ12:firm:382,E. A. Seemann,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:12:164,LZ12:12,LZ12,164,LZ12:firm:164,R. Dallmeier,,,10,Groß-Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:120:245,LZ12:120,LZ12,245,LZ12:firm:245,Leopold Voß,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:120:246,LZ12:120,LZ12,246,LZ12:firm:246,Quandt & Händel,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:120:249,LZ12:120,LZ12,249,LZ12:firm:249,Ernst Günthers Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:120:250,LZ12:120,LZ12,250,LZ12:firm:250,Ambr. Abel,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:120:251,LZ12:120,LZ12,251,LZ12:firm:251,Johann Ambrosius Barth,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:1211:1832,LZ12:1211,LZ12,1832,LZ12:firm:1832,Heinrich Krüger,,,10,"Musik.Verl., Buchhandl.",1912,1912,firm_and_house
+LZ12:1212:1833,LZ12:1212,LZ12,1833,LZ12:firm:1833,Bruno Küchler Nachf.,,,10,Buchhandlung,1912,1912,firm_and_house
+LZ12:1212:1834,LZ12:1212,LZ12,1834,LZ12:firm:1834,Bruno Küchler,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:1213:1835,LZ12:1213,LZ12,1835,LZ12:firm:1835,Richard Kühn,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:122:252,LZ12:122,LZ12,252,LZ12:firm:252,"Verlagsanstalt ""Saxonia-West"" Anton Tolksdorf",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:1226:1855,LZ12:1226,LZ12,1855,LZ12:firm:1855,Friedrich Maack,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:1227:1857,LZ12:1227,LZ12,1857,LZ12:firm:1857,Malke & Schaaf,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:123:254,LZ12:123,LZ12,254,LZ12:firm:254,Veit & Comp.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:1230:1860,LZ12:1230,LZ12,1860,LZ12:firm:1860,Wilhelm Mauke,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:124:253,LZ12:124,LZ12,253,LZ12:firm:253,F. C. W. Vogel,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:1242:1881,LZ12:1242,LZ12,1881,LZ12:firm:1881,Karl Peter Nachf.,,,10,"Buch-, Papier- u. Schreibwarenhandlung",1912,1912,firm_and_house
+LZ12:1244:1883,LZ12:1244,LZ12,1883,LZ12:firm:1883,Georg Petzoldt Nachf.,,,10,"Buch-, Papier- u. Schreibwarenhandlung",1912,1912,firm_and_house
+LZ12:1247:1886,LZ12:1247,LZ12,1886,LZ12:firm:1886,Max Plesse,,,10,"Buch-, Papier- u. Schreibwarenhandlung",1912,1912,firm_and_house
+LZ12:125:255,LZ12:125,LZ12,255,LZ12:firm:255,Bernhard Tauchnitz,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:1254:1895,LZ12:1254,LZ12,1895,LZ12:firm:1895,Hermann Roßberger,,,10,Buchhandlung,1912,1912,firm_and_house
+LZ12:1260:1902,LZ12:1260,LZ12,1902,LZ12:firm:1902,August Scherl G.m.b.H.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:1266:1923,LZ12:1266,LZ12,1923,LZ12:firm:1923,Emil Trachbrodt Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:127:256,LZ12:127,LZ12,256,LZ12:firm:256,Georg Reichardt Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:127:257,LZ12:127,LZ12,257,LZ12:firm:257,Duncker & Humblot,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:1273:1938,LZ12:1273,LZ12,1938,LZ12:firm:1938,"Bruno Volger, Verlagsbuchhandlung",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:1275:1941,LZ12:1275,LZ12,1941,LZ12:firm:1941,Theodor Wachs,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:128:258,LZ12:128,LZ12,258,LZ12:firm:258,Paul Schimmelwitz,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:1284:424,LZ12:1284,LZ12,424,LZ12:firm:424,Richard Wöpke,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:129:260,LZ12:129,LZ12,260,LZ12:firm:260,Deutscher Herold Verlagsgesellschaft m.b.H.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:13:165,LZ12:13,LZ12,165,LZ12:firm:165,"Verlag des ""Handelsgesellschafter"" (J. Bauer)",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:130:259,LZ12:130,LZ12,259,LZ12:firm:259,Margueriten-Verlag Emmy Feine,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:131:261,LZ12:131,LZ12,261,LZ12:firm:261,Hans-Adler-Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:132:262,LZ12:132,LZ12,262,LZ12:firm:262,Alexander Beyer,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:133:263,LZ12:133,LZ12,263,LZ12:firm:263,"Verlag des Theosophischen Wegweisers, Klara Frenzel",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:133:264,LZ12:133,LZ12,264,LZ12:firm:264,"Vedanta-Verlag, Klara Frenzel",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:133:267,LZ12:133,LZ12,267,LZ12:firm:267,"Verlag für Lebensreform, Klara Frenzel",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:134:266,LZ12:134,LZ12,266,LZ12:firm:266,Buchhandlung des Verbandes der Aerzte Deutschlands zur Wahrung ihrer wirtschaftlichen Interessen,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:135:265,LZ12:135,LZ12,265,LZ12:firm:265,"Oskar Schack, Antiquariat u. Buchhandlung",,,10,Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:14:166,LZ12:14,LZ12,166,LZ12:firm:166,Jordan & Co.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:140:268,LZ12:140,LZ12,268,LZ12:firm:268,A. Waldschmidt,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:141:269,LZ12:141,LZ12,269,LZ12:firm:269,E. Weber,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:143:272,LZ12:143,LZ12,272,LZ12:firm:272,Max Hesse's Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:144:1100,LZ12:144,LZ12,1100,LZ12:firm:1100,Hesse & Becker Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:146:276,LZ12:146,LZ12,276,LZ12:firm:276,Arnoldische Buchhandlung,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:147:1119,LZ12:147,LZ12,1119,LZ12:firm:1119,Grosso- und Kommissionshaus deutscher Buch- und Zeitschriftenhändler e.G.m.b.H.,,,10,Buchhandlung,1912,1912,firm_and_house
+LZ12:147:271,LZ12:147,LZ12,271,LZ12:firm:271,"Politischer Verlag, Emil Spieler",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:149:270,LZ12:149,LZ12,270,LZ12:firm:270,"Verlag der modernen kaufmännische Bibliothek, vormals Dr. jur. Ludwig Huberti, G.m.b.H.",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:15:167,LZ12:15,LZ12,167,LZ12:firm:167,Arthur Kade,,,10,"Verlags-, Versand- u. Exportbuchhandlung",1912,1912,firm_and_house
+LZ12:15:168,LZ12:15,LZ12,168,LZ12:firm:168,"Walther Fiedler, Verlagsbuchhandlung,",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:150:275,LZ12:150,LZ12,275,LZ12:firm:275,Erdgeist-Verlag C. W. Mamsch & Co.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:151:274,LZ12:151,LZ12,274,LZ12:firm:274,Karl Franke Nachf.,,,10,Versandbuchhandlung,1912,1912,firm_and_house
+LZ12:153:277,LZ12:153,LZ12,277,LZ12:firm:277,O. Müller,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:156:278,LZ12:156,LZ12,278,LZ12:firm:278,Louise Dietsch,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:159:280,LZ12:159,LZ12,280,LZ12:firm:280,"Verlag der Zeitschrift für Drechsler, Elfenbeingraveure u. Holzbildhauer (Leipziger Deutsche Drechslerzeitung) E. A. Martin",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:16:169,LZ12:16,LZ12,169,LZ12:firm:169,A. Badstübner,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:160:279,LZ12:160,LZ12,279,LZ12:firm:279,Max Voerkel's Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:161:282,LZ12:161,LZ12,282,LZ12:firm:282,Pagel & Co.,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:162:281,LZ12:162,LZ12,281,LZ12:firm:281,St. Antonius-Buchhandlung E. Gutberlet & Co.,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:162:283,LZ12:162,LZ12,283,LZ12:firm:283,"M. Gutberlet Verlag, G.m.b.H.",,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:164:284,LZ12:164,LZ12,284,LZ12:firm:284,W. Mähler,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:166:285,LZ12:166,LZ12,285,LZ12:firm:285,Nitzschke's Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:167:286,LZ12:167,LZ12,286,LZ12:firm:286,Ph. Hülsemann,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:171:288,LZ12:171,LZ12,288,LZ12:firm:288,W. Malende,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:172:289,LZ12:172,LZ12,289,LZ12:firm:289,C. F. Müller Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:173:290,LZ12:173,LZ12,290,LZ12:firm:290,Arbeiter-Turnverlag Backhaus & Diettrich,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:175:291,LZ12:175,LZ12,291,LZ12:firm:291,Louis Kuhne,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:176:292,LZ12:176,LZ12,292,LZ12:firm:292,Ernst Fiedler,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:178:293,LZ12:178,LZ12,293,LZ12:firm:293,"Arthur Marquardt, Verlag",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:179:1120,LZ12:179,LZ12,1120,LZ12:firm:1120,Friedrich Zahn,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:179:294,LZ12:179,LZ12,294,LZ12:firm:294,P. E. Lindner,,,10,"Verlagsbuchhandlung, Großantiquariat",1912,1912,firm_and_house
+LZ12:18:170,LZ12:18,LZ12,170,LZ12:firm:170,W. Dietze,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:184:295,LZ12:184,LZ12,295,LZ12:firm:295,M. Greiner,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:184:296,LZ12:184,LZ12,296,LZ12:firm:296,Bormann & Greiner,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:185:297,LZ12:185,LZ12,297,LZ12:firm:297,Otto Tobies,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:185:299,LZ12:185,LZ12,299,LZ12:firm:299,E. F. Steinacker,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:185:303,LZ12:185,LZ12,303,LZ12:firm:303,Eduard Heinrich Mayer,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:185:304,LZ12:185,LZ12,304,LZ12:firm:304,Historisch Politischer Verlag Rudolf Hofstetter,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:185:305,LZ12:185,LZ12,305,LZ12:firm:305,C. L. Hirschfeld,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:185:306,LZ12:185,LZ12,306,LZ12:firm:306,A. Hartleben,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:186:301,LZ12:186,LZ12,301,LZ12:firm:301,"Roßberg'sche Verlagsbuchhandlung, Arthur Roßberg",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:187:300,LZ12:187,LZ12,300,LZ12:firm:300,C. Otto Schmidt,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:187:302,LZ12:187,LZ12,302,LZ12:firm:302,Reichenbach'sche Verlagsbuchhandlung Hans Wehner,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:188:298,LZ12:188,LZ12,298,LZ12:firm:298,F. Stoll jr.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:190:307,LZ12:190,LZ12,307,LZ12:firm:307,Rudolf Schick & Co.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:191:308,LZ12:191,LZ12,308,LZ12:firm:308,Helios-Verlag Franz A. Wolfson,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:193:309,LZ12:193,LZ12,309,LZ12:firm:309,Eduard Liesegang's Verlag (M. Eger),,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:196:310,LZ12:196,LZ12,310,LZ12:firm:310,Th. Lappert,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:197:311,LZ12:197,LZ12,311,LZ12:firm:311,Loew & Weimann,,,10,"Verlagsbuchhandlung, Fachzeitschr. Verl.,",1912,1912,firm_and_house
+LZ12:198:312,LZ12:198,LZ12,312,LZ12:firm:312,E. Twietmeyer,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:198:313,LZ12:198,LZ12,313,LZ12:firm:313,A. Twietmeyer,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:199:314,LZ12:199,LZ12,314,LZ12:firm:314,Max Rübe,,,10,ausländische Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:20:171,LZ12:20,LZ12,171,LZ12:firm:171,A. Rudolph,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:201:315,LZ12:201,LZ12,315,LZ12:firm:315,W. Vobach & Co.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:202:316,LZ12:202,LZ12,316,LZ12:firm:316,Vereinigter Leipziger Bahnhofsbuchhandel,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:205:320,LZ12:205,LZ12,320,LZ12:firm:320,Reinhold Pfalz,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:206:317,LZ12:206,LZ12,317,LZ12:firm:317,Modern-Medizinischer Verlag F. W. Gloeckner & Co.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:206:319,LZ12:206,LZ12,319,LZ12:firm:319,Ernst'sche Verlagsbuchhandlung,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:208:321,LZ12:208,LZ12,321,LZ12:firm:321,Hugo Herm. Mattner Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:209:322,LZ12:209,LZ12,322,LZ12:firm:322,Ottosche Buchhandlung,,,10,Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:21:172,LZ12:21,LZ12,172,LZ12:firm:172,Friedrich W. Trotzky & Co,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:21:174,LZ12:21,LZ12,174,LZ12:firm:174,Richard Ehlert,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:210:1925,LZ12:210,LZ12,1925,LZ12:firm:1925,Trutter & Schmidt,,,10,Versanbuchhandlung,1912,1912,firm_and_house
+LZ12:210:324,LZ12:210,LZ12,324,LZ12:firm:324,Webels Verlag Ludwig Helmreich,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:210:325,LZ12:210,LZ12,325,LZ12:firm:325,Teutonia-Verlag Karl R. Vogelsberg G.m.b.H.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:210:330,LZ12:210,LZ12,330,LZ12:firm:330,Walter Möschke,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:210:332,LZ12:210,LZ12,332,LZ12:firm:332,R. Felix,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:210:333,LZ12:210,LZ12,333,LZ12:firm:333,Friedrich Engelmann,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:210:335,LZ12:210,LZ12,335,LZ12:firm:335,Oskar Born,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:210:336,LZ12:210,LZ12,336,LZ12:firm:336,K. R. Vogelsberg,,,10,Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:210:337,LZ12:210,LZ12,337,LZ12:firm:337,"Otto Zehrfeld, Buchhandlung für Auslandsdeutsche",,,10,Exportbuchhandlung,1912,1912,firm_and_house
+LZ12:212:326,LZ12:212,LZ12,326,LZ12:firm:326,Oswald Spohr,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:213:327,LZ12:213,LZ12,327,LZ12:firm:327,Paul Seidel,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:213:328,LZ12:213,LZ12,328,LZ12:firm:328,Emil Poppe,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:214:329,LZ12:214,LZ12,329,LZ12:firm:329,G. Müller-Mann'sche Verlagsbuchhandlung (R. Frensch),,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:215:323,LZ12:215,LZ12,323,LZ12:firm:323,Leo Wender,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:215:331,LZ12:215,LZ12,331,LZ12:firm:331,Geographischer Verlag G.m.b.H.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:216:338,LZ12:216,LZ12,338,LZ12:firm:338,Wilhelm Strübig,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:217:339,LZ12:217,LZ12,339,LZ12:firm:339,Sturm-Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:217:340,LZ12:217,LZ12,340,LZ12:firm:340,Graß & Herrmann,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:219:341,LZ12:219,LZ12,341,LZ12:firm:341,Max Beck Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:22:173,LZ12:22,LZ12,173,LZ12:firm:173,"Journal für Buchbinderei, M. Päcke",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:222:347,LZ12:222,LZ12,347,LZ12:firm:347,P. Zürner,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:223:346,LZ12:223,LZ12,346,LZ12:firm:346,Dr. Paul Abel,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:224:344,LZ12:224,LZ12,344,LZ12:firm:344,Heinrich Brandt,,,10,Versandbuchhandlung,1912,1912,firm_and_house
+LZ12:225:345,LZ12:225,LZ12,345,LZ12:firm:345,Auslaender & Kühr,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:226:343,LZ12:226,LZ12,343,LZ12:firm:343,"Deutsches Druck- & Verlagshaus, G.m.b.H.",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:228:348,LZ12:228,LZ12,348,LZ12:firm:348,W. Schröder,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:229:349,LZ12:229,LZ12,349,LZ12:firm:349,P. Frenkel,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:23:175,LZ12:23,LZ12,175,LZ12:firm:175,Martin Starke,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:230:350,LZ12:230,LZ12,350,LZ12:firm:350,Rauh & Pohle,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:232:353,LZ12:232,LZ12,353,LZ12:firm:353,A. Bergmann,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:233:351,LZ12:233,LZ12,351,LZ12:firm:351,Friedr. Joh. Kleemeier,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:234:352,LZ12:234,LZ12,352,LZ12:firm:352,Geschäftsstelle des Deutschen Verlegervereins,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:238:354,LZ12:238,LZ12,354,LZ12:firm:354,W. Harry Möller's Verlag für Rechts- und Staatswissenschaften,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:24:176,LZ12:24,LZ12,176,LZ12:firm:176,Paul Radestock Sortiment u. Antiquariat,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:240:355,LZ12:240,LZ12,355,LZ12:firm:355,Heinrich J. Naumann,,,10,Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:241:356,LZ12:241,LZ12,356,LZ12:firm:356,Paul Beyer,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:242:357,LZ12:242,LZ12,357,LZ12:firm:357,Artur Zwanziger,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:243:358,LZ12:243,LZ12,358,LZ12:firm:358,Formular-Verlag Neufriedstein,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:244:359,LZ12:244,LZ12,359,LZ12:firm:359,Otto Ortleb,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:246:361,LZ12:246,LZ12,361,LZ12:firm:361,Anastasius Eisfelder,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:247:360,LZ12:247,LZ12,360,LZ12:firm:360,R. Pfeifer,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:248:362,LZ12:248,LZ12,362,LZ12:firm:362,Hugo P. Lange,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:249:363,LZ12:249,LZ12,363,LZ12:firm:363,W. Schulz,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:25:177,LZ12:25,LZ12,177,LZ12:firm:177,Carl August Dittrich,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:251:364,LZ12:251,LZ12,364,LZ12:firm:364,G. Sinhuber,,,10,"Verlagsbuchhandlung, Antiquariatsbuchhandlung",1912,1912,firm_and_house
+LZ12:255:1820,LZ12:255,LZ12,1820,LZ12:firm:1820,Adolf Jäger Buchhandlung,,,10,Buchhandlung,1912,1912,firm_and_house
+LZ12:255:366,LZ12:255,LZ12,366,LZ12:firm:366,"Deutscher Kulturverlag, G.m.b.H. in Liquid.",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:26:179,LZ12:26,LZ12,179,LZ12:firm:179,Arthur R. Teichmann,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:260:367,LZ12:260,LZ12,367,LZ12:firm:367,Gustav Körner,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:261:374,LZ12:261,LZ12,374,LZ12:firm:374,Hoffmann & Ohnstein,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:262:156,LZ12:262,LZ12,156,LZ12:firm:156,R. Voigtländer's Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:262:1905,LZ12:262,LZ12,1905,LZ12:firm:1905,Hugo Schmidt Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:262:369,LZ12:262,LZ12,369,LZ12:firm:369,F. Volckmar,,,10,"Kommissions-, Verlags- u. Sortimentsbuchhandlung",1912,1912,firm_and_house
+LZ12:262:370,LZ12:262,LZ12,370,LZ12:firm:370,Union Deutsche Verlagsgesellschaft,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:262:371,LZ12:262,LZ12,371,LZ12:firm:371,L. Staackmann,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:262:373,LZ12:262,LZ12,373,LZ12:firm:373,Dr. Max Jänecke Verlagsbuchhandlung,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:262:376,LZ12:262,LZ12,376,LZ12:firm:376,"Deutsche Bibelgesellschaft, G.m.b.H.",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:262:378,LZ12:262,LZ12,378,LZ12:firm:378,Carl Cnobloch,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:262:379,LZ12:262,LZ12,379,LZ12:firm:379,C. F. Amelang's Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:266:381,LZ12:266,LZ12,381,LZ12:firm:381,Verlag Die Tat G.m.b.H.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:266:384,LZ12:266,LZ12,384,LZ12:firm:384,"Fritz Eckardt Verlag, G.m.b.H.",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:267:383,LZ12:267,LZ12,383,LZ12:firm:383,"Renger'sche Buchhandlung, Gebhardt & Wilisch",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:267:385,LZ12:267,LZ12,385,LZ12:firm:385,Daheim-Expedition (Velhagen & Klasing),,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:268:377,LZ12:268,LZ12,377,LZ12:firm:377,H. A. Ludwig Degener,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:269:386,LZ12:269,LZ12,386,LZ12:firm:386,"Rosenthal'sche Verlagsbuchhandlung, M. E. Rosenthal",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:269:387,LZ12:269,LZ12,387,LZ12:firm:387,"Reinhold Fröbel, Literarisches Bureau u. Verlagshandlung",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:270:393,LZ12:270,LZ12,393,LZ12:firm:393,Albrecht Pieszczek & Co.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:271:400,LZ12:271,LZ12,400,LZ12:firm:400,"Dieterich'sche Verlagsbuchhdlg., Theodor Weicher",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:272:390,LZ12:272,LZ12,390,LZ12:firm:390,Moritz Ruhl,,,10,Verlagsbuchhandlung|Verlagsbuchhandlung u. lithogr. Anstalt,1912,1912,firm_and_house
+LZ12:274:401,LZ12:274,LZ12,401,LZ12:firm:401,H. Deutschmann,,,10,Versandbuchhandlung,1912,1912,firm_and_house
+LZ12:275:388,LZ12:275,LZ12,388,LZ12:firm:388,Gustav Weigel,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:275:389,LZ12:275,LZ12,389,LZ12:firm:389,T. Fisher Unwin,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:275:391,LZ12:275,LZ12,391,LZ12:firm:391,K. L. Ricker,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:275:392,LZ12:275,LZ12,392,LZ12:firm:392,Richter's Verlags-Anstalt,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:275:397,LZ12:275,LZ12,397,LZ12:firm:397,Fr. Ludw. Herbig,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:275:398,LZ12:275,LZ12,398,LZ12:firm:398,"Haupt & Hammon, Verlagsbuchhandlung",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:275:399,LZ12:275,LZ12,399,LZ12:firm:399,Grunow & Co.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:276:396,LZ12:276,LZ12,396,LZ12:firm:396,Richard Lesser Nachf.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:277:395,LZ12:277,LZ12,395,LZ12:firm:395,Mittelbach's Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:278:394,LZ12:278,LZ12,394,LZ12:firm:394,Pallas-Verlag Wilhelm Rudeck,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:279:1102,LZ12:279,LZ12,1102,LZ12:firm:1102,Philipp Reclam jun.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:28:182,LZ12:28,LZ12,182,LZ12:firm:182,Hegel & Schade,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:282:1869,LZ12:282,LZ12,1869,LZ12:firm:1869,"A. Müller, Fröbelhaus-Dresden",,,10,"Verlagsbuchhandlung, Lehrmittelinstitut",1912,1912,firm_and_house
+LZ12:282:404,LZ12:282,LZ12,404,LZ12:firm:404,Alfred Hahn's Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:285:405,LZ12:285,LZ12,405,LZ12:firm:405,Ficker's Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:285:406,LZ12:285,LZ12,406,LZ12:firm:406,Albrecht Donath,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:287:1121,LZ12:287,LZ12,1121,LZ12:firm:1121,"Cosmos, Verlag für Kunst u. Wissenschaft, Max Junghändel & Co. Nachf.",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:288:402,LZ12:288,LZ12,402,LZ12:firm:402,Walter Reuter,,,10,Versandbuchhandlung,1912,1912,firm_and_house
+LZ12:29:183,LZ12:29,LZ12,183,LZ12:firm:183,Ernst Graubner,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:290:411,LZ12:290,LZ12,411,LZ12:firm:411,Otto Friedlein,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:291:413,LZ12:291,LZ12,413,LZ12:firm:413,Paul Wust,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:293:407,LZ12:293,LZ12,407,LZ12:firm:407,"Georg Wedekinds Verlag, Max Müller",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:293:408,LZ12:293,LZ12,408,LZ12:firm:408,C. W. B. Naumburg,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:293:412,LZ12:293,LZ12,412,LZ12:firm:412,Expedition des Allgemeinen Wahlzettel für den deutschen Buchhandel,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:293:797,LZ12:293,LZ12,797,LZ12:firm:797,Alfred Müller Verlagsanstalt,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:294:409,LZ12:294,LZ12,409,LZ12:firm:409,Maximilian Koeltz,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:295:410,LZ12:295,LZ12,410,LZ12:firm:410,C. A. Haendel,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:297:414,LZ12:297,LZ12,414,LZ12:firm:414,Hugo Dude,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:300:415,LZ12:300,LZ12,415,LZ12:firm:415,"Verlag ""Rolfana"" Maria von Stein",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:301:416,LZ12:301,LZ12,416,LZ12:firm:416,Feyerabend Nachf.,,,10,Versandbuchhandlung,1912,1912,firm_and_house
+LZ12:302:417,LZ12:302,LZ12,417,LZ12:firm:417,Martin Schilling,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:305:418,LZ12:305,LZ12,418,LZ12:firm:418,"Jakob Bohn, Buch- und Papierhandlung ""Westend""",,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:306:420,LZ12:306,LZ12,420,LZ12:firm:420,O. R. Reisland,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:306:421,LZ12:306,LZ12,421,LZ12:firm:421,"Felix, Arthur",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:307:419,LZ12:307,LZ12,419,LZ12:firm:419,"Chr. Herm. Tauchnitz, früher T. O. Weigel Nachf., Verlagsbuchhandlung",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:308:422,LZ12:308,LZ12,422,LZ12:firm:422,G. Falk,,,10,Antiquriatsbuchhandlung,1912,1912,firm_and_house
+LZ12:314:423,LZ12:314,LZ12,423,LZ12:firm:423,G. Hering,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:315:424,LZ12:315,LZ12,424,LZ12:firm:424,Richard Wöpke,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:316:425,LZ12:316,LZ12,425,LZ12:firm:425,Theodor Gerstenberg vorm. Rich. Sattler's Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:317:426,LZ12:317,LZ12,426,LZ12:firm:426,G. Becker,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:318:427,LZ12:318,LZ12,427,LZ12:firm:427,Felix Marschner,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:32:178,LZ12:32,LZ12,178,LZ12:firm:178,Winkler & Wolfensteller,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:320:428,LZ12:320,LZ12,428,LZ12:firm:428,Max Timaeus,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:322:431,LZ12:322,LZ12,431,LZ12:firm:431,Karl P. Geuter,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:324:429,LZ12:324,LZ12,429,LZ12:firm:429,Alfred Michaelis,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:327:430,LZ12:327,LZ12,430,LZ12:firm:430,R. Hönisch,,,10,Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:330:432,LZ12:330,LZ12,432,LZ12:firm:432,"Schmidt & Spring, Jugendfreund-Verlag",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:331:454,LZ12:331,LZ12,454,LZ12:firm:454,Justus Naumann,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:331:468,LZ12:331,LZ12,468,LZ12:firm:468,Andr. Deichert'sche Verlagsbuchhandlung Nachf.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:332:434,LZ12:332,LZ12,434,LZ12:firm:434,Theodor Oswald Weigel,,,10,Verlags- und Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:333:458,LZ12:333,LZ12,458,LZ12:firm:458,S. Hirzel,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:333:470,LZ12:333,LZ12,470,LZ12:firm:470,"Centralbuchhandlung ""Gabelsberger"" H. & L. Behrendorf",,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:334:435,LZ12:334,LZ12,435,LZ12:firm:435,Max Weg,,,10,Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:334:437,LZ12:334,LZ12,437,LZ12:firm:437,Theod. Thomas,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:334:443,LZ12:334,LZ12,443,LZ12:firm:443,Carl Scholtze,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:335:456,LZ12:335,LZ12,456,LZ12:firm:456,Hermann Mendelssohn,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:337:461,LZ12:337,LZ12,461,LZ12:firm:461,Hahn'sche Verlagsbuchhandlung,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:338:1002,LZ12:338,LZ12,1002,LZ12:firm:1002,W. Drugulin,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:338:446,LZ12:338,LZ12,446,LZ12:firm:446,Ernst Rowohlt Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:339:447,LZ12:339,LZ12,447,LZ12:firm:447,Ferd. Riehm,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:339:455,LZ12:339,LZ12,455,LZ12:firm:455,Bernhard Meyer,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:339:471,LZ12:339,LZ12,471,LZ12:firm:471,Heinrich Bredt,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:339:472,LZ12:339,LZ12,472,LZ12:firm:472,Ernst Bredt,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:339:475,LZ12:339,LZ12,475,LZ12:firm:475,Alldeutscher Verlag Dr. E. Bischoff,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:340:478,LZ12:340,LZ12,478,LZ12:firm:478,Richard Lipinski,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:341:466,LZ12:341,LZ12,466,LZ12:firm:466,Dörffling & Franke,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:342:444,LZ12:342,LZ12,444,LZ12:firm:444,Adolf F. Schlöffel,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:342:451,LZ12:342,LZ12,451,LZ12:firm:451,Occultistischer Verlag A. F. Schöffel,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:342:464,LZ12:342,LZ12,464,LZ12:firm:464,Floda's Verlag Adolf Schöffel,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:344:438,LZ12:344,LZ12,438,LZ12:firm:438,Eduard Strauch,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:344:440,LZ12:344,LZ12,440,LZ12:firm:440,Franz J. Söhnlein,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:344:465,LZ12:344,LZ12,465,LZ12:firm:465,Paul Eberhardt,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:345:1123,LZ12:345,LZ12,1123,LZ12:firm:1123,"Literarisches Institut Kosmos, Max Herzig in Liqu.",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:345:436,LZ12:345,LZ12,436,LZ12:firm:436,Franz Wagner,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:345:463,LZ12:345,LZ12,463,LZ12:firm:463,"G. J. Göschen'sche Verlagshandlung, G.m.b.H.",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:346:442,LZ12:346,LZ12,442,LZ12:firm:442,A. Schumann's Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:346:473,LZ12:346,LZ12,473,LZ12:firm:473,R. Bredow,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:346:474,LZ12:346,LZ12,474,LZ12:firm:474,Bibliographische Anstalt Adolph Schumann,,,10,Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:349:469,LZ12:349,LZ12,469,LZ12:firm:469,Hermann Dege,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:35:181,LZ12:35,LZ12,181,LZ12:firm:181,Georg Kummer's Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:350:460,LZ12:350,LZ12,460,LZ12:firm:460,Karl W. Hiersemann,,,10,"Buchhandlung, Antiquariatsbuchhandlung",1912,1912,firm_and_house
+LZ12:352:433,LZ12:352,LZ12,433,LZ12:firm:433,E. G. Weimann,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:352:449,LZ12:352,LZ12,449,LZ12:firm:449,A. G. Ploetz,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:352:459,LZ12:352,LZ12,459,LZ12:firm:459,G. Hirth,,,10,"Verlagsbuchhandlung, Kunstverlag u. Verlag d. Jugend",1912,1912,firm_and_house
+LZ12:352:476,LZ12:352,LZ12,476,LZ12:firm:476,Akademische Buchhandlung R. Max Lippold,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:353:380,LZ12:353,LZ12,380,LZ12:firm:380,Theodor Ackermann's Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:353:439,LZ12:353,LZ12,439,LZ12:firm:439,Theodor Steinkopff,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:353:445,LZ12:353,LZ12,445,LZ12:firm:445,Carl Sallmann Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:353:448,LZ12:353,LZ12,448,LZ12:firm:448,Renaissance-Verlag Robert Federn,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:353:450,LZ12:353,LZ12,450,LZ12:firm:450,A. Pichler's Wwe. & Sohn,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:353:452,LZ12:353,LZ12,452,LZ12:firm:452,Georg Neuner Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:353:453,LZ12:353,LZ12,453,LZ12:firm:453,Thomas Nelson & Sons,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:353:457,LZ12:353,LZ12,457,LZ12:firm:457,"Literarische Anstalt in Leipzig, Helene Schulze",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:353:462,LZ12:353,LZ12,462,LZ12:firm:462,Großmann & Knöbel,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:353:467,LZ12:353,LZ12,467,LZ12:firm:467,H. W. Theodor Dieter,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:353:477,LZ12:353,LZ12,477,LZ12:firm:477,Union-Gesellschaft für Literatur und Kunst Brzitwa & Co.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:354:481,LZ12:354,LZ12,481,LZ12:firm:481,Ernst Heitmann,,,10,Buchhandlung,1912,1912,firm_and_house
+LZ12:354:482,LZ12:354,LZ12,482,LZ12:firm:482,"Expedition des Briefmarken- Album, Ernst Heitmann",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:355:479,LZ12:355,LZ12,479,LZ12:firm:479,Berta Wernicke,,,10,Versandbuchhandlung,1912,1912,firm_and_house
+LZ12:356:483,LZ12:356,LZ12,483,LZ12:firm:483,O. Berkes,,,10,Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:357:484,LZ12:357,LZ12,484,LZ12:firm:484,Karl Lentze,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:358:485,LZ12:358,LZ12,485,LZ12:firm:485,Karl Lindner,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:36:180,LZ12:36,LZ12,180,LZ12:firm:180,Hans Licht,,,10,Musikalien- u. Buchhandlung|Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:360:486,LZ12:360,LZ12,486,LZ12:firm:486,Carl Ziegenhirt,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:361:488,LZ12:361,LZ12,488,LZ12:firm:488,Bernh. Friedr. Voigt,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:361:491,LZ12:361,LZ12,491,LZ12:firm:491,Ed. Peter's Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:365:493,LZ12:365,LZ12,493,LZ12:firm:493,Fr. Wilh. Grunow,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:367:489,LZ12:367,LZ12,489,LZ12:firm:489,"Verlag für Kunst u. Wissenschaft, Albert Otto Paul",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:367:490,LZ12:367,LZ12,490,LZ12:firm:490,Quelle und Meyer,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:367:492,LZ12:367,LZ12,492,LZ12:firm:492,Erwin Nägele,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:368:494,LZ12:368,LZ12,494,LZ12:firm:494,Gustav Brauns,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:369:495,LZ12:369,LZ12,495,LZ12:firm:495,Franz Böhlau,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:37:184,LZ12:37,LZ12,184,LZ12:firm:184,R. Schönherr,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:372:497,LZ12:372,LZ12,497,LZ12:firm:497,H. Becker,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:374:498,LZ12:374,LZ12,498,LZ12:firm:498,R. Göschel,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:375:499,LZ12:375,LZ12,499,LZ12:firm:499,Edmund Demme,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:378:500,LZ12:378,LZ12,500,LZ12:firm:500,Wilhelm Dobers,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:379:504,LZ12:379,LZ12,504,LZ12:firm:504,J. A. Gutzschebauch,,,10,Verlags- u. Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:38:185,LZ12:38,LZ12,185,LZ12:firm:185,O. Richter,,,10,Versandbuchhandlung,1912,1912,firm_and_house
+LZ12:380:505,LZ12:380,LZ12,505,LZ12:firm:505,Hugo Lorenz,,,10,Sortiments- u. Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:381:503,LZ12:381,LZ12,503,LZ12:firm:503,Bernh. Liebisch,,,10,Sortiments- u. Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:382:501,LZ12:382,LZ12,501,LZ12:firm:501,Ernst Wiegandt,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:382:502,LZ12:382,LZ12,502,LZ12:firm:502,Alfred Lorentz,,,10,Sortiments- u. Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:384:506,LZ12:384,LZ12,506,LZ12:firm:506,Woerl's Reisebücherverlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:385:507,LZ12:385,LZ12,507,LZ12:firm:507,Rudolf Uhlig,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:387:510,LZ12:387,LZ12,510,LZ12:firm:510,"Insel Verlag, G.m.b.H.",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:388:508,LZ12:388,LZ12,508,LZ12:firm:508,Schaumburg-Fleischer's Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:388:511,LZ12:388,LZ12,511,LZ12:firm:511,F. E. Fischer,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:388:512,LZ12:388,LZ12,512,LZ12:firm:512,Felix Meiner,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:389:509,LZ12:389,LZ12,509,LZ12:firm:509,Gustav Klötzsch,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:391:513,LZ12:391,LZ12,513,LZ12:firm:513,A. Bogen,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:392:514,LZ12:392,LZ12,514,LZ12:firm:514,H. Klippgen,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:393:515,LZ12:393,LZ12,515,LZ12:firm:515,Max von Criegern,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:394:1011,LZ12:394,LZ12,1011,LZ12:firm:1011,Frankenstein & Wagner,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:395:525,LZ12:395,LZ12,525,LZ12:firm:525,Heinrich Blömer,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:396:518,LZ12:396,LZ12,518,LZ12:firm:518,Otto Regel,,,10,(Verlags)buchhandlung|Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:396:524,LZ12:396,LZ12,524,LZ12:firm:524,"Günther, Kirstein & Wendler",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:397:517,LZ12:397,LZ12,517,LZ12:firm:517,R. Walther's Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:397:521,LZ12:397,LZ12,521,LZ12:firm:521,E. O. Jahn,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:397:522,LZ12:397,LZ12,522,LZ12:firm:522,Jahn & Sohn,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:398:520,LZ12:398,LZ12,520,LZ12:firm:520,Jul. Herm. Müller,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:399:523,LZ12:399,LZ12,523,LZ12:firm:523,M. Hauptvogel Nachf. Buchhandlung & Antiquariat,,,10,Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:40:186,LZ12:40,LZ12,186,LZ12:firm:186,Carl Pröhl,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:400:519,LZ12:400,LZ12,519,LZ12:firm:519,Karl Max Poppe,,,10,Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:402:526,LZ12:402,LZ12,526,LZ12:firm:526,Raimund Gerhard,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:403:527,LZ12:403,LZ12,527,LZ12:firm:527,Antiquariat Carl Köhler,,,10,Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:404:529,LZ12:404,LZ12,529,LZ12:firm:529,Dr. Werner Klinkhardt,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:404:530,LZ12:404,LZ12,530,LZ12:firm:530,"Klinkhardt & Biermann, Buch- und Kunstverlag",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:405:532,LZ12:405,LZ12,532,LZ12:firm:532,G. A. Gloeckner,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:406:531,LZ12:406,LZ12,531,LZ12:firm:531,Grütter & Co.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:407:528,LZ12:407,LZ12,528,LZ12:firm:528,Krüger & Co.,,,10,Verlags- und Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:410:536,LZ12:410,LZ12,536,LZ12:firm:536,Oswald Mutze,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:410:538,LZ12:410,LZ12,538,LZ12:firm:538,C. F. W. Fest,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:411:534,LZ12:411,LZ12,534,LZ12:firm:534,Theodor Rother,,,10,"Sortiment u. Verlag, Antiquariatsbuchhandlung",1912,1912,firm_and_house
+LZ12:411:541,LZ12:411,LZ12,541,LZ12:firm:541,Julius Drescher,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:412:537,LZ12:412,LZ12,537,LZ12:firm:537,Carl A. Fischer,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:412:540,LZ12:412,LZ12,540,LZ12:firm:540,Esperanto - Propaganda Instituto Karl Steier,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:413:533,LZ12:413,LZ12,533,LZ12:firm:533,Franz Winter,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:413:535,LZ12:413,LZ12,535,LZ12:firm:535,Karl Fr. Pfau,,,10,Verlags- u. Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:413:539,LZ12:413,LZ12,539,LZ12:firm:539,Excelsior-Verlag Elisabeth Pfau,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:413:542,LZ12:413,LZ12,542,LZ12:firm:542,Alfred Langkammer,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:415:543,LZ12:415,LZ12,543,LZ12:firm:543,H. Müller,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:417:544,LZ12:417,LZ12,544,LZ12:firm:544,Rob. Claußner's Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:418:545,LZ12:418,LZ12,545,LZ12:firm:545,Albert Bonnier,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:419:546,LZ12:419,LZ12,546,LZ12:firm:546,P. M. Blüher,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:422:548,LZ12:422,LZ12,548,LZ12:firm:548,P. Schmidt,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:423:552,LZ12:423,LZ12,552,LZ12:firm:552,Adolf Henze's Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:425:551,LZ12:425,LZ12,551,LZ12:firm:551,Heinrich Jüttner,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:426:549,LZ12:426,LZ12,549,LZ12:firm:549,"Verlag ""Fürs Heim"" G.m.b.H.",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:428:550,LZ12:428,LZ12,550,LZ12:firm:550,Th. Seeburg,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:429:553,LZ12:429,LZ12,553,LZ12:firm:553,H. Salzmann,,,10,Versandbuchhandlung,1912,1912,firm_and_house
+LZ12:430:554,LZ12:430,LZ12,554,LZ12:firm:554,J. Seeburg,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:431:555,LZ12:431,LZ12,555,LZ12:firm:555,Gebrüder Kühn,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:434:556,LZ12:434,LZ12,556,LZ12:firm:556,Johannes Haupt,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:436:557,LZ12:436,LZ12,557,LZ12:firm:557,Georg Rößler,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:437:558,LZ12:437,LZ12,558,LZ12:firm:558,Hermann Zieger,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:437:559,LZ12:437,LZ12,559,LZ12:firm:559,Friedrich Pfeilstücker,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:437:560,LZ12:437,LZ12,560,LZ12:firm:560,Junghanß & Koritzer,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:438:561,LZ12:438,LZ12,561,LZ12:firm:561,Franz Dietrich,,,10,Theaterbuchhandlung,1912,1912,firm_and_house
+LZ12:439:562,LZ12:439,LZ12,562,LZ12:firm:562,Akademische Verlagsgesellschaft mbH,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:44:187,LZ12:44,LZ12,187,LZ12:firm:187,Anna Strauß,,,10,Versandbuchhandlung,1912,1912,firm_and_house
+LZ12:440:564,LZ12:440,LZ12,564,LZ12:firm:564,W. Besser,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:441:565,LZ12:441,LZ12,565,LZ12:firm:565,O. Kießler,,,10,Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:442:563,LZ12:442,LZ12,563,LZ12:firm:563,Contag & Co.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:443:566,LZ12:443,LZ12,566,LZ12:firm:566,Heinrich Matthes,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:445:567,LZ12:445,LZ12,567,LZ12:firm:567,J. Rotter,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:447:568,LZ12:447,LZ12,568,LZ12:firm:568,Anna Günther,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:449:569,LZ12:449,LZ12,569,LZ12:firm:569,Paul Winter,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:45:190,LZ12:45,LZ12,190,LZ12:firm:190,"Carl Jacobsen, Verlagsbuchhandlung",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:450:571,LZ12:450,LZ12,571,LZ12:firm:571,P. Müller,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:451:570,LZ12:451,LZ12,570,LZ12:firm:570,Friedrich Zocher,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:455:572,LZ12:455,LZ12,572,LZ12:firm:572,J. G.Findel,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:458:574,LZ12:458,LZ12,574,LZ12:firm:574,Nationale Kanzlei G.m.b.H.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:458:575,LZ12:458,LZ12,575,LZ12:firm:575,Lipsia-Versandbuchhandlung Martha Rudolph & Co.,,,10,Versandbuchhandlung,1912,1912,firm_and_house
+LZ12:458:576,LZ12:458,LZ12,576,LZ12:firm:576,Leipziger Verlags- und Kommissions-Buchhandlung Baß & Co.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:458:577,LZ12:458,LZ12,577,LZ12:firm:577,Cornelia-Verlag G.m.b.H.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:459:573,LZ12:459,LZ12,573,LZ12:firm:573,Verlag Frauenfortbildung G.m.b.H.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:46:188,LZ12:46,LZ12,188,LZ12:firm:188,W. Voigtländer,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:460:578,LZ12:460,LZ12,578,LZ12:firm:578,Serig'sche Buchhandlung,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:461:155,LZ12:461,LZ12,155,LZ12:firm:155,C. E. Schilling,,,10,Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:462:579,LZ12:462,LZ12,579,LZ12:firm:579,Otto Kuhn,,,10,"Sortimentsbuchhandlung, Antiquariat",1912,1912,firm_and_house
+LZ12:468:581,LZ12:468,LZ12,581,LZ12:firm:581,"Eduard Pfeiffer, Buchhandlung",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:469:580,LZ12:469,LZ12,580,LZ12:firm:580,F. Rochau,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:47:189,LZ12:47,LZ12,189,LZ12:firm:189,Alfred König,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:470:582,LZ12:470,LZ12,582,LZ12:firm:582,Dyksche Buchhandlung,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:472:583,LZ12:472,LZ12,583,LZ12:firm:583,"Hugo Voigt, Buchhandlung für Landwirtschaft, Gartenbau u. Forstwesen (Georg Riemeyer)",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:473:584,LZ12:473,LZ12,584,LZ12:firm:584,Justus Naumann's Sortiment Fr. Jansa,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:473:585,LZ12:473,LZ12,585,LZ12:firm:585,Akademische Buchhandlung Fr. Jansa,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:477:587,LZ12:477,LZ12,587,LZ12:firm:587,Zeitbilder Verlag Albert Krug,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:477:596,LZ12:477,LZ12,596,LZ12:firm:596,Aug. Jul. Krug,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:478:591,LZ12:478,LZ12,591,LZ12:firm:591,Eugen Twietmeyer,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:478:593,LZ12:478,LZ12,593,LZ12:firm:593,Seemann & Co.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:478:598,LZ12:478,LZ12,598,LZ12:firm:598,"Gilbers'sche Verlagsbuchhandlung, Eugen Twietmeyer",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:479:597,LZ12:479,LZ12,597,LZ12:firm:597,G. Hedeler,,,10,Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:479:601,LZ12:479,LZ12,601,LZ12:firm:601,Wihelm Hedeler,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:48:191,LZ12:48,LZ12,191,LZ12:firm:191,J. C. Hinrichs'sche Buchhandlung,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:480:1028,LZ12:480,LZ12,1028,LZ12:firm:1028,Giesecke & Devrient,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:481:592,LZ12:481,LZ12,592,LZ12:firm:592,Siegismund & Volkening,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:484:595,LZ12:484,LZ12,595,LZ12:firm:595,Camilla Milde,,,10,Versandbuchhandlung,1912,1912,firm_and_house
+LZ12:485:1480,LZ12:485,LZ12,1480,LZ12:firm:1480,H. Wagner & E. Debes,,,10,Geogr. Anstalt u. Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:485:600,LZ12:485,LZ12,600,LZ12:firm:600,Karl Baedeker,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:486:588,LZ12:486,LZ12,588,LZ12:firm:588,Alfred Würzner's Antiquarische Buchhandlung,,,10,Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:487:589,LZ12:487,LZ12,589,LZ12:firm:589,G. Wittrin (Wittrin & Weise),,,10,Sortiments- u. Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:487:594,LZ12:487,LZ12,594,LZ12:firm:594,Adolf Roegner,,,10,Schachbuchhandlung,1912,1912,firm_and_house
+LZ12:488:590,LZ12:488,LZ12,590,LZ12:firm:590,Johann Baptist Wiedenmann,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:489:599,LZ12:489,LZ12,599,LZ12:firm:599,Breitkopf & Härtel,,,10,Kommissionsbuchhandlung|Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:49:194,LZ12:49,LZ12,194,LZ12:firm:194,Louis Stefke,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:490:602,LZ12:490,LZ12,602,LZ12:firm:602,Wilh. Haaring,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:492:603,LZ12:492,LZ12,603,LZ12:firm:603,G. Wolf,,,10,Architekturbuchhandlung,1912,1912,firm_and_house
+LZ12:495:604,LZ12:495,LZ12,604,LZ12:firm:604,Theodor Leibing,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:496:605,LZ12:496,LZ12,605,LZ12:firm:605,Arwed Strauch,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:498:607,LZ12:498,LZ12,607,LZ12:firm:607,A. Foerster's Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:499:606,LZ12:499,LZ12,606,LZ12:firm:606,Alfred Hasemann,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:50:192,LZ12:50,LZ12,192,LZ12:firm:192,Theosophische Zentralbuchhdlg Hans Fändrich,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:50:193,LZ12:50,LZ12,193,LZ12:firm:193,Theosophische Buchhandlung Heinrich Tränker,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:50:195,LZ12:50,LZ12,195,LZ12:firm:195,Akadem. Antiquariat Heinrich Tränker,,,10,Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:500:609,LZ12:500,LZ12,609,LZ12:firm:609,E. Lucius,,,10,"Buch- u. Musikalienhandlung, Antiquariatsbuchhandlung",1912,1912,firm_and_house
+LZ12:501:608,LZ12:501,LZ12,608,LZ12:firm:608,Otto Zimmermann,,,10,Zeitschirftenverlag und Versandbuchhandlung,1912,1912,firm_and_house
+LZ12:502:610,LZ12:502,LZ12,610,LZ12:firm:610,Arthur Heber,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:503:611,LZ12:503,LZ12,611,LZ12:firm:611,R. Krone,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:504:612,LZ12:504,LZ12,612,LZ12:firm:612,Fritzsche & Schmidt,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:505:1124,LZ12:505,LZ12,1124,LZ12:firm:1124,Reform-Verlag & Theatergeschäftsbüro Karl Schürer gen. Engelschmidt,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:506:619,LZ12:506,LZ12,619,LZ12:firm:619,W. Backhaus,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:507:614,LZ12:507,LZ12,614,LZ12:firm:614,Verlag A. Hasert & Co.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:507:615,LZ12:507,LZ12,615,LZ12:firm:615,Gustav Uhl,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:507:617,LZ12:507,LZ12,617,LZ12:firm:617,Otto & Co.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:507:618,LZ12:507,LZ12,618,LZ12:firm:618,"Hans Hedewigs Nachfolger, Curt Ronniger",,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:508:613,LZ12:508,LZ12,613,LZ12:firm:613,Weller & Winkler,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:509:616,LZ12:509,LZ12,616,LZ12:firm:616,"Pontow & Co., Verlagsgesellschaft m.b.H.",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:510:620,LZ12:510,LZ12,620,LZ12:firm:620,Oscar Röder Antiquariat,,,10,Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:511:1910,LZ12:511,LZ12,1910,LZ12:firm:1910,Otto Schreyer,,,10,Buchhandlung und Journal-Leihanstalt,1912,1912,firm_and_house
+LZ12:511:622,LZ12:511,LZ12,622,LZ12:firm:622,Jahn & Schreyer,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:517:621,LZ12:517,LZ12,621,LZ12:firm:621,Ignaz Tengers Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:52:196,LZ12:52,LZ12,196,LZ12:firm:196,Franz Richter,,,10,Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:522:624,LZ12:522,LZ12,624,LZ12:firm:624,Verlag & Expedition der Deutschen Schirmmacher-Zeitung (Wilhelm Meyer),,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:523:1034,LZ12:523,LZ12,1034,LZ12:firm:1034,Max Hoffmann,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:524:1105,LZ12:524,LZ12,1105,LZ12:firm:1105,B. G. Teubner,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:524:1817,LZ12:524,LZ12,1817,LZ12:firm:1817,Theodor Hofmann,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:526:625,LZ12:526,LZ12,625,LZ12:firm:625,Im. Tr. Wöller,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:526:626,LZ12:526,LZ12,626,LZ12:firm:626,Otto Borggold,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:527:627,LZ12:527,LZ12,627,LZ12:firm:627,Ernst Finking d. J.,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:528:628,LZ12:528,LZ12,628,LZ12:firm:628,"Buchhandlung der ""Kaufmännischen Sozial-Reform"" Otto Krüger",,,10,Versandbuchhandlung,1912,1912,firm_and_house
+LZ12:53:1117,LZ12:53,LZ12,1117,LZ12:firm:1117,W. Platzmann,,,10,Versandbuchhandlung,1912,1912,firm_and_house
+LZ12:530:633,LZ12:530,LZ12,633,LZ12:firm:633,"Verlagsanstalt ""Humanität"" G.m.b.H. in Liqu.",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:532:631,LZ12:532,LZ12,631,LZ12:firm:631,Volks- und Jugendschriften-Verlag G.m.b.H.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:532:664,LZ12:532,LZ12,664,LZ12:firm:664,O. Gracklauer,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:534:639,LZ12:534,LZ12,639,LZ12:firm:639,Albin Stein,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:534:658,LZ12:534,LZ12,658,LZ12:firm:658,C. A. Koch's Verlagsbuchhandlung (H. Ehlers),,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:534:663,LZ12:534,LZ12,663,LZ12:firm:663,Rudolph Hartmann,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:534:666,LZ12:534,LZ12,666,LZ12:firm:666,Expedition d. Unterrichts-Werke nach der Methode Toussaint-Langenscheidt (Prof. G. Langenscheidt),,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:534:679,LZ12:534,LZ12,679,LZ12:firm:679,Albert Platzek,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:535:634,LZ12:535,LZ12,634,LZ12:firm:634,Verlag Ignatz Rippel,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:536:635,LZ12:536,LZ12,635,LZ12:firm:635,Turm-Verlag Markert & Co.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:536:668,LZ12:536,LZ12,668,LZ12:firm:668,Dürr'sche Buchhandlung,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:536:678,LZ12:536,LZ12,678,LZ12:firm:678,Otto Harrassowitz,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:537:1125,LZ12:537,LZ12,1125,LZ12:firm:1125,"J. Schroedter's Buchdruckerei G.m.b.H., Abt. A. Oehmigkes Verlag, Moritz Geißler Nachf.",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:537:632,LZ12:537,LZ12,632,LZ12:firm:632,"Verlagsanstalt ""Pallas"" Ed. Beyer",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:537:649,LZ12:537,LZ12,649,LZ12:firm:649,Nils Pehrsson,,,10,Exportbuchhandlung,1912,1912,firm_and_house
+LZ12:537:650,LZ12:537,LZ12,650,LZ12:firm:650,"August Neumann's Verlag, Fr. Lucas",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:537:660,LZ12:537,LZ12,660,LZ12:firm:660,E. L. Kasprowicz,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:537:672,LZ12:537,LZ12,672,LZ12:firm:672,F. A. Brockhaus' Sort. und Antiq.,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:537:673,LZ12:537,LZ12,673,LZ12:firm:673,Brockhaus & Pehrsson,,,10,"Kommissions-, Export- u. Importbuchhandlung",1912,1912,firm_and_house
+LZ12:537:676,LZ12:537,LZ12,676,LZ12:firm:676,F. A. Brockhaus,,,10,Verlags- u. Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:538:637,LZ12:538,LZ12,637,LZ12:firm:637,R. Streller,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:538:653,LZ12:538,LZ12,653,LZ12:firm:653,Mayer & Müller,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:538:656,LZ12:538,LZ12,656,LZ12:firm:656,Leipz. Export- u. Verlagsges. m.b.H. in Liqu.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:539:638,LZ12:539,LZ12,638,LZ12:firm:638,Emil Stock's Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:539:642,LZ12:539,LZ12,642,LZ12:firm:642,Camillo Schneider,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:540:1126,LZ12:540,LZ12,1126,LZ12:firm:1126,"Jaegersche Verlags-Buch- u. Landkartenhandlung, E. C. Koenitzer",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:540:630,LZ12:540,LZ12,630,LZ12:firm:630,Maximilian Wendel,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:540:636,LZ12:540,LZ12,636,LZ12:firm:636,Friedrich W. Trotzky,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:540:640,LZ12:540,LZ12,640,LZ12:firm:640,G. Senf Nachf.,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:540:645,LZ12:540,LZ12,645,LZ12:firm:645,Friedrich Rothbarth,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:540:648,LZ12:540,LZ12,648,LZ12:firm:648,C. E. M. Pfeffer,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:540:655,LZ12:540,LZ12,655,LZ12:firm:655,"Leipziger Verlag, G.m.b.H.",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:540:657,LZ12:540,LZ12,657,LZ12:firm:657,Lange & Meuche,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:540:661,LZ12:540,LZ12,661,LZ12:firm:661,"Jaeger-Versand, Paul Meuche",,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:540:667,LZ12:540,LZ12,667,LZ12:firm:667,Ewald & Co. Nachfolger,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:540:669,LZ12:540,LZ12,669,LZ12:firm:669,H. R. Dohrn,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:540:670,LZ12:540,LZ12,670,LZ12:firm:670,Fritz Casper & Co.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:540:674,LZ12:540,LZ12,674,LZ12:firm:674,Fikentscher,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:540:675,LZ12:540,LZ12,675,LZ12:firm:675,Georg H. Wigand'sche Verlagsbuchhandlung,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:541:641,LZ12:541,LZ12,641,LZ12:firm:641,Dr. Seele & Co.,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:542:651,LZ12:542,LZ12,651,LZ12:firm:651,Georg Merseburger,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:542:652,LZ12:542,LZ12,652,LZ12:firm:652,Carl Merseburger,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:544:643,LZ12:544,LZ12,643,LZ12:firm:643,Eduard Schmidt,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:544:644,LZ12:544,LZ12,644,LZ12:firm:644,Ernst Rust,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:544:677,LZ12:544,LZ12,677,LZ12:firm:677,Max Sängewald,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:545:629,LZ12:545,LZ12,629,LZ12:firm:629,Friedr. Wolfrum & Co.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:545:654,LZ12:545,LZ12,654,LZ12:firm:654,Otto Lenz,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:545:662,LZ12:545,LZ12,662,LZ12:firm:662,Robert Hoffmann G.m.b.H.,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:546:646,LZ12:546,LZ12,646,LZ12:firm:646,"Gustav Richter, Theaterbuchhandlung und Musik-Verlag",,,10,Theaterbuchhandlung,1912,1912,firm_and_house
+LZ12:546:647,LZ12:546,LZ12,647,LZ12:firm:647,Gustav Richter Theaterverlag,,,10,Theaterbuchhandlung,1912,1912,firm_and_house
+LZ12:546:659,LZ12:546,LZ12,659,LZ12:firm:659,Kiepert'sche Verlagsbuchhandlung,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:546:665,LZ12:546,LZ12,665,LZ12:firm:665,Fr. Förster,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:546:671,LZ12:546,LZ12,671,LZ12:firm:671,Max Busch (Inh. Julius Kößling),,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:547:680,LZ12:547,LZ12,680,LZ12:firm:680,Georg Thieme,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:548:681,LZ12:548,LZ12,681,LZ12:firm:681,Friedrich Kanitzki,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:55:197,LZ12:55,LZ12,197,LZ12:firm:197,L. A. Klepzig,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:550:682,LZ12:550,LZ12,682,LZ12:firm:682,O. Renner,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:551:683,LZ12:551,LZ12,683,LZ12:firm:683,A. H. Payne,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:554:684,LZ12:554,LZ12,684,LZ12:firm:684,Edwin Bormann's Selbstverlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:556:685,LZ12:556,LZ12,685,LZ12:firm:685,A. Elgert,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:560:686,LZ12:560,LZ12,686,LZ12:firm:686,M. Oelsner,,,10,Antiquariatsbuchhandlung|Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:563:688,LZ12:563,LZ12,688,LZ12:firm:688,Johannes Schubert,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:563:689,LZ12:563,LZ12,689,LZ12:firm:689,Leipziger Bücher-Versandhaus,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:564:690,LZ12:564,LZ12,690,LZ12:firm:690,"Verlag ""Für's prakt. Leben"", Gebr. Rast",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:565:122,LZ12:565,LZ12,122,LZ12:firm:122,J. J. Weber,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:566:691,LZ12:566,LZ12,691,LZ12:firm:691,Otto Zöphel,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:568:692,LZ12:568,LZ12,692,LZ12:firm:692,Benno Konegen Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:569:693,LZ12:569,LZ12,693,LZ12:firm:693,Wilhelm Ehrenberg,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:57:198,LZ12:57,LZ12,198,LZ12:firm:198,Verlags- u. Versandhaus Wilhelm Kaiser,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:572:694,LZ12:572,LZ12,694,LZ12:firm:694,Verlags-Magazin (R. F. Bierey),,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:572:695,LZ12:572,LZ12,695,LZ12:firm:695,"Fritz Bierey, Verlag",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:572:696,LZ12:572,LZ12,696,LZ12:firm:696,G. Pönicke's Schulbuchhandlung,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:572:698,LZ12:572,LZ12,698,LZ12:firm:698,Otto Asperger,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:574:699,LZ12:574,LZ12,699,LZ12:firm:699,Oswald Seiler,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:574:700,LZ12:574,LZ12,700,LZ12:firm:700,Seiler & Co.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:575:701,LZ12:575,LZ12,701,LZ12:firm:701,Ernst Wunderlich,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:576:703,LZ12:576,LZ12,703,LZ12:firm:703,C. F. Winter'sche Verlagsbuchhandlung,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:577:707,LZ12:577,LZ12,707,LZ12:firm:707,C. G. Naumann Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:577:708,LZ12:577,LZ12,708,LZ12:firm:708,Alfred Kröner Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:578:705,LZ12:578,LZ12,705,LZ12:firm:705,Verlag des Deutschen Nationalbundes Georg Schubert,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:579:709,LZ12:579,LZ12,709,LZ12:firm:709,Marie Kapphahn,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:579:712,LZ12:579,LZ12,712,LZ12:firm:712,Hans Friedrich,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:58:199,LZ12:58,LZ12,199,LZ12:firm:199,Deutscher Reform-Verlag Otto Steiniger,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:580:702,LZ12:580,LZ12,702,LZ12:firm:702,Eduard Avenarius,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:580:704,LZ12:580,LZ12,704,LZ12:firm:704,Voss' Sortiment (G. W. Sorgenfrey),,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:580:710,LZ12:580,LZ12,710,LZ12:firm:710,H. Haessel Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:580:711,LZ12:580,LZ12,711,LZ12:firm:711,H. Haessel Comm. Gesch.,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:580:713,LZ12:580,LZ12,713,LZ12:firm:713,Expedition des Meßcatalogs,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:580:715,LZ12:580,LZ12,715,LZ12:firm:715,Gebrüder Borntraeger,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:581:714,LZ12:581,LZ12,714,LZ12:firm:714,"Buchhandlung des Vereinshauses, Paul Eger",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:582:706,LZ12:582,LZ12,706,LZ12:firm:706,Simmel & Co.,,,10,Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:583:717,LZ12:583,LZ12,717,LZ12:firm:717,X. Pflugmacher,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:584:716,LZ12:584,LZ12,716,LZ12:firm:716,Max Spohr,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:586:720,LZ12:586,LZ12,720,LZ12:firm:720,Otto Weber,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:586:728,LZ12:586,LZ12,728,LZ12:firm:728,Gustav Schacht Verlag G.m.b.H.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:586:739,LZ12:586,LZ12,739,LZ12:firm:739,Robert Hahn,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:587:727,LZ12:587,LZ12,727,LZ12:firm:727,Moritz Schäfer,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:588:729,LZ12:588,LZ12,729,LZ12:firm:729,E. H. Friedrich Reisner,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:588:749,LZ12:588,LZ12,749,LZ12:firm:749,J. J. Arnd,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:589:726,LZ12:589,LZ12,726,LZ12:firm:726,Friedrich Schneider,,,10,Groß-Buchhandlung,1912,1912,firm_and_house
+LZ12:590:737,LZ12:590,LZ12,737,LZ12:firm:737,Ferdinand Hirt & Sohn,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:591:1127,LZ12:591,LZ12,1127,LZ12:firm:1127,Bühnenvertrieb dramatischer und musikalischer Werke Hans Bruck,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:591:1836,LZ12:591,LZ12,1836,LZ12:firm:1836,N. Kymmel's Buchhandlung,,,10,Buchhandlung,1912,1912,firm_and_house
+LZ12:591:386,LZ12:591,LZ12,386,LZ12:firm:386,"Rosenthal'sche Verlagsbuchhandlung, M. E. Rosenthal",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:591:718,LZ12:591,LZ12,718,LZ12:firm:718,"Hellmuth Wollermann, Verlagsbuchhandlung",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:591:719,LZ12:591,LZ12,719,LZ12:firm:719,Hubert Welter,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:591:721,LZ12:591,LZ12,721,LZ12:firm:721,Ed. Wartig,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:591:725,LZ12:591,LZ12,725,LZ12:firm:725,International News Company (Peppmüller & Co.),,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:591:730,LZ12:591,LZ12,730,LZ12:firm:730,Phönix-Verlag Carl Siwinna,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:591:731,LZ12:591,LZ12,731,LZ12:firm:731,Immanuel Müller,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:591:733,LZ12:591,LZ12,733,LZ12:firm:733,"Musikverlag ""Hölle"" L. & S. Natzler",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:591:734,LZ12:591,LZ12,734,LZ12:firm:734,Literarisches Institut,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:591:736,LZ12:591,LZ12,736,LZ12:firm:736,Alexander Köhler,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:591:741,LZ12:591,LZ12,741,LZ12:firm:741,Friedrich Fleischer,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:591:742,LZ12:591,LZ12,742,LZ12:firm:742,Carl Friedrich Fleischer,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:591:743,LZ12:591,LZ12,743,LZ12:firm:743,B. Elischer Nachfolger,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:591:748,LZ12:591,LZ12,748,LZ12:firm:748,"Asgard-Verlag, Dr. Paul Krische",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:592:722,LZ12:592,LZ12,722,LZ12:firm:722,"Verlag ""Gesundes Leben"" Dr. Hugo Vollrath",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:593:723,LZ12:593,LZ12,723,LZ12:firm:723,Theosophisches Verlagshaus Dr. Hugo Vollrath,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:593:724,LZ12:593,LZ12,724,LZ12:firm:724,Theosophische Centralbuchhandlung Dr. Hugo Vollrath,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:593:744,LZ12:593,LZ12,744,LZ12:firm:744,Centrale f. Reformlitteratur Dr. Hugo Vollrath,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:593:745,LZ12:593,LZ12,745,LZ12:firm:745,Buddhistischer Verlag Dr. Hugo Vollrath,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:595:732,LZ12:595,LZ12,732,LZ12:firm:732,Franz Moeser Nachf.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:595:740,LZ12:595,LZ12,740,LZ12:firm:740,"Grethlein & Co., G.m.b.H.",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:597:747,LZ12:597,LZ12,747,LZ12:firm:747,Baumgärtner's Buchhandlung,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:598:750,LZ12:598,LZ12,750,LZ12:firm:750,"Modern-literarisches Bureau, Direktor Gustav Fritzsche",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:598:751,LZ12:598,LZ12,751,LZ12:firm:751,"Fritzsche, Gustav, Direktor, Modernliterarisches Bureau",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:599:753,LZ12:599,LZ12,753,LZ12:firm:753,A. Quaas,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:6:158,LZ12:6,LZ12,158,LZ12:firm:158,Rudolf Mejo,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:6:159,LZ12:6,LZ12,159,LZ12:firm:159,G. W. Strübig,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:60:200,LZ12:60,LZ12,200,LZ12:firm:200,Emil Enke,,,10,Exportbuchhandlung,1912,1912,firm_and_house
+LZ12:600:752,LZ12:600,LZ12,752,LZ12:firm:752,Julius Werner Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:601:754,LZ12:601,LZ12,754,LZ12:firm:754,Bernhard Friede,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:603:755,LZ12:603,LZ12,755,LZ12:firm:755,Johannes v. Schalscha-Ehrenfeld,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:604:756,LZ12:604,LZ12,756,LZ12:firm:756,Verlag Otto Beyer,,,10,"Verlagsbuchhandlung, Modenverlag",1912,1912,firm_and_house
+LZ12:604:757,LZ12:604,LZ12,757,LZ12:firm:757,"Verlag der ""Deutschen Modenzeitung"", Aug. Polich",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:605:758,LZ12:605,LZ12,758,LZ12:firm:758,"Gustav Fock, Buchhandlung, G.m.b.H.",,,10,"Buch- und Musikalienhandlung, Antiquariatsbuchhandlung",1912,1912,firm_and_house
+LZ12:605:759,LZ12:605,LZ12,759,LZ12:firm:759,Martin Boas,,,10,Antiquariats- und Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:606:760,LZ12:606,LZ12,760,LZ12:firm:760,W. Böttiger,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:607:762,LZ12:607,LZ12,762,LZ12:firm:762,Adolf Mahn's Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:608:761,LZ12:608,LZ12,761,LZ12:firm:761,Max Zieger,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:609:763,LZ12:609,LZ12,763,LZ12:firm:763,Fritz Schuberth jr.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:609:764,LZ12:609,LZ12,764,LZ12:firm:764,J. H. Robolsky,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:609:766,LZ12:609,LZ12,766,LZ12:firm:766,Mazdaznan-Verlag u. Versandhaus David Ammann,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:61:201,LZ12:61,LZ12,201,LZ12:firm:201,J. F. Koesters Verlagsbüro,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:610:765,LZ12:610,LZ12,765,LZ12:firm:765,Meister & Schirmer,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:612:776,LZ12:612,LZ12,776,LZ12:firm:776,"Otto Maier, G.m.b.H.",,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:615:1285,LZ12:615,LZ12,1285,LZ12:firm:1285,A. Zahn,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:615:772,LZ12:615,LZ12,772,LZ12:firm:772,R. Giegler's Sortiment,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:616:773,LZ12:616,LZ12,773,LZ12:firm:773,Schneider & Co.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:617:1110,LZ12:617,LZ12,1110,LZ12:firm:1110,Poeschel & Trepte,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:617:767,LZ12:617,LZ12,767,LZ12:firm:767,Julius Zeitler,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:617:771,LZ12:617,LZ12,771,LZ12:firm:771,A. van der Broecke,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:617:785,LZ12:617,LZ12,785,LZ12:firm:785,Der Tempel Verlag G.m.b.H.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:617:787,LZ12:617,LZ12,787,LZ12:firm:787,Carl Ernst Poeschel,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:618:780,LZ12:618,LZ12,780,LZ12:firm:780,C. B. Griesbach,,,10,Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:619:769,LZ12:619,LZ12,769,LZ12:firm:769,A. Wienbrack,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:619:779,LZ12:619,LZ12,779,LZ12:firm:779,H. Keßler,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:619:782,LZ12:619,LZ12,782,LZ12:firm:782,Robert Friese,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:619:783,LZ12:619,LZ12,783,LZ12:firm:783,Oskar Dittmar's Verlagsanstalt,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:62:202,LZ12:62,LZ12,202,LZ12:firm:202,Georg Bernhardt,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:620:768,LZ12:620,LZ12,768,LZ12:firm:768,Georg Wigand,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:620:770,LZ12:620,LZ12,770,LZ12:firm:770,H. G. Wallmann,,,10,Verlags- u. Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:620:774,LZ12:620,LZ12,774,LZ12:firm:774,Gideon Karl Sarasin,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:620:775,LZ12:620,LZ12,775,LZ12:firm:775,Edward Erwin Meyer,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:620:777,LZ12:620,LZ12,777,LZ12:firm:777,"Landwirthschaftliche Schulbuchhandlung, Karl Scholtze (Theophil Biller)",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:620:778,LZ12:620,LZ12,778,LZ12:firm:778,Otto Klemm,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:620:781,LZ12:620,LZ12,781,LZ12:firm:781,Generalvertrieb für vaterländische Geschichtsliteratur Ferdinad Lomnitz,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:620:784,LZ12:620,LZ12,784,LZ12:firm:784,"Deutscher Kinderfreund, G.m.b.H.",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:620:786,LZ12:620,LZ12,786,LZ12:firm:786,Biologischer Verlag Heinrich Wallmann,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:621:790,LZ12:621,LZ12,790,LZ12:firm:790,Adolf Böhme & Co.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:622:1061,LZ12:622,LZ12,1061,LZ12:firm:1061,Carl Schönert,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:623:788,LZ12:623,LZ12,788,LZ12:firm:788,"Verlag des graphischen Beobachters, Siegbert Schnurpfeil",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:625:789,LZ12:625,LZ12,789,LZ12:firm:789,Jaroslav Ferda,,,10,Kolportage- u. Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:629:791,LZ12:629,LZ12,791,LZ12:firm:791,Alfred Sorms Nachf. Willy Krötzsch,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:630:792,LZ12:630,LZ12,792,LZ12:firm:792,Julius Hobeda,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:632:793,LZ12:632,LZ12,793,LZ12:firm:793,"Verlag für Literatur, Kunst & Musik, Hans Volger",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:634:794,LZ12:634,LZ12,794,LZ12:firm:794,Karl Linke,,,10,Buchhandlung für das graph. Gewerbe,1912,1912,firm_and_house
+LZ12:635:795,LZ12:635,LZ12,795,LZ12:firm:795,Ernst Kamprath Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:636:1066,LZ12:636,LZ12,1066,LZ12:firm:1066,Ferdinand Bär,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:637:796,LZ12:637,LZ12,796,LZ12:firm:796,E. Krüger,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:639:802,LZ12:639,LZ12,802,LZ12:firm:802,Rudolph Becker,,,10,Sortimentsbuchhandlung für das graph. Gewerbe,1912,1912,firm_and_house
+LZ12:64:204,LZ12:64,LZ12,204,LZ12:firm:204,"Ernst Marré, Orient-Verlag",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:640:798,LZ12:640,LZ12,798,LZ12:firm:798,Kuchenmüllers Verlag G.m.b.H.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:641:799,LZ12:641,LZ12,799,LZ12:firm:799,Otto Holtze's Nachfolger,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:641:801,LZ12:641,LZ12,801,LZ12:firm:801,Friedrich Brandstetter,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:642:800,LZ12:642,LZ12,800,LZ12:firm:800,Ignaz M. Goldblatt,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:643:805,LZ12:643,LZ12,805,LZ12:firm:805,Heinrich Schmidt & Carl Günther,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:645:814,LZ12:645,LZ12,814,LZ12:firm:814,Franz Radestock,,,10,Sortiments- u. Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:646:811,LZ12:646,LZ12,811,LZ12:firm:811,A. Helke,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:647:1787,LZ12:647,LZ12,1787,LZ12:firm:1787,Deutsche Esperanto-Buchhandlung,,,10,Buchhandlung,1912,1912,firm_and_house
+LZ12:647:815,LZ12:647,LZ12,815,LZ12:firm:815,Schäfer & Schönfelder,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:649:804,LZ12:649,LZ12,804,LZ12:firm:804,"Chr. G. Tienken, Verlagsbuchhandlung",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:649:806,LZ12:649,LZ12,806,LZ12:firm:806,Otto Nemnich.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:649:807,LZ12:649,LZ12,807,LZ12:firm:807,National-Verlag Alfred Höhndorf,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:649:808,LZ12:649,LZ12,808,LZ12:firm:808,August Lax,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:649:809,LZ12:649,LZ12,809,LZ12:firm:809,L. A. Kittler,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:649:810,LZ12:649,LZ12,810,LZ12:firm:810,R. Hornig,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:649:812,LZ12:649,LZ12,812,LZ12:firm:812,A. Haase,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:649:813,LZ12:649,LZ12,813,LZ12:firm:813,"Bonneß & Hachfeld, Verlagsbuchhandlung",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:649:816,LZ12:649,LZ12,816,LZ12:firm:816,Th. G. Fisher & Co.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:65:203,LZ12:65,LZ12,203,LZ12:firm:203,Emil Zehl,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:65:206,LZ12:65,LZ12,206,LZ12:firm:206,H. Hartung & Sohn,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:651:803,LZ12:651,LZ12,803,LZ12:firm:803,O. Uhlemann,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:653:817,LZ12:653,LZ12,817,LZ12:firm:817,F. Ernst Steiger,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:654:818,LZ12:654,LZ12,818,LZ12:firm:818,Emil Gröber,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:655:819,LZ12:655,LZ12,819,LZ12:firm:819,Louis Winckelmann,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:656:822,LZ12:656,LZ12,822,LZ12:firm:822,Albert Warnecke,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:656:835,LZ12:656,LZ12,835,LZ12:firm:835,List & Francke,,,10,"Antiquariatsbuchhandlung, Sortimentsbuchhandlung",1912,1912,firm_and_house
+LZ12:656:839,LZ12:656,LZ12,839,LZ12:firm:839,Bernhard Hermann,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:656:850,LZ12:656,LZ12,850,LZ12:firm:850,Wilhelm Diebener,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:657:827,LZ12:657,LZ12,827,LZ12:firm:827,G. E. Schulze,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:658:1809,LZ12:658,LZ12,1809,LZ12:firm:1809,Rudolf Hagen,,,10,Buchhandlung u. Philat. Agentur,1912,1912,firm_and_house
+LZ12:658:831,LZ12:658,LZ12,831,LZ12:firm:831,Adolf Bruno Schaefer,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:658:832,LZ12:658,LZ12,832,LZ12:firm:832,W. Nietmann's Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:658:853,LZ12:658,LZ12,853,LZ12:firm:853,Amthor'sche Verlagsbuchhandlung,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:659:837,LZ12:659,LZ12,837,LZ12:firm:837,E. Laris Nachf.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:66:205,LZ12:66,LZ12,205,LZ12:firm:205,"Rudolf Haupt, Buchhandlung & Antiquariat",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:660:828,LZ12:660,LZ12,828,LZ12:firm:828,"Otto Aug. Schulz Verlag, G. Schiller",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:660:844,LZ12:660,LZ12,844,LZ12:firm:844,J. M. Gebhardt's Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:661:824,LZ12:661,LZ12,824,LZ12:firm:824,E. Ungleich,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:662:849,LZ12:662,LZ12,849,LZ12:firm:849,Gebr. Eißler,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:663:821,LZ12:663,LZ12,821,LZ12:firm:821,A. Wehner,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:663:826,LZ12:663,LZ12,826,LZ12:firm:826,Theodor Thomas,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:663:830,LZ12:663,LZ12,830,LZ12:firm:830,Martin Schneider & Co.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:663:834,LZ12:663,LZ12,834,LZ12:firm:834,"Lotus-Verlag, Ella Thomaß",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:663:842,LZ12:663,LZ12,842,LZ12:firm:842,Gustav Gräbner,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:663:843,LZ12:663,LZ12,843,LZ12:firm:843,Rosa Gerhardt,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:663:845,LZ12:663,LZ12,845,LZ12:firm:845,Frauenverlag Gabriele Dorn von Lieber,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:664:820,LZ12:664,LZ12,820,LZ12:firm:820,M. Zille,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:664:829,LZ12:664,LZ12,829,LZ12:firm:829,Th. Schröter,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:664:833,LZ12:664,LZ12,833,LZ12:firm:833,"Modernes Verlagsbureau, Curt Wigand",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:664:836,LZ12:664,LZ12,836,LZ12:firm:836,Lipsius & Tischer,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:664:838,LZ12:664,LZ12,838,LZ12:firm:838,Eduard Kummer,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:664:841,LZ12:664,LZ12,841,LZ12:firm:841,Th. Grieben's Verlag (L. Fernau),,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:664:847,LZ12:664,LZ12,847,LZ12:firm:847,L. Fernau,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:664:848,LZ12:664,LZ12,848,LZ12:firm:848,Gustav Engel,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:664:851,LZ12:664,LZ12,851,LZ12:firm:851,F. A. Berger,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:664:852,LZ12:664,LZ12,852,LZ12:firm:852,Richard Bauer,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:664:854,LZ12:664,LZ12,854,LZ12:firm:854,Abel & Müller,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:666:846,LZ12:666,LZ12,846,LZ12:firm:846,Rob. Forberg,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:667:823,LZ12:667,LZ12,823,LZ12:firm:823,"Verlag der Literaturwerke ""Minerva"", Böttcher & Bongatz",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:668:855,LZ12:668,LZ12,855,LZ12:firm:855,Woldemar Koehler'sche Verlagsbuchhandlung,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:669:857,LZ12:669,LZ12,857,LZ12:firm:857,Eduard Volkening,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:67:207,LZ12:67,LZ12,207,LZ12:firm:207,B. Engelmann,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:670:868,LZ12:670,LZ12,868,LZ12:firm:868,Bibliographisches Institut Meyer,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:671:856,LZ12:671,LZ12,856,LZ12:firm:856,Rudolf Winkler,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:671:858,LZ12:671,LZ12,858,LZ12:firm:858,Verlag der Literarischen Gesellschaft Ph. Vorhauer Nachf.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:671:861,LZ12:671,LZ12,861,LZ12:firm:861,Hermann Schultze,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:671:863,LZ12:671,LZ12,863,LZ12:firm:863,K. F. Koehler,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:671:864,LZ12:671,LZ12,864,LZ12:firm:864,K. F. Koehler's Antiquarium,,,10,Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:671:865,LZ12:671,LZ12,865,LZ12:firm:865,Klaristischer Verlag Akropolis Dr. Eduard von Mayer,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:671:866,LZ12:671,LZ12,866,LZ12:firm:866,"Kesselring'sche Hofbuchhandlung, Verlag",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:671:867,LZ12:671,LZ12,867,LZ12:firm:867,Georg Esseger Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:673:1071,LZ12:673,LZ12,1071,LZ12:firm:1071,Gebr. Junghanß,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:673:859,LZ12:673,LZ12,859,LZ12:firm:859,E. Thiele,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:673:860,LZ12:673,LZ12,860,LZ12:firm:860,Otto Spamer,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:673:862,LZ12:673,LZ12,862,LZ12:firm:862,"Leipziger Bienenzeitung, Liedloff, Loth & Michaelis",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:677:1128,LZ12:677,LZ12,1128,LZ12:firm:1128,F. W. Müller,,,10,Sotiments- u. Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:681:869,LZ12:681,LZ12,869,LZ12:firm:869,F. Ballert,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:682:871,LZ12:682,LZ12,871,LZ12:firm:871,Nößler & Lange,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:682:874,LZ12:682,LZ12,874,LZ12:firm:874,Deutsches Verlagshaus Bong & Co.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:682:875,LZ12:682,LZ12,875,LZ12:firm:875,Rich. Bong,,,10,"Verlagsbuchhandlung, Kunstverlag",1912,1912,firm_and_house
+LZ12:683:870,LZ12:683,LZ12,870,LZ12:firm:870,Verlagsinstitut Richard Kühn,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:683:872,LZ12:683,LZ12,872,LZ12:firm:872,Louis Naumann,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:683:873,LZ12:683,LZ12,873,LZ12:firm:873,Friedrich Meyer's Buchhandlung,,,10,Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:686:877,LZ12:686,LZ12,877,LZ12:firm:877,Paul de Wit,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:687:879,LZ12:687,LZ12,879,LZ12:firm:879,Adolf Titze,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:688:878,LZ12:688,LZ12,878,LZ12:firm:878,Johannes Wörner's Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:691:880,LZ12:691,LZ12,880,LZ12:firm:880,Willy Mueller,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:692:881,LZ12:692,LZ12,881,LZ12:firm:881,Richard Möckel,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:693:888,LZ12:693,LZ12,888,LZ12:firm:888,Kößling'sche Buchhandlung (H. Graf),,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:694:891,LZ12:694,LZ12,891,LZ12:firm:891,Friedrich Fleischer's Sortiment u. Antiquariat Walther Schumann,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:695:887,LZ12:695,LZ12,887,LZ12:firm:887,Franz Ohme,,,10,Antiquariats- u. Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:695:890,LZ12:695,LZ12,890,LZ12:firm:890,Hahn's Sortiment Carl Fehre,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:696:893,LZ12:696,LZ12,893,LZ12:firm:893,Wilhelm Radestock,,,10,Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:697:882,LZ12:697,LZ12,882,LZ12:firm:882,Zangenberg & Himly,,,10,Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:697:889,LZ12:697,LZ12,889,LZ12:firm:889,Otto Himly,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:698:884,LZ12:698,LZ12,884,LZ12:firm:884,Wilhelm Schunke Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:698:886,LZ12:698,LZ12,886,LZ12:firm:886,Roßberg'sche Buchhandlung Wilhelm Schunke,,,10,Antiquariats- u. Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:698:894,LZ12:698,LZ12,894,LZ12:firm:894,Emil Gräfe,,,10,Antiquariats- u. Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:699:883,LZ12:699,LZ12,883,LZ12:firm:883,Th. Stauffer,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:699:892,LZ12:699,LZ12,892,LZ12:firm:892,"C. G. Boerner, Buchantiquariat",,,10,Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:7:160,LZ12:7,LZ12,160,LZ12:firm:160,O. Roßberg,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:700:885,LZ12:700,LZ12,885,LZ12:firm:885,Alwin Schmidt,,,10,Journal-Lesezirkel und Buchhandlung|Sortimentsbuchhandlung und Journal-Lesezirkel,1912,1912,firm_and_house
+LZ12:701:896,LZ12:701,LZ12,896,LZ12:firm:896,Eduard Maerter,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:702:895,LZ12:702,LZ12,895,LZ12:firm:895,Kurt Petsch,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:708:899,LZ12:708,LZ12,899,LZ12:firm:899,H. Irmscher,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:709:898,LZ12:709,LZ12,898,LZ12:firm:898,Otto Siemens,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:710:900,LZ12:710,LZ12,900,LZ12:firm:900,F. E. Bilz,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:711:901,LZ12:711,LZ12,901,LZ12:firm:901,W. Clauß,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:713:902,LZ12:713,LZ12,902,LZ12:firm:902,"Verlag der Wochschrift ""Welt und Haus"", G.m.b.H.",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:713:904,LZ12:713,LZ12,904,LZ12:firm:904,Rotes Meßadreßbuch Leipzig G.m.b.H.,,,10,"Verlagsbuchhandlung, Adreßbuch-Verlag",1912,1912,firm_and_house
+LZ12:715:906,LZ12:715,LZ12,906,LZ12:firm:906,Emil Ludewig,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:717:903,LZ12:717,LZ12,903,LZ12:firm:903,Thalacker & Schwarz,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:718:905,LZ12:718,LZ12,905,LZ12:firm:905,Dr. Sally Rabinowitz Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:72:209,LZ12:72,LZ12,209,LZ12:firm:209,Verlag des Schwaneberger-Album Schaufuß & Stolpe G.m.b.H.,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:720:907,LZ12:720,LZ12,907,LZ12:firm:907,J. H. Krüger,,,10,Versandbuchhandlung,1912,1912,firm_and_house
+LZ12:721:909,LZ12:721,LZ12,909,LZ12:firm:909,Otto Hillmann Verlagsbuchandlung,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:722:916,LZ12:722,LZ12,916,LZ12:firm:916,"Luckhardt's Buchhandlung für Verkehrswesen, G.m.b.H.",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:724:911,LZ12:724,LZ12,911,LZ12:firm:911,Gustav Schlemminger,,,10,"Antiquariats-, Architektur- u. Sortimentsbuchhandlung",1912,1912,firm_and_house
+LZ12:729:1087,LZ12:729,LZ12,1087,LZ12:firm:1087,Internationale Adressen-Verlags-Anstalt und Verlagsbuchhandlung C. Herm. Serbe,,,10,"Verlagsanstalt, Verlagsbuchhandlung",1912,1912,firm_and_house
+LZ12:729:910,LZ12:729,LZ12,910,LZ12:firm:910,Serbe'sche Verlagsbuchhandlung,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:73:208,LZ12:73,LZ12,208,LZ12:firm:208,"Ernst Wiest Nachf., Verlagsbuchhandlung, G.m.b.H.",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:730:912,LZ12:730,LZ12,912,LZ12:firm:912,Xenien-Verlag Hermann Graef,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:731:913,LZ12:731,LZ12,913,LZ12:firm:913,Felix Rupprecht,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:733:915,LZ12:733,LZ12,915,LZ12:firm:915,Adolf Weigel,,,10,"Antiquariatsbuchhandlung, Sortimentsbuchhandlung",1912,1912,firm_and_house
+LZ12:734:914,LZ12:734,LZ12,914,LZ12:firm:914,Robert Krüger,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:737:917,LZ12:737,LZ12,917,LZ12:firm:917,A. Taubert,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:738:918,LZ12:738,LZ12,918,LZ12:firm:918,H. Volland,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:739:919,LZ12:739,LZ12,919,LZ12:firm:919,A. C. Schröder,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:74:210,LZ12:74,LZ12,210,LZ12:firm:210,Oswald Thomas Verlag,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:744:920,LZ12:744,LZ12,920,LZ12:firm:920,C. F. Tiefenbach,,,10,"Verlagsbuchhandlung, Buch- u. Musikverlag",1912,1912,firm_and_house
+LZ12:745:480,LZ12:745,LZ12,480,LZ12:firm:480,F. Leineweber,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:75:211,LZ12:75,LZ12,211,LZ12:firm:211,Presseverlag Leopold J. Klotz,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:76:212,LZ12:76,LZ12,212,LZ12:firm:212,Max Singer,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:79:215,LZ12:79,LZ12,215,LZ12:firm:215,Max Koch,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:8:161,LZ12:8,LZ12,161,LZ12:firm:161,E. Böttcher,,,10,Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:80:214,LZ12:80,LZ12,214,LZ12:firm:214,Paul John,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:83:213,LZ12:83,LZ12,213,LZ12:firm:213,Wilhelm Opetz,,,10,Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:84:216,LZ12:84,LZ12,216,LZ12:firm:216,Max Prager,,,10,Grosso- u. Kommissionsbuchhandlung,1912,1912,firm_and_house
+LZ12:850:1287,LZ12:850,LZ12,1287,LZ12:firm:1287,Bernhard Franke,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:86:217,LZ12:86,LZ12,217,LZ12:firm:217,Otto Schmidt,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:871:1326,LZ12:871,LZ12,1326,LZ12:firm:1326,Sophie Berta Meyer,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:88:218,LZ12:88,LZ12,218,LZ12:firm:218,M. W. Kaufmann,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:89:221,LZ12:89,LZ12,221,LZ12:firm:221,C. F. Gruner,,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:9:162,LZ12:9,LZ12,162,LZ12:firm:162,Alfred Fischer,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
+LZ12:90:219,LZ12:90,LZ12,219,LZ12:firm:219,"Ludwig Zimmermann, Verlag der Referenzbücher für die Textil-Industrie",,,10,Verlagsbuchhandlung,1912,1912,firm_and_house
+LZ12:91:220,LZ12:91,LZ12,220,LZ12:firm:220,Friedrich Lindner,,,10,Reisebuchhandlung,1912,1912,firm_and_house
+LZ12:92:1514,LZ12:92,LZ12,1514,LZ12:firm:1514,R. Maeder,,,10,Verlagsbuchhandlung und Kommissionsgeschäft,1912,1912,firm_and_house
+LZ12:92:222,LZ12:92,LZ12,222,LZ12:firm:222,Lincke'sche Leihbibliothek und Buchhandlung,,,10,Sortimentsbuchhandlung,1912,1912,firm_and_house
+LZ12:94:921,LZ12:94,LZ12,921,LZ12:firm:921,K. Schirmer,,,10,Antiquariatsbuchhandlung,1912,1912,firm_and_house
+LZ12:95:223,LZ12:95,LZ12,223,LZ12:firm:223,F. O. Pfeiffer,,,10,Versandbuchhandlung,1912,1912,firm_and_house
+LZ12:959:1515,LZ12:959,LZ12,1515,LZ12:firm:1515,Richard Maeder,,,10,Buchhandlung,1912,1912,firm_and_house
+LZ12:959:1526,LZ12:959,LZ12,1526,LZ12:firm:1526,Schulze & Co.,,,10,"Verlagsbuchhandlung, Adreßbuch-Verlag",1912,1912,firm_and_house
+LZ12:97:224,LZ12:97,LZ12,224,LZ12:firm:224,Friedrich Rinkefeil,,,10,Kolportagebuchhandlung,1912,1912,firm_and_house
