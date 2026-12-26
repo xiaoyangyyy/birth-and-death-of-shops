@@ -1,0 +1,184 @@
+﻿collection,country_code,country_name,locations
+chicago_food_inspections,US,US,15571
+chicago_licences,US,US,33389
+gb_food_ratings,GB,UK,277610
+leipzig_1912,DE,Germany,524
+new_york_food_inspections,US,US,23780
+new_york_premises_licences,US,US,795
+san_francisco_register,US,US,9513
+seoul_permits,KR,South Korea,565131
+vancouver_licences,CA,Canada,12570
+wikidata,,,120
+wikidata,AD,Andorra,5
+wikidata,AE,United Arab Emirates,61
+wikidata,AF,Afghanistan,5
+wikidata,AL,Albania,6
+wikidata,AM,Armenia,11
+wikidata,AO,Angola,7
+wikidata,AR,Argentina,62
+wikidata,AT,Austria,226
+wikidata,AU,Australia,191
+wikidata,AW,Aruba,6
+wikidata,AZ,Azerbaijan,12
+wikidata,BA,Bosnia,3
+wikidata,BB,Barbados,1
+wikidata,BD,Bangladesh,11
+wikidata,BE,Belgium,89
+wikidata,BG,Bulgaria,18
+wikidata,BH,Bahrain,3
+wikidata,BI,Burundi,1
+wikidata,BJ,Benin,1
+wikidata,BN,Brunei,1
+wikidata,BO,Bolivia,2
+wikidata,BR,Brazil,1332
+wikidata,BS,Bahamas,1
+wikidata,BT,Bhutan,21
+wikidata,BW,Botswana,2
+wikidata,BY,Belarus,21
+wikidata,BZ,Belize,2
+wikidata,CA,Canada,251
+wikidata,CD,Congo - Kinshasa,3
+wikidata,CG,Congo - Brazzaville,1
+wikidata,CH,Switzerland,159
+wikidata,CI,Côte d’Ivoire,3
+wikidata,CL,Chile,15
+wikidata,CM,Cameroon,4
+wikidata,CN,China,147
+wikidata,CO,Colombia,7
+wikidata,CR,Costa Rica,3
+wikidata,CU,Cuba,22
+wikidata,CV,Cape Verde,1
+wikidata,CW,Curaçao,2
+wikidata,CZ,Czechia,161
+wikidata,DE,Germany,844
+wikidata,DK,Denmark,179
+wikidata,DM,Dominica,2
+wikidata,DO,Dominican Republic,5
+wikidata,DZ,Algeria,5
+wikidata,EC,Ecuador,1
+wikidata,EE,Estonia,11
+wikidata,EG,Egypt,45
+wikidata,ER,Eritrea,2
+wikidata,ES,Spain,435
+wikidata,ET,Ethiopia,5
+wikidata,FI,Finland,120
+wikidata,FJ,Fiji,3
+wikidata,FO,Faroe Islands,2
+wikidata,FR,France,487
+wikidata,GA,Gabon,1
+wikidata,GB,UK,846
+wikidata,GE,Georgia,12
+wikidata,GG,Guernsey,2
+wikidata,GH,Ghana,5
+wikidata,GI,Gibraltar,1
+wikidata,GL,Greenland,4
+wikidata,GN,Guinea,6
+wikidata,GQ,Equatorial Guinea,1
+wikidata,GR,Greece,42
+wikidata,GT,Guatemala,2
+wikidata,GW,Guinea-Bissau,2
+wikidata,HK,Hong Kong,109
+wikidata,HR,Croatia,24
+wikidata,HT,Haiti,2
+wikidata,HU,Hungary,78
+wikidata,ID,Indonesia,1581
+wikidata,IE,Ireland,44
+wikidata,IL,Israel,158
+wikidata,IM,Isle of Man,2
+wikidata,IN,India,93
+wikidata,IQ,Iraq,13
+wikidata,IR,Iran,75
+wikidata,IS,Iceland,9
+wikidata,IT,Italy,195
+wikidata,JM,Jamaica,4
+wikidata,JO,Jordan,9
+wikidata,JP,Japan,532
+wikidata,KE,Kenya,10
+wikidata,KG,Kyrgyzstan,1
+wikidata,KH,Cambodia,5
+wikidata,KI,Kiribati,1
+wikidata,KP,North Korea,11
+wikidata,KR,South Korea,25
+wikidata,KW,Kuwait,4
+wikidata,KZ,Kazakhstan,18
+wikidata,LA,Laos,4
+wikidata,LB,Lebanon,7
+wikidata,LI,Liechtenstein,1
+wikidata,LK,Sri Lanka,11
+wikidata,LR,Liberia,1
+wikidata,LT,Lithuania,11
+wikidata,LV,Latvia,13
+wikidata,LY,Libya,17
+wikidata,MA,Morocco,30
+wikidata,MC,Monaco,6
+wikidata,MD,Moldova,2
+wikidata,ME,Montenegro,6
+wikidata,MG,Madagascar,18
+wikidata,MK,North Macedonia,2
+wikidata,ML,Mali,1
+wikidata,MM,Myanmar,52
+wikidata,MN,Mongolia,3
+wikidata,MT,Malta,8
+wikidata,MU,Mauritius,70
+wikidata,MV,Maldives,110
+wikidata,MX,Mexico,48
+wikidata,MY,Malaysia,59
+wikidata,MZ,Mozambique,10
+wikidata,NG,Nigeria,55
+wikidata,NI,Nicaragua,1
+wikidata,NL,Netherlands,322
+wikidata,NO,Norway,57
+wikidata,NP,Nepal,69
+wikidata,NR,Nauru,1
+wikidata,NZ,New Zealand,117
+wikidata,OM,Oman,5
+wikidata,PA,Panama,3
+wikidata,PE,Peru,19
+wikidata,PG,Papua New Guinea,29
+wikidata,PH,Philippines,30
+wikidata,PK,Pakistan,3
+wikidata,PL,Poland,242
+wikidata,PS,Palestine,10
+wikidata,PT,Portugal,107
+wikidata,PW,Palau,1
+wikidata,QA,Qatar,108
+wikidata,RO,Romania,30
+wikidata,RS,Serbia,21
+wikidata,RU,Russia,232
+wikidata,RW,Rwanda,4
+wikidata,SA,Saudi Arabia,19
+wikidata,SB,Solomon Islands,1
+wikidata,SC,Seychelles,4
+wikidata,SD,Sudan,2
+wikidata,SE,Sweden,427
+wikidata,SG,Singapore,221
+wikidata,SI,Slovenia,6
+wikidata,SK,Slovakia,14
+wikidata,SN,Senegal,3
+wikidata,SY,Syria,6
+wikidata,SZ,Eswatini,2
+wikidata,TC,Turks & Caicos Islands,1
+wikidata,TD,Chad,3
+wikidata,TG,Togo,3
+wikidata,TH,Thailand,40
+wikidata,TJ,Tajikistan,5
+wikidata,TL,Timor-Leste,1
+wikidata,TM,Turkmenistan,7
+wikidata,TN,Tunisia,4
+wikidata,TO,Tonga,1
+wikidata,TR,Türkiye,139
+wikidata,TV,Tuvalu,1
+wikidata,TW,Taiwan,354
+wikidata,TZ,Tanzania,4
+wikidata,UA,Ukraine,55
+wikidata,UG,Uganda,14
+wikidata,US,US,3606
+wikidata,UY,Uruguay,25
+wikidata,UZ,Uzbekistan,8
+wikidata,VE,Venezuela,8
+wikidata,VN,Vietnam,442
+wikidata,VU,Vanuatu,1
+wikidata,XK,Kosovo,3
+wikidata,YE,Yemen,1
+wikidata,ZA,South Africa,21
+wikidata,ZM,Zambia,3
