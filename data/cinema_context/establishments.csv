@@ -1,0 +1,1662 @@
+establishment_id,location_id,source,source_id,operator_id,name,brand,brand_id,category_code,category_raw,first_observed,last_observed,identity_basis
+CCNL:B000002,CCNL:id1103391720169,CCNL,B000002,,Bellevue Leidsekade,,,17,MovieTheater,1937,1940,cinema_context_venue_id
+CCNL:B000003,CCNL:id1100361664208,CCNL,B000003,,Utopolis Almere,,,17,MovieTheater,2004-11-13,2004-11-13,cinema_context_venue_id
+CCNL:B000004,CCNL:id1097621750909,CCNL,B000004,,Koninklijk Instituut voor de Tropen,,,17,MovieTheater,1926,2012,cinema_context_venue_id
+CCNL:B000005,CCNL:Perc9,CCNL,B000005,,Ceintuur Theater,,,17,MovieTheater,1921-04-02,1976-12-30,cinema_context_venue_id
+CCNL:B000006,CCNL:Perc8,CCNL,B000006,,Cineac Damrak,,,17,MovieTheater,1938-03-17,1983-07-06,cinema_context_venue_id
+CCNL:B000007,CCNL:Perc11,CCNL,B000007,,Cinetol,,,17,MovieTheater,1954-04-30,1979-08-26,cinema_context_venue_id
+CCNL:B000008,CCNL:Perc12,CCNL,B000008,,City Theater,,,17,MovieTheater,1935-10-29,2010-12-02,cinema_context_venue_id
+CCNL:B000009,CCNL:Perc103,CCNL,B000009,,Corso,,,17,MovieTheater,1925-04-11,1979-12-31,cinema_context_venue_id
+CCNL:B000010,CCNL:Perc14,CCNL,B000010,,De Liefde,,,17,MovieTheater,1932-11,1970,cinema_context_venue_id
+CCNL:B000011,CCNL:Perc15,CCNL,B000011,,Desmet,,,17,MovieTheater,1946-09-25,2000-09-13,cinema_context_venue_id
+CCNL:B000012,CCNL:Perc16,CCNL,B000012,,Du Midi,,,17,MovieTheater,1954-04-07,1982-12,cinema_context_venue_id
+CCNL:B000013,CCNL:Perc17,CCNL,B000013,,Edison (Elandsgracht),,,17,MovieTheater,1912-11-12,1962-02-28,cinema_context_venue_id
+CCNL:B000014,CCNL:Perc18,CCNL,B000014,,Flora,,,17,MovieTheater,1903,1980-08-17,cinema_context_venue_id
+CCNL:B000015,CCNL:Perc19,CCNL,B000015,,Hallen,,,17,MovieTheater,1936-10-26,1974-10-30,cinema_context_venue_id
+CCNL:B000016,CCNL:Perc107,CCNL,B000016,,Kriterion,,,17,MovieTheater,1945-11-06,1945-11-06,cinema_context_venue_id
+CCNL:B000017,CCNL:Perc21,CCNL,B000017,,Luxor,,,17,MovieTheater,1919-09-11,1975,cinema_context_venue_id
+CCNL:B000018,CCNL:Perc22,CCNL,B000018,,Nöggerath,,,17,MovieTheater,1907-09-07,1983-02-23,cinema_context_venue_id
+CCNL:B000019,CCNL:Perc23,CCNL,B000019,,Nova,,,17,MovieTheater,1950-02-24,1960-03-31,cinema_context_venue_id
+CCNL:B000020,CCNL:Perc24,CCNL,B000020,,Odeon (Singel),,,17,MovieTheater,1911-01-23,1916,cinema_context_venue_id
+CCNL:B000021,CCNL:Perc25,CCNL,B000021,,Olympia (Dapperstraat),,,17,MovieTheater,1911-04,1922-06-30,cinema_context_venue_id
+CCNL:B000022,CCNL:Perc26,CCNL,B000022,,Parisien (Nieuwendijk),,,17,MovieTheater,1910-03-26,1987-03-25,cinema_context_venue_id
+CCNL:B000023,CCNL:Perc27,CCNL,B000023,,Passage,,,17,MovieTheater,1919-04-03,1959-09-03,cinema_context_venue_id
+CCNL:B000024,CCNL:Perc66,CCNL,B000024,,Plaza,,,17,MovieTheater,1949-09,1972-04-16,cinema_context_venue_id
+CCNL:B000025,CCNL:Perc2,CCNL,B000025,,Cinema Royal,,,17,MovieTheater,1922-02-08,1976-12,cinema_context_venue_id
+CCNL:B000026,CCNL:Perc29,CCNL,B000026,,Rex,,,17,MovieTheater,1936,1985,cinema_context_venue_id
+CCNL:B000027,CCNL:Perc30,CCNL,B000027,,Rialto,,,17,MovieTheater,1921,1921,cinema_context_venue_id
+CCNL:B000028,CCNL:Perc31,CCNL,B000028,,Roxy,,,17,MovieTheater,1927-04-16,1983-10-26,cinema_context_venue_id
+CCNL:B000029,CCNL:Perc38,CCNL,B000029,,Rozen Theater,,,17,MovieTheater,1913-03-22,1926,cinema_context_venue_id
+CCNL:B000030,CCNL:Perc33,CCNL,B000030,,Tuschinski,,,17,MovieTheater,1921-10-28,1945,cinema_context_venue_id
+CCNL:B000031,CCNL:Perc34,CCNL,B000031,,De Uitkijk,,,17,MovieTheater,1929-11-09,1929-11-09,cinema_context_venue_id
+CCNL:B000032,CCNL:Perc35,CCNL,B000032,,Victoria (Sloterkade),,,17,MovieTheater,1934-11-23,1976-08-12,cinema_context_venue_id
+CCNL:B000033,CCNL:Perc36,CCNL,B000033,,West End,,,17,MovieTheater,1933-12-20,1961-11-30,cinema_context_venue_id
+CCNL:B000034,CCNL:Perc37,CCNL,B000034,,Cineac Reguliersbreestraat,,,17,MovieTheater,1934-10,1995-04-12,cinema_context_venue_id
+CCNL:B000035,CCNL:Perc38,CCNL,B000035,,Capitol (Rozengracht),,,17,MovieTheater,1948-06-10,1971,cinema_context_venue_id
+CCNL:B000036,CCNL:Perc3,CCNL,B000036,,Alhambra,,,17,MovieTheater,1933-12-08,1997,cinema_context_venue_id
+CCNL:B000037,CCNL:Perc36,CCNL,B000037,,Ambassade,,,17,MovieTheater,1962,1970-04-01,cinema_context_venue_id
+CCNL:B000038,CCNL:Perc40,CCNL,B000038,,Amstel,,,17,MovieTheater,1943-11,1945,cinema_context_venue_id
+CCNL:B000039,CCNL:Perc30,CCNL,B000039,,Amsterdamsche Jeugdbioscoop,,,17,MovieTheater,1921,1923-12,cinema_context_venue_id
+CCNL:B000040,CCNL:Perc42,CCNL,B000040,,Archipel,,,17,MovieTheater,1934-04-01,1934-11,cinema_context_venue_id
+CCNL:B000041,CCNL:Perc38,CCNL,B000041,,Asta,,,17,MovieTheater,1926-09-03,1948,cinema_context_venue_id
+CCNL:B000042,CCNL:Perc44,CCNL,B000042,,Bellevue Cinerama,,,17,MovieTheater,1965-12-09,2005,cinema_context_venue_id
+CCNL:B000043,CCNL:Perc45,CCNL,B000043,,Beurs Bioscoop,,,17,MovieTheater,1912-07,1913-11,cinema_context_venue_id
+CCNL:B000044,CCNL:Perc46,CCNL,B000044,,Carré,,,17,MovieTheater,1935,1941,cinema_context_venue_id
+CCNL:B000045,CCNL:Perc47,CCNL,B000045,,Centraal (Nieuwendijk),,,17,MovieTheater,1912-11-12,1987-03-25,cinema_context_venue_id
+CCNL:B000046,CCNL:Perc48,CCNL,B000046,,Cinema International,,,17,MovieTheater,1975-03-20,1999-12,cinema_context_venue_id
+CCNL:B000047,CCNL:Perc4,CCNL,B000047,,Apollo,,,17,MovieTheater,1911-02-25,1964-11-08,cinema_context_venue_id
+CCNL:B000048,CCNL:Perc48,CCNL,B000048,,Cinema West,,,17,MovieTheater,1961-12-12,1971-12-30,cinema_context_venue_id
+CCNL:B000049,CCNL:Perc34,CCNL,B000049,,City Bioscope,,,17,MovieTheater,1913-03-26,1929-09-03,cinema_context_venue_id
+CCNL:B000050,CCNL:Perc11,CCNL,B000050,,Cultura,,,17,MovieTheater,1946-03-30,1954-04-28,cinema_context_venue_id
+CCNL:B000051,CCNL:Perc52,CCNL,B000051,,Dam Bioscoop,,,17,MovieTheater,1913-03-22,1914,cinema_context_venue_id
+CCNL:B000052,CCNL:Perc53,CCNL,B000052,,Damstraat Bioscope,,,17,MovieTheater,1915-01,1920,cinema_context_venue_id
+CCNL:B000053,CCNL:Perc54,CCNL,B000053,,Familie Bioscoop,,,17,MovieTheater,1911-06,1916-03,cinema_context_venue_id
+CCNL:B000054,CCNL:Perc55,CCNL,B000054,,Goudsbloem,,,17,MovieTheater,1913,1914,cinema_context_venue_id
+CCNL:B000055,CCNL:Perc56,CCNL,B000055,,Grand Théâtre,,,17,MovieTheater,1910-06-03,1939-07-06,cinema_context_venue_id
+CCNL:B000056,CCNL:Perc57,CCNL,B000056,,Haarlemmerpoort,,,17,MovieTheater,1912-11,1914,cinema_context_venue_id
+CCNL:B000057,CCNL:Perc57,CCNL,B000057,,Thalia (A),,,17,MovieTheater,1914,1915,cinema_context_venue_id
+CCNL:B000058,CCNL:Perc5,CCNL,B000058,,Astoria,,,17,MovieTheater,1929-05-17,1966-12,cinema_context_venue_id
+CCNL:B000059,CCNL:Perc59,CCNL,B000059,,Hollandia (Haarlemmerdijk),,,17,MovieTheater,1915-05,1969-12,cinema_context_venue_id
+CCNL:B000060,CCNL:Perc104,CCNL,B000060,,Hollandia (Nieuwe Herengracht),,,17,MovieTheater,1915,1960-02-25,cinema_context_venue_id
+CCNL:B000061,CCNL:Perc92,CCNL,B000061,,Juliana,,,17,MovieTheater,1912,1918-08-01,cinema_context_venue_id
+CCNL:B000062,CCNL:Perc45,CCNL,B000062,,Keur Bioscoop (Warmoesstraat),,,17,MovieTheater,1922-09-23,1923-04,cinema_context_venue_id
+CCNL:B000063,CCNL:Perc21,CCNL,B000063,,Kosmorama,,,17,MovieTheater,1911-10,1919-05-11,cinema_context_venue_id
+CCNL:B000064,CCNL:Perc64,CCNL,B000064,,Leidseplein Theater,,,17,MovieTheater,1958-03-06,1984-07-26,cinema_context_venue_id
+CCNL:B000065,CCNL:Perc14,CCNL,B000065,,Cinema Room,,,17,MovieTheater,1969,1971,cinema_context_venue_id
+CCNL:B000066,CCNL:Perc66,CCNL,B000066,,Cinema de la Monnaie,,,17,MovieTheater,1912-11-29,1914-04,cinema_context_venue_id
+CCNL:B000067,CCNL:Perc59,CCNL,B000067,,The Movies,,,17,MovieTheater,1971-09-16,1971-09-16,cinema_context_venue_id
+CCNL:B000068,CCNL:Perc66,CCNL,B000068,,De Munt,,,17,MovieTheater,1914-05-21,1949-08,cinema_context_venue_id
+CCNL:B000069,CCNL:Perc6,CCNL,B000069,,Bio,,,17,MovieTheater,1936-11-10,1975-01,cinema_context_venue_id
+CCNL:B000070,CCNL:Perc69,CCNL,B000070,,Alfa,,,17,MovieTheater,1979-06,1998-08-26,cinema_context_venue_id
+CCNL:B000071,CCNL:Perc70,CCNL,B000071,,Americain Bioscoop,,,17,MovieTheater,1911-01,1913-04-25,cinema_context_venue_id
+CCNL:B000073,CCNL:Perc72,CCNL,B000073,,Bioscoop onbekend 2,,,17,MovieTheater,1912,1914,cinema_context_venue_id
+CCNL:B000074,CCNL:Perc73,CCNL,B000074,,Bioscoop onbekend 1 (Tuinstraat),,,17,MovieTheater,1912-11,1914,cinema_context_venue_id
+CCNL:B000075,CCNL:Perc74,CCNL,B000075,,Café-Bioscoop Blaauw,,,17,MovieTheater,1909-12,1915-02-20,cinema_context_venue_id
+CCNL:B000076,CCNL:Perc75,CCNL,B000076,,Ceintuur Bioscoop,,,17,MovieTheater,1913-02,1921,cinema_context_venue_id
+CCNL:B000077,CCNL:Perc76,CCNL,B000077,,Cinecenter,,,17,MovieTheater,1979-09-20,1979-09-20,cinema_context_venue_id
+CCNL:B000078,CCNL:Perc31,CCNL,B000078,,Cinema Palace,,,17,MovieTheater,1912-12-27,1927-03-31,cinema_context_venue_id
+CCNL:B000079,CCNL:Perc78,CCNL,B000079,,Nassau,,,17,MovieTheater,1913-03-27,1929-03,cinema_context_venue_id
+CCNL:B000080,CCNL:Perc7,CCNL,B000080,,Calypso,,,17,MovieTheater,1955-12-22,2005-12,cinema_context_venue_id
+CCNL:B000081,CCNL:Perc79,CCNL,B000081,,National Theater,,,17,MovieTheater,1922-12-09,1965-03-04,cinema_context_venue_id
+CCNL:B000082,CCNL:Perc53,CCNL,B000082,,New York,,,17,MovieTheater,1920-05,1924,cinema_context_venue_id
+CCNL:B000083,CCNL:Perc53,CCNL,B000083,,Bijou Biograph Theatre,,,17,MovieTheater,1906-11-01,1915-01,cinema_context_venue_id
+CCNL:B000084,CCNL:Perc6,CCNL,B000084,,Ooster Theater,,,17,MovieTheater,1930-01-03,1936-09,cinema_context_venue_id
+CCNL:B000085,CCNL:Perc83,CCNL,B000085,,Oostersche Bioscoop,,,17,MovieTheater,1913-09-01,1914,cinema_context_venue_id
+CCNL:B000086,CCNL:Perc23,CCNL,B000086,,Prinsen Theater,,,17,MovieTheater,1912-12-25,1949-01,cinema_context_venue_id
+CCNL:B000087,CCNL:Perc59,CCNL,B000087,,Prinsesse Bioscoop,,,17,MovieTheater,1914-10-24,1915,cinema_context_venue_id
+CCNL:B000088,CCNL:Perc86,CCNL,B000088,,Roode Bioscoop,,,17,MovieTheater,1913-09-01,1913-12,cinema_context_venue_id
+CCNL:B000089,CCNL:Perc87,CCNL,B000089,,Rubens Bioscoop,,,17,MovieTheater,1913-02-15,1918,cinema_context_venue_id
+CCNL:B000090,CCNL:Perc1420,CCNL,B000090,,Saskia,,,17,MovieTheater,1973-12-21,1979-09-26,cinema_context_venue_id
+CCNL:B000091,CCNL:Perc8,CCNL,B000091,,Capitol (Damrak),,,17,MovieTheater,1929-08-30,1937-11-09,cinema_context_venue_id
+CCNL:B000092,CCNL:Perc29,CCNL,B000092,,Scala,,,17,MovieTheater,1912,1936,cinema_context_venue_id
+CCNL:B000093,CCNL:Perc90,CCNL,B000093,,Swinden Theater,,,17,MovieTheater,1913-02,1965-06-27,cinema_context_venue_id
+CCNL:B000094,CCNL:Perc59,CCNL,B000094,,Tavenu,,,17,MovieTheater,1912-10-12,1914-08,cinema_context_venue_id
+CCNL:B000095,CCNL:Perc92,CCNL,B000095,,Thalia (B),,,17,MovieTheater,1918-08-01,1922-03,cinema_context_venue_id
+CCNL:B000096,CCNL:Perc93,CCNL,B000096,,Tip-Top Theater,,,17,MovieTheater,1914-03-14,1942,cinema_context_venue_id
+CCNL:B000097,CCNL:Perc86,CCNL,B000097,,Wester Bioscoop,,,17,MovieTheater,1912,1913-07,cinema_context_venue_id
+CCNL:B000098,CCNL:Perc8,CCNL,B000098,,Witte Bioscoop,,,17,MovieTheater,1911-09-16,1929-08-15,cinema_context_venue_id
+CCNL:B000099,CCNL:Perc78,CCNL,B000099,,Thalia (C),,,17,MovieTheater,1931,1933-03,cinema_context_venue_id
+CCNL:B000100,CCNL:Perc42,CCNL,B000100,,Odeon (Zeeburgerstraat),,,17,MovieTheater,1934-12,1968-06-12,cinema_context_venue_id
+CCNL:B000101,CCNL:Perc98,CCNL,B000101,,Olympia Paleis (Overtoom),,,17,MovieTheater,1913-11-14,1914-01-28,cinema_context_venue_id
+CCNL:B000102,CCNL:Perc99,CCNL,B000102,,Olympia (Bellamystraat),,,17,MovieTheater,1928-12,1965-08-11,cinema_context_venue_id
+CCNL:B000103,CCNL:Perc100,CCNL,B000103,,Paleis voor Volksvlijt,,,17,MovieTheater,1907,1929,cinema_context_venue_id
+CCNL:B000104,CCNL:Perc101,CCNL,B000104,,Panopticum (Nieuwendijk),,,17,MovieTheater,1935,1935-05,cinema_context_venue_id
+CCNL:B000105,CCNL:Perc102,CCNL,B000105,,Panopticum (Amstelstraat),,,17,MovieTheater,1912-12-01,1914,cinema_context_venue_id
+CCNL:B000106,CCNL:Perc103,CCNL,B000106,,Pathé,,,17,MovieTheater,1911-07-15,1923-11-30,cinema_context_venue_id
+CCNL:B000107,CCNL:Perc104,CCNL,B000107,,Plantage Bioscoop (Nieuwe Herengracht),,,17,MovieTheater,1912-11-08,1915-02,cinema_context_venue_id
+CCNL:B000108,CCNL:Perc105,CCNL,B000108,,Rembrandt Bioscope,,,17,MovieTheater,1911-10-14,1927-03,cinema_context_venue_id
+CCNL:B000109,CCNL:Perc106,CCNL,B000109,,Rembrandtplein Theater,,,17,MovieTheater,1966-08-31,1986-07-23,cinema_context_venue_id
+CCNL:B000110,CCNL:Perc107,CCNL,B000110,,Studio K (Roeterstraat),,,17,MovieTheater,1965,1985,cinema_context_venue_id
+CCNL:B000111,CCNL:Perc11,CCNL,B000111,,Thalia (D),,,17,MovieTheater,1942-04-30,1944,cinema_context_venue_id
+CCNL:B000112,CCNL:Perc33,CCNL,B000112,,Tivoli,,,17,MovieTheater,1940-11-15,1945,cinema_context_venue_id
+CCNL:B000113,CCNL:Perc110,CCNL,B000113,,Victoria (Nieuwendijk),,,17,MovieTheater,1920-11-24,1922-03-17,cinema_context_venue_id
+CCNL:B000114,CCNL:Perc111,CCNL,B000114,,Zonnehuis,,,17,MovieTheater,1949,1975-06-29,cinema_context_venue_id
+CCNL:B000115,CCNL:Perc112,CCNL,B000115,,Alhambra,,,17,MovieTheater,1920-01-17,1935-01-31,cinema_context_venue_id
+CCNL:B000116,CCNL:Perc113,CCNL,B000116,,Cinéma Américain,,,17,MovieTheater,1912-08-11,1915-07-01,cinema_context_venue_id
+CCNL:B000117,CCNL:Perc141,CCNL,B000117,,Amicitia,,,17,MovieTheater,1927-09-23,1950,cinema_context_venue_id
+CCNL:B000118,CCNL:Perc115,CCNL,B000118,,Apollo,,,17,MovieTheater,1907,1985,cinema_context_venue_id
+CCNL:B000119,CCNL:Perc116,CCNL,B000119,,Asta,,,17,MovieTheater,1921-12-24,1994,cinema_context_venue_id
+CCNL:B000120,CCNL:Perc116,CCNL,B000120,,Bijou,,,17,MovieTheater,1960,1985,cinema_context_venue_id
+CCNL:B000121,CCNL:Perc116,CCNL,B000121,,Calypso,,,17,MovieTheater,1976,1985,cinema_context_venue_id
+CCNL:B000122,CCNL:Perc130,CCNL,B000122,,Camera,,,17,MovieTheater,1959,1985,cinema_context_venue_id
+CCNL:B000123,CCNL:Perc120,CCNL,B000123,,Capitol,,,17,MovieTheater,1934-10-12,1966,cinema_context_venue_id
+CCNL:B000124,CCNL:Perc1250,CCNL,B000124,,Casino (Spui),,,17,MovieTheater,1914-09-18,1917-05,cinema_context_venue_id
+CCNL:B000125,CCNL:Perc112,CCNL,B000125,,Casino (Boekhorststraat),,,17,MovieTheater,1937-04-23,1947,cinema_context_venue_id
+CCNL:B000126,CCNL:Perc132,CCNL,B000126,,Centrum Bioscoop (Nieuwstraat),,,17,MovieTheater,1923-04-01,1925-06,cinema_context_venue_id
+CCNL:B000127,CCNL:Perc134,CCNL,B000127,,Cefa,,,17,MovieTheater,1949,1959,cinema_context_venue_id
+CCNL:B000128,CCNL:Perc160,CCNL,B000128,,Centraal Bioscoop Theater,,,17,MovieTheater,1919-02-28,1934-12,cinema_context_venue_id
+CCNL:B000129,CCNL:Perc157,CCNL,B000129,,Centrum (Vlamingstraat),,,17,MovieTheater,1933-12-09,1959-01,cinema_context_venue_id
+CCNL:B000130,CCNL:Perc127,CCNL,B000130,,Cineac Buitenhof,,,17,MovieTheater,1935-09-27,1995,cinema_context_venue_id
+CCNL:B000131,CCNL:id1124957705041,CCNL,B000131,,"Salon Cinémato Francais, Palais Lumineux",,,17,MovieTheater,1906,1906-07-23,cinema_context_venue_id
+CCNL:B000132,CCNL:Perc129,CCNL,B000132,,City Theater,,,17,MovieTheater,1922-11-04,1972-01-15,cinema_context_venue_id
+CCNL:B000133,CCNL:Perc130,CCNL,B000133,,Corso,,,17,MovieTheater,1938-02-11,1985,cinema_context_venue_id
+CCNL:B000135,CCNL:Perc132,CCNL,B000135,,Empire (Nieuwstraat),,,17,MovieTheater,1912-06-29,1926,cinema_context_venue_id
+CCNL:B000136,CCNL:Perc133,CCNL,B000136,,Euro Cinema,,,17,MovieTheater,1964,1985,cinema_context_venue_id
+CCNL:B000137,CCNL:Perc134,CCNL,B000137,,Excelsior,,,17,MovieTheater,1947,1948,cinema_context_venue_id
+CCNL:B000138,CCNL:Perc130,CCNL,B000138,,Familie Bioscoop,,,17,MovieTheater,1913-10,1925-09-11,cinema_context_venue_id
+CCNL:B000139,CCNL:Perc136,CCNL,B000139,,Flora (Wagenstraat),,,17,MovieTheater,1909-01-29,1976-07,cinema_context_venue_id
+CCNL:B000140,CCNL:Perc159,CCNL,B000140,,Haagsche Bioscoop,,,17,MovieTheater,1912-01-04,1925,cinema_context_venue_id
+CCNL:B000141,CCNL:Perc149,CCNL,B000141,,Haagsche Kunstkring,,,17,MovieTheater,1908,1913,cinema_context_venue_id
+CCNL:B000142,CCNL:Perc112,CCNL,B000142,,Hollywood,,,17,MovieTheater,1947-12,1968,cinema_context_venue_id
+CCNL:B000143,CCNL:Perc140,CCNL,B000143,,Japansche Bioscoop,,,17,MovieTheater,1913-06-18,1916,cinema_context_venue_id
+CCNL:B000144,CCNL:Perc141,CCNL,B000144,,Kriterion,,,17,MovieTheater,1951,1975,cinema_context_venue_id
+CCNL:B000145,CCNL:Perc142,CCNL,B000145,,Gebouw voor Kunsten en Wetenschappen (Alberts Frères),,,17,MovieTheater,1907,1926,cinema_context_venue_id
+CCNL:B000146,CCNL:Perc154,CCNL,B000146,,Lorenzplein Theater,,,17,MovieTheater,1946,1948,cinema_context_venue_id
+CCNL:B000147,CCNL:Perc157,CCNL,B000147,,Luxor,,,17,MovieTheater,1919-08-08,1933-11,cinema_context_venue_id
+CCNL:B000148,CCNL:Perc145,CCNL,B000148,,Metropole Palace,,,17,MovieTheater,1936-10-15,2004-06-30,cinema_context_venue_id
+CCNL:B000149,CCNL:Perc146,CCNL,B000149,,Du Midi,,,17,MovieTheater,1959,1985,cinema_context_venue_id
+CCNL:B000150,CCNL:Perc175,CCNL,B000150,,Monopole,,,17,MovieTheater,1912-11-28,1912-11-28,cinema_context_venue_id
+CCNL:B000151,CCNL:Perc148,CCNL,B000151,,Musica,,,17,MovieTheater,1934,1962,cinema_context_venue_id
+CCNL:B000152,CCNL:Perc149,CCNL,B000152,,Odeon (Herengracht),,,17,MovieTheater,1929-07-26,1995-12-22,cinema_context_venue_id
+CCNL:B000153,CCNL:Perc150,CCNL,B000153,,Olympia,,,17,MovieTheater,1911-03-05,1978-07-06,cinema_context_venue_id
+CCNL:B000154,CCNL:Perc151,CCNL,B000154,,Passage Bioscoop II,,,17,MovieTheater,1929-11-01,1985,cinema_context_venue_id
+CCNL:B000155,CCNL:Perc136,CCNL,B000155,,Plaza,,,17,MovieTheater,1951,1953,cinema_context_venue_id
+CCNL:B000156,CCNL:Perc153,CCNL,B000156,,Princesse Schouwburg,,,17,MovieTheater,1917-05,1941,cinema_context_venue_id
+CCNL:B000157,CCNL:Perc154,CCNL,B000157,,Rembrandt (Lorentzplein),,,17,MovieTheater,1933-12-15,1966,cinema_context_venue_id
+CCNL:B000158,CCNL:Perc155,CCNL,B000158,,Residentie Bioscoop,,,17,MovieTheater,1912-12-06,1925-11,cinema_context_venue_id
+CCNL:B000159,CCNL:Perc160,CCNL,B000159,,Rex (Lange Poten),,,17,MovieTheater,1937-07-09,1977-05-29,cinema_context_venue_id
+CCNL:B000160,CCNL:Perc157,CCNL,B000160,,Rialto,,,17,MovieTheater,1923-09-28,1924,cinema_context_venue_id
+CCNL:B000161,CCNL:Perc158,CCNL,B000161,,Roskam,,,17,MovieTheater,1949,1961,cinema_context_venue_id
+CCNL:B000162,CCNL:Perc159,CCNL,B000162,,Roxy,,,17,MovieTheater,1932-11-04,1976,cinema_context_venue_id
+CCNL:B000163,CCNL:Perc160,CCNL,B000163,,Savoy,,,17,MovieTheater,1935-01-25,1936-11,cinema_context_venue_id
+CCNL:B000164,CCNL:Perc161,CCNL,B000164,,Scala (Wagenstraat),,,17,MovieTheater,1907,1925-02-26,cinema_context_venue_id
+CCNL:B000165,CCNL:Perc175,CCNL,B000165,,Gemeentelijke Schoolbioscoop,,,17,MovieTheater,1918-08-29,1935,cinema_context_venue_id
+CCNL:B000166,CCNL:Perc163,CCNL,B000166,,R.K. Schoolbioscoop,,,17,MovieTheater,1931,1933-12,cinema_context_venue_id
+CCNL:B000167,CCNL:Perc164,CCNL,B000167,,Seinpost Theater,,,17,MovieTheater,1909-09,1971,cinema_context_venue_id
+CCNL:B000168,CCNL:Perc155,CCNL,B000168,,Studio,,,17,MovieTheater,1934-06-08,1990-12-31,cinema_context_venue_id
+CCNL:B000169,CCNL:Perc166,CCNL,B000169,,Studio 2000,,,17,MovieTheater,1968,1985,cinema_context_venue_id
+CCNL:B000170,CCNL:Perc113,CCNL,B000170,,Thalia,,,17,MovieTheater,1915-07-10,1972-11,cinema_context_venue_id
+CCNL:B000171,CCNL:Perc168,CCNL,B000171,,Tip-Top,,,17,MovieTheater,1911-11,1922,cinema_context_venue_id
+CCNL:B000172,CCNL:Perc169,CCNL,B000172,,Tivoli,,,17,MovieTheater,1910,1916,cinema_context_venue_id
+CCNL:B000173,CCNL:Perc130,CCNL,B000173,,Trianon,,,17,MovieTheater,1925-10-27,1938-02-04,cinema_context_venue_id
+CCNL:B000174,CCNL:Perc166,CCNL,B000174,,Uitkijk (Churchillplein),,,17,MovieTheater,1968,1985,cinema_context_venue_id
+CCNL:B000175,CCNL:Perc141,CCNL,B000175,,Veritas,,,17,MovieTheater,1923,1927-08,cinema_context_venue_id
+CCNL:B000176,CCNL:id1124957705041,CCNL,B000176,,Vitascope Theatre,,,17,MovieTheater,1906-11-16,1912-11,cinema_context_venue_id
+CCNL:B000177,CCNL:Perc174,CCNL,B000177,,West End,,,17,MovieTheater,1931-10-29,1968-10-02,cinema_context_venue_id
+CCNL:B000178,CCNL:Perc175,CCNL,B000178,,Witte Bioscoop,,,17,MovieTheater,1916-03,1917,cinema_context_venue_id
+CCNL:B000179,CCNL:Perc176,CCNL,B000179,,Asta,,,17,MovieTheater,1948,1948,cinema_context_venue_id
+CCNL:B000180,CCNL:Perc176,CCNL,B000180,,Dixi,,,17,MovieTheater,1937,1945,cinema_context_venue_id
+CCNL:B000181,CCNL:Perc176,CCNL,B000181,,Drie Kolommen,,,17,MovieTheater,1932,1976,cinema_context_venue_id
+CCNL:B000182,CCNL:Perc179,CCNL,B000182,,Flora Palace,,,17,MovieTheater,1936,1955,cinema_context_venue_id
+CCNL:B000183,CCNL:Perc179,CCNL,B000183,,De Oude Veiling,,,17,MovieTheater,1932,1935,cinema_context_venue_id
+CCNL:B000184,CCNL:Perc181,CCNL,B000184,,Hazzo,,,17,MovieTheater,1957,1964,cinema_context_venue_id
+CCNL:B000185,CCNL:Perc182,CCNL,B000185,,Societeitszaal,,,17,MovieTheater,1949,1967,cinema_context_venue_id
+CCNL:B000186,CCNL:Perc183,CCNL,B000186,,Tivoli,,,17,MovieTheater,1944,1945,cinema_context_venue_id
+CCNL:B000187,CCNL:Perc184,CCNL,B000187,,Societeitsgebouw,,,17,MovieTheater,1950,1955,cinema_context_venue_id
+CCNL:B000188,CCNL:Perc185,CCNL,B000188,,Vergulde Paard,,,17,MovieTheater,1948,1957,cinema_context_venue_id
+CCNL:B000189,CCNL:Perc186,CCNL,B000189,,Dorpshuis,,,17,MovieTheater,1959,1971,cinema_context_venue_id
+CCNL:B000190,CCNL:Perc186,CCNL,B000190,,De Wipmolen,,,17,MovieTheater,1972,2008,cinema_context_venue_id
+CCNL:B000191,CCNL:Perc188,CCNL,B000191,,Alkmaarsch Bioscoop Theater ABT,,,17,MovieTheater,1914,1950,cinema_context_venue_id
+CCNL:B000192,CCNL:Perc190,CCNL,B000192,,Cinema Américain,,,17,MovieTheater,1912,1958,cinema_context_venue_id
+CCNL:B000194,CCNL:Perc190,CCNL,B000194,,Cinema,,,17,MovieTheater,1942,1995,cinema_context_venue_id
+CCNL:B000195,CCNL:Perc190,CCNL,B000195,,City,,,17,MovieTheater,1935-08-16,1941,cinema_context_venue_id
+CCNL:B000197,CCNL:Perc188,CCNL,B000197,,Rex,,,17,MovieTheater,1951,1985,cinema_context_venue_id
+CCNL:B000198,CCNL:Perc188,CCNL,B000198,,Roxy,,,17,MovieTheater,1935-08-16,1941,cinema_context_venue_id
+CCNL:B000199,CCNL:Perc196,CCNL,B000199,,Gulden Vlies,,,17,MovieTheater,1931,1936,cinema_context_venue_id
+CCNL:B000200,CCNL:Perc197,CCNL,B000200,,Victoria,,,17,MovieTheater,1923,1985,cinema_context_venue_id
+CCNL:B000201,CCNL:Perc198,CCNL,B000201,,Almelosche Bioscoop (Grotestraat 81),,,17,MovieTheater,1911,1918,cinema_context_venue_id
+CCNL:B000202,CCNL:Perc199,CCNL,B000202,,Denovo,,,17,MovieTheater,1928,1931,cinema_context_venue_id
+CCNL:B000203,CCNL:Perc200,CCNL,B000203,,Favorite,,,17,MovieTheater,1920,1945,cinema_context_venue_id
+CCNL:B000204,CCNL:Perc201,CCNL,B000204,,Palace,,,17,MovieTheater,1937,1986,cinema_context_venue_id
+CCNL:B000205,CCNL:Perc201,CCNL,B000205,,Rembrandt,,,17,MovieTheater,1942,1945,cinema_context_venue_id
+CCNL:B000206,CCNL:Perc200,CCNL,B000206,,Varossieau,,,17,MovieTheater,1946,2003,cinema_context_venue_id
+CCNL:B000207,CCNL:Perc204,CCNL,B000207,,Witte Bioscoop,,,17,MovieTheater,1912-10,1918,cinema_context_venue_id
+CCNL:B000208,CCNL:Perc205,CCNL,B000208,,Centraal,,,17,MovieTheater,1929-06-12,1934,cinema_context_venue_id
+CCNL:B000209,CCNL:Perc206,CCNL,B000209,,Luxor,,,17,MovieTheater,1932,1967,cinema_context_venue_id
+CCNL:B000210,CCNL:Perc215,CCNL,B000210,,Amersfoortsch Bioscooptheater,,,17,MovieTheater,1912-02-03,1924-09,cinema_context_venue_id
+CCNL:B000211,CCNL:Perc208,CCNL,B000211,,De Arend,,,17,MovieTheater,1912-01-24,1928-12-21,cinema_context_venue_id
+CCNL:B000212,CCNL:Perc209,CCNL,B000212,,Amicitia (Plantsoen Zuid),,,17,MovieTheater,1924-07-29,1967,cinema_context_venue_id
+CCNL:B000213,CCNL:Perc210,CCNL,B000213,,Cinema,,,17,MovieTheater,1975,1985,cinema_context_venue_id
+CCNL:B000214,CCNL:Perc211,CCNL,B000214,,City,,,17,MovieTheater,1930-09-12,1976,cinema_context_venue_id
+CCNL:B000215,CCNL:Perc211,CCNL,B000215,,Corso,,,17,MovieTheater,1977,1985,cinema_context_venue_id
+CCNL:B000216,CCNL:Perc213,CCNL,B000216,,Grand Theater,,,17,MovieTheater,1935-04-23,1989-12-13,cinema_context_venue_id
+CCNL:B000217,CCNL:Perc215,CCNL,B000217,,Rembrandt,,,17,MovieTheater,1930-12-24,1974,cinema_context_venue_id
+CCNL:B000218,CCNL:Perc215,CCNL,B000218,,Royal,,,17,MovieTheater,1924-11-11,1930,cinema_context_venue_id
+CCNL:B000219,CCNL:Perc216,CCNL,B000219,,Concordia,,,17,MovieTheater,1947,1965,cinema_context_venue_id
+CCNL:B000220,CCNL:Perc217,CCNL,B000220,,Oscar,,,17,MovieTheater,1975,1998-04,cinema_context_venue_id
+CCNL:B000221,CCNL:Perc218,CCNL,B000221,,Ons Gebouw,,,17,MovieTheater,1942,1946,cinema_context_venue_id
+CCNL:B000222,CCNL:Perc219,CCNL,B000222,,Sarto,,,17,MovieTheater,1952,1970,cinema_context_venue_id
+CCNL:B000223,CCNL:Perc220,CCNL,B000223,,Apollo (A),,,17,MovieTheater,1933,1949,cinema_context_venue_id
+CCNL:B000224,CCNL:id1462031711247,CCNL,B000224,,Centraal Theater,,,17,MovieTheater,1918-04-01,1985,cinema_context_venue_id
+CCNL:B000225,CCNL:id1462031711247,CCNL,B000225,,Flora,,,17,MovieTheater,1916-08-30,1918-03-31,cinema_context_venue_id
+CCNL:B000226,CCNL:Perc223,CCNL,B000226,,Minerva (Paslaan),,,17,MovieTheater,1918-12-06,1984,cinema_context_venue_id
+CCNL:B000227,CCNL:Perc226,CCNL,B000227,,Pallas,,,17,MovieTheater,1955,1985,cinema_context_venue_id
+CCNL:B000228,CCNL:Perc225,CCNL,B000228,,Tivoli,,,17,MovieTheater,1917-12-12,2011-11-30,cinema_context_venue_id
+CCNL:B000229,CCNL:Perc226,CCNL,B000229,,De Veluwe,,,17,MovieTheater,1948,1954,cinema_context_venue_id
+CCNL:B000230,CCNL:Perc227,CCNL,B000230,,Luxor,,,17,MovieTheater,1924,1985,cinema_context_venue_id
+CCNL:B000231,CCNL:Perc228,CCNL,B000231,,Arnhems Theater,,,17,MovieTheater,1908-06-06,1955,cinema_context_venue_id
+CCNL:B000232,CCNL:Perc229,CCNL,B000232,,Ciné Café,,,17,MovieTheater,1979,1986,cinema_context_venue_id
+CCNL:B000233,CCNL:Perc230,CCNL,B000233,,Corso,,,17,MovieTheater,1935,1965,cinema_context_venue_id
+CCNL:B000234,CCNL:Perc230,CCNL,B000234,,Flora,,,17,MovieTheater,1921-03-10,1928,cinema_context_venue_id
+CCNL:B000235,CCNL:Perc232,CCNL,B000235,,Gebouw Irene,,,17,MovieTheater,1930,1936,cinema_context_venue_id
+CCNL:B000236,CCNL:Perc234,CCNL,B000236,,Luxor,,,17,MovieTheater,1915-05-26,1984-05,cinema_context_venue_id
+CCNL:B000237,CCNL:Perc235,CCNL,B000237,,Musis Sacrum,,,17,MovieTheater,1917,1918,cinema_context_venue_id
+CCNL:B000238,CCNL:Perc236,CCNL,B000238,,Palace (Bakkerstraat),,,17,MovieTheater,1930,1994,cinema_context_venue_id
+CCNL:B000239,CCNL:Perc237,CCNL,B000239,,Rembrandt (Steenstraat),,,17,MovieTheater,1927,1944-09,cinema_context_venue_id
+CCNL:B000240,CCNL:Perc238,CCNL,B000240,,Saskia,,,17,MovieTheater,1949,1985,cinema_context_venue_id
+CCNL:B000241,CCNL:Perc239,CCNL,B000241,,Scene 1,,,17,MovieTheater,1977,1985,cinema_context_venue_id
+CCNL:B000242,CCNL:Perc230,CCNL,B000242,,Scala,,,17,MovieTheater,1929,1934,cinema_context_venue_id
+CCNL:B000243,CCNL:Perc241,CCNL,B000243,,Studio A,,,17,MovieTheater,1966,1985,cinema_context_venue_id
+CCNL:B000244,CCNL:Perc242,CCNL,B000244,,Apollo,,,17,MovieTheater,1917,1988,cinema_context_venue_id
+CCNL:B000245,CCNL:Perc243,CCNL,B000245,,Diana,,,17,MovieTheater,1953-11,1992,cinema_context_venue_id
+CCNL:B000246,CCNL:Perc244,CCNL,B000246,,Hotel Assenburg,,,17,MovieTheater,1930,1931,cinema_context_venue_id
+CCNL:B000247,CCNL:Perc245,CCNL,B000247,,Aster Bioscoop,,,17,MovieTheater,1931,1936,cinema_context_venue_id
+CCNL:B000248,CCNL:Perc246,CCNL,B000248,,Astra,,,17,MovieTheater,1950,1968,cinema_context_venue_id
+CCNL:B000249,CCNL:Perc247,CCNL,B000249,,Centrum,,,17,MovieTheater,1934,1969,cinema_context_venue_id
+CCNL:B000250,CCNL:Perc249,CCNL,B000250,,De Engel,,,17,MovieTheater,1956,1967,cinema_context_venue_id
+CCNL:B000251,CCNL:Perc249,CCNL,B000251,,Nova,,,17,MovieTheater,1937,1956,cinema_context_venue_id
+CCNL:B000252,CCNL:Perc250,CCNL,B000252,,Thalia,,,17,MovieTheater,1950,1994,cinema_context_venue_id
+CCNL:B000253,CCNL:Perc251,CCNL,B000253,,Flora,,,17,MovieTheater,1931,1972,cinema_context_venue_id
+CCNL:B000254,CCNL:Perc252,CCNL,B000254,,Odeon,,,17,MovieTheater,1928,1930,cinema_context_venue_id
+CCNL:B000255,CCNL:Perc253,CCNL,B000255,,Van Ouds de Waterwolf,,,17,MovieTheater,1938,1966,cinema_context_venue_id
+CCNL:B000256,CCNL:Perc254,CCNL,B000256,,Concertgebouw,,,17,MovieTheater,1942,1970,cinema_context_venue_id
+CCNL:B000257,CCNL:Perc257,CCNL,B000257,,Hollandia,,,17,MovieTheater,1927-03,1947,cinema_context_venue_id
+CCNL:B000258,CCNL:Perc258,CCNL,B000258,,De Harmonie,,,17,MovieTheater,1949,1987,cinema_context_venue_id
+CCNL:B000259,CCNL:Perc259,CCNL,B000259,,De Iemekörf,,,17,MovieTheater,1959,1966,cinema_context_venue_id
+CCNL:B000260,CCNL:Perc260,CCNL,B000260,,Irene,,,17,MovieTheater,1950,1963,cinema_context_venue_id
+CCNL:B000261,CCNL:Perc261,CCNL,B000261,,Hollandia,,,17,MovieTheater,1942,1952,cinema_context_venue_id
+CCNL:B000262,CCNL:Perc262,CCNL,B000262,,Hollandia,,,17,MovieTheater,1942,1952,cinema_context_venue_id
+CCNL:B000263,CCNL:Perc263,CCNL,B000263,,Lion,,,17,MovieTheater,1950,1969,cinema_context_venue_id
+CCNL:B000264,CCNL:Perc264,CCNL,B000264,,Rustende Jager,,,17,MovieTheater,1948,1985,cinema_context_venue_id
+CCNL:B000265,CCNL:Perc265,CCNL,B000265,,Zuiderzeewerken,,,17,MovieTheater,1930,1934,cinema_context_venue_id
+CCNL:B000267,CCNL:Perc267,CCNL,B000267,,Luxor,,,17,MovieTheater,1925,1980,cinema_context_venue_id
+CCNL:B000268,CCNL:Perc268,CCNL,B000268,,Roxy,,,17,MovieTheater,1931,2005,cinema_context_venue_id
+CCNL:B000269,CCNL:Perc269,CCNL,B000269,,Campina,,,17,MovieTheater,1957,1968,cinema_context_venue_id
+CCNL:B000270,CCNL:Perc270,CCNL,B000270,,Bata,,,17,MovieTheater,1942,1962,cinema_context_venue_id
+CCNL:B000271,CCNL:Perc271,CCNL,B000271,,Bio Best,,,17,MovieTheater,1947,1947,cinema_context_venue_id
+CCNL:B000272,CCNL:Perc272,CCNL,B000272,,Harmonie,,,17,MovieTheater,1942,1948,cinema_context_venue_id
+CCNL:B000274,CCNL:Perc274,CCNL,B000274,,Kennemer Theater,,,17,MovieTheater,1916,1986,cinema_context_venue_id
+CCNL:B000275,CCNL:Perc275,CCNL,B000275,,Luxor (Breestraat),,,17,MovieTheater,1925,1985,cinema_context_venue_id
+CCNL:B000276,CCNL:Perc276,CCNL,B000276,,Witte Bioscoop (Peperstraat),,,17,MovieTheater,1933,1967,cinema_context_venue_id
+CCNL:B000277,CCNL:Perc277,CCNL,B000277,,Witte Bioscoop (Alkmaarseweg),,,17,MovieTheater,1922,1932,cinema_context_venue_id
+CCNL:B000278,CCNL:Perc278,CCNL,B000278,,Concordia,,,17,MovieTheater,1929,1968,cinema_context_venue_id
+CCNL:B000279,CCNL:Perc279,CCNL,B000279,,De Posthoorn,,,17,MovieTheater,1942,1964,cinema_context_venue_id
+CCNL:B000280,CCNL:Perc280,CCNL,B000280,,Witte Bioscoop,,,17,MovieTheater,1950,1964,cinema_context_venue_id
+CCNL:B000282,CCNL:Perc282,CCNL,B000282,,Nia Domo,,,17,MovieTheater,1959,1985,cinema_context_venue_id
+CCNL:B000283,CCNL:Perc283,CCNL,B000283,,De Doele,,,17,MovieTheater,1942,1965,cinema_context_venue_id
+CCNL:B000284,CCNL:Perc284,CCNL,B000284,,Borculo,,,17,MovieTheater,1928,1929,cinema_context_venue_id
+CCNL:B000285,CCNL:Perc285,CCNL,B000285,,City,,,17,MovieTheater,1948,1967,cinema_context_venue_id
+CCNL:B000286,CCNL:Perc286,CCNL,B000286,,Oliveo,,,17,MovieTheater,1948,1969,cinema_context_venue_id
+CCNL:B000287,CCNL:Perc287,CCNL,B000287,,Bornsche Bioscoop (A),,,17,MovieTheater,1933,1934,cinema_context_venue_id
+CCNL:B000288,CCNL:Perc288,CCNL,B000288,,Keizerskroon,,,17,MovieTheater,1948,1964,cinema_context_venue_id
+CCNL:B000289,CCNL:Perc289,CCNL,B000289,,Casino,,,17,MovieTheater,1936,1994,cinema_context_venue_id
+CCNL:B000291,CCNL:Perc291,CCNL,B000291,,Chicago,,,17,MovieTheater,1911-06-28,1926,cinema_context_venue_id
+CCNL:B000292,CCNL:Perc292,CCNL,B000292,,Concertgebouw,,,17,MovieTheater,1934,1965-02-11,cinema_context_venue_id
+CCNL:B000293,CCNL:Perc292,CCNL,B000293,,Euro Cinema,,,17,MovieTheater,1975-12-17,1975-12-17,cinema_context_venue_id
+CCNL:B000294,CCNL:Perc294,CCNL,B000294,,Luxor,,,17,MovieTheater,1920,1976-08-31,cinema_context_venue_id
+CCNL:B000296,CCNL:Perc296,CCNL,B000296,,Royal,,,17,MovieTheater,1912-09-06,1964,cinema_context_venue_id
+CCNL:B000297,CCNL:Perc298,CCNL,B000297,,Nova,,,17,MovieTheater,1952,1961,cinema_context_venue_id
+CCNL:B000298,CCNL:Perc298,CCNL,B000298,,R.K. Verenigingsgebouw,,,17,MovieTheater,1946,1951,cinema_context_venue_id
+CCNL:B000299,CCNL:Perc299,CCNL,B000299,,Veilinggebouw,,,17,MovieTheater,1936,1945,cinema_context_venue_id
+CCNL:B000300,CCNL:Perc300,CCNL,B000300,,Boxmeerse Bioscoop,,,17,MovieTheater,1959,1990,cinema_context_venue_id
+CCNL:B000301,CCNL:Perc300,CCNL,B000301,,Riche,,,17,MovieTheater,1942,1958,cinema_context_venue_id
+CCNL:B000302,CCNL:Perc302,CCNL,B000302,,onbekend,,,17,MovieTheater,1912,1913,cinema_context_venue_id
+CCNL:B000304,CCNL:Perc304,CCNL,B000304,,Concertgebouw,,,17,MovieTheater,1928,1929,cinema_context_venue_id
+CCNL:B000305,CCNL:Perc305,CCNL,B000305,,De Kok,,,17,MovieTheater,1935,1935,cinema_context_venue_id
+CCNL:B000306,CCNL:Perc306,CCNL,B000306,,Luxor (A),,,17,MovieTheater,1929,1932,cinema_context_venue_id
+CCNL:B000307,CCNL:Perc307,CCNL,B000307,,Nieuwe Bioscoop,,,17,MovieTheater,1936,1967,cinema_context_venue_id
+CCNL:B000308,CCNL:Perc308,CCNL,B000308,,Witte Bioscoop,,,17,MovieTheater,1913-07,1915-12,cinema_context_venue_id
+CCNL:B000309,CCNL:Perc309,CCNL,B000309,,Filmstudio De Beijerd,,,17,MovieTheater,1964,1985,cinema_context_venue_id
+CCNL:B000310,CCNL:Perc310,CCNL,B000310,,Casino,,,17,MovieTheater,1933,2008-11-18,cinema_context_venue_id
+CCNL:B000311,CCNL:Perc311,CCNL,B000311,,Concordia,,,17,MovieTheater,1933,1994-12,cinema_context_venue_id
+CCNL:B000312,CCNL:Perc312,CCNL,B000312,,Familie Bioscoop,,,17,MovieTheater,1913-05-10,1923,cinema_context_venue_id
+CCNL:B000313,CCNL:Perc313,CCNL,B000313,,Grand Theater,,,17,MovieTheater,1921-12-01,2007-03-28,cinema_context_venue_id
+CCNL:B000314,CCNL:Perc312,CCNL,B000314,,Luxor,,,17,MovieTheater,1923-07-27,1987,cinema_context_venue_id
+CCNL:B000315,CCNL:Perc315,CCNL,B000315,,Casino,,,17,MovieTheater,1957-08-10,1966,cinema_context_venue_id
+CCNL:B000316,CCNL:Perc316,CCNL,B000316,,Luxor,,,17,MovieTheater,1949,1957-06-30,cinema_context_venue_id
+CCNL:B000317,CCNL:Perc1405,CCNL,B000317,,Sumajo Bioscoop,,,17,MovieTheater,1923-05-23,1945,cinema_context_venue_id
+CCNL:B000318,CCNL:Perc318,CCNL,B000318,,Brielsche Bioscoop,,,17,MovieTheater,1925-11-26,1939,cinema_context_venue_id
+CCNL:B000319,CCNL:Perc320,CCNL,B000319,,Astoria (Julianastraat),,,17,MovieTheater,1923-09,1935,cinema_context_venue_id
+CCNL:B000320,CCNL:Perc321,CCNL,B000320,,Astoria (Rumpenerstraat),,,17,MovieTheater,1928,1985,cinema_context_venue_id
+CCNL:B000321,CCNL:Perc328,CCNL,B000321,,Bioscoop,,,17,MovieTheater,1932,1932,cinema_context_venue_id
+CCNL:B000322,CCNL:Perc325,CCNL,B000322,,Chicago,,,17,MovieTheater,1946,1950,cinema_context_venue_id
+CCNL:B000323,CCNL:Perc324,CCNL,B000323,,De Maan,,,17,MovieTheater,1931,1931,cinema_context_venue_id
+CCNL:B000324,CCNL:Perc325,CCNL,B000324,,Nova,,,17,MovieTheater,1951,1968,cinema_context_venue_id
+CCNL:B000325,CCNL:Perc325,CCNL,B000325,,Neerlandia,,,17,MovieTheater,1941,1944,cinema_context_venue_id
+CCNL:B000327,CCNL:Perc328,CCNL,B000327,,Ontspanningsgebouw,,,17,MovieTheater,1954,1969,cinema_context_venue_id
+CCNL:B000328,CCNL:Perc329,CCNL,B000328,,City,,,17,MovieTheater,1962-12-14,1985,cinema_context_venue_id
+CCNL:B000329,CCNL:Perc330,CCNL,B000329,,Oranjeboom,,,17,MovieTheater,1933-09-15,1936,cinema_context_venue_id
+CCNL:B000330,CCNL:Perc330,CCNL,B000330,,Texel's Bioscooptheater,,,17,MovieTheater,1936,1962,cinema_context_venue_id
+CCNL:B000331,CCNL:Perc332,CCNL,B000331,,Concordia,,,17,MovieTheater,1935,1963,cinema_context_venue_id
+CCNL:B000332,CCNL:Perc335,CCNL,B000332,,Flora,,,17,MovieTheater,1921,1964,cinema_context_venue_id
+CCNL:B000333,CCNL:Perc334,CCNL,B000333,,Novum,,,17,MovieTheater,1913-06,1967-06-01,cinema_context_venue_id
+CCNL:B000334,CCNL:Perc335,CCNL,B000334,,Palet,,,17,MovieTheater,1965,1986-02,cinema_context_venue_id
+CCNL:B000335,CCNL:Perc336,CCNL,B000335,,Corso,,,17,MovieTheater,1937,1937,cinema_context_venue_id
+CCNL:B000336,CCNL:Perc337,CCNL,B000336,,Akkerman,,,17,MovieTheater,1942,1944,cinema_context_venue_id
+CCNL:B000337,CCNL:Perc338,CCNL,B000337,,Beatrix,,,17,MovieTheater,1945,1952,cinema_context_venue_id
+CCNL:B000338,CCNL:Perc337,CCNL,B000338,,Van den Broek,,,17,MovieTheater,1937,1940,cinema_context_venue_id
+CCNL:B000339,CCNL:Perc338,CCNL,B000339,,Huizink Concertzaal,,,17,MovieTheater,1935,1938,cinema_context_venue_id
+CCNL:B000340,CCNL:Perc337,CCNL,B000340,,De Harmonie,,,17,MovieTheater,1931,1941,cinema_context_venue_id
+CCNL:B000341,CCNL:Perc337,CCNL,B000341,,Holman,,,17,MovieTheater,1924,1994,cinema_context_venue_id
+CCNL:B000342,CCNL:Perc338,CCNL,B000342,,Schouwburg Bioscoop,,,17,MovieTheater,1938,1945,cinema_context_venue_id
+CCNL:B000343,CCNL:Perc346,CCNL,B000343,,City,,,17,MovieTheater,1937-02-06,1972,cinema_context_venue_id
+CCNL:B000344,CCNL:Perc346,CCNL,B000344,,Van Gelder,,,17,MovieTheater,1911-10-01,1931-06-01,cinema_context_venue_id
+CCNL:B000345,CCNL:id1170807245261,CCNL,B000345,,Luxor,,,17,MovieTheater,1931-09-18,1936,cinema_context_venue_id
+CCNL:B000346,CCNL:Perc347,CCNL,B000346,,Nijenburgh,,,17,MovieTheater,1975,1985,cinema_context_venue_id
+CCNL:B000347,CCNL:Perc349,CCNL,B000347,,Apollo,,,17,MovieTheater,1947,1969,cinema_context_venue_id
+CCNL:B000348,CCNL:Perc349,CCNL,B000348,,Schouwburg Bio,,,17,MovieTheater,1969,1998,cinema_context_venue_id
+CCNL:B000349,CCNL:Perc350,CCNL,B000349,,City,,,17,MovieTheater,1949,1989,cinema_context_venue_id
+CCNL:B000350,CCNL:Perc351,CCNL,B000350,,Delfia,,,17,MovieTheater,1915-11-19,2006-08-01,cinema_context_venue_id
+CCNL:B000351,CCNL:Perc357,CCNL,B000351,,Doelen Kino,,,17,MovieTheater,1950,1985,cinema_context_venue_id
+CCNL:B000352,CCNL:Perc353,CCNL,B000352,,Flora,,,17,MovieTheater,1924,1984,cinema_context_venue_id
+CCNL:B000353,CCNL:Perc354,CCNL,B000353,,Luxor,,,17,MovieTheater,1922,1927-11-01,cinema_context_venue_id
+CCNL:B000354,CCNL:Perc353,CCNL,B000354,,Modern,,,17,MovieTheater,1911,1915-12,cinema_context_venue_id
+CCNL:B000355,CCNL:Perc354,CCNL,B000355,,Roxy,,,17,MovieTheater,1927-12-01,1967,cinema_context_venue_id
+CCNL:B000356,CCNL:Perc357,CCNL,B000356,,Stadsdoelen,,,17,MovieTheater,1927,1949,cinema_context_venue_id
+CCNL:B000357,CCNL:Perc354,CCNL,B000357,,Studio D,,,17,MovieTheater,1968,2001-01-24,cinema_context_venue_id
+CCNL:B000358,CCNL:Perc359,CCNL,B000358,,City (Marktstraat),,,17,MovieTheater,1921,1960,cinema_context_venue_id
+CCNL:B000359,CCNL:Perc360,CCNL,B000359,,Delfzijlster Bioscoop,,,17,MovieTheater,1911,1920,cinema_context_venue_id
+CCNL:B000360,CCNL:Perc361,CCNL,B000360,,Astoria,,,17,MovieTheater,1948,1964,cinema_context_venue_id
+CCNL:B000361,CCNL:Perc1408,CCNL,B000361,,Bio Vink,,,17,MovieTheater,1941-11-14,1985-08-15,cinema_context_venue_id
+CCNL:B000362,CCNL:Perc363,CCNL,B000362,,Schouwburg Vink,,,17,MovieTheater,1940,1941,cinema_context_venue_id
+CCNL:B000363,CCNL:Perc364,CCNL,B000363,,EDB Eerste Deventer Bioscoop,,,17,MovieTheater,1919-11,2007-01-10,cinema_context_venue_id
+CCNL:B000364,CCNL:Perc365,CCNL,B000364,,Cinema Palace,,,17,MovieTheater,1919-01-10,1985-05-18,cinema_context_venue_id
+CCNL:B000365,CCNL:Perc366,CCNL,B000365,,Luxor (Brink),,,17,MovieTheater,1918,1983,cinema_context_venue_id
+CCNL:B000366,CCNL:Perc367,CCNL,B000366,,Harmonie,,,17,MovieTheater,1942,1965,cinema_context_venue_id
+CCNL:B000367,CCNL:Perc368,CCNL,B000367,,Union,,,17,MovieTheater,1965,1968,cinema_context_venue_id
+CCNL:B000368,CCNL:Perc369,CCNL,B000368,,De Kroon,,,17,MovieTheater,1929,1932,cinema_context_venue_id
+CCNL:B000369,CCNL:Perc370,CCNL,B000369,,De Sluis,,,17,MovieTheater,1942,1966,cinema_context_venue_id
+CCNL:B000370,CCNL:Perc371,CCNL,B000370,,De Beurs,,,17,MovieTheater,1954,1962,cinema_context_venue_id
+CCNL:B000371,CCNL:Perc373,CCNL,B000371,,Corso,,,17,MovieTheater,1942,1943,cinema_context_venue_id
+CCNL:B000372,CCNL:Perc373,CCNL,B000372,,Wapen van Oldenburg (A),,,17,MovieTheater,1948,1954,cinema_context_venue_id
+CCNL:B000373,CCNL:Perc376,CCNL,B000373,,Apollo,,,17,MovieTheater,1930,1931,cinema_context_venue_id
+CCNL:B000374,CCNL:Perc375,CCNL,B000374,,Concertzaal (Koepoortstraat),,,17,MovieTheater,1942,1950,cinema_context_venue_id
+CCNL:B000375,CCNL:Perc376,CCNL,B000375,,Rembrandt,,,17,MovieTheater,1929,1930,cinema_context_venue_id
+CCNL:B000376,CCNL:Perc377,CCNL,B000376,,Luxor (B),,,17,MovieTheater,1938,1985,cinema_context_venue_id
+CCNL:B000377,CCNL:Perc378,CCNL,B000377,,Scala,,,17,MovieTheater,1949,1999,cinema_context_venue_id
+CCNL:B000378,CCNL:Perc379,CCNL,B000378,,Buntenbach,,,17,MovieTheater,1928,1931,cinema_context_venue_id
+CCNL:B000379,CCNL:Perc380,CCNL,B000379,,Harmonie,,,17,MovieTheater,1954,1994,cinema_context_venue_id
+CCNL:B000380,CCNL:Perc380,CCNL,B000380,,Hollandia,,,17,MovieTheater,1942,1953,cinema_context_venue_id
+CCNL:B000381,CCNL:Perc382,CCNL,B000381,,Badpaviljoen,,,17,MovieTheater,1957,1961,cinema_context_venue_id
+CCNL:B000382,CCNL:Perc383,CCNL,B000382,,Wilhelmina,,,17,MovieTheater,1952,1957,cinema_context_venue_id
+CCNL:B000383,CCNL:Perc384,CCNL,B000383,,Aurora,,,17,MovieTheater,1931,1985,cinema_context_venue_id
+CCNL:B000384,CCNL:Perc386,CCNL,B000384,,City,,,17,MovieTheater,1939,1941,cinema_context_venue_id
+CCNL:B000385,CCNL:Perc386,CCNL,B000385,,Luxor,,,17,MovieTheater,1942,1965,cinema_context_venue_id
+CCNL:B000386,CCNL:Perc386,CCNL,B000386,,Odeon,,,17,MovieTheater,1928,1933,cinema_context_venue_id
+CCNL:B000387,CCNL:Perc388,CCNL,B000387,,Marinekamp Doorn,,,17,MovieTheater,1950,1976,cinema_context_venue_id
+CCNL:B000388,CCNL:Perc389,CCNL,B000388,,Ons Huis,,,17,MovieTheater,1942,1959,cinema_context_venue_id
+CCNL:B000389,CCNL:Perc390,CCNL,B000389,,Astoria,,,17,MovieTheater,1919-03-07,1982-03-30,cinema_context_venue_id
+CCNL:B000390,CCNL:Perc1425,CCNL,B000390,,Dordtsch Bioscope Theater,,,17,MovieTheater,1910-12-10,1917-12-14,cinema_context_venue_id
+CCNL:B000391,CCNL:Perc393,CCNL,B000391,,Luxor,,,17,MovieTheater,1918,1985,cinema_context_venue_id
+CCNL:B000392,CCNL:Perc394,CCNL,B000392,,Musis Sacrum,,,17,MovieTheater,1911-04-15,1913-07,cinema_context_venue_id
+CCNL:B000393,CCNL:Perc395,CCNL,B000393,,De Ontspanning,,,17,MovieTheater,1922,1932,cinema_context_venue_id
+CCNL:B000394,CCNL:Perc396,CCNL,B000394,,De Toekomst,,,17,MovieTheater,1918-10,1920-12,cinema_context_venue_id
+CCNL:B000395,CCNL:Perc397,CCNL,B000395,,Cinema Modern,,,17,MovieTheater,1914,2001,cinema_context_venue_id
+CCNL:B000396,CCNL:Perc398,CCNL,B000396,,Nutsbio,,,17,MovieTheater,1942,1976,cinema_context_venue_id
+CCNL:B000397,CCNL:Perc399,CCNL,B000397,,Autobios d'Oale Woag,,,17,MovieTheater,1971,1994,cinema_context_venue_id
+CCNL:B000398,CCNL:Perc400,CCNL,B000398,,De Hoge Braken,,,17,MovieTheater,1957,1994,cinema_context_venue_id
+CCNL:B000399,CCNL:Perc401,CCNL,B000399,,Concertgebouw,,,17,MovieTheater,1942,1972,cinema_context_venue_id
+CCNL:B000400,CCNL:Perc402,CCNL,B000400,,Juliana,,,17,MovieTheater,1932,1933,cinema_context_venue_id
+CCNL:B000401,CCNL:Perc403,CCNL,B000401,,Maas en Waal Theater,,,17,MovieTheater,1972,1985,cinema_context_venue_id
+CCNL:B000402,CCNL:Perc404,CCNL,B000402,,Royal,,,17,MovieTheater,1935,1935,cinema_context_venue_id
+CCNL:B000403,CCNL:Perc405,CCNL,B000403,,Scala,,,17,MovieTheater,1932,1934,cinema_context_venue_id
+CCNL:B000404,CCNL:Perc406,CCNL,B000404,,De Jongs Bioscooptheater,,,17,MovieTheater,1921,1955,cinema_context_venue_id
+CCNL:B000405,CCNL:Perc407,CCNL,B000405,,Rito,,,17,MovieTheater,1957,1970,cinema_context_venue_id
+CCNL:B000406,CCNL:Perc408,CCNL,B000406,,Roxy,,,17,MovieTheater,1937,1937,cinema_context_venue_id
+CCNL:B000407,CCNL:Perc409,CCNL,B000407,,Buitenlust Concertgebouw,,,17,MovieTheater,1929,1985,cinema_context_venue_id
+CCNL:B000408,CCNL:Perc410,CCNL,B000408,,Garnizoensbioscoop,,,17,MovieTheater,1930,1940,cinema_context_venue_id
+CCNL:B000409,CCNL:Perc411,CCNL,B000409,,Reehorst,,,17,MovieTheater,1925,2003,cinema_context_venue_id
+CCNL:B000410,CCNL:Perc412,CCNL,B000410,,Luxor,,,17,MovieTheater,1942,1985,cinema_context_venue_id
+CCNL:B000411,CCNL:Perc413,CCNL,B000411,,De Brink,,,17,MovieTheater,1963,1967,cinema_context_venue_id
+CCNL:B000412,CCNL:Perc414,CCNL,B000412,,Volksbond (?),,,17,MovieTheater,1913,1915-12,cinema_context_venue_id
+CCNL:B000413,CCNL:Perc418,CCNL,B000413,,Hollandia,,,17,MovieTheater,1950,1959,cinema_context_venue_id
+CCNL:B000414,CCNL:Perc418,CCNL,B000414,,De Vergulde Valk (A),,,17,MovieTheater,1930,1931,cinema_context_venue_id
+CCNL:B000415,CCNL:Perc418,CCNL,B000415,,De Vergulde Valk (B),,,17,MovieTheater,1960,1976,cinema_context_venue_id
+CCNL:B000416,CCNL:Perc418,CCNL,B000416,,Cinema 1000,,,17,MovieTheater,1977,1985,cinema_context_venue_id
+CCNL:B000417,CCNL:Perc419,CCNL,B000417,,Victoria,,,17,MovieTheater,1947,1962,cinema_context_venue_id
+CCNL:B000418,CCNL:Perc420,CCNL,B000418,,A.B. Theater,,,17,MovieTheater,1942-12,1944-09-19,cinema_context_venue_id
+CCNL:B000419,CCNL:Perc422,CCNL,B000419,,Centraal,,,17,MovieTheater,1942,1944,cinema_context_venue_id
+CCNL:B000420,CCNL:Perc422,CCNL,B000420,,Chicago,,,17,MovieTheater,1913-10-01,1980,cinema_context_venue_id
+CCNL:B000421,CCNL:Perc423,CCNL,B000421,,City (Kruisstraat),,,17,MovieTheater,1935,1939,cinema_context_venue_id
+CCNL:B000422,CCNL:Perc1385,CCNL,B000422,,Luxor,,,17,MovieTheater,1921-03,1926,cinema_context_venue_id
+CCNL:B000423,CCNL:Perc425,CCNL,B000423,,Metropole,,,17,MovieTheater,1958,1986,cinema_context_venue_id
+CCNL:B000424,CCNL:Perc426,CCNL,B000424,,Parisien,,,17,MovieTheater,1917-04-07,1999,cinema_context_venue_id
+CCNL:B000425,CCNL:Perc427,CCNL,B000425,,Philips Ontspanningscentrum POC,,,17,MovieTheater,1931,1985,cinema_context_venue_id
+CCNL:B000426,CCNL:Perc428,CCNL,B000426,,Plaza,,,17,MovieTheater,1950,1987,cinema_context_venue_id
+CCNL:B000427,CCNL:Perc429,CCNL,B000427,,Rembrandt,,,17,MovieTheater,1928,2006-01-31,cinema_context_venue_id
+CCNL:B000428,CCNL:Perc430,CCNL,B000428,,Roxy,,,17,MovieTheater,1935,1935,cinema_context_venue_id
+CCNL:B000429,CCNL:Perc431,CCNL,B000429,,Royal,,,17,MovieTheater,1933,1933,cinema_context_venue_id
+CCNL:B000430,CCNL:Perc429,CCNL,B000430,,Select,,,17,MovieTheater,1960,1977,cinema_context_venue_id
+CCNL:B000431,CCNL:Perc425,CCNL,B000431,,Studio M,,,17,MovieTheater,1968,1986,cinema_context_venue_id
+CCNL:B000432,CCNL:Perc434,CCNL,B000432,,Wapen van Elst,,,17,MovieTheater,1949,1961,cinema_context_venue_id
+CCNL:B000433,CCNL:Perc435,CCNL,B000433,,Grensland Theater,,,17,MovieTheater,1950,1962,cinema_context_venue_id
+CCNL:B000434,CCNL:Perc436,CCNL,B000434,,Flevo,,,17,MovieTheater,1950,1955,cinema_context_venue_id
+CCNL:B000435,CCNL:Perc437,CCNL,B000435,,'t Voorhuys (De Deel),,,17,MovieTheater,1955,1994,cinema_context_venue_id
+CCNL:B000436,CCNL:Perc438,CCNL,B000436,,City,,,17,MovieTheater,1953-10-09,1979,cinema_context_venue_id
+CCNL:B000437,CCNL:Perc439,CCNL,B000437,,Euro,,,17,MovieTheater,1977-04-08,2005-11-09,cinema_context_venue_id
+CCNL:B000438,CCNL:Perc440,CCNL,B000438,,Groothuis Concertzaal,,,17,MovieTheater,1934,1952,cinema_context_venue_id
+CCNL:B000439,CCNL:Perc441,CCNL,B000439,,Koh-i-noor,,,17,MovieTheater,1918,1920-12,cinema_context_venue_id
+CCNL:B000440,CCNL:Perc443,CCNL,B000440,,Wielen's Zaal,,,17,MovieTheater,1935,1935,cinema_context_venue_id
+CCNL:B000441,CCNL:Perc444,CCNL,B000441,,Hollandia,,,17,MovieTheater,1942,1953-06,cinema_context_venue_id
+CCNL:B000442,CCNL:Perc444,CCNL,B000442,,Rex,,,17,MovieTheater,1953-12-18,1981,cinema_context_venue_id
+CCNL:B000443,CCNL:Perc446,CCNL,B000443,,Hotel Abeln,,,17,MovieTheater,1931,1941,cinema_context_venue_id
+CCNL:B000444,CCNL:id1429267255677,CCNL,B000444,,De Doele,,,17,MovieTheater,1935,1936,cinema_context_venue_id
+CCNL:B000445,CCNL:Perc448,CCNL,B000445,,Munt Bioscoop,,,17,MovieTheater,1920-10-13,1975-01-31,cinema_context_venue_id
+CCNL:B000446,CCNL:Perc449,CCNL,B000446,,Alhambra,,,17,MovieTheater,1912-12-26,2006-07-19,cinema_context_venue_id
+CCNL:B000447,CCNL:Perc450,CCNL,B000447,,Apollo,,,17,MovieTheater,1910-12-01,1915-06,cinema_context_venue_id
+CCNL:B000448,CCNL:Perc451,CCNL,B000448,,Asta,,,17,MovieTheater,1957,1982,cinema_context_venue_id
+CCNL:B000449,CCNL:Perc452,CCNL,B000449,,City,,,17,MovieTheater,1953,1979,cinema_context_venue_id
+CCNL:B000450,CCNL:Perc454,CCNL,B000450,,Flora,,,17,MovieTheater,1912-10,1918-01,cinema_context_venue_id
+CCNL:B000451,CCNL:Perc455,CCNL,B000451,,Metropole,,,17,MovieTheater,1957,1985,cinema_context_venue_id
+CCNL:B000452,CCNL:Perc454,CCNL,B000452,,Palace,,,17,MovieTheater,1918-11,1972,cinema_context_venue_id
+CCNL:B000453,CCNL:Perc457,CCNL,B000453,,Schouwburg,,,17,MovieTheater,1942,1954,cinema_context_venue_id
+CCNL:B000454,CCNL:Perc458,CCNL,B000454,,Hof van Gelre,,,17,MovieTheater,1942,1967,cinema_context_venue_id
+CCNL:B000455,CCNL:Perc459,CCNL,B000455,,Het Wapen van Epe,,,17,MovieTheater,1928,1928,cinema_context_venue_id
+CCNL:B000456,CCNL:Perc460,CCNL,B000456,,Neerlandsch Koffijhuis,,,17,MovieTheater,1942,1958,cinema_context_venue_id
+CCNL:B000457,CCNL:Perc461,CCNL,B000457,,De Nobelaer,,,17,MovieTheater,1960,2006,cinema_context_venue_id
+CCNL:B000458,CCNL:Perc462,CCNL,B000458,,Hollandia,,,17,MovieTheater,1927-01-01,1964,cinema_context_venue_id
+CCNL:B000459,CCNL:Perc463,CCNL,B000459,,Modern,,,17,MovieTheater,1938,1968,cinema_context_venue_id
+CCNL:B000460,CCNL:Perc464,CCNL,B000460,,Het Centrum,,,17,MovieTheater,1956,1959,cinema_context_venue_id
+CCNL:B000461,CCNL:Perc465,CCNL,B000461,,Amicitia,,,17,MovieTheater,1931,1991-05-23,cinema_context_venue_id
+CCNL:B000462,CCNL:Perc465,CCNL,B000462,,Franeker Bioscoop,,,17,MovieTheater,1920-02-20,1930,cinema_context_venue_id
+CCNL:B000463,CCNL:Perc467,CCNL,B000463,,De Beurs,,,17,MovieTheater,1950,1965,cinema_context_venue_id
+CCNL:B000464,CCNL:Perc468,CCNL,B000464,,Centraal,,,17,MovieTheater,1927,2007,cinema_context_venue_id
+CCNL:B000465,CCNL:Perc469,CCNL,B000465,,A.M.C. Theater,,,17,MovieTheater,1964,1976,cinema_context_venue_id
+CCNL:B000466,CCNL:Perc469,CCNL,B000466,,Rembrandt,,,17,MovieTheater,1947,1963,cinema_context_venue_id
+CCNL:B000467,CCNL:Perc471,CCNL,B000467,,Nutsgebouw,,,17,MovieTheater,1929,1932,cinema_context_venue_id
+CCNL:B000468,CCNL:Perc472,CCNL,B000468,,Bioscoop onbekend,,,17,MovieTheater,1913,1915-12,cinema_context_venue_id
+CCNL:B000469,CCNL:Perc473,CCNL,B000469,,Alhambra,,,17,MovieTheater,1929,1931,cinema_context_venue_id
+CCNL:B000470,CCNL:Perc474,CCNL,B000470,,City,,,17,MovieTheater,1935,1967,cinema_context_venue_id
+CCNL:B000471,CCNL:Perc475,CCNL,B000471,,Modern,,,17,MovieTheater,1929,1929,cinema_context_venue_id
+CCNL:B000472,CCNL:Perc478,CCNL,B000472,,Roxy,,,17,MovieTheater,1933,2003-12-31,cinema_context_venue_id
+CCNL:B000473,CCNL:Perc477,CCNL,B000473,,Royal,,,17,MovieTheater,1930,1967,cinema_context_venue_id
+CCNL:B000474,CCNL:Perc478,CCNL,B000474,,Studio Anders 132,,,17,MovieTheater,1968,1994,cinema_context_venue_id
+CCNL:B000475,CCNL:Perc479,CCNL,B000475,,Luxor,,,17,MovieTheater,1940,1972,cinema_context_venue_id
+CCNL:B000476,CCNL:Perc479,CCNL,B000476,,Cinema Modern,,,17,MovieTheater,1930,1933,cinema_context_venue_id
+CCNL:B000477,CCNL:Perc481,CCNL,B000477,,Van Bergen,,,17,MovieTheater,1942,1985,cinema_context_venue_id
+CCNL:B000478,CCNL:Perc482,CCNL,B000478,,Royal,,,17,MovieTheater,1945,1974,cinema_context_venue_id
+CCNL:B000479,CCNL:Perc483,CCNL,B000479,,De Katholieke Kring (A),,,17,MovieTheater,1948,1954,cinema_context_venue_id
+CCNL:B000480,CCNL:Perc484,CCNL,B000480,,De Schakel (A),,,17,MovieTheater,1972,1979,cinema_context_venue_id
+CCNL:B000481,CCNL:Perc485,CCNL,B000481,,Luxor,,,17,MovieTheater,1947,1964,cinema_context_venue_id
+CCNL:B000482,CCNL:id1216327973162,CCNL,B000482,,Landbouw Bioscoop,,,17,MovieTheater,1924-06,1933,cinema_context_venue_id
+CCNL:B000483,CCNL:Perc487,CCNL,B000483,,Grand Theater (Grote Markt),,,17,MovieTheater,1934,1938,cinema_context_venue_id
+CCNL:B000484,CCNL:Perc1362,CCNL,B000484,,Slot Ostende,,,17,MovieTheater,1929,1933,cinema_context_venue_id
+CCNL:B000485,CCNL:Perc489,CCNL,B000485,,Schuttershof Schouwburg,,,17,MovieTheater,1924,1933,cinema_context_venue_id
+CCNL:B000486,CCNL:Perc490,CCNL,B000486,,Alpha,,,17,MovieTheater,1947,1965,cinema_context_venue_id
+CCNL:B000487,CCNL:Perc491,CCNL,B000487,,Goorsche Bioscoop,,,17,MovieTheater,1930,1969,cinema_context_venue_id
+CCNL:B000489,CCNL:Perc493,CCNL,B000489,,De Doelen,,,17,MovieTheater,1923-09-02,1960,cinema_context_venue_id
+CCNL:B000490,CCNL:Perc494,CCNL,B000490,,De Nieuwe Doelen,,,17,MovieTheater,1961,1985,cinema_context_venue_id
+CCNL:B000491,CCNL:Perc495,CCNL,B000491,,Roxy,,,17,MovieTheater,1931-09-11,1931-09-11,cinema_context_venue_id
+CCNL:B000492,CCNL:Perc496,CCNL,B000492,,Bioscoop,,,17,MovieTheater,1913-01-01,1932,cinema_context_venue_id
+CCNL:B000493,CCNL:Perc497,CCNL,B000493,,Flora,,,17,MovieTheater,1942,1965,cinema_context_venue_id
+CCNL:B000494,CCNL:Perc498,CCNL,B000494,,Apollo,,,17,MovieTheater,1921-06-01,1930,cinema_context_venue_id
+CCNL:B000495,CCNL:Perc499,CCNL,B000495,,Reunie,,,17,MovieTheater,1931,1980,cinema_context_venue_id
+CCNL:B000496,CCNL:Perc500,CCNL,B000496,,Schouwburg Bioscoop,,,17,MovieTheater,1927,1987-12-01,cinema_context_venue_id
+CCNL:B000497,CCNL:Perc498,CCNL,B000497,,Thalia,,,17,MovieTheater,1921-03-26,1988-12-29,cinema_context_venue_id
+CCNL:B000498,CCNL:Perc502,CCNL,B000498,,Gouda Vooruit Bioscoopsalon,,,17,MovieTheater,1911-12-23,1921,cinema_context_venue_id
+CCNL:B000499,CCNL:Perc503,CCNL,B000499,,Witte Bioscoop,,,17,MovieTheater,1913-07-26,1921-05-31,cinema_context_venue_id
+CCNL:B000500,CCNL:Perc504,CCNL,B000500,,Het Dorpshuis,,,17,MovieTheater,1961,1974,cinema_context_venue_id
+CCNL:B000501,CCNL:Perc505,CCNL,B000501,,Nut en Vermaak,,,17,MovieTheater,1947,1948,cinema_context_venue_id
+CCNL:B000502,CCNL:Perc506,CCNL,B000502,,Palazzo,,,17,MovieTheater,1949,1994,cinema_context_venue_id
+CCNL:B000503,CCNL:Perc507,CCNL,B000503,,Asta,,,17,MovieTheater,1960,1989,cinema_context_venue_id
+CCNL:B000504,CCNL:Perc508,CCNL,B000504,,Groenlosche Bioscoop (A),,,17,MovieTheater,1929,1937,cinema_context_venue_id
+CCNL:B000505,CCNL:Perc509,CCNL,B000505,,Excelsior,,,17,MovieTheater,1947,1966,cinema_context_venue_id
+CCNL:B000506,CCNL:Perc510,CCNL,B000506,,Beurs Theater,,,17,MovieTheater,1921,1985,cinema_context_venue_id
+CCNL:B000507,CCNL:Perc511,CCNL,B000507,,Camera,,,17,MovieTheater,1961,2006-06-18,cinema_context_venue_id
+CCNL:B000508,CCNL:Perc512,CCNL,B000508,,City (Guldenstraat),,,17,MovieTheater,1923-02,1924-04-30,cinema_context_venue_id
+CCNL:B000509,CCNL:Perc513,CCNL,B000509,,City (Willem Lodewijk Passage),,,17,MovieTheater,1975-07,1996-11,cinema_context_venue_id
+CCNL:B000510,CCNL:Perc514,CCNL,B000510,,Filmcentrum Concerthuis,,,17,MovieTheater,1968-12-20,2002,cinema_context_venue_id
+CCNL:B000511,CCNL:Perc512,CCNL,B000511,,Elite,,,17,MovieTheater,1912-03-01,1923-02,cinema_context_venue_id
+CCNL:B000512,CCNL:Perc516,CCNL,B000512,,Grand Theatre,,,17,MovieTheater,1930-04-24,1977-11-23,cinema_context_venue_id
+CCNL:B000513,CCNL:Perc517,CCNL,B000513,,Luxor,,,17,MovieTheater,1917-12-22,1967-10-30,cinema_context_venue_id
+CCNL:B000514,CCNL:Perc518,CCNL,B000514,,St. Maartenshuis,,,17,MovieTheater,1956,1971,cinema_context_venue_id
+CCNL:B000515,CCNL:Perc654,CCNL,B000515,,Cinema Palace,,,17,MovieTheater,1913-12-19,1984,cinema_context_venue_id
+CCNL:B000516,CCNL:Perc511,CCNL,B000516,,Studio,,,17,MovieTheater,1961,1990,cinema_context_venue_id
+CCNL:B000518,CCNL:Perc522,CCNL,B000518,,Witte Bioscoop,,,17,MovieTheater,1917-04-09,1918-04-01,cinema_context_venue_id
+CCNL:B000519,CCNL:Perc523,CCNL,B000519,,Oostergoo Cinema,,,17,MovieTheater,1918-12-20,1926,cinema_context_venue_id
+CCNL:B000520,CCNL:Perc525,CCNL,B000520,,Grouwster Bioscoop,,,17,MovieTheater,1925-02-08,1933,cinema_context_venue_id
+CCNL:B000521,CCNL:Perc525,CCNL,B000521,,'s Lands Welvaren,,,17,MovieTheater,1963,1965,cinema_context_venue_id
+CCNL:B000522,CCNL:Perc525,CCNL,B000522,,Van Stralen,,,17,MovieTheater,1948,1962,cinema_context_venue_id
+CCNL:B000523,CCNL:Perc527,CCNL,B000523,,De Kroon,,,17,MovieTheater,1930,1976,cinema_context_venue_id
+CCNL:B000524,CCNL:Perc528,CCNL,B000524,,Limburgia,,,17,MovieTheater,1929,1929,cinema_context_venue_id
+CCNL:B000525,CCNL:Perc529,CCNL,B000525,,Apollo,,,17,MovieTheater,1942,1944,cinema_context_venue_id
+CCNL:B000526,CCNL:Perc531,CCNL,B000526,,Centraal,,,17,MovieTheater,1947,1954,cinema_context_venue_id
+CCNL:B000527,CCNL:Perc531,CCNL,B000527,,Haaksbergse Bioscoop,,,17,MovieTheater,1955,1967,cinema_context_venue_id
+CCNL:B000528,CCNL:Perc532,CCNL,B000528,,Bom,,,17,MovieTheater,1949,1966,cinema_context_venue_id
+CCNL:B000529,CCNL:Perc533,CCNL,B000529,,Apollo,,,17,MovieTheater,1913-01-04,1919-04-25,cinema_context_venue_id
+CCNL:B000530,CCNL:Perc534,CCNL,B000530,,Atlanta,,,17,MovieTheater,1923-09,1925,cinema_context_venue_id
+CCNL:B000531,CCNL:Perc545,CCNL,B000531,,Centraal,,,17,MovieTheater,1911-09-16,1917-09,cinema_context_venue_id
+CCNL:B000532,CCNL:Perc536,CCNL,B000532,,City,,,17,MovieTheater,1946,1954,cinema_context_venue_id
+CCNL:B000533,CCNL:Perc537,CCNL,B000533,,Frans Hals Theater,,,17,MovieTheater,1935,1984,cinema_context_venue_id
+CCNL:B000534,CCNL:Perc538,CCNL,B000534,,De Kroon,,,17,MovieTheater,1908-04,1927,cinema_context_venue_id
+CCNL:B000535,CCNL:Perc539,CCNL,B000535,,Lido,,,17,MovieTheater,1952,1985,cinema_context_venue_id
+CCNL:B000536,CCNL:Perc540,CCNL,B000536,,Luxor,,,17,MovieTheater,1920,1995,cinema_context_venue_id
+CCNL:B000537,CCNL:Perc536,CCNL,B000537,,Moviac,,,17,MovieTheater,1938,1945,cinema_context_venue_id
+CCNL:B000538,CCNL:Perc542,CCNL,B000538,,Cinema Palace,,,17,MovieTheater,1915,2011-01-15,cinema_context_venue_id
+CCNL:B000539,CCNL:Perc538,CCNL,B000539,,Rembrandt,,,17,MovieTheater,1928,1976,cinema_context_venue_id
+CCNL:B000540,CCNL:Perc545,CCNL,B000540,,Roxy,,,17,MovieTheater,1953-10-15,1988,cinema_context_venue_id
+CCNL:B000541,CCNL:Perc545,CCNL,B000541,,Spaarne Theater,,,17,MovieTheater,1933,1952,cinema_context_venue_id
+CCNL:B000542,CCNL:Perc545,CCNL,B000542,,Standaard,,,17,MovieTheater,1928-07-10,1932,cinema_context_venue_id
+CCNL:B000543,CCNL:Perc536,CCNL,B000543,,Studio,,,17,MovieTheater,1955,1985,cinema_context_venue_id
+CCNL:B000544,CCNL:id1146764582828,CCNL,B000544,,Union (Smedestraat),,,17,MovieTheater,1912-12-28,1913-08-30,cinema_context_venue_id
+CCNL:B000545,CCNL:Perc1465,CCNL,B000545,,Sociëteit De Vereeniging,,,17,MovieTheater,1912,1914-12,cinema_context_venue_id
+CCNL:B000546,CCNL:Perc550,CCNL,B000546,,Thalia,,,17,MovieTheater,1950,1955,cinema_context_venue_id
+CCNL:B000547,CCNL:Perc551,CCNL,B000547,,De Kuil,,,17,MovieTheater,1952,1971,cinema_context_venue_id
+CCNL:B000548,CCNL:Perc552,CCNL,B000548,,Garnizoens Ontspanningszaal,,,17,MovieTheater,1932,1941,cinema_context_venue_id
+CCNL:B000549,CCNL:Perc553,CCNL,B000549,,Stadshal,,,17,MovieTheater,1941-10-27,1983,cinema_context_venue_id
+CCNL:B000550,CCNL:Perc554,CCNL,B000550,,Harmonie,,,17,MovieTheater,1912-11-10,1926,cinema_context_venue_id
+CCNL:B000551,CCNL:Perc555,CCNL,B000551,,Schouwburg Bioscoop,,,17,MovieTheater,1913-08-31,1970,cinema_context_venue_id
+CCNL:B000552,CCNL:Perc555,CCNL,B000552,,Trebol,,,17,MovieTheater,1971,2003,cinema_context_venue_id
+CCNL:B000553,CCNL:Perc557,CCNL,B000553,,Steenman,,,17,MovieTheater,1942,1950,cinema_context_venue_id
+CCNL:B000554,CCNL:Perc558,CCNL,B000554,,De Vries,,,17,MovieTheater,1929,1932,cinema_context_venue_id
+CCNL:B000555,CCNL:Perc559,CCNL,B000555,,Marquette (A),,,17,MovieTheater,1949,1968,cinema_context_venue_id
+CCNL:B000556,CCNL:Perc560,CCNL,B000556,,Minerva,,,17,MovieTheater,1952,1969,cinema_context_venue_id
+CCNL:B000557,CCNL:Perc561,CCNL,B000557,,Hebios,,,17,MovieTheater,1939-06-08,1970-06-14,cinema_context_venue_id
+CCNL:B000558,CCNL:Perc562,CCNL,B000558,,Familie Bioscoop,,,17,MovieTheater,1922,1986,cinema_context_venue_id
+CCNL:B000559,CCNL:Perc563,CCNL,B000559,,Jeugdhoeve,,,17,MovieTheater,1960,1968,cinema_context_venue_id
+CCNL:B000560,CCNL:Perc564,CCNL,B000560,,Posthuis,,,17,MovieTheater,1921,1946,cinema_context_venue_id
+CCNL:B000561,CCNL:Perc565,CCNL,B000561,,Schouwburg,,,17,MovieTheater,1935,1990,cinema_context_venue_id
+CCNL:B000562,CCNL:Perc566,CCNL,B000562,,Witte Bioscoop,,,17,MovieTheater,1912-12-18,1973,cinema_context_venue_id
+CCNL:B000563,CCNL:Perc567,CCNL,B000563,,Metro,,,17,MovieTheater,1977,1977,cinema_context_venue_id
+CCNL:B000564,CCNL:Perc568,CCNL,B000564,,onbekend,,,17,MovieTheater,1913,1915-12,cinema_context_venue_id
+CCNL:B000565,CCNL:Perc569,CCNL,B000565,,Eerste Heerlensche Bioscoop,,,17,MovieTheater,1911-11-11,1913,cinema_context_venue_id
+CCNL:B000566,CCNL:Perc577,CCNL,B000566,,Filmac Journaaltheater,,,17,MovieTheater,1937,1937,cinema_context_venue_id
+CCNL:B000567,CCNL:Perc571,CCNL,B000567,,Gloria,,,17,MovieTheater,1957-09-12,1961-04-03,cinema_context_venue_id
+CCNL:B000568,CCNL:Perc572,CCNL,B000568,,H 5,,,17,MovieTheater,1975-07-02,2012,cinema_context_venue_id
+CCNL:B000569,CCNL:Perc577,CCNL,B000569,,Hollandia (Saroleastraat),,,17,MovieTheater,1920,1960-02-04,cinema_context_venue_id
+CCNL:B000570,CCNL:Perc574,CCNL,B000570,,Passage,,,17,MovieTheater,1967,1984,cinema_context_venue_id
+CCNL:B000571,CCNL:Perc575,CCNL,B000571,,Rivoli,,,17,MovieTheater,1958-11-27,2014,cinema_context_venue_id
+CCNL:B000572,CCNL:Perc576,CCNL,B000572,,Royal (Stationsplein),,,17,MovieTheater,1938-01-29,2014-07-31,cinema_context_venue_id
+CCNL:B000573,CCNL:Perc577,CCNL,B000573,,Royal (Saroleastraat),,,17,MovieTheater,1913-08-11,1919,cinema_context_venue_id
+CCNL:B000574,CCNL:Perc583,CCNL,B000574,,Flora,,,17,MovieTheater,1918-10,1923,cinema_context_venue_id
+CCNL:B000575,CCNL:Perc583,CCNL,B000575,,Heerlener Lichtspiel Theater,,,17,MovieTheater,1912,1914,cinema_context_venue_id
+CCNL:B000576,CCNL:Perc583,CCNL,B000576,,Scala,,,17,MovieTheater,1940-10-26,1974-12-27,cinema_context_venue_id
+CCNL:B000577,CCNL:Perc581,CCNL,B000577,,Stadschouwburg,,,17,MovieTheater,1930-10-17,1966,cinema_context_venue_id
+CCNL:B000578,CCNL:Perc582,CCNL,B000578,,Union,,,17,MovieTheater,1912-11-17,1925,cinema_context_venue_id
+CCNL:B000579,CCNL:Perc583,CCNL,B000579,,Universal,,,17,MovieTheater,1924,1939,cinema_context_venue_id
+CCNL:B000580,CCNL:Perc584,CCNL,B000580,,Asta,,,17,MovieTheater,1957,1976,cinema_context_venue_id
+CCNL:B000581,CCNL:Perc585,CCNL,B000581,,Hollandia,,,17,MovieTheater,1950,1952,cinema_context_venue_id
+CCNL:B000582,CCNL:Perc586,CCNL,B000582,,V.I.O.S.,,,17,MovieTheater,1935,1969,cinema_context_venue_id
+CCNL:B000583,CCNL:Perc587,CCNL,B000583,,Casino,,,17,MovieTheater,1911-03-01,1911-12-01,cinema_context_venue_id
+CCNL:B000584,CCNL:Perc588,CCNL,B000584,,Rialto (Spoorstraat),,,17,MovieTheater,1935-03-13,1940,cinema_context_venue_id
+CCNL:B000585,CCNL:Perc589,CCNL,B000585,,Rialto (Julianaplein),,,17,MovieTheater,1968,2001,cinema_context_venue_id
+CCNL:B000586,CCNL:id1297090283463,CCNL,B000586,,Scala,,,17,MovieTheater,1919-10-03,1931,cinema_context_venue_id
+CCNL:B000587,CCNL:Perc591,CCNL,B000587,,Tavenu,,,17,MovieTheater,1913-08-14,1924-12,cinema_context_venue_id
+CCNL:B000588,CCNL:Perc1407,CCNL,B000588,,Tivoli (Molenstraat),,,17,MovieTheater,1920,1979,cinema_context_venue_id
+CCNL:B000589,CCNL:Perc593,CCNL,B000589,,Witte Bioscoop,,,17,MovieTheater,1913-03-18,1967,cinema_context_venue_id
+CCNL:B000590,CCNL:Perc594,CCNL,B000590,,De Kroon,,,17,MovieTheater,1952,1968,cinema_context_venue_id
+CCNL:B000591,CCNL:Perc595,CCNL,B000591,,Casino,,,17,MovieTheater,1922-05,1933,cinema_context_venue_id
+CCNL:B000592,CCNL:Perc596,CCNL,B000592,,Tivoli,,,17,MovieTheater,1928-11-10,1928-11-10,cinema_context_venue_id
+CCNL:B000593,CCNL:Perc597,CCNL,B000593,,Alcazar,,,17,MovieTheater,1919-10-18,1970,cinema_context_venue_id
+CCNL:B000594,CCNL:Perc598,CCNL,B000594,,Centraal,,,17,MovieTheater,1923-02-17,1986-11-15,cinema_context_venue_id
+CCNL:B000595,CCNL:Perc599,CCNL,B000595,,Eerste Helmondsche Bioscoop,,,17,MovieTheater,1911-04-17,1914,cinema_context_venue_id
+CCNL:B000596,CCNL:Perc600,CCNL,B000596,,Scala,,,17,MovieTheater,1914-04-12,1969-05,cinema_context_venue_id
+CCNL:B000597,CCNL:Perc601,CCNL,B000597,,Concertgebouw,,,17,MovieTheater,1933,1985,cinema_context_venue_id
+CCNL:B000598,CCNL:Perc602,CCNL,B000598,,Corso,,,17,MovieTheater,1942,1945,cinema_context_venue_id
+CCNL:B000599,CCNL:id1455725890672,CCNL,B000599,,Eerste Hengeloosche Bioscoop,,,17,MovieTheater,1911,1917-12,cinema_context_venue_id
+CCNL:B000600,CCNL:Perc604,CCNL,B000600,,Mercurius,,,17,MovieTheater,1912,1917-12,cinema_context_venue_id
+CCNL:B000601,CCNL:Perc605,CCNL,B000601,,Palace,,,17,MovieTheater,1914,1985,cinema_context_venue_id
+CCNL:B000602,CCNL:Perc606,CCNL,B000602,,Royal,,,17,MovieTheater,1950-04-13,1987-04,cinema_context_venue_id
+CCNL:B000603,CCNL:Perc607,CCNL,B000603,,City,,,17,MovieTheater,1940,1985,cinema_context_venue_id
+CCNL:B000604,CCNL:Perc608,CCNL,B000604,,Roxy,,,17,MovieTheater,1939,1941,cinema_context_venue_id
+CCNL:B000605,CCNL:Perc609,CCNL,B000605,,Goes,,,17,MovieTheater,1949,1968,cinema_context_venue_id
+CCNL:B000606,CCNL:Perc610,CCNL,B000606,,Bijou,,,17,MovieTheater,1963-05,1985,cinema_context_venue_id
+CCNL:B000607,CCNL:Perc615,CCNL,B000607,,Casino,,,17,MovieTheater,1927,1975,cinema_context_venue_id
+CCNL:B000608,CCNL:Perc612,CCNL,B000608,,Centraal,,,17,MovieTheater,1931,1940,cinema_context_venue_id
+CCNL:B000609,CCNL:Perc613,CCNL,B000609,,Churchill,,,17,MovieTheater,1948,1986-06-13,cinema_context_venue_id
+CCNL:B000610,CCNL:Perc612,CCNL,B000610,,City,,,17,MovieTheater,1941,2014-10-16,cinema_context_venue_id
+CCNL:B000611,CCNL:Perc615,CCNL,B000611,,Euro Cinema,,,17,MovieTheater,1976,2014-10-16,cinema_context_venue_id
+CCNL:B000612,CCNL:Perc613,CCNL,B000612,,Flora,,,17,MovieTheater,1919,1947,cinema_context_venue_id
+CCNL:B000613,CCNL:Perc617,CCNL,B000613,,New York,,,17,MovieTheater,1913-07,1935,cinema_context_venue_id
+CCNL:B000614,CCNL:Perc617,CCNL,B000614,,Rex,,,17,MovieTheater,1936,1984-03-31,cinema_context_venue_id
+CCNL:B000615,CCNL:Perc619,CCNL,B000615,,De Haan,,,17,MovieTheater,1936,1980,cinema_context_venue_id
+CCNL:B000616,CCNL:Perc619,CCNL,B000616,,Eerste Wieringer Bioscooponderneming,,,17,MovieTheater,1924,1935,cinema_context_venue_id
+CCNL:B000617,CCNL:Perc621,CCNL,B000617,,America,,,17,MovieTheater,1949,1962,cinema_context_venue_id
+CCNL:B000618,CCNL:Perc622,CCNL,B000618,,Harmonie,,,17,MovieTheater,1939,1950,cinema_context_venue_id
+CCNL:B000619,CCNL:Perc623,CCNL,B000619,,Emma (Heisterberg 35),,,17,MovieTheater,1918-12,1936,cinema_context_venue_id
+CCNL:B000621,CCNL:Perc625,CCNL,B000621,,Luxor,,,17,MovieTheater,1919-09,1969,cinema_context_venue_id
+CCNL:B000622,CCNL:Perc626,CCNL,B000622,,Palace,,,17,MovieTheater,1932,1964,cinema_context_venue_id
+CCNL:B000623,CCNL:Perc627,CCNL,B000623,,Royal,,,17,MovieTheater,1936,1985,cinema_context_venue_id
+CCNL:B000624,CCNL:Perc627,CCNL,B000624,,Witte Bioscoop,,,17,MovieTheater,1912-05-01,1935,cinema_context_venue_id
+CCNL:B000625,CCNL:Perc629,CCNL,B000625,,De Zwaan,,,17,MovieTheater,1954,1958,cinema_context_venue_id
+CCNL:B000626,CCNL:Perc630,CCNL,B000626,,Royal,,,17,MovieTheater,1942,1966,cinema_context_venue_id
+CCNL:B000627,CCNL:Perc631,CCNL,B000627,,Luxor,,,17,MovieTheater,1942,1942,cinema_context_venue_id
+CCNL:B000628,CCNL:Perc634,CCNL,B000628,,Hoogezandster Bioscoop,,,17,MovieTheater,1912-11-11,1967,cinema_context_venue_id
+CCNL:B000629,CCNL:Perc635,CCNL,B000629,,Dorpshuis,,,17,MovieTheater,1955,1985,cinema_context_venue_id
+CCNL:B000630,CCNL:Perc636,CCNL,B000630,,Modern,,,17,MovieTheater,1911-07-15,1917-12,cinema_context_venue_id
+CCNL:B000631,CCNL:Perc636,CCNL,B000631,,Royal,,,17,MovieTheater,1918-03-27,1926-11,cinema_context_venue_id
+CCNL:B000632,CCNL:Perc636,CCNL,B000632,,Victoria,,,17,MovieTheater,1926-12-24,2003-06,cinema_context_venue_id
+CCNL:B000633,CCNL:Perc649,CCNL,B000633,,Wilson,,,17,MovieTheater,1924-11-24,1945,cinema_context_venue_id
+CCNL:B000634,CCNL:Perc649,CCNL,B000634,,Winston,,,17,MovieTheater,1946,2000-04-02,cinema_context_venue_id
+CCNL:B000635,CCNL:Perc641,CCNL,B000635,,Centraal,,,17,MovieTheater,1937,1966,cinema_context_venue_id
+CCNL:B000636,CCNL:Perc642,CCNL,B000636,,Apollo,,,17,MovieTheater,1919,1988,cinema_context_venue_id
+CCNL:B000637,CCNL:Perc643,CCNL,B000637,,Royal,,,17,MovieTheater,1956,1965,cinema_context_venue_id
+CCNL:B000638,CCNL:Perc645,CCNL,B000638,,De Koning van Engeland,,,17,MovieTheater,1940,2007-04-25,cinema_context_venue_id
+CCNL:B000639,CCNL:Perc646,CCNL,B000639,,Novum,,,17,MovieTheater,1913,1915-12,cinema_context_venue_id
+CCNL:B000640,CCNL:Perc647,CCNL,B000640,,Odeon (Coehoornstraat),,,17,MovieTheater,1912,1914-12,cinema_context_venue_id
+CCNL:B000641,CCNL:Perc335,CCNL,B000641,,Palace,,,17,MovieTheater,1913-05-03,1920,cinema_context_venue_id
+CCNL:B000642,CCNL:Perc649,CCNL,B000642,,Frisia,,,17,MovieTheater,1918-11,1924-10,cinema_context_venue_id
+CCNL:B000643,CCNL:Perc545,CCNL,B000643,,Scala,,,17,MovieTheater,1920-06-25,1928-06-15,cinema_context_venue_id
+CCNL:B000644,CCNL:Perc651,CCNL,B000644,,Familie Bioscoop,,,17,MovieTheater,1912,1914-12,cinema_context_venue_id
+CCNL:B000645,CCNL:Perc612,CCNL,B000645,,Harmonie,,,17,MovieTheater,1911,1914-12,cinema_context_venue_id
+CCNL:B000646,CCNL:Perc512,CCNL,B000646,,Bioscope-Theater,,,17,MovieTheater,1908-08-07,1912-02-29,cinema_context_venue_id
+CCNL:B000647,CCNL:Perc654,CCNL,B000647,,Groninger Bioscope-Theater,,,17,MovieTheater,1910-08-09,1913-05-15,cinema_context_venue_id
+CCNL:B000648,CCNL:Perc510,CCNL,B000648,,Apollo,,,17,MovieTheater,1909,1917-05-03,cinema_context_venue_id
+CCNL:B000649,CCNL:Perc656,CCNL,B000649,,Parkzicht,,,17,MovieTheater,1912-12-11,1913-12,cinema_context_venue_id
+CCNL:B000650,CCNL:Perc657,CCNL,B000650,,Flora,,,17,MovieTheater,1931-04-11,1931-10-26,cinema_context_venue_id
+CCNL:B000651,CCNL:Perc658,CCNL,B000651,,City,,,17,MovieTheater,1956,1985,cinema_context_venue_id
+CCNL:B000652,CCNL:Perc659,CCNL,B000652,,Terwisga,,,17,MovieTheater,1942,1946,cinema_context_venue_id
+CCNL:B000653,CCNL:Perc660,CCNL,B000653,,Tolhuis,,,17,MovieTheater,1947,1955,cinema_context_venue_id
+CCNL:B000654,CCNL:Perc661,CCNL,B000654,,Apollo,,,17,MovieTheater,1948,2006-10-04,cinema_context_venue_id
+CCNL:B000655,CCNL:Perc662,CCNL,B000655,,Royal,,,17,MovieTheater,1939,1940,cinema_context_venue_id
+CCNL:B000656,CCNL:Perc663,CCNL,B000656,,Stadsgehoorzaal,,,17,MovieTheater,1911,1945,cinema_context_venue_id
+CCNL:B000657,CCNL:Perc664,CCNL,B000657,,City,,,17,MovieTheater,1939,1994,cinema_context_venue_id
+CCNL:B000658,CCNL:Perc665,CCNL,B000658,,Royal,,,17,MovieTheater,1913,1915-12,cinema_context_venue_id
+CCNL:B000659,CCNL:Perc666,CCNL,B000659,,Musica,,,17,MovieTheater,1960-03-25,1980,cinema_context_venue_id
+CCNL:B000660,CCNL:Perc667,CCNL,B000660,,Nova,,,17,MovieTheater,1936,1980,cinema_context_venue_id
+CCNL:B000661,CCNL:Perc668,CCNL,B000661,,Paviljoen Bioscoop,,,17,MovieTheater,1928,1929,cinema_context_venue_id
+CCNL:B000662,CCNL:Perc669,CCNL,B000662,,Het Centrum,,,17,MovieTheater,1949-02-01,1970,cinema_context_venue_id
+CCNL:B000663,CCNL:Perc670,CCNL,B000663,,Capitol,,,17,MovieTheater,1932,1936,cinema_context_venue_id
+CCNL:B000664,CCNL:Perc671,CCNL,B000664,,Hollandia (Markt),,,17,MovieTheater,1917,1964,cinema_context_venue_id
+CCNL:B000665,CCNL:Perc672,CCNL,B000665,,Hollandia (Akerstraat),,,17,MovieTheater,1928,1945,cinema_context_venue_id
+CCNL:B000666,CCNL:Perc673,CCNL,B000666,,Roxy,,,17,MovieTheater,1946,1965,cinema_context_venue_id
+CCNL:B000667,CCNL:Perc673,CCNL,B000667,,Tonhalle Bioscoop,,,17,MovieTheater,1912,1945,cinema_context_venue_id
+CCNL:B000668,CCNL:Perc675,CCNL,B000668,,Koster,,,17,MovieTheater,1947,1966,cinema_context_venue_id
+CCNL:B000669,CCNL:Perc676,CCNL,B000669,,Astra,,,17,MovieTheater,1958-12,1958-12,cinema_context_venue_id
+CCNL:B000670,CCNL:Perc677,CCNL,B000670,,Hollandia,,,17,MovieTheater,1942,1958,cinema_context_venue_id
+CCNL:B000671,CCNL:Perc678,CCNL,B000671,,Wieringen,,,17,MovieTheater,1935,1935,cinema_context_venue_id
+CCNL:B000672,CCNL:Perc679,CCNL,B000672,,Van Leuven,,,17,MovieTheater,1949,1952,cinema_context_venue_id
+CCNL:B000673,CCNL:Perc680,CCNL,B000673,,Centraal,,,17,MovieTheater,1920-02-12,1985,cinema_context_venue_id
+CCNL:B000674,CCNL:Perc681,CCNL,B000674,,Lumière,,,17,MovieTheater,1948-12-18,1968,cinema_context_venue_id
+CCNL:B000675,CCNL:Perc682,CCNL,B000675,,Singer Concertzaal,,,17,MovieTheater,1971,1985,cinema_context_venue_id
+CCNL:B000676,CCNL:Perc683,CCNL,B000676,,Corso,,,17,MovieTheater,1937,1998,cinema_context_venue_id
+CCNL:B000677,CCNL:Perc684,CCNL,B000677,,Mercurius,,,17,MovieTheater,1942,1952,cinema_context_venue_id
+CCNL:B000678,CCNL:Perc685,CCNL,B000678,,City,,,17,MovieTheater,1953,1985,cinema_context_venue_id
+CCNL:B000679,CCNL:Perc685,CCNL,B000679,,Kunstmin,,,17,MovieTheater,1929,1952,cinema_context_venue_id
+CCNL:B000680,CCNL:Perc687,CCNL,B000680,,Het Centrum,,,17,MovieTheater,1950,1967,cinema_context_venue_id
+CCNL:B000681,CCNL:Perc688,CCNL,B000681,,Friso Bioscoop,,,17,MovieTheater,1910-03-26,1928-06,cinema_context_venue_id
+CCNL:B000682,CCNL:Perc1301,CCNL,B000682,,Harmonie,,,17,MovieTheater,1929,1976,cinema_context_venue_id
+CCNL:B000683,CCNL:Perc690,CCNL,B000683,,Leeuwarder Bioscoop,,,17,MovieTheater,1915-02-19,1977-12-31,cinema_context_venue_id
+CCNL:B000684,CCNL:Perc691,CCNL,B000684,,Metropole,,,17,MovieTheater,1913-06-11,1913-11-12,cinema_context_venue_id
+CCNL:B000685,CCNL:Perc692,CCNL,B000685,,Cinema Palace,,,17,MovieTheater,1916,1994,cinema_context_venue_id
+CCNL:B000686,CCNL:Perc688,CCNL,B000686,,Tivoli,,,17,MovieTheater,1928-07-13,1928-07-13,cinema_context_venue_id
+CCNL:B000688,CCNL:Perc695,CCNL,B000688,,Camera,,,17,MovieTheater,1963,1982,cinema_context_venue_id
+CCNL:B000689,CCNL:Perc695,CCNL,B000689,,Casino,,,17,MovieTheater,1920-09-10,1962,cinema_context_venue_id
+CCNL:B000690,CCNL:Perc701,CCNL,B000690,,City,,,17,MovieTheater,1925-12-11,1933,cinema_context_venue_id
+CCNL:B000691,CCNL:Perc698,CCNL,B000691,,Imperial Elite Bioscoop,,,17,MovieTheater,1909-05-01,1918-07-15,cinema_context_venue_id
+CCNL:B000692,CCNL:Perc699,CCNL,B000692,,Lido,,,17,MovieTheater,1934-11-15,1934-11-15,cinema_context_venue_id
+CCNL:B000693,CCNL:Perc698,CCNL,B000693,,Luxor,,,17,MovieTheater,1918-08-16,2005,cinema_context_venue_id
+CCNL:B000694,CCNL:Perc701,CCNL,B000694,,Rejo,,,17,MovieTheater,1920-07-01,1925,cinema_context_venue_id
+CCNL:B000695,CCNL:Perc701,CCNL,B000695,,Rex,,,17,MovieTheater,1938-02-25,1994,cinema_context_venue_id
+CCNL:B000696,CCNL:Perc701,CCNL,B000696,,Roxy,,,17,MovieTheater,1934-02-01,1938-01-31,cinema_context_venue_id
+CCNL:B000697,CCNL:Perc699,CCNL,B000697,,Studio,,,17,MovieTheater,1959-12-17,1959-12-17,cinema_context_venue_id
+CCNL:B000698,CCNL:Perc705,CCNL,B000698,,Trianon,,,17,MovieTheater,1927-08-19,1927-08-19,cinema_context_venue_id
+CCNL:B000699,CCNL:Perc701,CCNL,B000699,,Familie Bioscoop,,,17,MovieTheater,1914-10-29,1915-05-31,cinema_context_venue_id
+CCNL:B000700,CCNL:Perc701,CCNL,B000700,,Thalia,,,17,MovieTheater,1915-08-06,1920-06-30,cinema_context_venue_id
+CCNL:B000701,CCNL:Perc709,CCNL,B000701,,Royal,,,17,MovieTheater,1912-11-23,1914,cinema_context_venue_id
+CCNL:B000702,CCNL:Perc710,CCNL,B000702,,Bioscope Moderne,,,17,MovieTheater,1911-10-28,1913-03-31,cinema_context_venue_id
+CCNL:B000703,CCNL:Perc695,CCNL,B000703,,Rembrandt,,,17,MovieTheater,1919-04-05,1920-08-02,cinema_context_venue_id
+CCNL:B000704,CCNL:Perc715,CCNL,B000704,,Americain,,,17,MovieTheater,1913-03-15,1921-07-31,cinema_context_venue_id
+CCNL:B000705,CCNL:Perc715,CCNL,B000705,,Hollandia,,,17,MovieTheater,1917-03-29,1923-03,cinema_context_venue_id
+CCNL:B000706,CCNL:Perc715,CCNL,B000706,,Apollo,,,17,MovieTheater,1923-06-30,1924-03,cinema_context_venue_id
+CCNL:B000708,CCNL:Perc716,CCNL,B000708,,Americain,,,17,MovieTheater,1936,1937,cinema_context_venue_id
+CCNL:B000709,CCNL:Perc717,CCNL,B000709,,Amicitia,,,17,MovieTheater,1942,1985,cinema_context_venue_id
+CCNL:B000710,CCNL:Perc718,CCNL,B000710,,Alpha,,,17,MovieTheater,1977,2013-01-14,cinema_context_venue_id
+CCNL:B000711,CCNL:Perc719,CCNL,B000711,,Jansen,,,17,MovieTheater,1963,1970,cinema_context_venue_id
+CCNL:B000712,CCNL:Perc720,CCNL,B000712,,Nutsgebouw,,,17,MovieTheater,1942,1965,cinema_context_venue_id
+CCNL:B000713,CCNL:Perc721,CCNL,B000713,,De Industrie,,,17,MovieTheater,1951,1968,cinema_context_venue_id
+CCNL:B000714,CCNL:Perc722,CCNL,B000714,,De Koppelpaarden,,,17,MovieTheater,1949,1950,cinema_context_venue_id
+CCNL:B000715,CCNL:Perc723,CCNL,B000715,,Luxor,,,17,MovieTheater,1938,1968,cinema_context_venue_id
+CCNL:B000716,CCNL:Perc724,CCNL,B000716,,Cinema,,,17,MovieTheater,1941,1968,cinema_context_venue_id
+CCNL:B000717,CCNL:Perc726,CCNL,B000717,,De Nieuwe Bioscoop,,,17,MovieTheater,1932,1970,cinema_context_venue_id
+CCNL:B000718,CCNL:Perc726,CCNL,B000718,,Schouwburg-bioscoop,,,17,MovieTheater,1975,1994,cinema_context_venue_id
+CCNL:B000719,CCNL:Perc727,CCNL,B000719,,Concordia (A),,,17,MovieTheater,1928,1929,cinema_context_venue_id
+CCNL:B000720,CCNL:Perc728,CCNL,B000720,,Concordia (B),,,17,MovieTheater,1949,1951,cinema_context_venue_id
+CCNL:B000721,CCNL:Perc729,CCNL,B000721,,Cinema Royal,,,17,MovieTheater,1920,1929,cinema_context_venue_id
+CCNL:B000722,CCNL:Perc730,CCNL,B000722,,Witte Bioscoop,,,17,MovieTheater,1933,1933,cinema_context_venue_id
+CCNL:B000723,CCNL:Perc731,CCNL,B000723,,Luxor,,,17,MovieTheater,1930,1965,cinema_context_venue_id
+CCNL:B000724,CCNL:Perc732,CCNL,B000724,,Rex,,,17,MovieTheater,1952,1967,cinema_context_venue_id
+CCNL:B000725,CCNL:Perc733,CCNL,B000725,,City,,,17,MovieTheater,1950,1970,cinema_context_venue_id
+CCNL:B000726,CCNL:Perc734,CCNL,B000726,,Harmonie,,,17,MovieTheater,1948,1969,cinema_context_venue_id
+CCNL:B000727,CCNL:Perc735,CCNL,B000727,,De Gouden Leeuw,,,17,MovieTheater,1948,1965,cinema_context_venue_id
+CCNL:B000728,CCNL:Perc736,CCNL,B000728,,Corso,,,17,MovieTheater,1937,1985,cinema_context_venue_id
+CCNL:B000729,CCNL:Perc739,CCNL,B000729,,City,,,17,MovieTheater,1932,1934,cinema_context_venue_id
+CCNL:B000730,CCNL:Perc739,CCNL,B000730,,Flora,,,17,MovieTheater,1927,1932,cinema_context_venue_id
+CCNL:B000731,CCNL:Perc739,CCNL,B000731,,Luxor,,,17,MovieTheater,1936,1969,cinema_context_venue_id
+CCNL:B000732,CCNL:Perc739,CCNL,B000732,,Maasstad Theater,,,17,MovieTheater,1934,1934,cinema_context_venue_id
+CCNL:B000734,CCNL:Perc747,CCNL,B000734,,Festival Theater,,,17,MovieTheater,1967,1985,cinema_context_venue_id
+CCNL:B000735,CCNL:Perc748,CCNL,B000735,,Gala Bioscoop,,,17,MovieTheater,1910-10-17,1912,cinema_context_venue_id
+CCNL:B000736,CCNL:Perc744,CCNL,B000736,,Lux,,,17,MovieTheater,1948-03-27,1972-03-29,cinema_context_venue_id
+CCNL:B000737,CCNL:Perc748,CCNL,B000737,,Mabi Theater,,,17,MovieTheater,1930-11-13,1994-09-25,cinema_context_venue_id
+CCNL:B000738,CCNL:Perc747,CCNL,B000738,,Palace,,,17,MovieTheater,1927-09-10,2005-02-10,cinema_context_venue_id
+CCNL:B000739,CCNL:Perc748,CCNL,B000739,,Cinema Pathé,,,17,MovieTheater,1913,1930-04-29,cinema_context_venue_id
+CCNL:B000740,CCNL:Perc749,CCNL,B000740,,Royal,,,17,MovieTheater,1913-12-06,1985-06-26,cinema_context_venue_id
+CCNL:B000741,CCNL:Perc750,CCNL,B000741,,De Sphinx,,,17,MovieTheater,1914,1932,cinema_context_venue_id
+CCNL:B000742,CCNL:Perc747,CCNL,B000742,,Studio,,,17,MovieTheater,1965,1985,cinema_context_venue_id
+CCNL:B000743,CCNL:Perc752,CCNL,B000743,,Victoria,,,17,MovieTheater,1947,1966,cinema_context_venue_id
+CCNL:B000744,CCNL:Perc753,CCNL,B000744,,Cinema,,,17,MovieTheater,1911-12-30,1914,cinema_context_venue_id
+CCNL:B000745,CCNL:Perc754,CCNL,B000745,,Moderne,,,17,MovieTheater,1913-11-23,1915,cinema_context_venue_id
+CCNL:B000746,CCNL:Perc756,CCNL,B000746,,Geusebroek,,,17,MovieTheater,1929,1930,cinema_context_venue_id
+CCNL:B000747,CCNL:Perc756,CCNL,B000747,,Royal,,,17,MovieTheater,1931,1933,cinema_context_venue_id
+CCNL:B000748,CCNL:Perc1389,CCNL,B000748,,Scala (B),,,17,MovieTheater,1938,1985,cinema_context_venue_id
+CCNL:B000749,CCNL:Perc758,CCNL,B000749,,Mebio,,,17,MovieTheater,1938-12-23,1965-12-01,cinema_context_venue_id
+CCNL:B000750,CCNL:Perc759,CCNL,B000750,,Luxor (Kleine Oever),,,17,MovieTheater,1933,1979-06,cinema_context_venue_id
+CCNL:B000751,CCNL:Perc759,CCNL,B000751,,Meppeler Bioscoop,,,17,MovieTheater,1915,1932,cinema_context_venue_id
+CCNL:B000752,CCNL:Perc761,CCNL,B000752,,Concertzaal,,,17,MovieTheater,1948,1948,cinema_context_venue_id
+CCNL:B000753,CCNL:Perc1396,CCNL,B000753,,Bio Big,,,17,MovieTheater,1949,1965,cinema_context_venue_id
+CCNL:B000755,CCNL:Perc764,CCNL,B000755,,City (Lange Noordstraat),,,17,MovieTheater,1934,1940,cinema_context_venue_id
+CCNL:B000756,CCNL:Perc765,CCNL,B000756,,City (Lange Delft),,,17,MovieTheater,1960-05,1983-05-01,cinema_context_venue_id
+CCNL:B000757,CCNL:Perc766,CCNL,B000757,,Electro Bioscoop,,,17,MovieTheater,1911-04-15,1991-10-31,cinema_context_venue_id
+CCNL:B000758,CCNL:Perc764,CCNL,B000758,,Flora,,,17,MovieTheater,1920-09-16,1933,cinema_context_venue_id
+CCNL:B000759,CCNL:Perc768,CCNL,B000759,,Schouwburg,,,17,MovieTheater,1917,1959,cinema_context_venue_id
+CCNL:B000760,CCNL:Perc1451,CCNL,B000760,,Schuttershof,,,17,MovieTheater,1910,1925,cinema_context_venue_id
+CCNL:B000761,CCNL:Perc770,CCNL,B000761,,Meyer,,,17,MovieTheater,1948,1998,cinema_context_venue_id
+CCNL:B000762,CCNL:Perc771,CCNL,B000762,,Luxor,,,17,MovieTheater,1948,1952,cinema_context_venue_id
+CCNL:B000763,CCNL:Perc771,CCNL,B000763,,Royal,,,17,MovieTheater,1953,1985,cinema_context_venue_id
+CCNL:B000764,CCNL:Perc773,CCNL,B000764,,Nova,,,17,MovieTheater,1949,1963,cinema_context_venue_id
+CCNL:B000765,CCNL:Perc774,CCNL,B000765,,De Vereniging,,,17,MovieTheater,1959,1967,cinema_context_venue_id
+CCNL:B000766,CCNL:Perc775,CCNL,B000766,,De Posthoorn,,,17,MovieTheater,1948,1960,cinema_context_venue_id
+CCNL:B000767,CCNL:Perc776,CCNL,B000767,,Odeon,,,17,MovieTheater,1948,1968,cinema_context_venue_id
+CCNL:B000768,CCNL:Perc777,CCNL,B000768,,Irene,,,17,MovieTheater,1948,1960,cinema_context_venue_id
+CCNL:B000769,CCNL:Perc778,CCNL,B000769,,De Boer,,,17,MovieTheater,1930,1939-01-08,cinema_context_venue_id
+CCNL:B000770,CCNL:Perc779,CCNL,B000770,,De IJzeren Klap,,,17,MovieTheater,1942-11,1981,cinema_context_venue_id
+CCNL:B000771,CCNL:Perc780,CCNL,B000771,,Concertzaal Bioscoop,,,17,MovieTheater,1936,1973,cinema_context_venue_id
+CCNL:B000772,CCNL:Perc781,CCNL,B000772,,Harmonie,,,17,MovieTheater,1948,1964,cinema_context_venue_id
+CCNL:B000773,CCNL:Perc782,CCNL,B000773,,Luxor,,,17,MovieTheater,1928,1985,cinema_context_venue_id
+CCNL:B000774,CCNL:Perc783,CCNL,B000774,,Hollandia,,,17,MovieTheater,1942,1964,cinema_context_venue_id
+CCNL:B000775,CCNL:Perc784,CCNL,B000775,,Americain,,,17,MovieTheater,1927,1957,cinema_context_venue_id
+CCNL:B000776,CCNL:Perc785,CCNL,B000776,,City,,,17,MovieTheater,1939,1970,cinema_context_venue_id
+CCNL:B000777,CCNL:Perc786,CCNL,B000777,,Hollandia,,,17,MovieTheater,1942,1945,cinema_context_venue_id
+CCNL:B000778,CCNL:Perc787,CCNL,B000778,,Sporthotel,,,17,MovieTheater,1960,1970,cinema_context_venue_id
+CCNL:B000779,CCNL:Perc788,CCNL,B000779,,Centraal,,,17,MovieTheater,1929,1936,cinema_context_venue_id
+CCNL:B000780,CCNL:Perc789,CCNL,B000780,,Tivoli,,,17,MovieTheater,1942,1985,cinema_context_venue_id
+CCNL:B000781,CCNL:Perc790,CCNL,B000781,,Oosterhof,,,17,MovieTheater,1942,1965,cinema_context_venue_id
+CCNL:B000782,CCNL:Perc791,CCNL,B000782,,Casino,,,17,MovieTheater,1948,1954,cinema_context_venue_id
+CCNL:B000783,CCNL:Perc792,CCNL,B000783,,Lido,,,17,MovieTheater,1955,1985,cinema_context_venue_id
+CCNL:B000784,CCNL:Perc793,CCNL,B000784,,R.D.B. Theater,,,17,MovieTheater,1934,1935,cinema_context_venue_id
+CCNL:B000785,CCNL:Perc793,CCNL,B000785,,Royal,,,17,MovieTheater,1936,1985,cinema_context_venue_id
+CCNL:B000786,CCNL:Perc795,CCNL,B000786,,De Zwaan,,,17,MovieTheater,1948,1967,cinema_context_venue_id
+CCNL:B000787,CCNL:Perc796,CCNL,B000787,,Apollo,,,17,MovieTheater,1955,1976,cinema_context_venue_id
+CCNL:B000788,CCNL:Perc797,CCNL,B000788,,Schippershuis,,,17,MovieTheater,1950,1966,cinema_context_venue_id
+CCNL:B000789,CCNL:Perc798,CCNL,B000789,,De Veluwe,,,17,MovieTheater,1942,1952,cinema_context_venue_id
+CCNL:B000790,CCNL:Perc799,CCNL,B000790,,Astoria,,,17,MovieTheater,1928,1931,cinema_context_venue_id
+CCNL:B000791,CCNL:Perc1267,CCNL,B000791,,Veron,,,17,MovieTheater,1949,1967,cinema_context_venue_id
+CCNL:B000792,CCNL:Perc801,CCNL,B000792,,Luxor,,,17,MovieTheater,1942,1946,cinema_context_venue_id
+CCNL:B000793,CCNL:Perc802,CCNL,B000793,,Nutsgebouw,,,17,MovieTheater,1950,1952,cinema_context_venue_id
+CCNL:B000794,CCNL:Perc803,CCNL,B000794,,Aloysius,,,17,MovieTheater,1946,1948-12,cinema_context_venue_id
+CCNL:B000795,CCNL:Perc804,CCNL,B000795,,Asta,,,17,MovieTheater,1946,1968,cinema_context_venue_id
+CCNL:B000796,CCNL:Perc813,CCNL,B000796,,Carolus,,,17,MovieTheater,1955,2016-10-31,cinema_context_venue_id
+CCNL:B000797,CCNL:Perc806,CCNL,B000797,,Centrum (Veemarkt),,,17,MovieTheater,1948,1954,cinema_context_venue_id
+CCNL:B000798,CCNL:Perc807,CCNL,B000798,,Centrum (Houtstraat),,,17,MovieTheater,1960,2005-10,cinema_context_venue_id
+CCNL:B000799,CCNL:Perc808,CCNL,B000799,,Chicago,,,17,MovieTheater,1912-05-11,1944-02-22,cinema_context_venue_id
+CCNL:B000800,CCNL:Perc809,CCNL,B000800,,City,,,17,MovieTheater,1935-11,1944-02-22,cinema_context_venue_id
+CCNL:B000801,CCNL:Perc810,CCNL,B000801,,Corso,,,17,MovieTheater,1948,1968,cinema_context_venue_id
+CCNL:B000802,CCNL:Perc815,CCNL,B000802,,Familie Bioscoop (Grootestraat),,,17,MovieTheater,1912-01-01,1913,cinema_context_venue_id
+CCNL:B000803,CCNL:Perc812,CCNL,B000803,,Luxor (Brugmanstraat),,,17,MovieTheater,1929,1934,cinema_context_venue_id
+CCNL:B000804,CCNL:Perc819,CCNL,B000804,,Luxor (Bloemerstraat),,,17,MovieTheater,1955,1985,cinema_context_venue_id
+CCNL:B000805,CCNL:Perc804,CCNL,B000805,,Metro Bio,,,17,MovieTheater,1969,1972,cinema_context_venue_id
+CCNL:B000806,CCNL:Perc815,CCNL,B000806,,Nieuw Nijmeegsch Bioscooptheater,,,17,MovieTheater,1909-11-26,1911-12-31,cinema_context_venue_id
+CCNL:B000807,CCNL:Perc816,CCNL,B000807,,Olympia,,,17,MovieTheater,1919,1944,cinema_context_venue_id
+CCNL:B000808,CCNL:Perc817,CCNL,B000808,,Scala (Eiermarkt),,,17,MovieTheater,1946,1957,cinema_context_venue_id
+CCNL:B000809,CCNL:Perc818,CCNL,B000809,,De Vereeniging,,,17,MovieTheater,1913,1955,cinema_context_venue_id
+CCNL:B000810,CCNL:Perc819,CCNL,B000810,,Studio,,,17,MovieTheater,1960,1985,cinema_context_venue_id
+CCNL:B000811,CCNL:Perc820,CCNL,B000811,,"Kinematophoon, Nijmeegsch Bioscooptheater",,,17,MovieTheater,1908-11-28,1909-11,cinema_context_venue_id
+CCNL:B000812,CCNL:Perc821,CCNL,B000812,,Bio Theater,,,17,MovieTheater,1912-08-18,1914-12,cinema_context_venue_id
+CCNL:B000813,CCNL:Perc822,CCNL,B000813,,Rex,,,17,MovieTheater,1939,1968,cinema_context_venue_id
+CCNL:B000814,CCNL:Perc823,CCNL,B000814,,Luxor,,,17,MovieTheater,1954,1971,cinema_context_venue_id
+CCNL:B000815,CCNL:Perc824,CCNL,B000815,,De Zwaan,,,17,MovieTheater,1948,1953,cinema_context_venue_id
+CCNL:B000816,CCNL:Perc825,CCNL,B000816,,City,,,17,MovieTheater,1935,1964,cinema_context_venue_id
+CCNL:B000817,CCNL:Perc825,CCNL,B000817,,Harmonie,,,17,MovieTheater,1917,1934,cinema_context_venue_id
+CCNL:B000818,CCNL:Perc828,CCNL,B000818,,Kunstkring,,,17,MovieTheater,1948,1980,cinema_context_venue_id
+CCNL:B000819,CCNL:Perc828,CCNL,B000819,,Nieuwe Bioscoop,,,17,MovieTheater,1938,1947,cinema_context_venue_id
+CCNL:B000820,CCNL:Perc828,CCNL,B000820,,Witte Bioscoop,,,17,MovieTheater,1918,1929,cinema_context_venue_id
+CCNL:B000821,CCNL:Perc830,CCNL,B000821,,De Brink,,,17,MovieTheater,1965,1985,cinema_context_venue_id
+CCNL:B000822,CCNL:Perc832,CCNL,B000822,,E.B.O. Theater,,,17,MovieTheater,1953,1968,cinema_context_venue_id
+CCNL:B000823,CCNL:Perc832,CCNL,B000823,,Luxor,,,17,MovieTheater,1969,2001-09,cinema_context_venue_id
+CCNL:B000824,CCNL:Perc832,CCNL,B000824,,Keur Bioscoop (Molenstraat),,,17,MovieTheater,1916-11-12,1952,cinema_context_venue_id
+CCNL:B000825,CCNL:Perc834,CCNL,B000825,,Rex,,,17,MovieTheater,1954,1965,cinema_context_venue_id
+CCNL:B000826,CCNL:Perc835,CCNL,B000826,,De Zon,,,17,MovieTheater,1962,1969,cinema_context_venue_id
+CCNL:B000827,CCNL:Perc836,CCNL,B000827,,Beurs Bioscoop,,,17,MovieTheater,1932,1944-09,cinema_context_venue_id
+CCNL:B000828,CCNL:Perc837,CCNL,B000828,,Ledel Theater,,,17,MovieTheater,1946,1985,cinema_context_venue_id
+CCNL:B000830,CCNL:Perc838,CCNL,B000830,,Luxor,,,17,MovieTheater,1923-11,1965,cinema_context_venue_id
+CCNL:B000831,CCNL:Perc840,CCNL,B000831,,De Pannehoef,,,17,MovieTheater,1969,1985,cinema_context_venue_id
+CCNL:B000832,CCNL:Perc841,CCNL,B000832,,De Zon,,,17,MovieTheater,1932,1965,cinema_context_venue_id
+CCNL:B000833,CCNL:Perc842,CCNL,B000833,,De Man,,,17,MovieTheater,1949,1962,cinema_context_venue_id
+CCNL:B000834,CCNL:Perc843,CCNL,B000834,,Centrum,,,17,MovieTheater,1950,1959,cinema_context_venue_id
+CCNL:B000835,CCNL:Perc844,CCNL,B000835,,Odemarus,,,17,MovieTheater,1957,1965,cinema_context_venue_id
+CCNL:B000836,CCNL:Perc845,CCNL,B000836,,Witte Bioscoop,,,17,MovieTheater,1918-04-09,1927,cinema_context_venue_id
+CCNL:B000837,CCNL:Perc845,CCNL,B000837,,De Schuur,,,17,MovieTheater,1928,1932,cinema_context_venue_id
+CCNL:B000838,CCNL:Perc847,CCNL,B000838,,Luxor,,,17,MovieTheater,1932-09-03,1965-03-01,cinema_context_venue_id
+CCNL:B000839,CCNL:Perc848,CCNL,B000839,,Royal (Bram van den Berghstraat),,,17,MovieTheater,1931-12-18,1978-03-31,cinema_context_venue_id
+CCNL:B000840,CCNL:Perc849,CCNL,B000840,,Victoria,,,17,MovieTheater,1947,1961,cinema_context_venue_id
+CCNL:B000841,CCNL:Perc850,CCNL,B000841,,Arti,,,17,MovieTheater,1942,1985,cinema_context_venue_id
+CCNL:B000842,CCNL:Perc852,CCNL,B000842,,Verenigingsgebouw,,,17,MovieTheater,1952,1965,cinema_context_venue_id
+CCNL:B000843,CCNL:Perc854,CCNL,B000843,,Centrum,,,17,MovieTheater,1950,1955,cinema_context_venue_id
+CCNL:B000844,CCNL:Perc854,CCNL,B000844,,Thalia,,,17,MovieTheater,1955,1974,cinema_context_venue_id
+CCNL:B000845,CCNL:Perc855,CCNL,B000845,,Rovo,,,17,MovieTheater,1948,1964,cinema_context_venue_id
+CCNL:B000846,CCNL:Perc856,CCNL,B000846,,Odeon,,,17,MovieTheater,1932,1932,cinema_context_venue_id
+CCNL:B000847,CCNL:Perc857,CCNL,B000847,,Maxwill,,,17,MovieTheater,1958,1968,cinema_context_venue_id
+CCNL:B000848,CCNL:Perc858,CCNL,B000848,,Luxor,,,17,MovieTheater,1942,1955,cinema_context_venue_id
+CCNL:B000849,CCNL:Perc859,CCNL,B000849,,Rembrandt,,,17,MovieTheater,1949,1966,cinema_context_venue_id
+CCNL:B000850,CCNL:Perc860,CCNL,B000850,,Schinkel,,,17,MovieTheater,1913-11-21,1983,cinema_context_venue_id
+CCNL:B000851,CCNL:Perc861,CCNL,B000851,,Puttens Theater,,,17,MovieTheater,1942,1944,cinema_context_venue_id
+CCNL:B000852,CCNL:Perc862,CCNL,B000852,,Stroud,,,17,MovieTheater,1955,1967,cinema_context_venue_id
+CCNL:B000853,CCNL:Perc863,CCNL,B000853,,Wapen van Raalte,,,17,MovieTheater,1942,1966,cinema_context_venue_id
+CCNL:B000854,CCNL:Perc864,CCNL,B000854,,Noord Brabant,,,17,MovieTheater,1932,1932,cinema_context_venue_id
+CCNL:B000855,CCNL:Perc865,CCNL,B000855,,Centraal,,,17,MovieTheater,1948,1954,cinema_context_venue_id
+CCNL:B000856,CCNL:Perc866,CCNL,B000856,,Maas Theater,,,17,MovieTheater,1960,1965,cinema_context_venue_id
+CCNL:B000857,CCNL:Perc866,CCNL,B000857,,Vidi Reo,,,17,MovieTheater,1966,1971,cinema_context_venue_id
+CCNL:B000858,CCNL:Perc868,CCNL,B000858,,Luxor,,,17,MovieTheater,1950,1950,cinema_context_venue_id
+CCNL:B000859,CCNL:Perc868,CCNL,B000859,,Reuversche Bioscoop,,,17,MovieTheater,1932-03-06,1949,cinema_context_venue_id
+CCNL:B000860,CCNL:Perc870,CCNL,B000860,,Bio Rhenen,,,17,MovieTheater,1959,1985,cinema_context_venue_id
+CCNL:B000861,CCNL:Perc870,CCNL,B000861,,Flora,,,17,MovieTheater,1953,1956,cinema_context_venue_id
+CCNL:B000862,CCNL:Perc872,CCNL,B000862,,Sint Joris,,,17,MovieTheater,1958,1985,cinema_context_venue_id
+CCNL:B000863,CCNL:Perc873,CCNL,B000863,,Verenigingsgebouw,,,17,MovieTheater,1958,1971,cinema_context_venue_id
+CCNL:B000864,CCNL:Perc874,CCNL,B000864,,Harmonie,,,17,MovieTheater,1928,1972,cinema_context_venue_id
+CCNL:B000865,CCNL:Perc875,CCNL,B000865,,Royal,,,17,MovieTheater,1932-10-01,2012-08-02,cinema_context_venue_id
+CCNL:B000866,CCNL:Perc876,CCNL,B000866,,Scala,,,17,MovieTheater,1913-10-26,1932,cinema_context_venue_id
+CCNL:B000867,CCNL:Perc877,CCNL,B000867,,Cinema Americain,,,17,MovieTheater,1913-09-06,1933,cinema_context_venue_id
+CCNL:B000868,CCNL:Perc877,CCNL,B000868,,City,,,17,MovieTheater,1934,1934,cinema_context_venue_id
+CCNL:B000869,CCNL:Perc879,CCNL,B000869,,De Katholieke Kring,,,17,MovieTheater,1932,1933,cinema_context_venue_id
+CCNL:B000870,CCNL:Perc880,CCNL,B000870,,Luxor,,,17,MovieTheater,1932,1985,cinema_context_venue_id
+CCNL:B000871,CCNL:Perc881,CCNL,B000871,,Harmonie,,,17,MovieTheater,1931,1932,cinema_context_venue_id
+CCNL:B000872,CCNL:Perc882,CCNL,B000872,,De Keizerskroon,,,17,MovieTheater,1942,1950,cinema_context_venue_id
+CCNL:B000873,CCNL:Perc883,CCNL,B000873,,Harmonie,,,17,MovieTheater,1948,1955,cinema_context_venue_id
+CCNL:B000874,CCNL:Perc884,CCNL,B000874,,Katholiek Leven,,,17,MovieTheater,1956,1967,cinema_context_venue_id
+CCNL:B000875,CCNL:Perc885,CCNL,B000875,,Park Bioscoop,,,17,MovieTheater,1937,1976,cinema_context_venue_id
+CCNL:B000876,CCNL:Perc885,CCNL,B000876,,T.O.V.A.,,,17,MovieTheater,1930,1948,cinema_context_venue_id
+CCNL:B000877,CCNL:Perc887,CCNL,B000877,,Bio Dorpshuis,,,17,MovieTheater,1962,1994,cinema_context_venue_id
+CCNL:B000878,CCNL:Perc908,CCNL,B000878,,Alcazar,,,17,MovieTheater,1916-03-04,1917-05-01,cinema_context_venue_id
+CCNL:B000879,CCNL:Perc889,CCNL,B000879,,Américain,,,17,MovieTheater,1911-01-08,1923-04-13,cinema_context_venue_id
+CCNL:B000880,CCNL:Perc890,CCNL,B000880,,Alhambra,,,17,MovieTheater,1979,1995-07-26,cinema_context_venue_id
+CCNL:B000881,CCNL:Perc891,CCNL,B000881,,Apollo (Bagijnenstraat),,,17,MovieTheater,1909-04-27,1915,cinema_context_venue_id
+CCNL:B000882,CCNL:Perc892,CCNL,B000882,,Apollo (Goudseweg),,,17,MovieTheater,1912-09-27,1922-11,cinema_context_venue_id
+CCNL:B000883,CCNL:Perc953,CCNL,B000883,,Arena,,,17,MovieTheater,1939-04-07,1985,cinema_context_venue_id
+CCNL:B000884,CCNL:Perc894,CCNL,B000884,,Asta,,,17,MovieTheater,1922-10,1940-05-14,cinema_context_venue_id
+CCNL:B000885,CCNL:Perc895,CCNL,B000885,,Astoria,,,17,MovieTheater,1918-09-07,1920,cinema_context_venue_id
+CCNL:B000886,CCNL:Perc896,CCNL,B000886,,De Samaritaan,,,17,MovieTheater,1917-01,1932,cinema_context_venue_id
+CCNL:B000887,CCNL:Perc897,CCNL,B000887,,Calypso,,,17,MovieTheater,1969-03-26,1997,cinema_context_venue_id
+CCNL:B000888,CCNL:Perc920,CCNL,B000888,,Capitol,,,17,MovieTheater,1931-11-01,1962,cinema_context_venue_id
+CCNL:B000889,CCNL:Perc899,CCNL,B000889,,Centraal (Binnenweg),,,17,MovieTheater,1914-12-23,1940-05-14,cinema_context_venue_id
+CCNL:B000890,CCNL:Perc900,CCNL,B000890,,Centraal (B),,,17,MovieTheater,1953-10-22,1989,cinema_context_venue_id
+CCNL:B000891,CCNL:Perc954,CCNL,B000891,,Cineac NRC (A),,,17,MovieTheater,1935-06-14,1940-05-14,cinema_context_venue_id
+CCNL:B000892,CCNL:Perc902,CCNL,B000892,,Cineac NRC (B),,,17,MovieTheater,1957,1989,cinema_context_venue_id
+CCNL:B000893,CCNL:Perc903,CCNL,B000893,,Cineac Beurs (Cineac AD),,,17,MovieTheater,1940,1984-01,cinema_context_venue_id
+CCNL:B000894,CCNL:Perc958,CCNL,B000894,,Cinerama,,,17,MovieTheater,1960-07-14,1960-07-14,cinema_context_venue_id
+CCNL:B000896,CCNL:Perc906,CCNL,B000896,,City,,,17,MovieTheater,1928-10-26,1940-05-14,cinema_context_venue_id
+CCNL:B000897,CCNL:Perc907,CCNL,B000897,,Colosseum,,,17,MovieTheater,1929-12-19,1977-03,cinema_context_venue_id
+CCNL:B000898,CCNL:Perc908,CCNL,B000898,,Concordia Bioscoop,,,17,MovieTheater,1914-04,1916-03-03,cinema_context_venue_id
+CCNL:B000899,CCNL:Perc909,CCNL,B000899,,Corso (Coolsingel),,,17,MovieTheater,1927-09-01,1940-05-14,cinema_context_venue_id
+CCNL:B000900,CCNL:Perc910,CCNL,B000900,,Corso (Kruiskade),,,17,MovieTheater,1961-02-23,1997,cinema_context_venue_id
+CCNL:B000901,CCNL:Perc911,CCNL,B000901,,Courzand,,,17,MovieTheater,1942,1958,cinema_context_venue_id
+CCNL:B000902,CCNL:Perc915,CCNL,B000902,,Deca (Oranjeboomstraat),,,17,MovieTheater,1924,1926,cinema_context_venue_id
+CCNL:B000903,CCNL:Perc913,CCNL,B000903,,Edison (Binnenweg),,,17,MovieTheater,1911-09-10,1912,cinema_context_venue_id
+CCNL:B000904,CCNL:Perc914,CCNL,B000904,,Excelsior,,,17,MovieTheater,1909,1911-12,cinema_context_venue_id
+CCNL:B000905,CCNL:Perc915,CCNL,B000905,,Feijenoord,,,17,MovieTheater,1915-08-12,1924,cinema_context_venue_id
+CCNL:B000906,CCNL:Perc916,CCNL,B000906,,Maatschappij tot Nut van het Algemeen,,,17,MovieTheater,1919-01,1934-12,cinema_context_venue_id
+CCNL:B000907,CCNL:Perc917,CCNL,B000907,,Flora (Weenaplein),,,17,MovieTheater,1911-04-15,1912-12,cinema_context_venue_id
+CCNL:B000908,CCNL:Perc892,CCNL,B000908,,De Gezelligheid,,,17,MovieTheater,1913-01-01,1922-12-01,cinema_context_venue_id
+CCNL:B000909,CCNL:Perc959,CCNL,B000909,,Grand Theatre,,,17,MovieTheater,1922-12-07,1940-05-14,cinema_context_venue_id
+CCNL:B000910,CCNL:Perc920,CCNL,B000910,,Grand Theatre,,,17,MovieTheater,1962,1980,cinema_context_venue_id
+CCNL:B000911,CCNL:Perc921,CCNL,B000911,,Harmonie,,,17,MovieTheater,1931,1973-04-01,cinema_context_venue_id
+CCNL:B000912,CCNL:Perc922,CCNL,B000912,,Hollandia (Binnenrotte),,,17,MovieTheater,1910-02-19,1912-12,cinema_context_venue_id
+CCNL:B000913,CCNL:Perc923,CCNL,B000913,,Hollandia (Hoogstraat),,,17,MovieTheater,1913-12-25,1915-12,cinema_context_venue_id
+CCNL:B000914,CCNL:Perc924,CCNL,B000914,,Imax,,,17,MovieTheater,1989,2001-03-01,cinema_context_venue_id
+CCNL:B000915,CCNL:Perc906,CCNL,B000915,,Imperial Bioscope,,,17,MovieTheater,1912-12-24,1928-06-15,cinema_context_venue_id
+CCNL:B000916,CCNL:Perc913,CCNL,B000916,,Juliana,,,17,MovieTheater,1913,1913,cinema_context_venue_id
+CCNL:B000917,CCNL:Perc927,CCNL,B000917,,Kosmorama,,,17,MovieTheater,1911-09-10,1920,cinema_context_venue_id
+CCNL:B000918,CCNL:Perc928,CCNL,B000918,,Imperial Vio,,,17,MovieTheater,1908-01-05,1911,cinema_context_venue_id
+CCNL:B000919,CCNL:Perc929,CCNL,B000919,,Kriterion,,,17,MovieTheater,1961-05-21,1989,cinema_context_venue_id
+CCNL:B000920,CCNL:Perc930,CCNL,B000920,,Lommerrijk,,,17,MovieTheater,1942,1945,cinema_context_venue_id
+CCNL:B000921,CCNL:Perc931,CCNL,B000921,,Lumière (Coolsingel),,,17,MovieTheater,1933-02-16,1940-05-14,cinema_context_venue_id
+CCNL:B000922,CCNL:Perc932,CCNL,B000922,,Lumière (Lijnbaan),,,17,MovieTheater,1955-01-27,2003-09-04,cinema_context_venue_id
+CCNL:B000923,CCNL:Perc933,CCNL,B000923,,Lutusca,,,17,MovieTheater,1946-12-18,1959,cinema_context_venue_id
+CCNL:B000924,CCNL:Perc934,CCNL,B000924,,Luxor,,,17,MovieTheater,1917-12-22,1985,cinema_context_venue_id
+CCNL:B000925,CCNL:Perc935,CCNL,B000925,,Lijnbaan Theater,,,17,MovieTheater,1970-12-08,1985,cinema_context_venue_id
+CCNL:B000926,CCNL:Perc936,CCNL,B000926,,Metro,,,17,MovieTheater,1955-11-03,1985,cinema_context_venue_id
+CCNL:B000927,CCNL:Perc937,CCNL,B000927,,Musica,,,17,MovieTheater,1962,1971,cinema_context_venue_id
+CCNL:B000928,CCNL:Perc938,CCNL,B000928,,Flora (Nieuwe Haven),,,17,MovieTheater,1915-07-30,1923-10-31,cinema_context_venue_id
+CCNL:B000929,CCNL:Perc938,CCNL,B000929,,Schiedamsche Bioscoop,,,17,MovieTheater,1912-06-10,1915-05-31,cinema_context_venue_id
+CCNL:B000930,CCNL:Perc940,CCNL,B000930,,Luxor,,,17,MovieTheater,1923-11-09,1932-06-20,cinema_context_venue_id
+CCNL:B000931,CCNL:Perc941,CCNL,B000931,,Monopole,,,17,MovieTheater,1938-12-15,1968-12-09,cinema_context_venue_id
+CCNL:B000932,CCNL:Perc942,CCNL,B000932,,Olympia,,,17,MovieTheater,1910,1940-05-14,cinema_context_venue_id
+CCNL:B000933,CCNL:Perc943,CCNL,B000933,,Ooster Theater,,,17,MovieTheater,1921-12-21,1940-05-14,cinema_context_venue_id
+CCNL:B000934,CCNL:Perc944,CCNL,B000934,,Oscar,,,17,MovieTheater,1975-09-25,1989,cinema_context_venue_id
+CCNL:B000935,CCNL:Perc909,CCNL,B000935,,Palace (Coolsingel),,,17,MovieTheater,1911-10-07,1927-07-31,cinema_context_venue_id
+CCNL:B000936,CCNL:Perc946,CCNL,B000936,,Palace (Zomerhofstraat),,,17,MovieTheater,1941,1944,cinema_context_venue_id
+CCNL:B000937,CCNL:Perc947,CCNL,B000937,,Parisien,,,17,MovieTheater,1908-11-15,1922,cinema_context_venue_id
+CCNL:B000938,CCNL:Perc948,CCNL,B000938,,Tivoli (Coolsingel),,,17,MovieTheater,1903-10-10,1929-08-31,cinema_context_venue_id
+CCNL:B000940,CCNL:Perc908,CCNL,B000940,,Prinses Theater,,,17,MovieTheater,1917-08-03,1973,cinema_context_venue_id
+CCNL:B000941,CCNL:Perc951,CCNL,B000941,,Pschorr,,,17,MovieTheater,1912,1929,cinema_context_venue_id
+CCNL:B000942,CCNL:Perc952,CCNL,B000942,,Rex,,,17,MovieTheater,1943-12-24,1996,cinema_context_venue_id
+CCNL:B000943,CCNL:Perc953,CCNL,B000943,,Roxy,,,17,MovieTheater,1930,1936,cinema_context_venue_id
+CCNL:B000944,CCNL:Perc954,CCNL,B000944,,Royal,,,17,MovieTheater,1913-08-01,1935-04-28,cinema_context_venue_id
+CCNL:B000945,CCNL:Perc955,CCNL,B000945,,Scala (Hoogstraat),,,17,MovieTheater,1911-02,1924-01-31,cinema_context_venue_id
+CCNL:B000946,CCNL:Perc956,CCNL,B000946,,Scala (Kruiskade),,,17,MovieTheater,1924-11-07,1940-05-14,cinema_context_venue_id
+CCNL:B000947,CCNL:Perc956,CCNL,B000947,,Soesman Theater,,,17,MovieTheater,1922,1924-06-01,cinema_context_venue_id
+CCNL:B000948,CCNL:Perc958,CCNL,B000948,,Scala (Westblaak),,,17,MovieTheater,1957-12-12,1958-07,cinema_context_venue_id
+CCNL:B000949,CCNL:Perc959,CCNL,B000949,,Studio 32,,,17,MovieTheater,1932-10-21,1940-05-14,cinema_context_venue_id
+CCNL:B000950,CCNL:Perc920,CCNL,B000950,,Studio 62,,,17,MovieTheater,1962-12-12,1980,cinema_context_venue_id
+CCNL:B000951,CCNL:Perc961,CCNL,B000951,,Thalia (Coolvest),,,17,MovieTheater,1911-08-20,1912-06-30,cinema_context_venue_id
+CCNL:B000952,CCNL:Perc962,CCNL,B000952,,Thalia (Hoogstraat),,,17,MovieTheater,1912-08-24,1940-05-14,cinema_context_venue_id
+CCNL:B000953,CCNL:Perc963,CCNL,B000953,,Thalia (Kruiskade),,,17,MovieTheater,1955-07-07,1997,cinema_context_venue_id
+CCNL:B000954,CCNL:Perc894,CCNL,B000954,,Tivoli (Hoogstraat),,,17,MovieTheater,1914-09-21,1922-10-15,cinema_context_venue_id
+CCNL:B000955,CCNL:Perc965,CCNL,B000955,,Transvalia,,,17,MovieTheater,1908-11-21,1935-04-30,cinema_context_venue_id
+CCNL:B000956,CCNL:Perc913,CCNL,B000956,,Union,,,17,MovieTheater,1913-08-02,1915,cinema_context_venue_id
+CCNL:B000957,CCNL:Perc967,CCNL,B000957,,Lantaren - Het Venster (Gouvernestraat),,,17,MovieTheater,1949-02,2010-07-02,cinema_context_venue_id
+CCNL:B000958,CCNL:Perc965,CCNL,B000958,,Victoria,,,17,MovieTheater,1935-11,1971-01-05,cinema_context_venue_id
+CCNL:B000959,CCNL:Perc920,CCNL,B000959,,WB Theater,,,17,MovieTheater,1919-11-20,1931-09-03,cinema_context_venue_id
+CCNL:B000960,CCNL:Perc941,CCNL,B000960,,City,,,17,MovieTheater,1935-09-14,1938-11-18,cinema_context_venue_id
+CCNL:B000961,CCNL:Perc941,CCNL,B000961,,Pandora,,,17,MovieTheater,1921-10-01,1935-09-01,cinema_context_venue_id
+CCNL:B000962,CCNL:Perc973,CCNL,B000962,,Passage,,,17,MovieTheater,1933-12-23,1982-10,cinema_context_venue_id
+CCNL:B000963,CCNL:Perc974,CCNL,B000963,,Olympia,,,17,MovieTheater,1921,1966,cinema_context_venue_id
+CCNL:B000964,CCNL:Perc975,CCNL,B000964,,Asta,,,17,MovieTheater,1932,1967,cinema_context_venue_id
+CCNL:B000965,CCNL:Perc976,CCNL,B000965,,Igesz Theater,,,17,MovieTheater,1928,1929,cinema_context_venue_id
+CCNL:B000966,CCNL:Perc977,CCNL,B000966,,Royal (Gedempte Gracht),,,17,MovieTheater,1922-08-01,1985,cinema_context_venue_id
+CCNL:B000967,CCNL:Perc978,CCNL,B000967,,Kurhaus Cinema,,,17,MovieTheater,1920,1973,cinema_context_venue_id
+CCNL:B000968,CCNL:Perc979,CCNL,B000968,,Scala (Keizerstraat),,,17,MovieTheater,1912-07-19,1917-02,cinema_context_venue_id
+CCNL:B000969,CCNL:Perc980,CCNL,B000969,,Americain (A),,,17,MovieTheater,1928,1929,cinema_context_venue_id
+CCNL:B000970,CCNL:Perc981,CCNL,B000970,,Americain (B),,,17,MovieTheater,1936,1937,cinema_context_venue_id
+CCNL:B000971,CCNL:Perc982,CCNL,B000971,,Nutsbio,,,17,MovieTheater,1949,1985,cinema_context_venue_id
+CCNL:B000972,CCNL:Perc983,CCNL,B000972,,City,,,17,MovieTheater,1938,2018-09-04,cinema_context_venue_id
+CCNL:B000973,CCNL:Perc984,CCNL,B000973,,Limburgia,,,17,MovieTheater,1960,1962,cinema_context_venue_id
+CCNL:B000974,CCNL:Perc985,CCNL,B000974,,Witte Bioscoop,,,17,MovieTheater,1923-04-08,1962,cinema_context_venue_id
+CCNL:B000975,CCNL:Perc986,CCNL,B000975,,Forum,,,17,MovieTheater,1931,2002-08-29,cinema_context_venue_id
+CCNL:B000976,CCNL:Perc987,CCNL,B000976,,Luxor,,,17,MovieTheater,1923,1968,cinema_context_venue_id
+CCNL:B000977,CCNL:Perc988,CCNL,B000977,,Palace,,,17,MovieTheater,1915-08-28,1927,cinema_context_venue_id
+CCNL:B000978,CCNL:Perc989,CCNL,B000978,,Thalia,,,17,MovieTheater,1930,1985,cinema_context_venue_id
+CCNL:B000979,CCNL:Perc991,CCNL,B000979,,Grahame,,,17,MovieTheater,1945,1955,cinema_context_venue_id
+CCNL:B000980,CCNL:Perc991,CCNL,B000980,,Luxor,,,17,MovieTheater,1942,1945,cinema_context_venue_id
+CCNL:B000981,CCNL:Perc992,CCNL,B000981,,Centrum,,,17,MovieTheater,1937-11-03,1944,cinema_context_venue_id
+CCNL:B000982,CCNL:Perc993,CCNL,B000982,,Bij de Waag,,,17,MovieTheater,1918,1941,cinema_context_venue_id
+CCNL:B000983,CCNL:Perc1266,CCNL,B000983,,Amicitia,,,17,MovieTheater,1923,1998,cinema_context_venue_id
+CCNL:B000984,CCNL:Perc995,CCNL,B000984,,Sneeker Bioscoop,,,17,MovieTheater,1911,1925,cinema_context_venue_id
+CCNL:B000986,CCNL:Perc997,CCNL,B000986,,Carlton,,,17,MovieTheater,1935-09-26,1942,cinema_context_venue_id
+CCNL:B000987,CCNL:Perc997,CCNL,B000987,,City,,,17,MovieTheater,1943-04-16,1965,cinema_context_venue_id
+CCNL:B000988,CCNL:Perc999,CCNL,B000988,,Militair Tehuis,,,17,MovieTheater,1949,1962,cinema_context_venue_id
+CCNL:B000989,CCNL:Perc1000,CCNL,B000989,,Vliegkamp Figi,,,17,MovieTheater,1930-11,1948,cinema_context_venue_id
+CCNL:B000990,CCNL:Perc1001,CCNL,B000990,,Centraal,,,17,MovieTheater,1955,1969,cinema_context_venue_id
+CCNL:B000991,CCNL:Perc1002,CCNL,B000991,,De Keizer,,,17,MovieTheater,1952,1985,cinema_context_venue_id
+CCNL:B000992,CCNL:Perc1003,CCNL,B000992,,De Sport,,,17,MovieTheater,1949,1951,cinema_context_venue_id
+CCNL:B000993,CCNL:Perc1004,CCNL,B000993,,Luxor,,,17,MovieTheater,1926,1985,cinema_context_venue_id
+CCNL:B000994,CCNL:Perc1005,CCNL,B000994,,Luxor,,,17,MovieTheater,1937,1964,cinema_context_venue_id
+CCNL:B000995,CCNL:Perc1006,CCNL,B000995,,Bioscoop,,,17,MovieTheater,1931,1932,cinema_context_venue_id
+CCNL:B000996,CCNL:Perc1007,CCNL,B000996,,City,,,17,MovieTheater,1959,2010-08-31,cinema_context_venue_id
+CCNL:B000997,CCNL:Perc1008,CCNL,B000997,,Roxy,,,17,MovieTheater,1945,1958,cinema_context_venue_id
+CCNL:B000998,CCNL:Perc1008,CCNL,B000998,,Van der Woude Concertzaal,,,17,MovieTheater,1933,1944,cinema_context_venue_id
+CCNL:B000999,CCNL:Perc1010,CCNL,B000999,,Steenwijker Bioscoop,,,17,MovieTheater,1930,1931,cinema_context_venue_id
+CCNL:B001000,CCNL:Perc1012,CCNL,B001000,,Stein,,,17,MovieTheater,1960,1969,cinema_context_venue_id
+CCNL:B001001,CCNL:Perc1012,CCNL,B001001,,R.K. Jeugdhuis,,,17,MovieTheater,1948,1959,cinema_context_venue_id
+CCNL:B001002,CCNL:Perc1013,CCNL,B001002,,Bioscoop onbekend,,,17,MovieTheater,1937,1938,cinema_context_venue_id
+CCNL:B001003,CCNL:Perc1014,CCNL,B001003,,Harmonie,,,17,MovieTheater,1953,1955,cinema_context_venue_id
+CCNL:B001004,CCNL:Perc1015,CCNL,B001004,,Metro,,,17,MovieTheater,1956,1969,cinema_context_venue_id
+CCNL:B001005,CCNL:Perc1016,CCNL,B001005,,Nova,,,17,MovieTheater,1955,1969,cinema_context_venue_id
+CCNL:B001006,CCNL:Perc1016,CCNL,B001006,,Rosbender,,,17,MovieTheater,1949,1954,cinema_context_venue_id
+CCNL:B001007,CCNL:Perc1018,CCNL,B001007,,Scala,,,17,MovieTheater,1930-01,1967,cinema_context_venue_id
+CCNL:B001008,CCNL:Perc1019,CCNL,B001008,,Boschhuis,,,17,MovieTheater,1930,1932,cinema_context_venue_id
+CCNL:B001009,CCNL:Perc1020,CCNL,B001009,,Flora,,,17,MovieTheater,1935,1968,cinema_context_venue_id
+CCNL:B001010,CCNL:Perc1021,CCNL,B001010,,Concordia,,,17,MovieTheater,1924,1932,cinema_context_venue_id
+CCNL:B001011,CCNL:Perc1022,CCNL,B001011,,Terborgsche Bioscoop (Hoofdstraat),,,17,MovieTheater,1922-01-22,1954,cinema_context_venue_id
+CCNL:B001012,CCNL:Perc1023,CCNL,B001012,,Concert- en Bioscoopgebouw,,,17,MovieTheater,1928,1971,cinema_context_venue_id
+CCNL:B001013,CCNL:Perc1024,CCNL,B001013,,Luxor,,,17,MovieTheater,1928,1994,cinema_context_venue_id
+CCNL:B001014,CCNL:Perc1025,CCNL,B001014,,Actania,,,17,MovieTheater,1969,1985,cinema_context_venue_id
+CCNL:B001015,CCNL:Perc1026,CCNL,B001015,,West End (A),,,17,MovieTheater,1936,1960,cinema_context_venue_id
+CCNL:B001016,CCNL:Perc1027,CCNL,B001016,,Bioscoop onbekend (Torenstraat),,,17,MovieTheater,1932,1933,cinema_context_venue_id
+CCNL:B001017,CCNL:Perc1028,CCNL,B001017,,Americain,,,17,MovieTheater,1931,1932,cinema_context_venue_id
+CCNL:B001018,CCNL:Perc1029,CCNL,B001018,,Royal,,,17,MovieTheater,1959,1966,cinema_context_venue_id
+CCNL:B001019,CCNL:Perc1030,CCNL,B001019,,Chassé,,,17,MovieTheater,1949,1968,cinema_context_venue_id
+CCNL:B001020,CCNL:Perc1031,CCNL,B001020,,Luxor (A),,,17,MovieTheater,1930,1934,cinema_context_venue_id
+CCNL:B001021,CCNL:Perc1032,CCNL,B001021,,Luxor (B),,,17,MovieTheater,1934,1985,cinema_context_venue_id
+CCNL:B001023,CCNL:Perc1034,CCNL,B001023,,Tielsch Bioscooptheater (Agnietenstraat),,,17,MovieTheater,1925,1932,cinema_context_venue_id
+CCNL:B001024,CCNL:Perc1035,CCNL,B001024,,Ambassade,,,17,MovieTheater,1961-07-03,1982,cinema_context_venue_id
+CCNL:B001025,CCNL:Perc1036,CCNL,B001025,,Apollo,,,17,MovieTheater,1911-04-01,1923-06,cinema_context_venue_id
+CCNL:B001026,CCNL:Perc1037,CCNL,B001026,,Astoria,,,17,MovieTheater,1922,1925-08-22,cinema_context_venue_id
+CCNL:B001027,CCNL:Perc1035,CCNL,B001027,,Camera,,,17,MovieTheater,1964-09-23,1982,cinema_context_venue_id
+CCNL:B001028,CCNL:Perc1037,CCNL,B001028,,Chicago (Julianastraat),,,17,MovieTheater,1925-09-02,1964,cinema_context_venue_id
+CCNL:B001029,CCNL:Perc1040,CCNL,B001029,,City,,,17,MovieTheater,1932-02-19,1939-12-26,cinema_context_venue_id
+CCNL:B001030,CCNL:Perc1041,CCNL,B001030,,Harmonie,,,17,MovieTheater,1912-10-06,1985,cinema_context_venue_id
+CCNL:B001031,CCNL:Perc1035,CCNL,B001031,,Nieuwe Bioscoop (Willem II Theater),,,17,MovieTheater,1916-10-13,1936,cinema_context_venue_id
+CCNL:B001032,CCNL:Perc1040,CCNL,B001032,,Luxor,,,17,MovieTheater,1918-01-25,1932-02-15,cinema_context_venue_id
+CCNL:B001033,CCNL:Perc1255,CCNL,B001033,,Metropole 1,,,17,MovieTheater,1947,1958,cinema_context_venue_id
+CCNL:B001034,CCNL:Perc1255,CCNL,B001034,,Metropole 2,,,17,MovieTheater,1947,1958,cinema_context_venue_id
+CCNL:B001035,CCNL:Perc1046,CCNL,B001035,,Midi,,,17,MovieTheater,1959-02-05,2007-12-02,cinema_context_venue_id
+CCNL:B001036,CCNL:Perc1047,CCNL,B001036,,Noorderlicht,,,17,MovieTheater,1960-10-08,1985,cinema_context_venue_id
+CCNL:B001037,CCNL:Perc1040,CCNL,B001037,,Palace,,,17,MovieTheater,1912-08-24,1917,cinema_context_venue_id
+CCNL:B001038,CCNL:Perc1049,CCNL,B001038,,Rex,,,17,MovieTheater,1956-02-03,1968-01-16,cinema_context_venue_id
+CCNL:B001039,CCNL:Perc1035,CCNL,B001039,,Royal,,,17,MovieTheater,1937,1961-05,cinema_context_venue_id
+CCNL:B001040,CCNL:Perc1051,CCNL,B001040,,Stadschouwburg,,,17,MovieTheater,1927-08-15,1946,cinema_context_venue_id
+CCNL:B001041,CCNL:Perc1052,CCNL,B001041,,Studio,,,17,MovieTheater,1961-03-09,1964-07,cinema_context_venue_id
+CCNL:B001042,CCNL:Perc1053,CCNL,B001042,,Grand Theater,,,17,MovieTheater,1934,1984-04-01,cinema_context_venue_id
+CCNL:B001043,CCNL:Perc1054,CCNL,B001043,,Parisien (A),,,17,MovieTheater,1938,1954,cinema_context_venue_id
+CCNL:B001044,CCNL:Perc1055,CCNL,B001044,,City,,,17,MovieTheater,1956,1964,cinema_context_venue_id
+CCNL:B001045,CCNL:Perc1056,CCNL,B001045,,De Ooievaar,,,17,MovieTheater,1946,1955,cinema_context_venue_id
+CCNL:B001046,CCNL:Perc1057,CCNL,B001046,,Wilhelmina,,,17,MovieTheater,1936,1939,cinema_context_venue_id
+CCNL:B001047,CCNL:Perc1058,CCNL,B001047,,Luxor,,,17,MovieTheater,1938-09-20,1985,cinema_context_venue_id
+CCNL:B001048,CCNL:Perc1059,CCNL,B001048,,Oud Thamen,,,17,MovieTheater,1935,1937,cinema_context_venue_id
+CCNL:B001049,CCNL:Perc1060,CCNL,B001049,,City,,,17,MovieTheater,1940,1969,cinema_context_venue_id
+CCNL:B001050,CCNL:Perc1060,CCNL,B001050,,Luxor,,,17,MovieTheater,1924-11-08,1929-12-31,cinema_context_venue_id
+CCNL:B001051,CCNL:Perc1062,CCNL,B001051,,Concordia,,,17,MovieTheater,1914,1916-12,cinema_context_venue_id
+CCNL:B001052,CCNL:Perc1063,CCNL,B001052,,Luxor,,,17,MovieTheater,1948,1985,cinema_context_venue_id
+CCNL:B001053,CCNL:Perc1068,CCNL,B001053,,Camera,,,17,MovieTheater,1950,2015-03-15,cinema_context_venue_id
+CCNL:B001054,CCNL:Perc1065,CCNL,B001054,,Catharijne,,,17,MovieTheater,1973-09-27,2017-01-16,cinema_context_venue_id
+CCNL:B001055,CCNL:Perc1081,CCNL,B001055,,Centrum,,,17,MovieTheater,1913-04-12,1913-06,cinema_context_venue_id
+CCNL:B001056,CCNL:Perc1067,CCNL,B001056,,City,,,17,MovieTheater,1936-01-18,1936-01-18,cinema_context_venue_id
+CCNL:B001057,CCNL:Perc1068,CCNL,B001057,,Flora,,,17,MovieTheater,1909-12-23,1949,cinema_context_venue_id
+CCNL:B001058,CCNL:Perc1069,CCNL,B001058,,Huis N.V.,,,17,MovieTheater,1930,1931,cinema_context_venue_id
+CCNL:B001059,CCNL:Perc1070,CCNL,B001059,,New York,,,17,MovieTheater,1913-07-19,1923,cinema_context_venue_id
+CCNL:B001060,CCNL:Perc1071,CCNL,B001060,,Olympia,,,17,MovieTheater,1929-03-30,1984-06-13,cinema_context_venue_id
+CCNL:B001061,CCNL:Perc1070,CCNL,B001061,,Palace,,,17,MovieTheater,1923-09-28,1991-03-24,cinema_context_venue_id
+CCNL:B001062,CCNL:Perc1073,CCNL,B001062,,Rembrandt,,,17,MovieTheater,1913-01-18,1913-01-18,cinema_context_venue_id
+CCNL:B001063,CCNL:Perc1074,CCNL,B001063,,Scala (Lange Viestraat),,,17,MovieTheater,1912-07-09,1935-04-25,cinema_context_venue_id
+CCNL:B001064,CCNL:Perc1081,CCNL,B001064,,Splendid,,,17,MovieTheater,1913-07-09,1914,cinema_context_venue_id
+CCNL:B001065,CCNL:Perc1076,CCNL,B001065,,Spoorbio,,,17,MovieTheater,1942-11-06,1964-12-30,cinema_context_venue_id
+CCNL:B001066,CCNL:Perc1077,CCNL,B001066,,Studio,,,17,MovieTheater,1956-01-19,2002,cinema_context_venue_id
+CCNL:B001067,CCNL:Perc1078,CCNL,B001067,,Vreeburg Bioscoop,,,17,MovieTheater,1908-10-03,1974-05-26,cinema_context_venue_id
+CCNL:B001068,CCNL:Perc1079,CCNL,B001068,,Cinématographe - Bioscope Theater,,,17,MovieTheater,1907-10-31,1908-10,cinema_context_venue_id
+CCNL:B001069,CCNL:Perc1083,CCNL,B001069,,Cinema Parisien,,,17,MovieTheater,1910-07-16,1912-07-31,cinema_context_venue_id
+CCNL:B001070,CCNL:Perc1081,CCNL,B001070,,Apollo,,,17,MovieTheater,1912-03-08,1912-07,cinema_context_venue_id
+CCNL:B001071,CCNL:Perc1081,CCNL,B001071,,Witte Bioscoop,,,17,MovieTheater,1912-07-06,1913-02,cinema_context_venue_id
+CCNL:B001072,CCNL:Perc1083,CCNL,B001072,,Union,,,17,MovieTheater,1912-08-01,1914-05-31,cinema_context_venue_id
+CCNL:B001073,CCNL:Perc1084,CCNL,B001073,,Thalia,,,17,MovieTheater,1913-03-01,1914-01,cinema_context_venue_id
+CCNL:B001074,CCNL:Perc1087,CCNL,B001074,,Alhambra,,,17,MovieTheater,1931,1936,cinema_context_venue_id
+CCNL:B001075,CCNL:Perc1086,CCNL,B001075,,Olympia,,,17,MovieTheater,1928,1928,cinema_context_venue_id
+CCNL:B001076,CCNL:Perc1087,CCNL,B001076,,Rex,,,17,MovieTheater,1937,1944-04,cinema_context_venue_id
+CCNL:B001077,CCNL:Perc1088,CCNL,B001077,,Tobi,,,17,MovieTheater,1948,1969,cinema_context_venue_id
+CCNL:B001078,CCNL:Perc1089,CCNL,B001078,,Hollandia,,,17,MovieTheater,1929,1968,cinema_context_venue_id
+CCNL:B001079,CCNL:Perc1090,CCNL,B001079,,CiLeVa,,,17,MovieTheater,1919,1920-04,cinema_context_venue_id
+CCNL:B001080,CCNL:Perc1091,CCNL,B001080,,Palace,,,17,MovieTheater,1926,1994,cinema_context_venue_id
+CCNL:B001081,CCNL:Perc1092,CCNL,B001081,,Hollandia,,,17,MovieTheater,1942,1949,cinema_context_venue_id
+CCNL:B001082,CCNL:Perc1093,CCNL,B001082,,City,,,17,MovieTheater,1933,1983,cinema_context_venue_id
+CCNL:B001083,CCNL:Perc1094,CCNL,B001083,,Veendammer Electro Bioscoop,,,17,MovieTheater,1911-04,1935-08,cinema_context_venue_id
+CCNL:B001084,CCNL:Perc1095,CCNL,B001084,,Veenlust,,,17,MovieTheater,1929-12-07,1965,cinema_context_venue_id
+CCNL:B001085,CCNL:Perc1096,CCNL,B001085,,Luxor,,,17,MovieTheater,1936-12-17,1970-01-21,cinema_context_venue_id
+CCNL:B001086,CCNL:Perc1097,CCNL,B001086,,Apollo,,,17,MovieTheater,1932,1933,cinema_context_venue_id
+CCNL:B001087,CCNL:Perc1098,CCNL,B001087,,Scala,,,17,MovieTheater,1939,1965,cinema_context_venue_id
+CCNL:B001088,CCNL:Perc1099,CCNL,B001088,,Centrum,,,17,MovieTheater,1950,1961,cinema_context_venue_id
+CCNL:B001089,CCNL:Perc1100,CCNL,B001089,,De Schalm,,,17,MovieTheater,1966,1966,cinema_context_venue_id
+CCNL:B001090,CCNL:Perc1268,CCNL,B001090,,De Vereniging,,,17,MovieTheater,1951,1952,cinema_context_venue_id
+CCNL:B001091,CCNL:Perc1102,CCNL,B001091,,Flora,,,17,MovieTheater,1919-09,1929,cinema_context_venue_id
+CCNL:B001092,CCNL:Perc1103,CCNL,B001092,,Luxor,,,17,MovieTheater,1925,1927,cinema_context_venue_id
+CCNL:B001093,CCNL:Perc1104,CCNL,B001093,,De Pont,,,17,MovieTheater,1934,1948,cinema_context_venue_id
+CCNL:B001094,CCNL:Perc1105,CCNL,B001094,,Centrum,,,17,MovieTheater,1957,1967,cinema_context_venue_id
+CCNL:B001095,CCNL:Perc1108,CCNL,B001095,,City,,,17,MovieTheater,1928-03-01,2000-12,cinema_context_venue_id
+CCNL:B001096,CCNL:Perc1108,CCNL,B001096,,Kinematograph,,,17,MovieTheater,1909,1912-07,cinema_context_venue_id
+CCNL:B001097,CCNL:Perc1108,CCNL,B001097,,Elite Bioscoop,,,17,MovieTheater,1912-08,1912-08,cinema_context_venue_id
+CCNL:B001098,CCNL:Perc1110,CCNL,B001098,,Familie Bioscoop,,,17,MovieTheater,1921,1933,cinema_context_venue_id
+CCNL:B001099,CCNL:Perc1111,CCNL,B001099,,Filmac,,,17,MovieTheater,1936,1960,cinema_context_venue_id
+CCNL:B001100,CCNL:Perc1115,CCNL,B001100,,Grand Theater,,,17,MovieTheater,1927-11-18,1930-02,cinema_context_venue_id
+CCNL:B001101,CCNL:Perc1115,CCNL,B001101,,Pollak Theater,,,17,MovieTheater,1925-10,1927-09,cinema_context_venue_id
+CCNL:B001102,CCNL:Perc1114,CCNL,B001102,,Prins van Oranje,,,17,MovieTheater,1947,1950,cinema_context_venue_id
+CCNL:B001103,CCNL:Perc1115,CCNL,B001103,,Rembrandt,,,17,MovieTheater,1930-03,1944-10-13,cinema_context_venue_id
+CCNL:B001104,CCNL:Perc1116,CCNL,B001104,,Royal,,,17,MovieTheater,1940,1985,cinema_context_venue_id
+CCNL:B001106,CCNL:Perc1118,CCNL,B001106,,Luxor,,,17,MovieTheater,1926-11-14,1926-11-14,cinema_context_venue_id
+CCNL:B001107,CCNL:Perc1119,CCNL,B001107,,Het Zwijnshoofd,,,17,MovieTheater,1949,1950,cinema_context_venue_id
+CCNL:B001108,CCNL:Perc1120,CCNL,B001108,,Luxor,,,17,MovieTheater,1930,1973,cinema_context_venue_id
+CCNL:B001109,CCNL:Perc1121,CCNL,B001109,,Stadsgehoorzaal,,,17,MovieTheater,1953,1970,cinema_context_venue_id
+CCNL:B001110,CCNL:Perc1122,CCNL,B001110,,Hollandia,,,17,MovieTheater,1950,1964,cinema_context_venue_id
+CCNL:B001111,CCNL:Perc1123,CCNL,B001111,,Bruins Bioscoop,,,17,MovieTheater,1946,1985,cinema_context_venue_id
+CCNL:B001112,CCNL:Perc1127,CCNL,B001112,,Cinema Pathé,,,17,MovieTheater,1910-12-17,1912-08,cinema_context_venue_id
+CCNL:B001113,CCNL:Perc1125,CCNL,B001113,,Bellamy,,,17,MovieTheater,1913-10-15,1920,cinema_context_venue_id
+CCNL:B001114,CCNL:Perc1125,CCNL,B001114,,Luxor,,,17,MovieTheater,1921-12,1966-03,cinema_context_venue_id
+CCNL:B001115,CCNL:Perc1128,CCNL,B001115,,Lido,,,17,MovieTheater,1953,1965,cinema_context_venue_id
+CCNL:B001116,CCNL:Perc1129,CCNL,B001116,,Americain,,,17,MovieTheater,1928,1929,cinema_context_venue_id
+CCNL:B001117,CCNL:Perc1130,CCNL,B001117,,Flevo Theater,,,17,MovieTheater,1942,1951,cinema_context_venue_id
+CCNL:B001118,CCNL:Perc1131,CCNL,B001118,,Juliana,,,17,MovieTheater,1952,1982,cinema_context_venue_id
+CCNL:B001119,CCNL:Perc1132,CCNL,B001119,,Forum,,,17,MovieTheater,1935-10-05,1963,cinema_context_venue_id
+CCNL:B001120,CCNL:Perc1133,CCNL,B001120,,Greenway,,,17,MovieTheater,1946-04-05,1991-12-31,cinema_context_venue_id
+CCNL:B001121,CCNL:Perc1134,CCNL,B001121,,Nieuwe Bioscoop,,,17,MovieTheater,1942,1947,cinema_context_venue_id
+CCNL:B001122,CCNL:Perc1135,CCNL,B001122,,R.D.B. Theater,,,17,MovieTheater,1934,1934,cinema_context_venue_id
+CCNL:B001123,CCNL:Perc1136,CCNL,B001123,,Rozenoord,,,17,MovieTheater,1948,1970,cinema_context_venue_id
+CCNL:B001124,CCNL:Perc1137,CCNL,B001124,,Edison,,,17,MovieTheater,1932,1933,cinema_context_venue_id
+CCNL:B001125,CCNL:Perc1140,CCNL,B001125,,Flora,,,17,MovieTheater,1912,1928,cinema_context_venue_id
+CCNL:B001126,CCNL:Perc1139,CCNL,B001126,,Luxor,,,17,MovieTheater,1930,1966,cinema_context_venue_id
+CCNL:B001127,CCNL:Perc1140,CCNL,B001127,,Musis Sacrum,,,17,MovieTheater,1937,1982-11-02,cinema_context_venue_id
+CCNL:B001128,CCNL:Perc1139,CCNL,B001128,,Nieuwe Bioscoop,,,17,MovieTheater,1929,1930,cinema_context_venue_id
+CCNL:B001129,CCNL:Perc1137,CCNL,B001129,,R.D.B. Theater,,,17,MovieTheater,1934,1936,cinema_context_venue_id
+CCNL:B001130,CCNL:Perc1137,CCNL,B001130,,Witte Bioscoop,,,17,MovieTheater,1920-10,1932,cinema_context_venue_id
+CCNL:B001131,CCNL:Perc1144,CCNL,B001131,,Junushoff,,,17,MovieTheater,1925,1984,cinema_context_venue_id
+CCNL:B001132,CCNL:Perc1145,CCNL,B001132,,Modern,,,17,MovieTheater,1919,1925,cinema_context_venue_id
+CCNL:B001133,CCNL:Perc1146,CCNL,B001133,,Oranje Hotel,,,17,MovieTheater,1926,1930,cinema_context_venue_id
+CCNL:B001134,CCNL:Perc1147,CCNL,B001134,,City,,,17,MovieTheater,1939,1969,cinema_context_venue_id
+CCNL:B001135,CCNL:Perc1148,CCNL,B001135,,Luxor,,,17,MovieTheater,1931,1960,cinema_context_venue_id
+CCNL:B001136,CCNL:Perc1150,CCNL,B001136,,Astra,,,17,MovieTheater,1950-04,1994,cinema_context_venue_id
+CCNL:B001137,CCNL:Perc1150,CCNL,B001137,,Centraal,,,17,MovieTheater,1932,1949,cinema_context_venue_id
+CCNL:B001138,CCNL:Perc1151,CCNL,B001138,,Familie Bioscoop,,,17,MovieTheater,1929,1931,cinema_context_venue_id
+CCNL:B001139,CCNL:Perc1152,CCNL,B001139,,Bioscoop onbekend,,,17,MovieTheater,1913,1913,cinema_context_venue_id
+CCNL:B001140,CCNL:Perc1053,CCNL,B001140,,Americain Bioscoop,,,17,MovieTheater,1928,1930,cinema_context_venue_id
+CCNL:B001141,CCNL:Perc1154,CCNL,B001141,,Centrum,,,17,MovieTheater,1925,1928,cinema_context_venue_id
+CCNL:B001142,CCNL:Perc1155,CCNL,B001142,,Lichtburg,,,17,MovieTheater,1930-09-06,1932,cinema_context_venue_id
+CCNL:B001143,CCNL:Perc1156,CCNL,B001143,,Luxor,,,17,MovieTheater,1929,1929,cinema_context_venue_id
+CCNL:B001144,CCNL:Perc1157,CCNL,B001144,,Apollo,,,17,MovieTheater,1934,1934,cinema_context_venue_id
+CCNL:B001145,CCNL:Perc1157,CCNL,B001145,,Luxor,,,17,MovieTheater,1933,1933,cinema_context_venue_id
+CCNL:B001146,CCNL:Perc1159,CCNL,B001146,,Royal,,,17,MovieTheater,1948,1998,cinema_context_venue_id
+CCNL:B001147,CCNL:Perc1160,CCNL,B001147,,Scala,,,17,MovieTheater,1930-09-13,1984-02-12,cinema_context_venue_id
+CCNL:B001148,CCNL:Perc1157,CCNL,B001148,,Witte Bioscoop,,,17,MovieTheater,1919-05-25,1930-09-07,cinema_context_venue_id
+CCNL:B001149,CCNL:Perc1162,CCNL,B001149,,City of Wesopa,,,17,MovieTheater,1949,1969,cinema_context_venue_id
+CCNL:B001150,CCNL:Perc1163,CCNL,B001150,,De Roskam,,,17,MovieTheater,1929,1948,cinema_context_venue_id
+CCNL:B001151,CCNL:Perc1164,CCNL,B001151,,De Zon,,,17,MovieTheater,1958,1966,cinema_context_venue_id
+CCNL:B001152,CCNL:Perc1165,CCNL,B001152,,Walaria,,,17,MovieTheater,1953,1969,cinema_context_venue_id
+CCNL:B001153,CCNL:Perc1166,CCNL,B001153,,Nutsgebouw (A),,,17,MovieTheater,1952,1994,cinema_context_venue_id
+CCNL:B001154,CCNL:Perc1167,CCNL,B001154,,Hollandia,,,17,MovieTheater,1942,1964,cinema_context_venue_id
+CCNL:B001155,CCNL:Perc1168,CCNL,B001155,,Concordia,,,17,MovieTheater,1929,1940,cinema_context_venue_id
+CCNL:B001156,CCNL:Perc1169,CCNL,B001156,,Paleis Bioscoop,,,17,MovieTheater,1929,1935,cinema_context_venue_id
+CCNL:B001157,CCNL:Perc1170,CCNL,B001157,,Luma,,,17,MovieTheater,1936,1985,cinema_context_venue_id
+CCNL:B001158,CCNL:Perc1171,CCNL,B001158,,Modern,,,17,MovieTheater,1913,1916,cinema_context_venue_id
+CCNL:B001159,CCNL:Perc1172,CCNL,B001159,,Dommerings Cinema,,,17,MovieTheater,1947,1967,cinema_context_venue_id
+CCNL:B001160,CCNL:Perc1173,CCNL,B001160,,Scala,,,17,MovieTheater,1915-10,1991-11-11,cinema_context_venue_id
+CCNL:B001161,CCNL:Perc1172,CCNL,B001161,,Wisseman Bioscoop,,,17,MovieTheater,1911,1946,cinema_context_venue_id
+CCNL:B001162,CCNL:Perc1175,CCNL,B001162,,Astoria,,,17,MovieTheater,1948,1969,cinema_context_venue_id
+CCNL:B001163,CCNL:Perc1176,CCNL,B001163,,City,,,17,MovieTheater,1961,1985,cinema_context_venue_id
+CCNL:B001164,CCNL:Perc1177,CCNL,B001164,,De Eendracht,,,17,MovieTheater,1931,1932,cinema_context_venue_id
+CCNL:B001165,CCNL:Perc1178,CCNL,B001165,,Luxor (Nieuwstraat),,,17,MovieTheater,1928,1959,cinema_context_venue_id
+CCNL:B001166,CCNL:Perc1178,CCNL,B001166,,Winterswijksche Bioscoop,,,17,MovieTheater,1913-12,1927,cinema_context_venue_id
+CCNL:B001167,CCNL:Perc1180,CCNL,B001167,,City,,,17,MovieTheater,1956,2002-04,cinema_context_venue_id
+CCNL:B001168,CCNL:Perc1181,CCNL,B001168,,Luxor,,,17,MovieTheater,1942,1955,cinema_context_venue_id
+CCNL:B001169,CCNL:Perc1182,CCNL,B001169,,Asta,,,17,MovieTheater,1960,1985,cinema_context_venue_id
+CCNL:B001170,CCNL:Perc1183,CCNL,B001170,,Marktzicht,,,17,MovieTheater,1931,1959,cinema_context_venue_id
+CCNL:B001171,CCNL:Perc1184,CCNL,B001171,,Corso,,,17,MovieTheater,1932,1985,cinema_context_venue_id
+CCNL:B001172,CCNL:Perc1185,CCNL,B001172,,Wormerveersche Bioscoop,,,17,MovieTheater,1925,1928,cinema_context_venue_id
+CCNL:B001173,CCNL:Perc1186,CCNL,B001173,,Victory,,,17,MovieTheater,1948,1969,cinema_context_venue_id
+CCNL:B001174,CCNL:Perc1187,CCNL,B001174,,Vonk,,,17,MovieTheater,1942,1947,cinema_context_venue_id
+CCNL:B001175,CCNL:Perc1188,CCNL,B001175,,Calypso,,,17,MovieTheater,1958,2007-09,cinema_context_venue_id
+CCNL:B001176,CCNL:Perc1188,CCNL,B001176,,Parochiehuis,,,17,MovieTheater,1946,1947,cinema_context_venue_id
+CCNL:B001177,CCNL:Perc1190,CCNL,B001177,,Bio Verenegingsgebouw,,,17,MovieTheater,1953,1971,cinema_context_venue_id
+CCNL:B001178,CCNL:Perc1191,CCNL,B001178,,Luxor,,,17,MovieTheater,1942,1945,cinema_context_venue_id
+CCNL:B001179,CCNL:Perc1191,CCNL,B001179,,Schelde Theater,,,17,MovieTheater,1946,1960,cinema_context_venue_id
+CCNL:B001180,CCNL:Perc1193,CCNL,B001180,,City,,,17,MovieTheater,1961,2005-04-28,cinema_context_venue_id
+CCNL:B001181,CCNL:Perc1194,CCNL,B001181,,De Cycloop,,,17,MovieTheater,1911,1925,cinema_context_venue_id
+CCNL:B001182,CCNL:Perc1195,CCNL,B001182,,Nommer Een,,,17,MovieTheater,1914,1916-12,cinema_context_venue_id
+CCNL:B001183,CCNL:Perc1196,CCNL,B001183,,Rex (A),,,17,MovieTheater,1939,1959,cinema_context_venue_id
+CCNL:B001184,CCNL:Perc1197,CCNL,B001184,,Stadsschouwburg,,,17,MovieTheater,1964,1985,cinema_context_venue_id
+CCNL:B001185,CCNL:Perc1198,CCNL,B001185,,Thalia,,,17,MovieTheater,1919,1960,cinema_context_venue_id
+CCNL:B001186,CCNL:Perc1200,CCNL,B001186,,Concordia,,,17,MovieTheater,1948,1959,cinema_context_venue_id
+CCNL:B001187,CCNL:Perc1200,CCNL,B001187,,Fulco (Hofstraat),,,17,MovieTheater,1959-10-01,1999,cinema_context_venue_id
+CCNL:B001188,CCNL:Perc1201,CCNL,B001188,,Hofzicht,,,17,MovieTheater,1948,1965,cinema_context_venue_id
+CCNL:B001189,CCNL:Perc1202,CCNL,B001189,,Apollo,,,17,MovieTheater,1913,1984,cinema_context_venue_id
+CCNL:B001190,CCNL:Perc1203,CCNL,B001190,,Flora,,,17,MovieTheater,1925,1972,cinema_context_venue_id
+CCNL:B001191,CCNL:id1255783140737,CCNL,B001191,,De Volksbond,,,17,MovieTheater,1930,1932,cinema_context_venue_id
+CCNL:B001192,CCNL:Perc1205,CCNL,B001192,,Centrum,,,17,MovieTheater,1930,1968,cinema_context_venue_id
+CCNL:B001193,CCNL:Perc1207,CCNL,B001193,,Ekelmans Bioscoop,,,17,MovieTheater,1913-09-04,1922,cinema_context_venue_id
+CCNL:B001194,CCNL:Perc1207,CCNL,B001194,,Luxor,,,17,MovieTheater,1931-09-19,1985,cinema_context_venue_id
+CCNL:B001195,CCNL:Perc1207,CCNL,B001195,,Zaltbommelsche Bioscoop,,,17,MovieTheater,1923,1931-08-31,cinema_context_venue_id
+CCNL:B001197,CCNL:Perc1800,CCNL,B001197,,Hollandais,,,17,MovieTheater,1932,1932,cinema_context_venue_id
+CCNL:B001198,CCNL:Perc1211,CCNL,B001198,,Hollandia (Stationsplein),,,17,MovieTheater,1924,1937,cinema_context_venue_id
+CCNL:B001199,CCNL:Perc1212,CCNL,B001199,,Monopole,,,17,MovieTheater,1922,1964,cinema_context_venue_id
+CCNL:B001200,CCNL:Perc1214,CCNL,B001200,,Rembrandt,,,17,MovieTheater,1913-06-28,1933,cinema_context_venue_id
+CCNL:B001201,CCNL:Perc1216,CCNL,B001201,,City,,,17,MovieTheater,1946,1993,cinema_context_venue_id
+CCNL:B001202,CCNL:Perc1217,CCNL,B001202,,Diligentia,,,17,MovieTheater,1925-12-24,1931,cinema_context_venue_id
+CCNL:B001203,CCNL:Perc1218,CCNL,B001203,,Figi Theater,,,17,MovieTheater,1925-11-12,1925-11-12,cinema_context_venue_id
+CCNL:B001205,CCNL:Perc1220,CCNL,B001205,,Trefpunt,,,17,MovieTheater,1960,1965,cinema_context_venue_id
+CCNL:B001206,CCNL:Perc1221,CCNL,B001206,,Astra,,,17,MovieTheater,1956,1983,cinema_context_venue_id
+CCNL:B001207,CCNL:Perc1222,CCNL,B001207,,Luxor,,,17,MovieTheater,1942,1951,cinema_context_venue_id
+CCNL:B001208,CCNL:Perc1224,CCNL,B001208,,Harmonie,,,17,MovieTheater,1927,1929,cinema_context_venue_id
+CCNL:B001209,CCNL:Perc1224,CCNL,B001209,,Luxor,,,17,MovieTheater,1927,1929,cinema_context_venue_id
+CCNL:B001210,CCNL:Perc1225,CCNL,B001210,,De Schakel,,,17,MovieTheater,1946,1971,cinema_context_venue_id
+CCNL:B001211,CCNL:Perc1226,CCNL,B001211,,Mondragon Theater,,,17,MovieTheater,1976,1994,cinema_context_venue_id
+CCNL:B001212,CCNL:Perc1227,CCNL,B001212,,De Meerbloem,,,17,MovieTheater,1960,1962,cinema_context_venue_id
+CCNL:B001213,CCNL:Perc1227,CCNL,B001213,,Ons Genoegen,,,17,MovieTheater,1953,1959,cinema_context_venue_id
+CCNL:B001214,CCNL:Perc1229,CCNL,B001214,,De Lauwers,,,17,MovieTheater,1943,1965,cinema_context_venue_id
+CCNL:B001215,CCNL:Perc1230,CCNL,B001215,,Welte's Bioscoop,,,17,MovieTheater,1950,1985,cinema_context_venue_id
+CCNL:B001216,CCNL:Perc1231,CCNL,B001216,,Witte Bioscoop,,,17,MovieTheater,1942,1949,cinema_context_venue_id
+CCNL:B001217,CCNL:Perc1232,CCNL,B001217,,Luxor,,,17,MovieTheater,1925,1967,cinema_context_venue_id
+CCNL:B001218,CCNL:Perc1233,CCNL,B001218,,Flora,,,17,MovieTheater,1913-05-14,1915,cinema_context_venue_id
+CCNL:B001219,CCNL:Perc1234,CCNL,B001219,,Luxor,,,17,MovieTheater,1918-10,1989,cinema_context_venue_id
+CCNL:B001220,CCNL:Perc1233,CCNL,B001220,,Odeon,,,17,MovieTheater,1917-08,1987,cinema_context_venue_id
+CCNL:B001221,CCNL:Perc1236,CCNL,B001221,,Schouwburg Bioscoop,,,17,MovieTheater,1924,1971,cinema_context_venue_id
+CCNL:B001222,CCNL:Perc1237,CCNL,B001222,,Witte Bioscoop,,,17,MovieTheater,1932,1932,cinema_context_venue_id
+CCNL:B001223,CCNL:Perc1238,CCNL,B001223,,Sikkemahuis,,,17,MovieTheater,1962,1970,cinema_context_venue_id
+CCNL:B001224,CCNL:Perc1239,CCNL,B001224,,Studio,,,17,MovieTheater,1938,1964,cinema_context_venue_id
+CCNL:B001225,CCNL:Perc1240,CCNL,B001225,,Buitensociëteit (Stationsplein),,,17,MovieTheater,1927,2009-08-30,cinema_context_venue_id
+CCNL:B001226,CCNL:Perc1241,CCNL,B001226,,De Kroon (Diezerstraat),,,17,MovieTheater,1911-07-29,1992,cinema_context_venue_id
+CCNL:B001227,CCNL:Perc1242,CCNL,B001227,,Odeon,,,17,MovieTheater,1960,1964,cinema_context_venue_id
+CCNL:B001228,CCNL:Perc1243,CCNL,B001228,,Spoorbio,,,17,MovieTheater,1947,1948,cinema_context_venue_id
+CCNL:B001229,CCNL:Perc1245,CCNL,B001229,,De Vonkenberg,,,17,MovieTheater,1959,1965,cinema_context_venue_id
+CCNL:B001230,CCNL:Perc1246,CCNL,B001230,,Vreeburg,,,17,MovieTheater,1922,1924-12,cinema_context_venue_id
+CCNL:B001231,CCNL:Perc1247,CCNL,B001231,,Wereldbioscoop,,,17,MovieTheater,1912,1914-12,cinema_context_venue_id
+CCNL:B001232,CCNL:Perc1248,CCNL,B001232,,Hommerson,,,17,MovieTheater,1912,1914-12,cinema_context_venue_id
+CCNL:B001233,CCNL:Perc1249,CCNL,B001233,,De Morgenstond,,,17,MovieTheater,1922,1924-12,cinema_context_venue_id
+CCNL:B001234,CCNL:Perc1250,CCNL,B001234,,Union,,,17,MovieTheater,1912-08-31,1914-07,cinema_context_venue_id
+CCNL:B001235,CCNL:Perc533,CCNL,B001235,,Modern Bioscooptheater,,,17,MovieTheater,1912-05-11,1912-12-30,cinema_context_venue_id
+CCNL:B001236,CCNL:Perc1036,CCNL,B001236,,Tilburgsche Bioscope in café De Lindeboom,,,17,MovieTheater,1909-09-01,1911-03,cinema_context_venue_id
+CCNL:B001237,CCNL:Perc1253,CCNL,B001237,,Witte Bioscope,,,17,MovieTheater,1913-03-29,1920,cinema_context_venue_id
+CCNL:B001238,CCNL:Perc1254,CCNL,B001238,,Besterd's Belang,,,17,MovieTheater,1922,1924,cinema_context_venue_id
+CCNL:B001239,CCNL:Perc1255,CCNL,B001239,,Centrum,,,17,MovieTheater,1959,1960,cinema_context_venue_id
+CCNL:B001240,CCNL:Perc1049,CCNL,B001240,,Westend,,,17,MovieTheater,1955,1955,cinema_context_venue_id
+CCNL:B001241,CCNL:Perc1257,CCNL,B001241,,Pathé Groningen,,,17,MovieTheater,1995-11,1995-11,cinema_context_venue_id
+CCNL:B001242,CCNL:Perc1258,CCNL,B001242,,Union,,,17,MovieTheater,1911-03-04,1930-01-31,cinema_context_venue_id
+CCNL:B001243,CCNL:Perc1261,CCNL,B001243,,Scala (Potterstraat),,,17,MovieTheater,1935-08-30,1989-08-05,cinema_context_venue_id
+CCNL:B001244,CCNL:Perc1079,CCNL,B001244,,Cinéma Theâtre,,,17,MovieTheater,1909,1909-04-10,cinema_context_venue_id
+CCNL:B001245,CCNL:Perc1261,CCNL,B001245,,Select,,,17,MovieTheater,1973-01-25,1989-08-05,cinema_context_venue_id
+CCNL:B001246,CCNL:Perc1070,CCNL,B001246,,Filmac,,,17,MovieTheater,1936-09-19,1977,cinema_context_venue_id
+CCNL:B001247,CCNL:Perc1264,CCNL,B001247,,'t Hoogt,,,17,MovieTheater,1973-01,2012-12-31,cinema_context_venue_id
+CCNL:B001248,CCNL:Perc1265,CCNL,B001248,,Springhaver,,,17,MovieTheater,1978-02-16,1978-02-16,cinema_context_venue_id
+CCNL:B001249,CCNL:Perc1270,CCNL,B001249,,Rembrandt Theater,,,17,MovieTheater,1919-09-12,1943-01-25,cinema_context_venue_id
+CCNL:B001250,CCNL:Perc1271,CCNL,B001250,,Centrum Theater,,,17,MovieTheater,1956,1997-03-03,cinema_context_venue_id
+CCNL:B001251,CCNL:Perc1272,CCNL,B001251,,Bioscope Stadskanaal,,,17,MovieTheater,1912,1915,cinema_context_venue_id
+CCNL:B001252,CCNL:Perc1273,CCNL,B001252,,De Leeuw,,,17,MovieTheater,1912,1929,cinema_context_venue_id
+CCNL:B001253,CCNL:Perc1274,CCNL,B001253,,Hollywood,,,17,MovieTheater,1992-03-17,2004-08,cinema_context_venue_id
+CCNL:B001254,CCNL:Perc1275,CCNL,B001254,,Smoky,,,17,MovieTheater,1981,1981,cinema_context_venue_id
+CCNL:B001255,CCNL:Perc1276,CCNL,B001255,,Royal,,,17,MovieTheater,1918,1918,cinema_context_venue_id
+CCNL:B001256,CCNL:Perc1277,CCNL,B001256,,Martens,,,17,MovieTheater,1919-05,1919-11,cinema_context_venue_id
+CCNL:B001257,CCNL:Perc1278,CCNL,B001257,,R.K. Schoolbioscoop,,,17,MovieTheater,1919,1925,cinema_context_venue_id
+CCNL:B001258,CCNL:Perc1280,CCNL,B001258,,Familie-Bioscope,,,17,MovieTheater,1916-11-12,1918-12,cinema_context_venue_id
+CCNL:B001259,CCNL:Perc500,CCNL,B001259,,Kunstmin,,,17,MovieTheater,1910-12-26,1912-04-07,cinema_context_venue_id
+CCNL:B001260,CCNL:Perc503,CCNL,B001260,,Cinéma Pathé,,,17,MovieTheater,1911-12-25,1912-05,cinema_context_venue_id
+CCNL:B001261,CCNL:Perc503,CCNL,B001261,,Bioscoop Internationaal,,,17,MovieTheater,1912-06-15,1913-03,cinema_context_venue_id
+CCNL:B001262,CCNL:Perc1281,CCNL,B001262,,Deventer Bioscoop,,,17,MovieTheater,1911-11-04,1919,cinema_context_venue_id
+CCNL:B001264,CCNL:Perc1283,CCNL,B001264,,Preston Palace,,,17,MovieTheater,1992,1999,cinema_context_venue_id
+CCNL:B001265,CCNL:Perc1284,CCNL,B001265,,Cinemare,,,17,MovieTheater,1992,1992,cinema_context_venue_id
+CCNL:B001266,CCNL:Perc1285,CCNL,B001266,,Euro Cinema,,,17,MovieTheater,1980,1980,cinema_context_venue_id
+CCNL:B001267,CCNL:Perc217,CCNL,B001267,,Cinema Amstelveen,,,17,MovieTheater,1998-05,1998-05,cinema_context_venue_id
+CCNL:B001268,CCNL:Perc1287,CCNL,B001268,,Euro Cinema,,,17,MovieTheater,1981,1981,cinema_context_venue_id
+CCNL:B001269,CCNL:Perc233,CCNL,B001269,,Rembrandt (Velperplein),,,17,MovieTheater,1954-12,2016-12-31,cinema_context_venue_id
+CCNL:B001270,CCNL:Perc1288,CCNL,B001270,,De Kolk,,,17,MovieTheater,1995,2005,cinema_context_venue_id
+CCNL:B001271,CCNL:Perc1289,CCNL,B001271,,Cinemactueel,,,17,MovieTheater,1985,2016-07-01,cinema_context_venue_id
+CCNL:B001272,CCNL:Perc1290,CCNL,B001272,,Luxor (Passage),,,17,MovieTheater,1985,2001,cinema_context_venue_id
+CCNL:B001274,CCNL:Perc1292,CCNL,B001274,,Flora,,,17,MovieTheater,1911-11-25,1912-12,cinema_context_venue_id
+CCNL:B001275,CCNL:Perc1293,CCNL,B001275,,Edison,,,17,MovieTheater,1912-04-08,1914-12,cinema_context_venue_id
+CCNL:B001276,CCNL:Perc1294,CCNL,B001276,,Witte Bioscope,,,17,MovieTheater,1915-11-23,1917-01,cinema_context_venue_id
+CCNL:B001277,CCNL:Perc1295,CCNL,B001277,,Bioscoop Moderne,,,17,MovieTheater,1913-03,1918,cinema_context_venue_id
+CCNL:B001278,CCNL:Perc1296,CCNL,B001278,,Bioscoop Américain (The American Bioscoop),,,17,MovieTheater,1912-06-04,1916,cinema_context_venue_id
+CCNL:B001279,CCNL:Perc1297,CCNL,B001279,,Parisienne,,,17,MovieTheater,1910-02-14,1911,cinema_context_venue_id
+CCNL:B001280,CCNL:Perc310,CCNL,B001280,,Hof van Holland,,,17,MovieTheater,1910-02-19,1915-08-01,cinema_context_venue_id
+CCNL:B001281,CCNL:Perc1299,CCNL,B001281,,Paleis Bioscoop,,,17,MovieTheater,1912-04-12,1951,cinema_context_venue_id
+CCNL:B001282,CCNL:Perc292,CCNL,B001282,,Pathé Frères Bioscoop Moderne,,,17,MovieTheater,1911-01,1912-01,cinema_context_venue_id
+CCNL:B001283,CCNL:Perc1300,CCNL,B001283,,Tielsch Bioscooptheater (Waterstraat),,,17,MovieTheater,1913-04-11,1915-12,cinema_context_venue_id
+CCNL:B001284,CCNL:Perc1233,CCNL,B001284,,Wiener Elite Bioscoop,,,17,MovieTheater,1912-08,1913-05-13,cinema_context_venue_id
+CCNL:B001285,CCNL:Perc1233,CCNL,B001285,,Antoon Wegkamp's Bioscope,,,17,MovieTheater,1915-09,1916-05,cinema_context_venue_id
+CCNL:B001286,CCNL:Perc690,CCNL,B001286,,Club,,,17,MovieTheater,1978-09-15,1999-09-17,cinema_context_venue_id
+CCNL:B001287,CCNL:Perc692,CCNL,B001287,,Studio Friesland,,,17,MovieTheater,1972,1994,cinema_context_venue_id
+CCNL:B001288,CCNL:Perc1301,CCNL,B001288,,Filmhuis Leeuwarden,,,17,MovieTheater,1983,2013-02-28,cinema_context_venue_id
+CCNL:B001289,CCNL:Perc1302,CCNL,B001289,,Cine-Tap,,,17,MovieTheater,1982-09-26,1997-08,cinema_context_venue_id
+CCNL:B001290,CCNL:Perc1406,CCNL,B001290,,Apollo,,,17,MovieTheater,1980,2007,cinema_context_venue_id
+CCNL:B001291,CCNL:Perc1303,CCNL,B001291,,Cinema Texel,,,17,MovieTheater,1985,1985,cinema_context_venue_id
+CCNL:B001292,CCNL:Perc350,CCNL,B001292,,Apollo,,,17,MovieTheater,1990,2007,cinema_context_venue_id
+CCNL:B001294,CCNL:Perc1305,CCNL,B001294,,Metro,,,17,MovieTheater,1985,1999,cinema_context_venue_id
+CCNL:B001295,CCNL:Perc393,CCNL,B001295,,Euro Cinema,,,17,MovieTheater,1986,2006-09,cinema_context_venue_id
+CCNL:B001296,CCNL:Perc1307,CCNL,B001296,,De Meerpaal,,,17,MovieTheater,1984,1984,cinema_context_venue_id
+CCNL:B001297,CCNL:Perc425,CCNL,B001297,,Pathé Eindhoven,,,17,MovieTheater,1998-06-26,1998-06-26,cinema_context_venue_id
+CCNL:B001298,CCNL:Perc1308,CCNL,B001298,,Euro Cinema,,,17,MovieTheater,1979,2007-12-12,cinema_context_venue_id
+CCNL:B001299,CCNL:Perc1309,CCNL,B001299,,De Waegh,,,17,MovieTheater,1980,2000-10,cinema_context_venue_id
+CCNL:B001300,CCNL:Perc1310,CCNL,B001300,,'t Voorhuys (Beursstraat),,,17,MovieTheater,1994,2009-08-31,cinema_context_venue_id
+CCNL:B001301,CCNL:Perc1311,CCNL,B001301,,Lumière,,,17,MovieTheater,1985,2000-07-02,cinema_context_venue_id
+CCNL:B001302,CCNL:Perc1312,CCNL,B001302,,Arcade,,,17,MovieTheater,1987-12-12,2014,cinema_context_venue_id
+CCNL:B001303,CCNL:Perc127,CCNL,B001303,,Buitenhof,,,17,MovieTheater,1995,1995,cinema_context_venue_id
+CCNL:B001304,CCNL:Perc1313,CCNL,B001304,,Uitkijk (Stadhouderslaan),,,17,MovieTheater,1950-02-03,1967,cinema_context_venue_id
+CCNL:B001305,CCNL:Perc1314,CCNL,B001305,,Babylon,,,17,MovieTheater,1980,2007-02,cinema_context_venue_id
+CCNL:B001306,CCNL:Perc1315,CCNL,B001306,,Pathé Scheveningen,,,17,MovieTheater,1996-06,1996-06,cinema_context_venue_id
+CCNL:B001307,CCNL:Perc1316,CCNL,B001307,,Brinkmann,,,17,MovieTheater,1981,2012-02-01,cinema_context_venue_id
+CCNL:B001308,CCNL:Perc1317,CCNL,B001308,,Atlantic,,,17,MovieTheater,1989-12,1989-12,cinema_context_venue_id
+CCNL:B001309,CCNL:Perc1318,CCNL,B001309,,De Bios,,,17,MovieTheater,1997-11,1997-11,cinema_context_venue_id
+CCNL:B001310,CCNL:Perc566,CCNL,B001310,,Movieskoop,,,17,MovieTheater,1985,1998,cinema_context_venue_id
+CCNL:B001311,CCNL:Perc1319,CCNL,B001311,,Hollandia (Promenade),,,17,MovieTheater,1961-05-05,1973-02-15,cinema_context_venue_id
+CCNL:B001312,CCNL:Perc605,CCNL,B001312,,Bellevue,,,17,MovieTheater,1985,2003-11,cinema_context_venue_id
+CCNL:B001313,CCNL:Perc289,CCNL,B001313,,Theater aan de Parade,,,17,MovieTheater,1995,2016,cinema_context_venue_id
+CCNL:B001314,CCNL:Perc1321,CCNL,B001314,,De Meerse,,,17,MovieTheater,1994,1994,cinema_context_venue_id
+CCNL:B001315,CCNL:Perc1322,CCNL,B001315,,Autokino Fonke,,,17,MovieTheater,1980,2003,cinema_context_venue_id
+CCNL:B001316,CCNL:Perc1323,CCNL,B001316,,Cinema Pathé Maastricht,,,17,MovieTheater,1994-09-28,2014-03-15,cinema_context_venue_id
+CCNL:B001317,CCNL:Perc1324,CCNL,B001317,,'t Swaentje,,,17,MovieTheater,1985,2004-08,cinema_context_venue_id
+CCNL:B001318,CCNL:Perc1325,CCNL,B001318,,De Naald,,,17,MovieTheater,1994,1994,cinema_context_venue_id
+CCNL:B001319,CCNL:Perc1326,CCNL,B001319,,Wolff Nieuwegein,,,17,MovieTheater,1985,2014-07-02,cinema_context_venue_id
+CCNL:B001320,CCNL:Perc1327,CCNL,B001320,,Calypso,,,17,MovieTheater,1985,2016-10-31,cinema_context_venue_id
+CCNL:B001321,CCNL:Perc1328,CCNL,B001321,,Royal (Lievekamplaan),,,17,MovieTheater,1978-05-31,2005,cinema_context_venue_id
+CCNL:B001322,CCNL:Perc1329,CCNL,B001322,,Metro,,,17,MovieTheater,1981,1981,cinema_context_venue_id
+CCNL:B001323,CCNL:Perc953,CCNL,B001323,,Airplane,,,17,MovieTheater,1985,1994,cinema_context_venue_id
+CCNL:B001324,CCNL:Perc1330,CCNL,B001324,,Pathé,,,17,MovieTheater,1996-03,1996-03,cinema_context_venue_id
+CCNL:B001325,CCNL:Perc1331,CCNL,B001325,,De Bonte Wever,,,17,MovieTheater,1985,2001-05-07,cinema_context_venue_id
+CCNL:B001326,CCNL:Perc1332,CCNL,B001326,,Euro Cinema,,,17,MovieTheater,1985,1996,cinema_context_venue_id
+CCNL:B001327,CCNL:Perc1333,CCNL,B001327,,Arcaplex,,,17,MovieTheater,1996,1996,cinema_context_venue_id
+CCNL:B001328,CCNL:Perc1334,CCNL,B001328,,Metro,,,17,MovieTheater,1985,1985,cinema_context_venue_id
+CCNL:B001329,CCNL:Perc1035,CCNL,B001329,,Cinecitta,,,17,MovieTheater,1983,2014-08-01,cinema_context_venue_id
+CCNL:B001330,CCNL:Perc1335,CCNL,B001330,,Cinema Heuvelpoort,,,17,MovieTheater,1994,2007-12-02,cinema_context_venue_id
+CCNL:B001331,CCNL:Perc1336,CCNL,B001331,,De Lampegiet,,,17,MovieTheater,1985,1993,cinema_context_venue_id
+CCNL:B001332,CCNL:Perc1337,CCNL,B001332,,Hofplein Theater,,,17,MovieTheater,1994,2008-05-01,cinema_context_venue_id
+CCNL:B001333,CCNL:Perc1338,CCNL,B001333,,De Nieuwe Scène,,,17,MovieTheater,1986,2007-05-25,cinema_context_venue_id
+CCNL:B001334,CCNL:Perc1340,CCNL,B001334,,Cultureel Centrum Voorschoten,,,17,MovieTheater,1992,1992,cinema_context_venue_id
+CCNL:B001335,CCNL:Perc1341,CCNL,B001335,,De Leest,,,17,MovieTheater,1994,1994,cinema_context_venue_id
+CCNL:B001336,CCNL:Perc1342,CCNL,B001336,,Molenstraat Theater,,,17,MovieTheater,1978-12-01,1978-12-01,cinema_context_venue_id
+CCNL:B001337,CCNL:Perc1343,CCNL,B001337,,Nutsgebouw (B),,,17,MovieTheater,1995,1998,cinema_context_venue_id
+CCNL:B001338,CCNL:Perc1176,CCNL,B001338,,Skopein Service Theater,,,17,MovieTheater,1986,1986,cinema_context_venue_id
+CCNL:B001339,CCNL:Perc1344,CCNL,B001339,,Cinema Roma,,,17,MovieTheater,1985,1985,cinema_context_venue_id
+CCNL:B001340,CCNL:Perc1345,CCNL,B001340,,Saentje,,,17,MovieTheater,1985,2002,cinema_context_venue_id
+CCNL:B001341,CCNL:Perc1346,CCNL,B001341,,Cinema Circus,,,17,MovieTheater,1994,1994,cinema_context_venue_id
+CCNL:B001342,CCNL:Perc1348,CCNL,B001342,,Bommersheuf,,,17,MovieTheater,1985,2002,cinema_context_venue_id
+CCNL:B001343,CCNL:Perc1349,CCNL,B001343,,Promenade Theater,,,17,MovieTheater,1984,1998,cinema_context_venue_id
+CCNL:B001344,CCNL:Perc1811,CCNL,B001344,,Hanzehof,,,17,MovieTheater,1985,2001,cinema_context_venue_id
+CCNL:B001345,CCNL:Perc1351,CCNL,B001345,,Filmhuis Arnhem,,,17,MovieTheater,1978-05,2006-02-16,cinema_context_venue_id
+CCNL:B001346,CCNL:Perc1352,CCNL,B001346,,Chassé Cinema,,,17,MovieTheater,1995-07-13,1995-07-13,cinema_context_venue_id
+CCNL:B001347,CCNL:Perc357,CCNL,B001347,,Lumen,,,17,MovieTheater,1996,1996,cinema_context_venue_id
+CCNL:B001348,CCNL:Perc1355,CCNL,B001348,,Filmhuis De Keizer,,,17,MovieTheater,1995-10,1995-10,cinema_context_venue_id
+CCNL:B001349,CCNL:Perc428,CCNL,B001349,,Plaza Futura,,,17,MovieTheater,1990,2013-08-30,cinema_context_venue_id
+CCNL:B001350,CCNL:Perc1356,CCNL,B001350,,Concordia,,,17,MovieTheater,1912-12-26,1996,cinema_context_venue_id
+CCNL:B001351,CCNL:Perc1357,CCNL,B001351,,Filmhuis Den Haag,,,17,MovieTheater,1993-05,1993-05,cinema_context_venue_id
+CCNL:B001352,CCNL:Perc1358,CCNL,B001352,,Haags Filmhuis,,,17,MovieTheater,1981,1993,cinema_context_venue_id
+CCNL:B001353,CCNL:Perc1359,CCNL,B001353,,Lumière,,,17,MovieTheater,1987-04-03,2016-10-14,cinema_context_venue_id
+CCNL:B001354,CCNL:Perc1360,CCNL,B001354,,CineMariënburg,,,17,MovieTheater,1985,2000-11,cinema_context_venue_id
+CCNL:B001355,CCNL:Perc507,CCNL,B001355,,Ciné-café De Mattelier,,,17,MovieTheater,1990,1994,cinema_context_venue_id
+CCNL:B001356,CCNL:Perc380,CCNL,B001356,,Filmcentrum,,,17,MovieTheater,1995,2007,cinema_context_venue_id
+CCNL:B001357,CCNL:Perc1362,CCNL,B001357,,Grand Theater (Singelstraat),,,17,MovieTheater,1939,1998,cinema_context_venue_id
+CCNL:B001358,CCNL:Perc1363,CCNL,B001358,,Hollywoud,,,17,MovieTheater,1994,2011,cinema_context_venue_id
+CCNL:B001360,CCNL:Perc112,CCNL,B001360,,Royal Cinema Centrum,,,17,MovieTheater,1969-09-10,1985,cinema_context_venue_id
+CCNL:B001361,CCNL:Perc1299,CCNL,B001361,,Palace,,,17,MovieTheater,1952,1977,cinema_context_venue_id
+CCNL:B001362,CCNL:Perc851,CCNL,B001362,,Lido (A),,,17,MovieTheater,1947-12,1955,cinema_context_venue_id
+CCNL:B001363,CCNL:Perc1368,CCNL,B001363,,Lido (B),,,17,MovieTheater,1955-12-01,1970,cinema_context_venue_id
+CCNL:B001364,CCNL:Perc1370,CCNL,B001364,,Imperial (Steenstraat),,,17,MovieTheater,1908-10-15,1909-04-15,cinema_context_venue_id
+CCNL:B001365,CCNL:Perc1030,CCNL,B001365,,Luxor (noodexploitatie),,,17,MovieTheater,1945,1948,cinema_context_venue_id
+CCNL:B001366,CCNL:Perc1171,CCNL,B001366,,Metropole,,,17,MovieTheater,1912-09,1913,cinema_context_venue_id
+CCNL:B001367,CCNL:Perc1214,CCNL,B001367,,Centraal (Kerkstraat),,,17,MovieTheater,1921-09-10,1925,cinema_context_venue_id
+CCNL:B001368,CCNL:Perc1372,CCNL,B001368,,Edison (Haarlemmerstraat),,,17,MovieTheater,1912-11,1913-06,cinema_context_venue_id
+CCNL:B001369,CCNL:Perc78,CCNL,B001369,,Centrum,,,17,MovieTheater,1929-04,1930,cinema_context_venue_id
+CCNL:B001370,CCNL:Perc1373,CCNL,B001370,,Keur Bioscoop (Nieuwe Achtergracht),,,17,MovieTheater,1912-06-18,1912-08,cinema_context_venue_id
+CCNL:B001371,CCNL:Perc1374,CCNL,B001371,,Victoria (Rapenburg),,,17,MovieTheater,1912-08-24,1915-04-30,cinema_context_venue_id
+CCNL:B001372,CCNL:Perc1375,CCNL,B001372,,bioscoop onbekend 4,,,17,MovieTheater,1912,1912-06,cinema_context_venue_id
+CCNL:B001373,CCNL:Perc1376,CCNL,B001373,,Van Lennep Bioscoop,,,17,MovieTheater,1911-05,1914-07,cinema_context_venue_id
+CCNL:B001374,CCNL:Perc816,CCNL,B001374,,Familie Bioscoop (Lange Burchtstraat),,,17,MovieTheater,1913,1918,cinema_context_venue_id
+CCNL:B001375,CCNL:Perc1377,CCNL,B001375,,Scala (Burchtstraat),,,17,MovieTheater,1958,1999-02,cinema_context_venue_id
+CCNL:B001376,CCNL:Perc1378,CCNL,B001376,,Luxor (Mariënburg),,,17,MovieTheater,1935,1944,cinema_context_venue_id
+CCNL:B001377,CCNL:Perc1379,CCNL,B001377,,Chicago (Heuvelring),,,17,MovieTheater,1965,1985,cinema_context_venue_id
+CCNL:B001379,CCNL:Perc1382,CCNL,B001379,,Marquette (B),,,17,MovieTheater,1969,2002,cinema_context_venue_id
+CCNL:B001380,CCNL:Perc1383,CCNL,B001380,,Asta,,,17,MovieTheater,1929-11-02,1965-11-04,cinema_context_venue_id
+CCNL:B001381,CCNL:Perc818,CCNL,B001381,,Cinophoon,,,17,MovieTheater,1911,1912,cinema_context_venue_id
+CCNL:B001382,CCNL:Perc1384,CCNL,B001382,,Hollandia (C),,,17,MovieTheater,1946,1968-12-31,cinema_context_venue_id
+CCNL:B001383,CCNL:Perc1197,CCNL,B001383,,Rex (B),,,17,MovieTheater,1960,1963,cinema_context_venue_id
+CCNL:B001384,CCNL:Perc1385,CCNL,B001384,,City (Boschdijk),,,17,MovieTheater,1940,1957,cinema_context_venue_id
+CCNL:B001385,CCNL:Perc593,CCNL,B001385,,Tivoli (Koningstraat),,,17,MovieTheater,1980,1994,cinema_context_venue_id
+CCNL:B001386,CCNL:Perc1386,CCNL,B001386,,Tivoli (Spoorstraat),,,17,MovieTheater,1935,1940,cinema_context_venue_id
+CCNL:B001387,CCNL:Perc1387,CCNL,B001387,,Tivoli (Vlamingstraat),,,17,MovieTheater,1940,1959,cinema_context_venue_id
+CCNL:B001388,CCNL:Perc1388,CCNL,B001388,,City (Molenberg),,,17,MovieTheater,1961-03-16,1961-03-16,cinema_context_venue_id
+CCNL:B001389,CCNL:Perc757,CCNL,B001389,,Scala (A),,,17,MovieTheater,1935,1937,cinema_context_venue_id
+CCNL:B001390,CCNL:Perc1390,CCNL,B001390,,Het Spaarbankgebouw,,,17,MovieTheater,1930-01,1944,cinema_context_venue_id
+CCNL:B001391,CCNL:Perc1127,CCNL,B001391,,Alhambra,,,17,MovieTheater,1912-10-22,1998,cinema_context_venue_id
+CCNL:B001392,CCNL:Perc1025,CCNL,B001392,,West End (B),,,17,MovieTheater,1961,1964,cinema_context_venue_id
+CCNL:B001394,CCNL:Perc1393,CCNL,B001394,,Parisien (B),,,17,MovieTheater,1955,1966,cinema_context_venue_id
+CCNL:B001395,CCNL:Perc1394,CCNL,B001395,,De Ark,,,17,MovieTheater,1939,1972,cinema_context_venue_id
+CCNL:B001396,CCNL:Perc303,CCNL,B001396,,Luxor (B),,,17,MovieTheater,1938,1939,cinema_context_venue_id
+CCNL:B001397,CCNL:Perc201,CCNL,B001397,,Almelosche Bioscoop (Grotestraat 65),,,17,MovieTheater,1919-09-19,1936,cinema_context_venue_id
+CCNL:B001400,CCNL:Perc210,CCNL,B001400,,Amicitia (B),,,17,MovieTheater,1968,1974,cinema_context_venue_id
+CCNL:B001401,CCNL:Perc1398,CCNL,B001401,,Apollo (B),,,17,MovieTheater,1950,1962,cinema_context_venue_id
+CCNL:B001402,CCNL:Perc237,CCNL,B001402,,Palace (Steenstraat),,,17,MovieTheater,1911-02-11,1925,cinema_context_venue_id
+CCNL:B001403,CCNL:Perc1401,CCNL,B001403,,Asta (B),,,17,MovieTheater,1954,1969,cinema_context_venue_id
+CCNL:B001404,CCNL:Perc257,CCNL,B001404,,Asta (A),,,17,MovieTheater,1948,1953,cinema_context_venue_id
+CCNL:B001406,CCNL:Perc1403,CCNL,B001406,,Nova,,,17,MovieTheater,1947-10-24,1985,cinema_context_venue_id
+CCNL:B001407,CCNL:Perc1404,CCNL,B001407,,Bornsche Bioscoop (B),,,17,MovieTheater,1935,1938,cinema_context_venue_id
+CCNL:B001409,CCNL:Perc1406,CCNL,B001409,,Luxor,,,17,MovieTheater,1937-10-30,1979,cinema_context_venue_id
+CCNL:B001410,CCNL:Perc325,CCNL,B001410,,Scheepens Bioscoop,,,17,MovieTheater,1931,1940,cinema_context_venue_id
+CCNL:B001412,CCNL:Perc1409,CCNL,B001412,,Wapen van Oldenburg (B),,,17,MovieTheater,1955,1963,cinema_context_venue_id
+CCNL:B001413,CCNL:Perc1410,CCNL,B001413,,Concertzaal (Kerkstraat),,,17,MovieTheater,1951,1974,cinema_context_venue_id
+CCNL:B001414,CCNL:Perc1411,CCNL,B001414,,Luxor (A),,,17,MovieTheater,1923,1937,cinema_context_venue_id
+CCNL:B001415,CCNL:Perc1412,CCNL,B001415,,Kunstmin,,,17,MovieTheater,1952,1985,cinema_context_venue_id
+CCNL:B001416,CCNL:Perc1413,CCNL,B001416,,Terborgsche Bioscoop (Jorisplein),,,17,MovieTheater,1955,1968,cinema_context_venue_id
+CCNL:B001417,CCNL:Perc484,CCNL,B001417,,De Katholieke Kring (B),,,17,MovieTheater,1955,1963,cinema_context_venue_id
+CCNL:B001418,CCNL:Perc1414,CCNL,B001418,,De Schakel (B),,,17,MovieTheater,1980,1994,cinema_context_venue_id
+CCNL:B001419,CCNL:Perc1415,CCNL,B001419,,De Katholieke Kring (C),,,17,MovieTheater,1964,1971,cinema_context_venue_id
+CCNL:B001420,CCNL:Perc1416,CCNL,B001420,,Groenlosche Bioscoop (B),,,17,MovieTheater,1938,1959,cinema_context_venue_id
+CCNL:B001421,CCNL:Perc86,CCNL,B001421,,Ons Genoegen,,,17,MovieTheater,1914,1918,cinema_context_venue_id
+CCNL:B001422,CCNL:Perc1420,CCNL,B001422,,Climax Cinema,,,17,MovieTheater,1981-05-21,1984-01-25,cinema_context_venue_id
+CCNL:B001423,CCNL:Perc1374,CCNL,B001423,,Concordia,,,17,MovieTheater,1912-05-31,1912-07-31,cinema_context_venue_id
+CCNL:B001424,CCNL:Perc1176,CCNL,B001424,,Luxor (Meddosestraat),,,17,MovieTheater,1960,1985,cinema_context_venue_id
+CCNL:B001425,CCNL:Perc1111,CCNL,B001425,,Scala (Steenstraat),,,17,MovieTheater,1913-07,2006-02-01,cinema_context_venue_id
+CCNL:B001426,CCNL:Perc1418,CCNL,B001426,,Harmonie,,,17,MovieTheater,1931-10-09,1931-10-09,cinema_context_venue_id
+CCNL:B001427,CCNL:Perc1419,CCNL,B001427,,De Kroon (Gasthuisplein),,,17,MovieTheater,1993,2016-12,cinema_context_venue_id
+CCNL:B001428,CCNL:Perc1421,CCNL,B001428,,De Krabbedans,,,17,MovieTheater,1973,1987,cinema_context_venue_id
+CCNL:B001429,CCNL:Perc1422,CCNL,B001429,,Hommerson &amp; Fils,,,17,MovieTheater,1911,1913,cinema_context_venue_id
+CCNL:B001430,CCNL:Perc1423,CCNL,B001430,,Griffioen Filmhuis,,,17,MovieTheater,1999-09-01,1999-09-01,cinema_context_venue_id
+CCNL:B001431,CCNL:Perc1423,CCNL,B001431,,Uilenstede Filmhuis,,,17,MovieTheater,1978,1999-08,cinema_context_venue_id
+CCNL:B001432,CCNL:Perc1323,CCNL,B001432,,Minerva,,,17,MovieTheater,1999-01-01,2010-03-31,cinema_context_venue_id
+CCNL:B001433,CCNL:Perc1412,CCNL,B001433,,Cinode Filmhuis,,,17,MovieTheater,1986,2012,cinema_context_venue_id
+CCNL:B001434,CCNL:Perc1426,CCNL,B001434,,CineStar,,,17,MovieTheater,2000-07,2000-07,cinema_context_venue_id
+CCNL:B001435,CCNL:Perc1427,CCNL,B001435,,Gigant,,,17,MovieTheater,1995,1995,cinema_context_venue_id
+CCNL:B001436,CCNL:Perc1428,CCNL,B001436,,Pathé Arena,,,17,MovieTheater,2000-04,2000-04,cinema_context_venue_id
+CCNL:B001437,CCNL:Perc1429,CCNL,B001437,,Cinemec,,,17,MovieTheater,1999-12,1999-12,cinema_context_venue_id
+CCNL:B001438,CCNL:Perc1121,CCNL,B001438,,Zeepaard,,,17,MovieTheater,1998,1998,cinema_context_venue_id
+CCNL:B001439,CCNL:Perc1430,CCNL,B001439,,Filmhuis Roggestraat,,,17,MovieTheater,1984,1995-09,cinema_context_venue_id
+CCNL:B001440,CCNL:Perc1430,CCNL,B001440,,Luxor 2,,,17,MovieTheater,1977,1983,cinema_context_venue_id
+CCNL:B001441,CCNL:Perc1431,CCNL,B001441,,Cine City,,,17,MovieTheater,1998-11-20,1998-11-20,cinema_context_venue_id
+CCNL:B001442,CCNL:Perc1250,CCNL,B001442,,Parisien,,,17,MovieTheater,1917-11-09,1918-06,cinema_context_venue_id
+CCNL:B001443,CCNL:Perc1250,CCNL,B001443,,Victoria,,,17,MovieTheater,1920,1922-12,cinema_context_venue_id
+CCNL:B001444,CCNL:Perc168,CCNL,B001444,,Prinsetheater,,,17,MovieTheater,1922-07-01,1923-06,cinema_context_venue_id
+CCNL:B001445,CCNL:Perc168,CCNL,B001445,,Odéon (Prinsegracht),,,17,MovieTheater,1923-07-21,1924,cinema_context_venue_id
+CCNL:B001446,CCNL:Perc175,CCNL,B001446,,Rembrandt (Hoefkade),,,17,MovieTheater,1917-05-20,1918-06,cinema_context_venue_id
+CCNL:B001447,CCNL:Perc1250,CCNL,B001447,,Odéon (Spui),,,17,MovieTheater,1912,1912-07,cinema_context_venue_id
+CCNL:B001448,CCNL:Perc979,CCNL,B001448,,Empire Bioscoop (Keizerstraat),,,17,MovieTheater,1917-12-21,1919,cinema_context_venue_id
+CCNL:B001449,CCNL:Perc1434,CCNL,B001449,,Eerste Rijswijksche Bioscoop,,,17,MovieTheater,1913-01-27,1914,cinema_context_venue_id
+CCNL:B001450,CCNL:Perc979,CCNL,B001450,,Cinéma Pathé,,,17,MovieTheater,1917-03-02,1917-11,cinema_context_venue_id
+CCNL:B001451,CCNL:Perc1250,CCNL,B001451,,Royal (Spui),,,17,MovieTheater,1918,1919,cinema_context_venue_id
+CCNL:B001452,CCNL:Perc1250,CCNL,B001452,,Cinéma Modern,,,17,MovieTheater,1918-08-30,1919,cinema_context_venue_id
+CCNL:B001453,CCNL:Perc175,CCNL,B001453,,Rex (Hoefkade),,,17,MovieTheater,1936,1936,cinema_context_venue_id
+CCNL:B001454,CCNL:Perc160,CCNL,B001454,,Cineac Lange Poten,,,17,MovieTheater,1936-12-19,1937-06,cinema_context_venue_id
+CCNL:B001455,CCNL:Perc1435,CCNL,B001455,,Boschhek,,,17,MovieTheater,1921,1923-12,cinema_context_venue_id
+CCNL:B001456,CCNL:Perc112,CCNL,B001456,,Royal (Boekhorststraat),,,17,MovieTheater,1935-04-18,1935-06-20,cinema_context_venue_id
+CCNL:B001457,CCNL:Perc1159,CCNL,B001457,,Gotcha,,,17,MovieTheater,1999,1999,cinema_context_venue_id
+CCNL:B001458,CCNL:Perc1436,CCNL,B001458,,Movie Palace,,,17,MovieTheater,1998-11-13,2004-03-11,cinema_context_venue_id
+CCNL:B001459,CCNL:Perc1315,CCNL,B001459,,MovieWorld,,,17,MovieTheater,1995-04-26,1996-05-31,cinema_context_venue_id
+CCNL:B001460,CCNL:Perc1437,CCNL,B001460,,Omniversum,,,17,MovieTheater,1984,1984,cinema_context_venue_id
+CCNL:B001461,CCNL:Perc1438,CCNL,B001461,,Cine City,,,17,MovieTheater,1999,1999,cinema_context_venue_id
+CCNL:B001462,CCNL:Perc1439,CCNL,B001462,,Filmhuis Schiedam,,,17,MovieTheater,1982-09,1982-09,cinema_context_venue_id
+CCNL:B001463,CCNL:Perc1440,CCNL,B001463,,Filmhuis Bussum,,,17,MovieTheater,1986-04-05,2007,cinema_context_venue_id
+CCNL:B001464,CCNL:Perc1441,CCNL,B001464,,Pathé,,,17,MovieTheater,2000,2000,cinema_context_venue_id
+CCNL:B001465,CCNL:Perc610,CCNL,B001465,,Filmtheater Hilversum I,,,17,MovieTheater,1996-01-26,2008-03-05,cinema_context_venue_id
+CCNL:B001466,CCNL:Perc1442,CCNL,B001466,,Pathé De Munt,,,17,MovieTheater,2000-11,2000-11,cinema_context_venue_id
+CCNL:B001467,CCNL:Perc349,CCNL,B001467,,Cinema Cuyk,,,17,MovieTheater,1999,2005,cinema_context_venue_id
+CCNL:B001468,CCNL:Perc649,CCNL,B001468,,Hoornsche Bioscooptheater,,,17,MovieTheater,1918-11-23,1919,cinema_context_venue_id
+CCNL:B001469,CCNL:Perc1444,CCNL,B001469,,Cinema De Graaf,,,17,MovieTheater,2000,2000,cinema_context_venue_id
+CCNL:B001470,CCNL:Perc1445,CCNL,B001470,,Fulco (B),,,17,MovieTheater,2000,2000,cinema_context_venue_id
+CCNL:B001471,CCNL:Perc690,CCNL,B001471,,Cinema,,,17,MovieTheater,2000,2000,cinema_context_venue_id
+CCNL:B001472,CCNL:Perc267,CCNL,B001472,,Bioscope Theatre,,,17,MovieTheater,1911-12-21,1924,cinema_context_venue_id
+CCNL:B001473,CCNL:Perc1446,CCNL,B001473,,Filmhuis Willem 1,,,17,MovieTheater,1973-11,1978-04,cinema_context_venue_id
+CCNL:B001474,CCNL:Perc106,CCNL,B001474,,Mille Colonnes,,,17,MovieTheater,1929-02-08,1929-06-15,cinema_context_venue_id
+CCNL:B001475,CCNL:Perc663,CCNL,B001475,,Filmhuis Kampen,,,17,MovieTheater,1977-09,1977-09,cinema_context_venue_id
+CCNL:B001476,CCNL:Perc1447,CCNL,B001476,,Juliana,,,17,MovieTheater,1910-11-23,1911-02,cinema_context_venue_id
+CCNL:B001477,CCNL:Perc1448,CCNL,B001477,,Provadja (Verdronkenoord),,,17,MovieTheater,1981-05-02,2013,cinema_context_venue_id
+CCNL:B001478,CCNL:Perc1449,CCNL,B001478,,Fotorama,,,17,MovieTheater,1907-11-01,1910-07-07,cinema_context_venue_id
+CCNL:B001479,CCNL:Perc1449,CCNL,B001479,,Apollo,,,17,MovieTheater,1911-02-20,1912-05-17,cinema_context_venue_id
+CCNL:B001480,CCNL:Perc1450,CCNL,B001480,,Filmhuis Helmond,,,17,MovieTheater,2001-02,2013,cinema_context_venue_id
+CCNL:B001481,CCNL:Perc179,CCNL,B001481,,Filmhuis Aalsmeer,,,17,MovieTheater,1978,1981,cinema_context_venue_id
+CCNL:B001482,CCNL:Perc1451,CCNL,B001482,,Cinema Middelburg,,,17,MovieTheater,1993-07-02,1993-07-02,cinema_context_venue_id
+CCNL:B001483,CCNL:Perc1452,CCNL,B001483,,Ciné K,,,17,MovieTheater,1986-03-27,2008,cinema_context_venue_id
+CCNL:B001484,CCNL:cc5c8bcfdbdd346,CCNL,B001484,,Foroxity Filmarena,,,17,MovieTheater,2002-09,2002-09,cinema_context_venue_id
+CCNL:B001485,CCNL:Perc952,CCNL,B001485,,Rexane,,,17,MovieTheater,1998,2004-01,cinema_context_venue_id
+CCNL:B001486,CCNL:Perc1454,CCNL,B001486,,De Bios,,,17,MovieTheater,2001,2001,cinema_context_venue_id
+CCNL:B001487,CCNL:Perc1455,CCNL,B001487,,Witte Bioscoop,,,17,MovieTheater,1912-08-24,1912-12,cinema_context_venue_id
+CCNL:B001488,CCNL:Perc1456,CCNL,B001488,,Bioscoop onbekend (Oude Markt),,,17,MovieTheater,1908-10-27,1909,cinema_context_venue_id
+CCNL:B001489,CCNL:Perc1457,CCNL,B001489,,Cineworld,,,17,MovieTheater,2002-05-16,2002-05-16,cinema_context_venue_id
+CCNL:B001490,CCNL:Perc1345,CCNL,B001490,,Minerva,,,17,MovieTheater,2003,2010-03-31,cinema_context_venue_id
+CCNL:B001491,CCNL:Perc1458,CCNL,B001491,,FilmFoyer,,,17,MovieTheater,2002,2013-01-01,cinema_context_venue_id
+CCNL:B001492,CCNL:Perc1458,CCNL,B001492,,Louis,,,17,MovieTheater,1999,2001,cinema_context_venue_id
+CCNL:B001493,CCNL:Perc1459,CCNL,B001493,,Pathé De Kuip,,,17,MovieTheater,2002-10-03,2002-10-03,cinema_context_venue_id
+CCNL:B001495,CCNL:Perc1266,CCNL,B001495,,Cine Sneek,,,17,MovieTheater,1999,1999,cinema_context_venue_id
+CCNL:B001496,CCNL:Perc1461,CCNL,B001496,,Cine Twins,,,17,MovieTheater,2002,2002,cinema_context_venue_id
+CCNL:B001497,CCNL:Perc1463,CCNL,B001497,,Movie Unlimited Zevenaar,,,17,MovieTheater,2002,2002,cinema_context_venue_id
+CCNL:B001498,CCNL:Perc1464,CCNL,B001498,,Kijkhuis,,,17,MovieTheater,1980,1980,cinema_context_venue_id
+CCNL:B001499,CCNL:Perc1465,CCNL,B001499,,Filmschuur (Begijnestraat),,,17,MovieTheater,2003-05-10,2003-05-10,cinema_context_venue_id
+CCNL:B001500,CCNL:Perc1466,CCNL,B001500,,Nederlands Filmmuseum (Vondelpark),,,17,MovieTheater,1974-10,2012-03-31,cinema_context_venue_id
+CCNL:B001501,CCNL:Perc1467,CCNL,B001501,,Filmhuis Hoorn,,,17,MovieTheater,1993,2011-09-01,cinema_context_venue_id
+CCNL:B001502,CCNL:Perc1468,CCNL,B001502,,Cinema Palace,,,17,MovieTheater,1920-01-09,1920-01-09,cinema_context_venue_id
+CCNL:B001503,CCNL:Perc1110,CCNL,B001503,,Pius,,,17,MovieTheater,1913,1920,cinema_context_venue_id
+CCNL:B001504,CCNL:Perc1469,CCNL,B001504,,Utopolis,,,17,MovieTheater,2003-11-07,2003-11-07,cinema_context_venue_id
+CCNL:B001506,CCNL:Perc1472,CCNL,B001506,,Space,,,17,MovieTheater,2003-12,2006-09,cinema_context_venue_id
+CCNL:B001507,CCNL:Perc1473,CCNL,B001507,,Lux,,,17,MovieTheater,2000-12,2000-12,cinema_context_venue_id
+CCNL:B001508,CCNL:Perc1474,CCNL,B001508,,Patronaat Bioscoop,,,17,MovieTheater,1912-02-20,1919,cinema_context_venue_id
+CCNL:B001509,CCNL:Perc1475,CCNL,B001509,,Cinema Staar,,,17,MovieTheater,1920-04,1921-04,cinema_context_venue_id
+CCNL:B001510,CCNL:Perc1476,CCNL,B001510,,Bellona,,,17,MovieTheater,1923-01-20,1923-11-25,cinema_context_venue_id
+CCNL:B001511,CCNL:Perc1478,CCNL,B001511,,Filmhuis Maastricht,,,17,MovieTheater,1976-10-14,1987-03-28,cinema_context_venue_id
+CCNL:B001512,CCNL:Perc1436,CCNL,B001512,,Utopolis,,,17,MovieTheater,2004-03-12,2004-03-12,cinema_context_venue_id
+CCNL:B001513,CCNL:Perc1479,CCNL,B001513,,AnnexCinema (Frederik Hendriklaan),,,17,MovieTheater,2004-09-01,2007,cinema_context_venue_id
+CCNL:B001515,CCNL:Perc649,CCNL,B001515,,Nederlandsch Koffiehuis,,,17,MovieTheater,1907,1910,cinema_context_venue_id
+CCNL:B001516,CCNL:id1115108479033,CCNL,B001516,,Edison (Goudseweg),,,17,MovieTheater,1939,1940,cinema_context_venue_id
+CCNL:B001517,CCNL:id1114084252705,CCNL,B001517,,De Doelen,,,17,MovieTheater,1933-10-14,1940-05-14,cinema_context_venue_id
+CCNL:B001518,CCNL:id1116412921342,CCNL,B001518,,Cinema Rex,,,17,MovieTheater,1938-02-11,1939,cinema_context_venue_id
+CCNL:B001519,CCNL:Perc102,CCNL,B001519,,Centraal Theater (Amstelstraat),,,17,MovieTheater,1915-09-18,1916,cinema_context_venue_id
+CCNL:B001520,CCNL:id1119264807405,CCNL,B001520,,Flora (Oranjeboomstraat),,,17,MovieTheater,1935-10,1935-12,cinema_context_venue_id
+CCNL:B001521,CCNL:id1121458801051,CCNL,B001521,,De Eendracht,,,17,MovieTheater,1929,1933,cinema_context_venue_id
+CCNL:B001522,CCNL:Perc895,CCNL,B001522,,Rembrandt,,,17,MovieTheater,1920-11-11,1924-02-01,cinema_context_venue_id
+CCNL:B001523,CCNL:id1119264807405,CCNL,B001523,,Maas Theater,,,17,MovieTheater,1924,1925,cinema_context_venue_id
+CCNL:B001525,CCNL:id1122292865348,CCNL,B001525,,Groote Schouwburg,,,17,MovieTheater,1926-06,1926-08,cinema_context_venue_id
+CCNL:B001526,CCNL:Perc947,CCNL,B001526,,Deca Bioscope (Korte Hoogstraat),,,17,MovieTheater,1923-10,1924,cinema_context_venue_id
+CCNL:B001527,CCNL:Perc889,CCNL,B001527,,Deca (Hoogstraat),,,17,MovieTheater,1923-04-20,1923-12-31,cinema_context_venue_id
+CCNL:B001528,CCNL:id1124104777020,CCNL,B001528,,Passage Bioscope,,,17,MovieTheater,1922,1922,cinema_context_venue_id
+CCNL:B001529,CCNL:Perc905,CCNL,B001529,,Circus-Schouwburg,,,17,MovieTheater,1910,1933-01-16,cinema_context_venue_id
+CCNL:B001530,CCNL:Perc1067,CCNL,B001530,,Plompetoren,,,17,MovieTheater,1932-05,1932-12,cinema_context_venue_id
+CCNL:B001531,CCNL:id1129342239024,CCNL,B001531,,Tivoli,,,17,MovieTheater,1925,1926,cinema_context_venue_id
+CCNL:B001532,CCNL:id1129220261408,CCNL,B001532,,Johannes Roothaan Huis,,,17,MovieTheater,1929,1931,cinema_context_venue_id
+CCNL:B001533,CCNL:id1124957705041,CCNL,B001533,,Passage Bioscoop I,,,17,MovieTheater,1909,1928-05-17,cinema_context_venue_id
+CCNL:B001534,CCNL:Perc164,CCNL,B001534,,Cinema des Ambassadeurs,,,17,MovieTheater,1920-06-16,1921,cinema_context_venue_id
+CCNL:B001535,CCNL:id1131978723042,CCNL,B001535,,Lelie Bioscoop,,,17,MovieTheater,1915,1916,cinema_context_venue_id
+CCNL:B001536,CCNL:Perc136,CCNL,B001536,,Bouwmeester Theater,,,17,MovieTheater,1914,1917,cinema_context_venue_id
+CCNL:B001537,CCNL:Perc129,CCNL,B001537,,Albert Frères Theater,,,17,MovieTheater,1923-02-16,1923-11-15,cinema_context_venue_id
+CCNL:B001538,CCNL:id1139991286377,CCNL,B001538,,Het Tehuis,,,17,MovieTheater,1940,1940,cinema_context_venue_id
+CCNL:B001539,CCNL:id1124916335678,CCNL,B001539,,Verkade Fabriek,,,17,MovieTheater,2004-09-28,2004-09-28,cinema_context_venue_id
+CCNL:B001540,CCNL:id1124916332278,CCNL,B001540,,Louis Hartlooper Complex,,,17,MovieTheater,2004-07-22,2004-07-22,cinema_context_venue_id
+CCNL:B001541,CCNL:id1124919232663,CCNL,B001541,,Cinema Boulevard II,,,17,MovieTheater,2004-04-08,2004-04-08,cinema_context_venue_id
+CCNL:B001542,CCNL:id1124923178085,CCNL,B001542,,Cinema Boulevard I,,,17,MovieTheater,2002-12,2004-02-01,cinema_context_venue_id
+CCNL:B001543,CCNL:id1129070727431,CCNL,B001543,,Bioscoop,,,17,MovieTheater,1915-03,1918,cinema_context_venue_id
+CCNL:B001544,CCNL:id1134343520650,CCNL,B001544,,Smart Cinema,,,17,MovieTheater,2001-07-31,2003-12-30,cinema_context_venue_id
+CCNL:B001545,CCNL:id1138624736482,CCNL,B001545,,Provadja (Laat),,,17,MovieTheater,1972,1981,cinema_context_venue_id
+CCNL:B001546,CCNL:Perc1643,CCNL,B001546,,Nieuwe Bioscoop,,,17,MovieTheater,1913-01-01,1913-02-01,cinema_context_venue_id
+CCNL:B001547,CCNL:Perc29,CCNL,B001547,,Parisien (Haarlemmerstraat),,,17,MovieTheater,1987-03-25,1989-08-03,cinema_context_venue_id
+CCNL:B001548,CCNL:Perc1412,CCNL,B001548,,Cinema Pathé,,,17,MovieTheater,1913,1913-06,cinema_context_venue_id
+CCNL:B001562,CCNL:Perc1040,CCNL,B001562,,Nova,,,17,MovieTheater,1911-09-23,1912-02-08,cinema_context_venue_id
+CCNL:B001563,CCNL:id1140184964282,CCNL,B001563,,Bioscoop,,,17,MovieTheater,1911,1912,cinema_context_venue_id
+CCNL:B001564,CCNL:id1140186500692,CCNL,B001564,,Hotel Du Soleil,,,17,MovieTheater,1911,1911-06-05,cinema_context_venue_id
+CCNL:B001567,CCNL:id1245879952707,CCNL,B001567,,Gorinchemsch Bioscoop-Theater,,,17,MovieTheater,1912-02-17,1912-06,cinema_context_venue_id
+CCNL:B001568,CCNL:Perc1412,CCNL,B001568,,Strengholt's Bioscope,,,17,MovieTheater,1909-10-24,1910-11-21,cinema_context_venue_id
+CCNL:B001569,CCNL:Perc1008,CCNL,B001569,,Varrenhorst,,,17,MovieTheater,1911,1914,cinema_context_venue_id
+CCNL:B001571,CCNL:Perc1643,CCNL,B001571,,Thalia,,,17,MovieTheater,1912-09-23,1912-12-31,cinema_context_venue_id
+CCNL:B001572,CCNL:id1141856807234,CCNL,B001572,,Flora,,,17,MovieTheater,1911,1912,cinema_context_venue_id
+CCNL:B001573,CCNL:id1146132689976,CCNL,B001573,,Verenigingsgebouw Treebeek,,,17,MovieTheater,1921-09,1923,cinema_context_venue_id
+CCNL:B001574,CCNL:id1146134841773,CCNL,B001574,,Hollandia,,,17,MovieTheater,1920-01,1922,cinema_context_venue_id
+CCNL:B001575,CCNL:id1197157286173,CCNL,B001575,,Roermond's Bioscoop Theater,,,17,MovieTheater,1912-06-02,1915,cinema_context_venue_id
+CCNL:B001576,CCNL:id1146255592356,CCNL,B001576,,Bavaria,,,17,MovieTheater,1919-09-25,1920-01,cinema_context_venue_id
+CCNL:B001577,CCNL:id1146255592356,CCNL,B001577,,Witte Bioscoop,,,17,MovieTheater,1920-03,1920-03,cinema_context_venue_id
+CCNL:B001578,CCNL:Perc462,CCNL,B001578,,Zaal Loibnegger,,,17,MovieTheater,1922-09,1926-05,cinema_context_venue_id
+CCNL:B001579,CCNL:id1146753133104,CCNL,B001579,,Mustsee,,,17,MovieTheater,2006-05-02,2010-11-01,cinema_context_venue_id
+CCNL:B001580,CCNL:id1146753892400,CCNL,B001580,,Mustsee Euroborg,,,17,MovieTheater,2006-07-13,2011-08-31,cinema_context_venue_id
+CCNL:B001581,CCNL:id1146764582828,CCNL,B001581,,Filmschuur (Smedestraat),,,17,MovieTheater,1980,2002,cinema_context_venue_id
+CCNL:B001582,CCNL:id1149326768097,CCNL,B001582,,Utopolis,,,17,MovieTheater,2005-11-28,2005-11-28,cinema_context_venue_id
+CCNL:B001583,CCNL:Perc1226,CCNL,B001583,,Concertzaal,,,17,MovieTheater,1924-10-04,1967,cinema_context_venue_id
+CCNL:B001584,CCNL:Perc1226,CCNL,B001584,,Thalia Bioscope,,,17,MovieTheater,1918-09-27,1919-02,cinema_context_venue_id
+CCNL:B001585,CCNL:id1152464091779,CCNL,B001585,,Castellum,,,17,MovieTheater,2005-09-30,2005-09-30,cinema_context_venue_id
+CCNL:B001586,CCNL:id1152465426771,CCNL,B001586,,Cine City,,,17,MovieTheater,2005-06-15,2005-06-15,cinema_context_venue_id
+CCNL:B001588,CCNL:id1157469803688,CCNL,B001588,,Nederlands Filmmuseum (Potterstraat),,,17,MovieTheater,1952-03-09,1974-05,cinema_context_venue_id
+CCNL:B001589,CCNL:Perc45,CCNL,B001589,,De Vereeniging,,,17,MovieTheater,1912,1913,cinema_context_venue_id
+CCNL:B001590,CCNL:Perc931,CCNL,B001590,,Casino Variété,,,17,MovieTheater,1932,1932,cinema_context_venue_id
+CCNL:B001592,CCNL:Perc1808,CCNL,B001592,,Huis van Nassau,,,17,MovieTheater,1925-01-10,1925-05,cinema_context_venue_id
+CCNL:B001593,CCNL:id1168190311633,CCNL,B001593,,Cinema Palace,,,17,MovieTheater,1916-04-23,1920,cinema_context_venue_id
+CCNL:B001594,CCNL:Perc940,CCNL,B001594,,Flora (Broersvest),,,17,MovieTheater,1921,1922,cinema_context_venue_id
+CCNL:B001595,CCNL:id1167129263177,CCNL,B001595,,Cinemagnus,,,17,MovieTheater,2006-11-23,2006-11-23,cinema_context_venue_id
+CCNL:B001596,CCNL:Perc1324,CCNL,B001596,,Movie Unlimited Meppel,,,17,MovieTheater,2004-09-01,2009-08-31,cinema_context_venue_id
+CCNL:B001597,CCNL:id1168024399680,CCNL,B001597,,Holland Experience 3D Movie Theatre,,,17,MovieTheater,1998-03-20,2006-10-01,cinema_context_venue_id
+CCNL:B001598,CCNL:Perc1102,CCNL,B001598,,Tivoli,,,17,MovieTheater,1914,1919-08,cinema_context_venue_id
+CCNL:B001599,CCNL:Perc1114,CCNL,B001599,,Filmhuis Venlo,,,17,MovieTheater,1987,2007-04,cinema_context_venue_id
+CCNL:B001600,CCNL:id1103391720169,CCNL,B001600,,Opera Bioscoop,,,17,MovieTheater,1910-06-23,1913-03-28,cinema_context_venue_id
+CCNL:B001601,CCNL:Perc390,CCNL,B001601,,Euro Cinema 4,,,17,MovieTheater,1983,1984-12,cinema_context_venue_id
+CCNL:B001602,CCNL:id1188254648895,CCNL,B001602,,Schager Bioscope,,,17,MovieTheater,1913,1916-08-31,cinema_context_venue_id
+CCNL:B001603,CCNL:id1188254648895,CCNL,B001603,,Royal (Landbouwstraat),,,17,MovieTheater,1916-09-01,1922,cinema_context_venue_id
+CCNL:B001604,CCNL:Perc208,CCNL,B001604,,Casino,,,17,MovieTheater,1928-12-28,1929-04,cinema_context_venue_id
+CCNL:B001605,CCNL:id1190376271258,CCNL,B001605,,Het Ketelhuis,,,17,MovieTheater,1999-03-29,1999-03-29,cinema_context_venue_id
+CCNL:B001606,CCNL:id1190996254883,CCNL,B001606,,Keur Bioscoop (Kortestraat),,,17,MovieTheater,1912-12-27,1916,cinema_context_venue_id
+CCNL:B001607,CCNL:id1138924897238,CCNL,B001607,,Hollandia (Palais d' Été),,,17,MovieTheater,1920-09-04,1921-12,cinema_context_venue_id
+CCNL:B001608,CCNL:id1195851235404,CCNL,B001608,,De Harmonie,,,17,MovieTheater,1913-12-20,1917,cinema_context_venue_id
+CCNL:B001609,CCNL:id1196684351513,CCNL,B001609,,Mustsee Tilburg,,,17,MovieTheater,2007-12-04,2010-11-03,cinema_context_venue_id
+CCNL:B001610,CCNL:Perc1157,CCNL,B001610,,Juliana,,,17,MovieTheater,1912-10-20,1916-12,cinema_context_venue_id
+CCNL:B001611,CCNL:id1197158886804,CCNL,B001611,,Weerter Bioscoop Theater,,,17,MovieTheater,1912-11-20,1913,cinema_context_venue_id
+CCNL:B001612,CCNL:id1197159717059,CCNL,B001612,,Juliana,,,17,MovieTheater,1912-12-26,1913,cinema_context_venue_id
+CCNL:B001613,CCNL:id1197157286173,CCNL,B001613,,Flora,,,17,MovieTheater,1915-05-23,1917-05,cinema_context_venue_id
+CCNL:B001614,CCNL:id1207831202858,CCNL,B001614,,Pathé Spuimarkt,,,17,MovieTheater,2008-04-09,2008-04-09,cinema_context_venue_id
+CCNL:B001615,CCNL:id1207833041137,CCNL,B001615,,DOK 6,,,17,MovieTheater,2007-05-23,2007-05-23,cinema_context_venue_id
+CCNL:B001616,CCNL:id1207833635644,CCNL,B001616,,Merral Goes,,,17,MovieTheater,2007-12-06,2011-06-30,cinema_context_venue_id
+CCNL:B001617,CCNL:Perc330,CCNL,B001617,,Bioscope Theatre,,,17,MovieTheater,1912-11-24,1920,cinema_context_venue_id
+CCNL:B001618,CCNL:Perc330,CCNL,B001618,,Centraal Bioscoop,,,17,MovieTheater,1920-10-31,1921-01-31,cinema_context_venue_id
+CCNL:B001619,CCNL:id1219230895412,CCNL,B001619,,Cineone,,,17,MovieTheater,1937,1937-10-01,cinema_context_venue_id
+CCNL:B001620,CCNL:id1115108479033,CCNL,B001620,,Cineone,,,17,MovieTheater,1937-10-13,1937-12,cinema_context_venue_id
+CCNL:B001621,CCNL:id1215958534541,CCNL,B001621,,Filmtheater Hilversum II,,,17,MovieTheater,2008-05-29,2008-05-29,cinema_context_venue_id
+CCNL:B001622,CCNL:id1216327973162,CCNL,B001622,,Witte Bioscoop,,,17,MovieTheater,1921-11-05,1924-05,cinema_context_venue_id
+CCNL:B001623,CCNL:Perc489,CCNL,B001623,,Cinema Parisien,,,17,MovieTheater,1918,1918-02-22,cinema_context_venue_id
+CCNL:B001624,CCNL:id1216469252719,CCNL,B001624,,Zeeuwsche Bioscoop,,,17,MovieTheater,1927-01-15,1928,cinema_context_venue_id
+CCNL:B001625,CCNL:Perc1308,CCNL,B001625,,Zien,,,17,MovieTheater,2007-12-13,2007-12-13,cinema_context_venue_id
+CCNL:B001626,CCNL:id1224774919612,CCNL,B001626,,Movie Unlimited Almelo,,,17,MovieTheater,2008-12,2008-12,cinema_context_venue_id
+CCNL:B001627,CCNL:Perc1274,CCNL,B001627,,Movie Unlimited Winschoten,,,17,MovieTheater,2004-10,2008-10-01,cinema_context_venue_id
+CCNL:B001628,CCNL:Perc1603,CCNL,B001628,,Hotel De Vergulde Wagen,,,17,MovieTheater,1934-11-01,1935-02,cinema_context_venue_id
+CCNL:B001629,CCNL:Perc493,CCNL,B001629,,Royal,,,17,MovieTheater,1915-10-15,1923-04-15,cinema_context_venue_id
+CCNL:B001630,CCNL:id1237233392584,CCNL,B001630,,De Doelen,,,17,MovieTheater,1922-12-24,1925,cinema_context_venue_id
+CCNL:B001631,CCNL:Perc1472,CCNL,B001631,,Cinema Hengelo,,,17,MovieTheater,2009-04-01,2009-04-01,cinema_context_venue_id
+CCNL:B001632,CCNL:id1249382292159,CCNL,B001632,,Cinema Landvast,,,17,MovieTheater,2008-12-11,2008-12-11,cinema_context_venue_id
+CCNL:B001633,CCNL:id1251124419992,CCNL,B001633,,Merral Zutphen,,,17,MovieTheater,2005,2008-12-09,cinema_context_venue_id
+CCNL:B001634,CCNL:id1251124419992,CCNL,B001634,,Cinemajestic,,,17,MovieTheater,2008-12-10,2008-12-10,cinema_context_venue_id
+CCNL:B001635,CCNL:Perc1328,CCNL,B001635,,Utopolis Oss,,,17,MovieTheater,2006,2006,cinema_context_venue_id
+CCNL:B001636,CCNL:id1255783140737,CCNL,B001636,,De Fabriek,,,17,MovieTheater,2006,2006,cinema_context_venue_id
+CCNL:B001637,CCNL:Perc1339,CCNL,B001637,,Familie Bioscoop,,,17,MovieTheater,1923-10-20,1927-02-28,cinema_context_venue_id
+CCNL:B001638,CCNL:id1264467179095,CCNL,B001638,,Odeon,,,17,MovieTheater,1917-02-02,1920,cinema_context_venue_id
+CCNL:B001639,CCNL:id1264533080088,CCNL,B001639,,Cinebergen,,,17,MovieTheater,1998,1998,cinema_context_venue_id
+CCNL:B001640,CCNL:id1270554617652,CCNL,B001640,,AnnexCinema (Rosmolenlaan),,,17,MovieTheater,2010-04-15,2010-04-15,cinema_context_venue_id
+CCNL:B001641,CCNL:id1270557913254,CCNL,B001641,,Movieskoop,,,17,MovieTheater,2007-11-22,2007-11-22,cinema_context_venue_id
+CCNL:B001642,CCNL:Perc1310,CCNL,B001642,,Movieskoop,,,17,MovieTheater,2009-09-17,2009-09-17,cinema_context_venue_id
+CCNL:B001643,CCNL:id1270569557791,CCNL,B001643,,Foroxity,,,17,MovieTheater,2009-02-05,2009-02-05,cinema_context_venue_id
+CCNL:B001644,CCNL:id1270571498640,CCNL,B001644,,Cineast,,,17,MovieTheater,2009-04-22,2009-04-22,cinema_context_venue_id
+CCNL:B001645,CCNL:id1270598089444,CCNL,B001645,,Cine Service,,,17,MovieTheater,2009-02-12,2009-02-12,cinema_context_venue_id
+CCNL:B001646,CCNL:id1270839044988,CCNL,B001646,,Studio K (Timorplein),,,17,MovieTheater,2008,2008,cinema_context_venue_id
+CCNL:B001647,CCNL:id1271348046573,CCNL,B001647,,Park Theater,,,17,MovieTheater,1913,1922,cinema_context_venue_id
+CCNL:B001648,CCNL:id1272234208368,CCNL,B001648,,MustSee,,,17,MovieTheater,2008-11-22,2010-11-01,cinema_context_venue_id
+CCNL:B001649,CCNL:id1272893679917,CCNL,B001649,,Merral,,,17,MovieTheater,2006-11-23,2009-10-18,cinema_context_venue_id
+CCNL:B001650,CCNL:id1275989740614,CCNL,B001650,,Nieuwe Bioscoop,,,17,MovieTheater,1925-10-24,1926,cinema_context_venue_id
+CCNL:B001651,CCNL:id1277195358879,CCNL,B001651,,Pathé Zaandam,,,17,MovieTheater,2010-04-29,2010-04-29,cinema_context_venue_id
+CCNL:B001652,CCNL:Perc1091,CCNL,B001652,,Luxor,,,17,MovieTheater,1919-05-01,1925,cinema_context_venue_id
+CCNL:B001653,CCNL:id1278337083779,CCNL,B001653,,City,,,17,MovieTheater,1981-07,1989,cinema_context_venue_id
+CCNL:B001654,CCNL:id1278412119490,CCNL,B001654,,Cinema Parisien,,,17,MovieTheater,1913-09-13,1913-11-30,cinema_context_venue_id
+CCNL:B001655,CCNL:Perc472,CCNL,B001655,,Witte Bioscoop,,,17,MovieTheater,1920,1928,cinema_context_venue_id
+CCNL:B001656,CCNL:id1278967399143,CCNL,B001656,,CineLounge,,,17,MovieTheater,2010-02,2010-02,cinema_context_venue_id
+CCNL:B001657,CCNL:id1288465753941,CCNL,B001657,,LantarenVenster (Reuchlinweg),,,17,MovieTheater,2010-10-01,2010-10-01,cinema_context_venue_id
+CCNL:B001658,CCNL:id1272893679917,CCNL,B001658,,Cine City,,,17,MovieTheater,2010-11-04,2010-11-04,cinema_context_venue_id
+CCNL:B001659,CCNL:cc5c8a2a28660eb,CCNL,B001659,,Pathé,,,17,MovieTheater,2011,2011,cinema_context_venue_id
+CCNL:B001660,CCNL:id1297090283463,CCNL,B001660,,Eerste Heldersche Bioscoop,,,17,MovieTheater,1911-12-24,1919-06-10,cinema_context_venue_id
+CCNL:B001661,CCNL:Perc1041,CCNL,B001661,,Cinophoon,,,17,MovieTheater,1911-11-05,1912-03,cinema_context_venue_id
+CCNL:B001662,CCNL:id1317987476486,CCNL,B001662,,Gemeentelijke Schoolbioscoop (Haringvliet),,,17,MovieTheater,1920-07-12,1925-04-30,cinema_context_venue_id
+CCNL:B001663,CCNL:id1317987486066,CCNL,B001663,,Gemeentelijke Schoolbioscoop (Goudsestraat),,,17,MovieTheater,1925-04-08,1940-05-14,cinema_context_venue_id
+CCNL:B001664,CCNL:Perc15,CCNL,B001664,,Bellevue Biosoop (Plantage Middenlaan),,,17,MovieTheater,1910-10-01,1910-12-31,cinema_context_venue_id
+CCNL:B001665,CCNL:Perc548,CCNL,B001665,,Union (Schoterweg),,,17,MovieTheater,1913-09-20,1915-12,cinema_context_venue_id
+CCNL:B001666,CCNL:Perc536,CCNL,B001666,,Cineone,,,17,MovieTheater,1937,1937,cinema_context_venue_id
+CCNL:B001667,CCNL:id1350861222291,CCNL,B001667,,Theater De Lieve Vrouw,,,17,MovieTheater,1989-03-11,1989-03-11,cinema_context_venue_id
+CCNL:B001668,CCNL:Perc514,CCNL,B001668,,Images,,,17,MovieTheater,2002-01-31,2010,cinema_context_venue_id
+CCNL:B001669,CCNL:Perc511,CCNL,B001669,,Forum Images,,,17,MovieTheater,2010-09-06,2010-09-06,cinema_context_venue_id
+CCNL:B001670,CCNL:Perc1324,CCNL,B001670,,Luxor (Swaenenborg ),,,17,MovieTheater,2009-09-01,2009-09-01,cinema_context_venue_id
+CCNL:B001671,CCNL:Perc1007,CCNL,B001671,,Luxor,,,17,MovieTheater,2010-10-01,2010-10-01,cinema_context_venue_id
+CCNL:B001672,CCNL:id1353364137422,CCNL,B001672,,Luxor (Boreelplein),,,17,MovieTheater,2009-06-25,2009-06-25,cinema_context_venue_id
+CCNL:B001673,CCNL:id1353364137422,CCNL,B001673,,Merral Deventer,,,17,MovieTheater,2007-11-01,2009-06-24,cinema_context_venue_id
+CCNL:B001674,CCNL:id1358002073795,CCNL,B001674,,Pathé Amersfoort,,,17,MovieTheater,2012-11-06,2012-11-06,cinema_context_venue_id
+CCNL:B001675,CCNL:id1196684351513,CCNL,B001675,,Pathé Tilburg,,,17,MovieTheater,2010-11-04,2010-11-04,cinema_context_venue_id
+CCNL:B001677,CCNL:id1358025843657,CCNL,B001677,,Euroscoop Tilburg,,,17,MovieTheater,2008-06-27,2008-06-27,cinema_context_venue_id
+CCNL:B001678,CCNL:id1360156228354,CCNL,B001678,,De Valk,,,17,MovieTheater,1925-09-01,1937,cinema_context_venue_id
+CCNL:B001679,CCNL:id1360156228354,CCNL,B001679,,Filmspel De Faam,,,17,MovieTheater,1922-09-08,1925-01-20,cinema_context_venue_id
+CCNL:B001680,CCNL:id1360156228354,CCNL,B001680,,Luxor,,,17,MovieTheater,1923-03-17,1923-04-30,cinema_context_venue_id
+CCNL:B001681,CCNL:Perc462,CCNL,B001681,,Rembrandt,,,17,MovieTheater,1926-09-04,1926-12-31,cinema_context_venue_id
+CCNL:B001682,CCNL:id1365781936419,CCNL,B001682,,Slieker Film,,,17,MovieTheater,2013-03-21,2013-03-21,cinema_context_venue_id
+CCNL:B001683,CCNL:id1207833635644,CCNL,B001683,,DaVinci Cinema,,,17,MovieTheater,2011-07-01,2011-07-01,cinema_context_venue_id
+CCNL:B001684,CCNL:id1377906914963,CCNL,B001684,,Natlab,,,17,MovieTheater,2013-10-11,2013-10-11,cinema_context_venue_id
+CCNL:B001685,CCNL:id1146753133104,CCNL,B001685,,Pathé Delft,,,17,MovieTheater,2010-11-04,2010-11-04,cinema_context_venue_id
+CCNL:B001686,CCNL:id1146753892400,CCNL,B001686,,Wolff Groningen,,,17,MovieTheater,2011-09-01,2011-09-01,cinema_context_venue_id
+CCNL:B001687,CCNL:id1272234208368,CCNL,B001687,,Pathé Breda,,,17,MovieTheater,2010-11-04,2010-11-04,cinema_context_venue_id
+CCNL:B001688,CCNL:Perc1060,CCNL,B001688,,Astra,,,17,MovieTheater,1930,1938,cinema_context_venue_id
+CCNL:B001689,CCNL:id1396435703031,CCNL,B001689,,Eye Filmmuseum (IJpromenade),,,17,MovieTheater,2012-04-04,2012-04-04,cinema_context_venue_id
+CCNL:B001691,CCNL:id1405416311596,CCNL,B001691,,Hoorn JT,,,17,MovieTheater,2014-07-01,2014-07-01,cinema_context_venue_id
+CCNL:B001693,CCNL:id1405416298001,CCNL,B001693,,Cinema Oostereiland,,,17,MovieTheater,2011-09-02,2011-09-02,cinema_context_venue_id
+CCNL:B001694,CCNL:id1405420470204,CCNL,B001694,,Cacaofabriek,,,17,MovieTheater,2014-03-14,2014-03-14,cinema_context_venue_id
+CCNL:B001695,CCNL:Perc562,CCNL,B001695,,Eerste 's-Heerenbergsche Bioscoop,,,17,MovieTheater,1913,1921,cinema_context_venue_id
+CCNL:B001696,CCNL:id1416184216166,CCNL,B001696,,Filmhallen,,,17,MovieTheater,2014-10-23,2014-10-23,cinema_context_venue_id
+CCNL:B001697,CCNL:id1416185422441,CCNL,B001697,,JT Hilversum,,,17,MovieTheater,2014-10-28,2014-10-28,cinema_context_venue_id
+CCNL:B001817,CCNL:id1124957705041,CCNL,B001817,,Koninklijke Nederlandsche Bioscope,,,17,MovieTheater,1905-11-16,1905-12-23,cinema_context_venue_id
+CCNL:B001940,CCNL:id1462031711247,CCNL,B001940,,Apeldoornsch Bioscooptheater,,,17,MovieTheater,1911-08-30,1916-08-01,cinema_context_venue_id
+CCNL:B001941,CCNL:Perc813,CCNL,B001941,,Vue Plein,,,17,MovieTheater,2016-11-01,2016-11-01,cinema_context_venue_id
+CCNL:B001942,CCNL:id1478883087011,CCNL,B001942,,CinemaxX,,,17,MovieTheater,2016-07-07,2016-07-07,cinema_context_venue_id
+CCNL:B001943,CCNL:id1478885009093,CCNL,B001943,,FC Hyena,,,17,MovieTheater,2016-08-01,2016-08-01,cinema_context_venue_id
+CCNL:B001944,CCNL:id1464192892089,CCNL,B001944,,Neuf,,,17,MovieTheater,1918-12-12,1924,cinema_context_venue_id
+CCNL:B001945,CCNL:Perc222,CCNL,B001945,,Minerva (Stationsstraat),,,17,MovieTheater,1914,1918-11-30,cinema_context_venue_id
+CCNL:B001946,CCNL:id1478887843149,CCNL,B001946,,Kiek in de Pot,,,17,MovieTheater,2016-07-07,2016-07-07,cinema_context_venue_id
+CCNL:B001947,CCNL:id1442532734064,CCNL,B001947,,Cinemec Utrecht,,,17,MovieTheater,2015-09-19,2015-09-19,cinema_context_venue_id
+CCNL:B001948,CCNL:Perc1351,CCNL,B001948,,Focus,,,17,MovieTheater,2006-02-17,2006-02-17,cinema_context_venue_id
+CCNL:B001949,CCNL:Perc225,CCNL,B001949,,JT Apeldoorn,,,17,MovieTheater,2011-12-01,2011-12-01,cinema_context_venue_id
+CCNL:B001950,CCNL:Perc310,CCNL,B001950,,Pergola,,,17,MovieTheater,1915-09-01,1924-08,cinema_context_venue_id
+CCNL:B001951,CCNL:Perc1327,CCNL,B001951,,Vue Walstraat,,,17,MovieTheater,2016-11-01,2016-11-01,cinema_context_venue_id
+CCNL:B001952,CCNL:id1457001369150,CCNL,B001952,,Pathé Arnhem,,,17,MovieTheater,2015-10-20,2015-10-20,cinema_context_venue_id
+CCNL:B001953,CCNL:id1478910406070,CCNL,B001953,,Kinepolis Dordrecht,,,17,MovieTheater,2016-02-17,2016-02-17,cinema_context_venue_id
+CCNL:B001954,CCNL:Perc572,CCNL,B001954,,Quatro Cinema,,,17,MovieTheater,2013-09-01,2013-09-01,cinema_context_venue_id
+CCNL:B001955,CCNL:id1429365696633,CCNL,B001955,,Enkhuizer Bioscoop,,,17,MovieTheater,1920-10-30,1921,cinema_context_venue_id
+CCNL:B001956,CCNL:cc5bd06e668da8f,CCNL,B001956,,Bioscoop onbekend (Kerkstraat),,,17,MovieTheater,1913,1913,cinema_context_venue_id
+CCNL:B001957,CCNL:cc5bd05f86dcdf3,CCNL,B001957,,Huize Nieuw Vondel,,,17,MovieTheater,1912,1913,cinema_context_venue_id
+CCNL:B002204,CCNL:cc5c90bb10ea3bb,CCNL,B002204,,Vue Alkmaar,,,17,MovieTheater,2016-02-14,2016-02-14,cinema_context_venue_id
+CCNL:B002205,CCNL:cc5cd419e0b6dae,CCNL,B002205,,Lumière Cinema,,,17,MovieTheater,2016-10-14,2016-10-14,cinema_context_venue_id
+CCNL:B002206,CCNL:cc5cdbc66386539,CCNL,B002206,,Kinepolis Breda,,,17,MovieTheater,2016-08-01,2016-08-01,cinema_context_venue_id
+CCNL:B002207,CCNL:cc5c8bc0c30f9cb,CCNL,B002207,,Filmhuis Bussum,,,17,MovieTheater,2008,2008,cinema_context_venue_id
+CCNL:B002208,CCNL:cc5cdbcd57afefb,CCNL,B002208,,Filmhuis Alkmaar,,,17,MovieTheater,2016,2016,cinema_context_venue_id
+CCNL:B002209,CCNL:Perc1326,CCNL,B002209,,Kinepolis Nieuwegein,,,17,MovieTheater,2014-07-02,2018-07-01,cinema_context_venue_id
+CCNL:B002210,CCNL:cc5cd421dc92ba4,CCNL,B002210,,Cinemeerse,,,17,MovieTheater,2012-04-21,2018-01,cinema_context_venue_id
+CCNL:B002212,CCNL:Perc15,CCNL,B002212,,Cine D,,,17,MovieTheater,1969-12-22,1988-03-10,cinema_context_venue_id

@@ -1,0 +1,1234 @@
+location_id,source,country_code,region,locality,postcode,address,unit,latitude,longitude,geometry_basis,identity_basis,address_key
+CCNL:id1103391720169,CCNL,NL,,Amsterdam,,Leidsekade 90,,52.363991,4.880676,cinema_context_wkt,historical_place_id,40784adc1c1de57887aaca90
+CCNL:id1100361664208,CCNL,NL,,Almere,,Forum 16,,52.368882,5.219115,cinema_context_wkt,historical_place_id,06f678bccf09eddaafa69fd7
+CCNL:id1097621750909,CCNL,NL,,Amsterdam,,Mauritskade 63,,52.362813,4.920461,cinema_context_wkt,historical_place_id,cb1342dd7c81b27d5dd572f0
+CCNL:Perc9,CCNL,NL,,Amsterdam,,Ceintuurbaan 282-284,,52.352634,4.891479,cinema_context_wkt,historical_place_id,0357fe2bdb75a822d0dbf239
+CCNL:Perc8,CCNL,NL,,Amsterdam,,Damrak 64,,52.37479,4.8952,cinema_context_wkt,historical_place_id,69a0511d146f0745a3be5bc3
+CCNL:Perc11,CCNL,NL,,Amsterdam,,Tolstraat 160,,52.352633,4.906345,cinema_context_wkt,historical_place_id,cc00a7a4ebf4cfc33760af6e
+CCNL:Perc12,CCNL,NL,,Amsterdam,,Kleine-Gartmanplantsoen 13 - 17,,52.36333,4.88363,cinema_context_wkt,historical_place_id,36e732cab228a8ff14e496b1
+CCNL:Perc103,CCNL,NL,,Amsterdam,,Kalverstraat 122,,52.36977,4.891141,cinema_context_wkt,historical_place_id,eec0daaa7b2b401dc40cd385
+CCNL:Perc14,CCNL,NL,,Amsterdam,,Da Costakade 74-102,,52.369819,4.871578,cinema_context_wkt,historical_place_id,99151d875cd039d24346f103
+CCNL:Perc15,CCNL,NL,,Amsterdam,,Plantage Middenlaan 4a,,52.367003,4.909755,cinema_context_wkt,historical_place_id,46ad1b330f65432faabb587d
+CCNL:Perc16,CCNL,NL,,Amsterdam,,Apollolaan 2,,52.347946,4.884338,cinema_context_wkt,historical_place_id,a258e9496388cf0c002ad920
+CCNL:Perc17,CCNL,NL,,Amsterdam,,Elandsgracht 92,,52.36954,4.88015,cinema_context_wkt,historical_place_id,482a004f19605bae3bf781f6
+CCNL:Perc18,CCNL,NL,,Amsterdam,,Amstelstraat 20-28,,52.366097,4.899298,cinema_context_wkt,historical_place_id,e026277c2330bf4171bffe85
+CCNL:Perc19,CCNL,NL,,Amsterdam,,Jan van Galenstraat 41,,52.37529,4.86402,cinema_context_wkt,historical_place_id,5a03adefe84a790f50570d54
+CCNL:Perc107,CCNL,NL,,Amsterdam,,Roeterstraat 170,,52.362527,4.910832,cinema_context_wkt,historical_place_id,373c8abb27397b17a35659d8
+CCNL:Perc21,CCNL,NL,,Amsterdam,,Nieuwendijk 128-132,,52.37603,4.89556,cinema_context_wkt,historical_place_id,9b6b17e5158cfe6b00727152
+CCNL:Perc22,CCNL,NL,,Amsterdam,,Reguliersbreestraat 34,,52.36649,4.89505,cinema_context_wkt,historical_place_id,c5c70aa4783f149ff88ad9f3
+CCNL:Perc23,CCNL,NL,,Amsterdam,,Prinsengracht 245 a,,52.376023,4.884729,cinema_context_wkt,historical_place_id,4778e272ab0bfc77ed772723
+CCNL:Perc24,CCNL,NL,,Amsterdam,,Singel 460,,52.367553,4.888932,cinema_context_wkt,historical_place_id,83923c0a1fe17bde0917ca3e
+CCNL:Perc25,CCNL,NL,,Amsterdam,,Dapperstraat 84,,52.361338,4.928263,cinema_context_wkt,historical_place_id,7364a454f7c048677309889e
+CCNL:Perc26,CCNL,NL,,Amsterdam,,Nieuwendijk 69,,52.377195,4.896797,cinema_context_wkt,historical_place_id,b302adb8dbfefe7c0738bf07
+CCNL:Perc27,CCNL,NL,,Amsterdam,,Nieuwendijk 186,,52.374694,4.893673,cinema_context_wkt,historical_place_id,9e5db1b32317147533283608
+CCNL:Perc66,CCNL,NL,,Amsterdam,,Kalverstraat 226,,52.36739,4.89261,cinema_context_wkt,historical_place_id,c861823d45a77066250f260b
+CCNL:Perc2,CCNL,NL,,Amsterdam,,Nieuwendijk 154,,52.375539,4.894814,cinema_context_wkt,historical_place_id,f095b6251c8634a765303873
+CCNL:Perc29,CCNL,NL,,Amsterdam,,Haarlemmerstraat 31-39,,52.37959,4.89354,cinema_context_wkt,historical_place_id,ad384e6937c356b6fb827e4f
+CCNL:Perc30,CCNL,NL,,Amsterdam,,Ceintuurbaan 338-340,,52.353038,4.893937,cinema_context_wkt,historical_place_id,27302e8cbab5deeeeef45c95
+CCNL:Perc31,CCNL,NL,,Amsterdam,,Kalverstraat 224,,52.36737,4.892407,cinema_context_wkt,historical_place_id,224cee65f8999c237152d33a
+CCNL:Perc38,CCNL,NL,,Amsterdam,,Rozengracht 117,,52.372829,4.879017,cinema_context_wkt,historical_place_id,1293235b7cad80c0c1dba090
+CCNL:Perc33,CCNL,NL,,Amsterdam,,Reguliersbreestraat 26-28,,52.366497,4.894665,cinema_context_wkt,historical_place_id,cb61cfe9f7256a0a760372de
+CCNL:Perc34,CCNL,NL,,Amsterdam,,Prinsengracht 452,,52.364763,4.884371,cinema_context_wkt,historical_place_id,16982fcc96f5992fbe26a85e
+CCNL:Perc35,CCNL,NL,,Amsterdam,,Sloterkade 162,,52.35054,4.85186,cinema_context_wkt,historical_place_id,1871f7a0a869429701be5463
+CCNL:Perc36,CCNL,NL,,Amsterdam,,Jan Evertsenstraat 18 b,,52.371482,4.858368,cinema_context_wkt,historical_place_id,7325b13369a107acbf9b3561
+CCNL:Perc37,CCNL,NL,,Amsterdam,,Reguliersbreestraat 31,,52.366528,4.895019,cinema_context_wkt,historical_place_id,f1af2e87e4f0f68f98fbc86f
+CCNL:Perc3,CCNL,NL,,Amsterdam,,Weteringschans 134,,52.35926,4.89748,cinema_context_wkt,historical_place_id,f61d0a4d96eed427079d54ad
+CCNL:Perc40,CCNL,NL,,Amsterdam,,Amstelstraat,,52.366165,4.898608,cinema_context_wkt,historical_place_id,
+CCNL:Perc42,CCNL,NL,,Amsterdam,,Zeeburgerstraat 6,,52.36697,4.92508,cinema_context_wkt,historical_place_id,71a794461d940124bb0c1d27
+CCNL:Perc44,CCNL,NL,,Amsterdam,,Marnixstraat 400,,52.364457,4.880986,cinema_context_wkt,historical_place_id,9b2a7f9335cd7f0ee93a0f45
+CCNL:Perc45,CCNL,NL,,Amsterdam,,Warmoesstraat 139,,52.373607,4.895631,cinema_context_wkt,historical_place_id,721d03a87a3f1bf5dd0e176b
+CCNL:Perc46,CCNL,NL,,Amsterdam,,Amstel 115,,52.362353,4.903746,cinema_context_wkt,historical_place_id,4cec187722d2509a25762766
+CCNL:Perc47,CCNL,NL,,Amsterdam,,Nieuwendijk 67,,52.37726,4.896706,cinema_context_wkt,historical_place_id,29c66c16c0ab99d91b658cfe
+CCNL:Perc48,CCNL,NL,,Amsterdam,,A. Allebéplein 4,,52.363534,4.838507,cinema_context_wkt,historical_place_id,44c598adfaf0677b4eea02db
+CCNL:Perc4,CCNL,NL,,Amsterdam,,Haarlemmerdijk 82,,52.382807,4.887195,cinema_context_wkt,historical_place_id,29461acf291a91db961b1448
+CCNL:Perc52,CCNL,NL,,Amsterdam,,Damstraat 23,,52.372058,4.895267,cinema_context_wkt,historical_place_id,db5f3cf91be4c3a58673e848
+CCNL:Perc53,CCNL,NL,,Amsterdam,,Damstraat 20,,52.372177,4.894784,cinema_context_wkt,historical_place_id,8b79f307177dca7301cbb40a
+CCNL:Perc54,CCNL,NL,,Amsterdam,,Nieuwendijk 11,,52.378647,4.895033,cinema_context_wkt,historical_place_id,bc0e64ed2b9d12f7310cf60e
+CCNL:Perc55,CCNL,NL,,Amsterdam,,2e Goudsbloemdwarsstraat,,52.380897,4.883963,cinema_context_wkt,historical_place_id,1c94c966ca9fb1c8820fa460
+CCNL:Perc56,CCNL,NL,,Amsterdam,,Amstelstraat 21-23,,52.366254,4.898619,cinema_context_wkt,historical_place_id,5f920532b5c05b68630d2844
+CCNL:Perc57,CCNL,NL,,Amsterdam,,Haarlemmerplein 33,,52.38463,4.882915,cinema_context_wkt,historical_place_id,c9207cdc6de61bc9f8d50ef9
+CCNL:Perc5,CCNL,NL,,Amsterdam,,Mosplein 18,,52.392197,4.913254,cinema_context_wkt,historical_place_id,a0c8f6a3728c683d304274bf
+CCNL:Perc59,CCNL,NL,,Amsterdam,,Haarlemmerdijk 161,,52.38401,4.884694,cinema_context_wkt,historical_place_id,17003dd3fe5de93641b02649
+CCNL:Perc104,CCNL,NL,,Amsterdam,,Nieuwe Herengracht 117,,52.368336,4.90818,cinema_context_wkt,historical_place_id,d6ce00b217d891bf36ea6e40
+CCNL:Perc92,CCNL,NL,,Amsterdam,,Nieuwendijk 29,,52.378279,4.895497,cinema_context_wkt,historical_place_id,6bc2f948e3a07cb605d44634
+CCNL:Perc64,CCNL,NL,,Amsterdam,,Leidseplein 12,,52.364579,4.882721,cinema_context_wkt,historical_place_id,f353ffb962c8a5fa9e5e0f2c
+CCNL:Perc6,CCNL,NL,,Amsterdam,,Middenweg 18-24,,52.35488,4.92882,cinema_context_wkt,historical_place_id,38cbc2a6d73162472de557d9
+CCNL:Perc69,CCNL,NL,,Amsterdam,,Kleine - Gartmanplantsoen 4,,52.36313,4.882788,cinema_context_wkt,historical_place_id,26b64f3eef406c44ec7aba56
+CCNL:Perc70,CCNL,NL,,Amsterdam,,Daniël Stalpertstraat 67,,52.3563093,4.8903107,cinema_context_wkt,historical_place_id,d9e8e3cb19f036c021e959f7
+CCNL:Perc72,CCNL,NL,,Amsterdam,,Goudsbloemstraat 52-54,,52.380842,4.884892,cinema_context_wkt,historical_place_id,f9d112bca789d062159eb426
+CCNL:Perc73,CCNL,NL,,Amsterdam,,Tuinstraat 144-146,,52.376992,4.88216,cinema_context_wkt,historical_place_id,a7ae58fc3349f901616b0e4f
+CCNL:Perc74,CCNL,NL,,Amsterdam,,Rembrandtplein 8,,52.365982,4.895599,cinema_context_wkt,historical_place_id,dbd773de7596f43553c50cfd
+CCNL:Perc75,CCNL,NL,,Amsterdam,,Ceintuurbaan 280,,52.352722,4.891412,cinema_context_wkt,historical_place_id,cbfa442f832b6d2318e95c66
+CCNL:Perc76,CCNL,NL,,Amsterdam,,Lijnbaansgracht 236,,52.364926,4.881621,cinema_context_wkt,historical_place_id,c1b22d7aee5dbaf3c88930c5
+CCNL:Perc78,CCNL,NL,,Amsterdam,,Lijnbaansgracht 31-32,,52.380523,4.881197,cinema_context_wkt,historical_place_id,ab68e8329b111b1e60b45eeb
+CCNL:Perc7,CCNL,NL,,Amsterdam,,Marnixstraat 402,,52.364457,4.880986,cinema_context_wkt,historical_place_id,f1a99222aa48b3ece0386c9c
+CCNL:Perc79,CCNL,NL,,Amsterdam,,Linnaeusstraat 20,,52.3593,4.92562,cinema_context_wkt,historical_place_id,b2da72bf0fe688d0de2cb7d2
+CCNL:Perc83,CCNL,NL,,Amsterdam,,Weesperstraat 60-62,,52.364685,4.905845,cinema_context_wkt,historical_place_id,f30c0cad3bc64705c75057ef
+CCNL:Perc86,CCNL,NL,,Amsterdam,,Haarlemmerplein 7,,52.3841,4.883972,cinema_context_wkt,historical_place_id,93bb2832927d817d7406b461
+CCNL:Perc87,CCNL,NL,,Amsterdam,,Waterlooplein 80-82,,52.367784,4.902818,cinema_context_wkt,historical_place_id,be33985072c80909c301e9e4
+CCNL:Perc1420,CCNL,NL,,Amsterdam,,Rembrandtplein 19,,52.366395,4.896741,cinema_context_wkt,historical_place_id,f49e1ad402541a5a755b94eb
+CCNL:Perc90,CCNL,NL,,Amsterdam,,1e Van Swindenstraat 72-76,,52.36194,4.9241,cinema_context_wkt,historical_place_id,0bd3db4b87f78f36545756b5
+CCNL:Perc93,CCNL,NL,,Amsterdam,,Jodenbreestraat 25-27,,52.369289,4.902406,cinema_context_wkt,historical_place_id,0abbbfd37ceeabd820865c8d
+CCNL:Perc98,CCNL,NL,,Amsterdam,,Overtoom 135-137,,52.362049,4.873135,cinema_context_wkt,historical_place_id,1cabd5d7a5aede602b6cb351
+CCNL:Perc99,CCNL,NL,,Amsterdam,,Bellamystraat 49,,52.36674,4.86457,cinema_context_wkt,historical_place_id,6b24237bd2af8f385d001d1f
+CCNL:Perc100,CCNL,NL,,Amsterdam,,Frederiksplein,,52.360018,4.89978,cinema_context_wkt,historical_place_id,
+CCNL:Perc101,CCNL,NL,,Amsterdam,,Nieuwendijk,,52.375771,4.895249,cinema_context_wkt,historical_place_id,
+CCNL:Perc102,CCNL,NL,,Amsterdam,,Amstelstraat 14-18,,52.366105,4.898891,cinema_context_wkt,historical_place_id,183ae3877384f36316353803
+CCNL:Perc105,CCNL,NL,,Amsterdam,,Jodenbreestraat 23,,52.369396,4.902177,cinema_context_wkt,historical_place_id,6faed764b0ea7089257bd350
+CCNL:Perc106,CCNL,NL,,Amsterdam,,Rembrandtplein 11-15,,52.366418,4.89638,cinema_context_wkt,historical_place_id,b340e6b8c4d708fb1bb613e2
+CCNL:Perc110,CCNL,NL,,Amsterdam,,Nieuwendijk 192,,52.374625,4.893837,cinema_context_wkt,historical_place_id,12100edcc3777b477a02aee6
+CCNL:Perc111,CCNL,NL,,Amsterdam,,Zonneplein 30,,52.413318,4.891252,cinema_context_wkt,historical_place_id,19c664004477edd73d43c157
+CCNL:Perc112,CCNL,NL,,Den Haag,,Boekhorststraat 98,,52.07262,4.31083,cinema_context_wkt,historical_place_id,ba75bf9e8583be32edd6048b
+CCNL:Perc113,CCNL,NL,,Den Haag,,Boekhorststraat 47,,52.07369,4.30983,cinema_context_wkt,historical_place_id,30fb20a3f5e88531b190de5c
+CCNL:Perc141,CCNL,NL,,Den Haag,,Westeinde 15,,52.07662,4.30573,cinema_context_wkt,historical_place_id,2f364196da27571af5c7c692
+CCNL:Perc115,CCNL,NL,,Den Haag,,Spuistraat 19,,52.07732,4.31156,cinema_context_wkt,historical_place_id,0a7d0ebbf2fd933a9d645cdc
+CCNL:Perc116,CCNL,NL,,Den Haag,,Spui 27,,52.0779,4.31422,cinema_context_wkt,historical_place_id,cd7b195e593ea4215f9518af
+CCNL:Perc130,CCNL,NL,,Den Haag,,Prinsestraat 40,,52.07875,4.30588,cinema_context_wkt,historical_place_id,2f14df4e5db778e3c8b5fea5
+CCNL:Perc120,CCNL,NL,,Den Haag,,Loosduinseweg 221,,52.070234,4.282846,cinema_context_wkt,historical_place_id,a36750b2c985108eafead187
+CCNL:Perc1250,CCNL,NL,,Den Haag,,Spui 118,,52.07713,4.317264,cinema_context_wkt,historical_place_id,138fd43c6afb33dc4a699d52
+CCNL:Perc132,CCNL,NL,,Den Haag,,Nieuwstraat 28,,52.076446,4.309513,cinema_context_wkt,historical_place_id,640f4bda48eeba3db3e5ae43
+CCNL:Perc134,CCNL,NL,,Den Haag,,Zeestraat 57-59 (tot 1952),,52.089328,4.280574,cinema_context_wkt,historical_place_id,607b28e45c3db1d004f66b95
+CCNL:Perc160,CCNL,NL,,Den Haag,,Lange Poten 41,,52.07913,4.31557,cinema_context_wkt,historical_place_id,5ae6a6ecda65536d82aa7ea2
+CCNL:Perc157,CCNL,NL,,Den Haag,,Vlamingstraat 34,,52.07621,4.30913,cinema_context_wkt,historical_place_id,cdaac335f32a3a418957d8fd
+CCNL:Perc127,CCNL,NL,,Den Haag,,Buitenhof 20,,52.078629,4.310966,cinema_context_wkt,historical_place_id,fb9f4be961710dc85482c9b3
+CCNL:id1124957705041,CCNL,NL,,Den Haag,,Passage 44,,52.078096,4.310999,cinema_context_wkt,historical_place_id,fab730a5b31e20dd6c9e6109
+CCNL:Perc129,CCNL,NL,,Den Haag,,Venestraat 25,,52.077387,4.309721,cinema_context_wkt,historical_place_id,7afc9760a58f56a2694a08ee
+CCNL:Perc133,CCNL,NL,,Den Haag,,Leyweg 910,,52.050566,4.274398,cinema_context_wkt,historical_place_id,7ca269a9ed0421e5b59692c5
+CCNL:Perc136,CCNL,NL,,Den Haag,,Wagenstraat 79-81,,52.075387,4.313257,cinema_context_wkt,historical_place_id,4bb202ddf3eccc20a847f971
+CCNL:Perc159,CCNL,NL,,Den Haag,,Boekhorststraat 102,,52.07257,4.31087,cinema_context_wkt,historical_place_id,157313eb319af4b21ae0e90c
+CCNL:Perc149,CCNL,NL,,Den Haag,,Herengracht 13,,52.080626,4.319178,cinema_context_wkt,historical_place_id,b804f1118096a10b54c28663
+CCNL:Perc140,CCNL,NL,,Den Haag,,Boekhorststraat 25,,52.074385,4.309363,cinema_context_wkt,historical_place_id,36bc20574306d32519825e8a
+CCNL:Perc142,CCNL,NL,,Den Haag,,Zwarteweg 7,,52.079278,4.322646,cinema_context_wkt,historical_place_id,714dc00bbefc65e2636e0ec3
+CCNL:Perc154,CCNL,NL,,Den Haag,,Lorentzplein 76,,52.06092,4.32808,cinema_context_wkt,historical_place_id,f382a394f1f4fe17b7e42819
+CCNL:Perc145,CCNL,NL,,Den Haag,,Carnegielaan 16,,52.085,4.29373,cinema_context_wkt,historical_place_id,51ef536df9c9dba9021792c9
+CCNL:Perc146,CCNL,NL,,Den Haag,,De Carpentierstraat 141,,52.08342,4.339047,cinema_context_wkt,historical_place_id,3d68c456f2241c2c7f3a85bb
+CCNL:Perc175,CCNL,NL,,Den Haag,,Hoefkade 602,,52.068194,4.313415,cinema_context_wkt,historical_place_id,6072b0d56ff6a272a77cb8eb
+CCNL:Perc148,CCNL,NL,,Den Haag,,Delftselaan 2,,52.070313,4.300123,cinema_context_wkt,historical_place_id,f959398401ebf625602ebdca
+CCNL:Perc150,CCNL,NL,,Den Haag,,Prins Hendrikplein 2,,52.082248,4.295367,cinema_context_wkt,historical_place_id,3376ee330e3d3044d2679398
+CCNL:Perc151,CCNL,NL,,Den Haag,,Passage 63,,52.07804,4.3112,cinema_context_wkt,historical_place_id,60050e28ed0ba5d92e61afa6
+CCNL:Perc153,CCNL,NL,,Den Haag,,Princessegracht 14,,52.0833,4.31758,cinema_context_wkt,historical_place_id,6556dfa82d530308ba2b063c
+CCNL:Perc155,CCNL,NL,,Den Haag,,Kettingstraat 12 b,,52.078003,4.310132,cinema_context_wkt,historical_place_id,7e109bf0a418550c21a6ea5c
+CCNL:Perc158,CCNL,NL,,Den Haag,,Loosduinse Hoofdstraat 6,,52.053144,4.234557,cinema_context_wkt,historical_place_id,33b67f98d9be1edacf98dbb0
+CCNL:Perc161,CCNL,NL,,Den Haag,,Wagenstraat 34,,52.075969,4.312308,cinema_context_wkt,historical_place_id,22e0f3089f283409c8680cd4
+CCNL:Perc163,CCNL,NL,,Den Haag,,?,,52.079798,4.315743,cinema_context_wkt,historical_place_id,
+CCNL:Perc164,CCNL,NL,,Den Haag,,Seinpostduin 32 (Scheveningen),,52.10899,4.2763,cinema_context_wkt,historical_place_id,d3a25911f25b0301f9dd4867
+CCNL:Perc166,CCNL,NL,,Den Haag,,Churchillplein 7,,52.09373,4.282691,cinema_context_wkt,historical_place_id,195fe5a40d4a1005bb5a98e8
+CCNL:Perc168,CCNL,NL,,Den Haag,,Prinsegracht 24,,52.074518,4.306913,cinema_context_wkt,historical_place_id,c4202ff144915f77d0817a50
+CCNL:Perc169,CCNL,NL,,Den Haag,,Westerbaenstraat 154,,52.079914,4.298717,cinema_context_wkt,historical_place_id,9cdeeb2a737e2228453701ab
+CCNL:Perc174,CCNL,NL,,Den Haag,,Fahrenheitsraat 437,,52.0755,4.27245,cinema_context_wkt,historical_place_id,5048f8b557f6dbb28552596d
+CCNL:Perc176,CCNL,NL,,Aalsmeer,,Stationsweg 19,,52.265883,4.750024,cinema_context_wkt,historical_place_id,ace7c31a4b97da4592de518c
+CCNL:Perc179,CCNL,NL,,Aalsmeer,,Marktstraat 19,,52.267699,4.749508,cinema_context_wkt,historical_place_id,f4986b9efea9769c6fbd7aa0
+CCNL:Perc181,CCNL,NL,,Aalst - Waalre (NB),,Raadhuisstraat 8,,51.396835,5.475114,cinema_context_wkt,historical_place_id,02e0ee21c28d15f85407818d
+CCNL:Perc182,CCNL,NL,,Aalten (Gld),,Hofstraat 13,,51.925968,6.584623,cinema_context_wkt,historical_place_id,340c7b59a1337019dd6cbe18
+CCNL:Perc183,CCNL,NL,,Aalten (Gld),,Hogestraat 72-74,,51.927629,6.574597,cinema_context_wkt,historical_place_id,cfeb3e10eac5eda27a72ac82
+CCNL:Perc184,CCNL,NL,,Aardenburg (Z),,Hoofdstraat,,51.273927,3.444263,cinema_context_wkt,historical_place_id,
+CCNL:Perc185,CCNL,NL,,Alblasserdam,,Dam 67,,51.860977,4.660357,cinema_context_wkt,historical_place_id,ac2f7a81528a6819e601d879
+CCNL:Perc186,CCNL,NL,,Alblasserdam,,Zeevaartschoollaan 1,,51.862699,4.659758,cinema_context_wkt,historical_place_id,b5aec2de63cbb37671425033
+CCNL:Perc188,CCNL,NL,,Alkmaar,,Langestraat 92,,52.632,4.74593,cinema_context_wkt,historical_place_id,941b6fc2eb603d5ab84b03d2
+CCNL:Perc190,CCNL,NL,,Alkmaar,,Doelenstraat 25,,52.63278,4.74612,cinema_context_wkt,historical_place_id,8a7e75f56a0a09c2be43387f
+CCNL:Perc196,CCNL,NL,,Alkmaar,,Koorstraat 30,,52.631521,4.743827,cinema_context_wkt,historical_place_id,e7c6d15b49be9996b002498c
+CCNL:Perc197,CCNL,NL,,Alkmaar,,Langestraat 82,,52.63184,4.7463,cinema_context_wkt,historical_place_id,57d1f895273fc62d0cc09fc4
+CCNL:Perc198,CCNL,NL,,Almelo,,Grotestraat 81,,52.356485,6.664864,cinema_context_wkt,historical_place_id,9583689a93196919010b5efc
+CCNL:Perc199,CCNL,NL,,Almelo,,Grotestraat 8,,52.359079,6.66489,cinema_context_wkt,historical_place_id,4cddc1a9083f76a7153e9347
+CCNL:Perc200,CCNL,NL,,Almelo,,Grotestraat 25,,52.35858,6.66494,cinema_context_wkt,historical_place_id,f46f9241e63f255513bf8018
+CCNL:Perc201,CCNL,NL,,Almelo,,Grotestraat 65,,52.35704,6.66481,cinema_context_wkt,historical_place_id,a235e5b19086de44f9298500
+CCNL:Perc204,CCNL,NL,,Almelo,,Stationsplein,,52.356866,6.656784,cinema_context_wkt,historical_place_id,
+CCNL:Perc205,CCNL,NL,,Alphen aan den Rijn,,Hooftstraat 167,,52.134585,4.663546,cinema_context_wkt,historical_place_id,672ba201ef45ba48a33de2f0
+CCNL:Perc206,CCNL,NL,,Alphen aan den Rijn,,Hooftstraat 30,,52.13126,4.66363,cinema_context_wkt,historical_place_id,c4c59292ba79c66c719a3bb8
+CCNL:Perc215,CCNL,NL,,Amersfoort,,Langestraat 129,,52.156804,5.391986,cinema_context_wkt,historical_place_id,f3005a71128f8452a4049f37
+CCNL:Perc208,CCNL,NL,,Amersfoort,,Arnhemseweg 14,,52.151505,5.385625,cinema_context_wkt,historical_place_id,83447c323c1b2852b083d4e0
+CCNL:Perc209,CCNL,NL,,Amersfoort,,Plantsoen Zuid 2,,52.15262,5.38937,cinema_context_wkt,historical_place_id,7bb4a91334954deaa6add7df
+CCNL:Perc210,CCNL,NL,,Amersfoort,,Stadsring 30,,52.155124,5.383994,cinema_context_wkt,historical_place_id,ae255258a46ad2c88084b070
+CCNL:Perc211,CCNL,NL,,Amersfoort,,Westsingel 7,,52.15467,5.38696,cinema_context_wkt,historical_place_id,3c11743e8dd640edd106e5b7
+CCNL:Perc213,CCNL,NL,,Amersfoort,,Snouckaertlaan 38,,52.153487,5.382371,cinema_context_wkt,historical_place_id,1f840bec742f32f7a315c337
+CCNL:Perc216,CCNL,NL,,Amstelveen,,Dorpstraat 3,,52.30367,4.846452,cinema_context_wkt,historical_place_id,95389723130e284d2c890e85
+CCNL:Perc217,CCNL,NL,,Amstelveen,,Stadsplein 100,,52.302476,4.860154,cinema_context_wkt,historical_place_id,3369e9f451c57129419fbe4b
+CCNL:Perc218,CCNL,NL,,St. Anna Parochie (F),,Hoofdstraat,,53.276248,5.657033,cinema_context_wkt,historical_place_id,
+CCNL:Perc219,CCNL,NL,,Andijk (NH),,Bangert 498 a,,52.73668,5.176521,cinema_context_wkt,historical_place_id,5bee11f32eff9427660002df
+CCNL:Perc220,CCNL,NL,,Anna Paulowna (NH),,Spoorbuurt,,52.86935,4.81428,cinema_context_wkt,historical_place_id,
+CCNL:id1462031711247,CCNL,NL,,Apeldoorn,,Raadhuisplein 7,,52.21542,5.964072,cinema_context_wkt,historical_place_id,bc09f0e4d433bc9bc83cb18d
+CCNL:Perc223,CCNL,NL,,Apeldoorn,,Paslaan 11,,52.21645,5.96149,cinema_context_wkt,historical_place_id,cd0137f740ba381aa5d56f2c
+CCNL:Perc226,CCNL,NL,,Apeldoorn,,Regentesselaan 15,,52.220308,5.959278,cinema_context_wkt,historical_place_id,09ed19a05155d57cfed00665
+CCNL:Perc225,CCNL,NL,,Apeldoorn,,Nieuwstraat 381,,52.216006,5.958494,cinema_context_wkt,historical_place_id,8dd35b284cb6dbfac753a1f1
+CCNL:Perc227,CCNL,NL,,Appingedam,,Dijkstraat 12,,53.3207,6.85675,cinema_context_wkt,historical_place_id,aa7821f65691271b5fb6c767
+CCNL:Perc228,CCNL,NL,,Arnhem,,Ketelstraat 13,,51.98199,5.90895,cinema_context_wkt,historical_place_id,7d355749d81e20a4e0d2dd7b
+CCNL:Perc229,CCNL,NL,,Arnhem,,Bagijnenpassage 24 / Koningstraat,,51.981626,5.910331,cinema_context_wkt,historical_place_id,eb006d438f378dce560afb29
+CCNL:Perc230,CCNL,NL,,Arnhem,,Klarendalseweg 517,,51.986461,5.916502,cinema_context_wkt,historical_place_id,ca47d0a276247ba76cb21b15
+CCNL:Perc232,CCNL,NL,,Arnhem,,Beekstraat 71,,51.980621,5.911674,cinema_context_wkt,historical_place_id,ce8e2e8287236fe7b9dad7ee
+CCNL:Perc234,CCNL,NL,,Arnhem,,Willemsplein 10,,51.98345,5.90459,cinema_context_wkt,historical_place_id,ca2073510830cdbff1f8afb7
+CCNL:Perc235,CCNL,NL,,Arnhem,,Velperbuitensingel 22-25,,51.982738,5.913488,cinema_context_wkt,historical_place_id,3f0167f9de0b43517e887db0
+CCNL:Perc236,CCNL,NL,,Arnhem,,Bakkerstraat 56,,51.98073,5.90801,cinema_context_wkt,historical_place_id,53643031d56c383255ab8b68
+CCNL:Perc237,CCNL,NL,,Arnhem,,Steenstraat 42-44,,51.98389,5.91667,cinema_context_wkt,historical_place_id,995962a04a443dd694e90c90
+CCNL:Perc238,CCNL,NL,,Arnhem,,Looierstraat 25,,51.983385,5.910495,cinema_context_wkt,historical_place_id,d42529af6bc9148e7d4fc33e
+CCNL:Perc239,CCNL,NL,,Arnhem,,Korenmarkt 26,,51.982412,5.904597,cinema_context_wkt,historical_place_id,eacae00c24caa6bc5d263b60
+CCNL:Perc241,CCNL,NL,,Arnhem,,Langewal 35,,51.9823,5.950417,cinema_context_wkt,historical_place_id,08fdc38bc0db5360e76d519f
+CCNL:Perc242,CCNL,NL,,Assen,,Noordersingel 41,,52.99434,6.56526,cinema_context_wkt,historical_place_id,63490c5d319ce4726457513f
+CCNL:Perc243,CCNL,NL,,Assen,,Brinkstraat 71,,52.994379,6.563348,cinema_context_wkt,historical_place_id,046836284a9766a71f5ba5d3
+CCNL:Perc244,CCNL,NL,,Assendelft (NH),,?,,52.466965,4.741004,cinema_context_wkt,historical_place_id,
+CCNL:Perc245,CCNL,NL,,Asten (NB),,?,,51.40312,5.74433,cinema_context_wkt,historical_place_id,
+CCNL:Perc246,CCNL,NL,,Asten (NB),,Prins Hendrikstraat 29,,51.404557,5.741966,cinema_context_wkt,historical_place_id,d0b7c34f88d092c37031c673
+CCNL:Perc247,CCNL,NL,,Axel,,Zeestraat 31,,51.26443,3.90823,cinema_context_wkt,historical_place_id,e362e31ae185a5cd5efa4a93
+CCNL:Perc249,CCNL,NL,,Baarle Nassau,,Singel A.14,,51.44306,4.930508,cinema_context_wkt,historical_place_id,344c68a18e848ab597c7d9bd
+CCNL:Perc250,CCNL,NL,,Baarlo (L),,Grotestraat 176 (28),,51.331384,6.093807,cinema_context_wkt,historical_place_id,ff28b3008506acfb626c8aa5
+CCNL:Perc251,CCNL,NL,,Baarn,,Laanstraat 96,,52.21214,5.28539,cinema_context_wkt,historical_place_id,351cf5814b5a8374cc4843e8
+CCNL:Perc252,CCNL,NL,,Baarn,,Amaliastraat,,52.210277,5.282287,cinema_context_wkt,historical_place_id,
+CCNL:Perc253,CCNL,NL,,Badhoevedorp (NH),,Sloterweg 22,,52.341492,4.784546,cinema_context_wkt,historical_place_id,7f2d59c896f824dce3da2cff
+CCNL:Perc254,CCNL,NL,,Barneveld,,Nieuwstraat 29,,52.140309,5.587829,cinema_context_wkt,historical_place_id,d1d6293dc251df368b37cc10
+CCNL:Perc257,CCNL,NL,,Beek (L),,Raadhuisstraat 14,,50.93949,5.79433,cinema_context_wkt,historical_place_id,e72ef30b7a8222497ad2d054
+CCNL:Perc258,CCNL,NL,,Beek en Donk,,Brouwerstraat 24,,51.540405,5.627917,cinema_context_wkt,historical_place_id,eca736b7ae3fa193dd389313
+CCNL:Perc259,CCNL,NL,,Beerta,,Julianastraat 2,,53.172491,7.093748,cinema_context_wkt,historical_place_id,74b66f448b921c5cd6c09cb3
+CCNL:Perc260,CCNL,NL,,Beesd (Gld),,Middenstraat 209,,51.886437,5.197646,cinema_context_wkt,historical_place_id,a278f2a87c761956d7d23474
+CCNL:Perc261,CCNL,NL,,Beilen,,Brinkstraat 63,,52.859302,6.516635,cinema_context_wkt,historical_place_id,ec958a61b45ad3520ddaafa5
+CCNL:Perc262,CCNL,NL,,Bellingwolde (Gr.),,C.17,,53.120269,7.16707,cinema_context_wkt,historical_place_id,26955b6416c4dd28f7cd386d
+CCNL:Perc263,CCNL,NL,,Beneden-Leeuwen (Gld),,Zandstraat 320,,51.881585,5.512965,cinema_context_wkt,historical_place_id,00806c6e846df86374900578
+CCNL:Perc264,CCNL,NL,,Bergen (NH),,Karel de Grotelaan 1,,52.669337,4.701,cinema_context_wkt,historical_place_id,1b4b695909392d4ce7069a26
+CCNL:Perc265,CCNL,NL,,Bergen (NH),,Renbaanlaan 1,,52.670262,4.697075,cinema_context_wkt,historical_place_id,78d1b94c92365eb0d012018e
+CCNL:Perc267,CCNL,NL,,Bergen op Zoom,,Lieve Vrouwestraat 25,,51.49512,4.28353,cinema_context_wkt,historical_place_id,b500c1b4d6d53f3d854049da
+CCNL:Perc268,CCNL,NL,,Bergen op Zoom,,Grote Markt 19,,51.49386,4.28717,cinema_context_wkt,historical_place_id,f301c17c6cddf7f6871d5c4c
+CCNL:Perc269,CCNL,NL,,Bergeijk,,Hof 52,,51.322205,5.359002,cinema_context_wkt,historical_place_id,f2d71f9a648d64d38a0f4d18
+CCNL:Perc270,CCNL,NL,,Best,,?,,51.512112,5.392847,cinema_context_wkt,historical_place_id,
+CCNL:Perc271,CCNL,NL,,Best,,Stationstraat C.242 (19),,51.507887,5.391373,cinema_context_wkt,historical_place_id,8cdcd9ee5e491c3cb239924e
+CCNL:Perc272,CCNL,NL,,Best,,Dorpstraat D.87,,51.569874,5.373217,cinema_context_wkt,historical_place_id,8634568cbc661c2451e5cb2a
+CCNL:Perc274,CCNL,NL,,Beverwijk,,Zeestraat 41-43,,52.48176,4.65333,cinema_context_wkt,historical_place_id,66b37deaef077b67ede10584
+CCNL:Perc275,CCNL,NL,,Beverwijk,,Breestraat 3,,52.47972,4.6548,cinema_context_wkt,historical_place_id,a0f9fbac60bd4fc1e4fda2d9
+CCNL:Perc276,CCNL,NL,,Beverwijk,,Peperstraat 15,,52.484086,4.659541,cinema_context_wkt,historical_place_id,a8926ef502a3bd05f9f2ac39
+CCNL:Perc277,CCNL,NL,,Beverwijk,,Alkmaarseweg 24,,52.484909,4.660955,cinema_context_wkt,historical_place_id,924c2a54d20988c7fde7899e
+CCNL:Perc278,CCNL,NL,,Bilthoven,,Jan Steenlaan 18,,52.131914,5.201885,cinema_context_wkt,historical_place_id,a7f5aa00ec6ef69e70bd681c
+CCNL:Perc279,CCNL,NL,,Bladel (NB),,"Markt A,193",,51.366829,5.215439,cinema_context_wkt,historical_place_id,a516d20ee4f6dcee5027c0e5
+CCNL:Perc280,CCNL,NL,,Bocholtz (L),,Dr. Nolensstraat 7,,50.817185,6.008136,cinema_context_wkt,historical_place_id,79d681af4c83ef97cbf2bec7
+CCNL:Perc282,CCNL,NL,,Boekel,,St. Agathaplein 1,,51.602729,5.673303,cinema_context_wkt,historical_place_id,4f935ab427b496b19978e100
+CCNL:Perc283,CCNL,NL,,Bolsward,,Nieuwmarkt 22,,53.062542,5.521066,cinema_context_wkt,historical_place_id,7d12c8621c2dcc23f9a240a1
+CCNL:Perc284,CCNL,NL,,Borculo,,?,,52.115166,6.523327,cinema_context_wkt,historical_place_id,
+CCNL:Perc285,CCNL,NL,,Borculo,,Steenstraat C.16 (7),,52.11345,6.521144,cinema_context_wkt,historical_place_id,0a46ef87f6f6978c1aa90a7d
+CCNL:Perc286,CCNL,NL,,Born (L),,Kapelweg 65 (4b),,51.032287,5.809037,cinema_context_wkt,historical_place_id,c659e9b9186d8e31ae7f8a1f
+CCNL:Perc287,CCNL,NL,,Borne (O),,Almeloschestraat,,52.327258,6.714897,cinema_context_wkt,historical_place_id,
+CCNL:Perc288,CCNL,NL,,Borne (O),,Dorsetplein 9,,52.301048,6.756945,cinema_context_wkt,historical_place_id,bc76711fd0d2f6ce88efc6b9
+CCNL:Perc289,CCNL,NL,,Den Bosch,,Parade 23,,51.68677,5.308752,cinema_context_wkt,historical_place_id,a3399e8c0560c90f92ad44e5
+CCNL:Perc291,CCNL,NL,,Den Bosch,,Markt 69,,51.689453,5.303463,cinema_context_wkt,historical_place_id,d63dd9f3db2aca2ee841ab4f
+CCNL:Perc292,CCNL,NL,,Den Bosch,,Jan Heinsstraat 2-4,,51.692929,5.301452,cinema_context_wkt,historical_place_id,313faa1dff9e012f9b8b9112
+CCNL:Perc294,CCNL,NL,,Den Bosch,,Hooge Steenweg 15,,51.69017,5.302033,cinema_context_wkt,historical_place_id,7864094e919f7aa1aa7b7797
+CCNL:Perc296,CCNL,NL,,Den Bosch,,Hinthamerstraat 26,,51.689083,5.305859,cinema_context_wkt,historical_place_id,9282a247d23be8074840dd91
+CCNL:Perc298,CCNL,NL,,Boskoop,,Rozenlaan 4,,52.07441,4.667483,cinema_context_wkt,historical_place_id,dbd6dfde3e0851e42dc849d3
+CCNL:Perc299,CCNL,NL,,Boskoop,,Zijde 23,,52.074624,4.65614,cinema_context_wkt,historical_place_id,81dd98b35681f4ba3eb1d2ef
+CCNL:Perc300,CCNL,NL,,Boxmeer,,Steenstraat 51,,51.647094,5.951818,cinema_context_wkt,historical_place_id,86f78136ac38bc5d2416c182
+CCNL:Perc302,CCNL,NL,,Boxtel,,Gemeente,,51.588258,5.327489,cinema_context_wkt,historical_place_id,
+CCNL:Perc304,CCNL,NL,,Boxtel,,?,,51.588258,5.327489,cinema_context_wkt,historical_place_id,
+CCNL:Perc305,CCNL,NL,,Boxtel,,?,,51.58847,5.32634,cinema_context_wkt,historical_place_id,
+CCNL:Perc306,CCNL,NL,,Boxtel,,Markt A.521,,51.588391,5.327372,cinema_context_wkt,historical_place_id,f42f812fdf9c63205b44bc1c
+CCNL:Perc307,CCNL,NL,,Boxtel,,Stationsstraat 47,,51.5875,5.3217,cinema_context_wkt,historical_place_id,74cc47001ebd85ad7ae40554
+CCNL:Perc308,CCNL,NL,,Boxtel,,?,,51.588258,5.327489,cinema_context_wkt,historical_place_id,
+CCNL:Perc309,CCNL,NL,,Breda,,Boschstraat 22,,51.589777,4.781118,cinema_context_wkt,historical_place_id,a4a62fec690de9dba8883662
+CCNL:Perc310,CCNL,NL,,Breda,,Reigerstraat 24,,51.58936,4.77491,cinema_context_wkt,historical_place_id,1b0ff3f788ea8f50a93e6a70
+CCNL:Perc311,CCNL,NL,,Breda,,Van Coothplein 37,,51.58304,4.77617,cinema_context_wkt,historical_place_id,9b60573a06b6bb9fe205a503
+CCNL:Perc312,CCNL,NL,,Breda,,Boschstraat 9,,51.58964,4.7807,cinema_context_wkt,historical_place_id,18ddd07d0de8e30b55ee23b4
+CCNL:Perc313,CCNL,NL,,Breda,,Van Coothplein 17 b,,51.58325,4.7778,cinema_context_wkt,historical_place_id,a813a2375a34471e93e55682
+CCNL:Perc315,CCNL,NL,,Breskens,,Oranjeplein 11,,51.395017,3.559335,cinema_context_wkt,historical_place_id,d4bc65b222630d0054d86c5e
+CCNL:Perc316,CCNL,NL,,Breskens,,Hoofdstraat,,51.394891,3.555031,cinema_context_wkt,historical_place_id,
+CCNL:Perc1405,CCNL,NL,,Breskens,,Boulevard,,51.399042,3.554616,cinema_context_wkt,historical_place_id,
+CCNL:Perc318,CCNL,NL,,Brielle,,Voorstraat 11,,51.90257,4.16493,cinema_context_wkt,historical_place_id,37eae1333b5cad18df72f338
+CCNL:Perc320,CCNL,NL,,Brunssum,,Julianastraat 2,,50.95115,5.97261,cinema_context_wkt,historical_place_id,21d866f1d945d6ebc59f5244
+CCNL:Perc321,CCNL,NL,,Brunssum,,Rumpenerstraat 9,,50.94215,5.96993,cinema_context_wkt,historical_place_id,b3840d9ec7316882dd9abf42
+CCNL:Perc328,CCNL,NL,,Budel Dorplein,,Hoofdstraat 80,,51.236161,5.591387,cinema_context_wkt,historical_place_id,3bddd42bc3f8d5c465952b97
+CCNL:Perc325,CCNL,NL,,Budel,,Markt 14,,51.274226,5.573751,cinema_context_wkt,historical_place_id,8a449cd399c9d3ec5398164c
+CCNL:Perc324,CCNL,NL,,Budel,,?,,51.274188,5.574037,cinema_context_wkt,historical_place_id,
+CCNL:Perc329,CCNL,NL,,Den Burg (Texel),,Gravenstraat 21,,53.054225,4.795715,cinema_context_wkt,historical_place_id,8b25ff4615e4f8e43bd53af0
+CCNL:Perc330,CCNL,NL,,Den Burg (Texel),,Groeneplaats 12,,53.053816,4.796878,cinema_context_wkt,historical_place_id,8c4f7cee482536f0f08e3d28
+CCNL:Perc332,CCNL,NL,,Bussum,,Graaf Wichmanlaan 44,,52.278473,5.155171,cinema_context_wkt,historical_place_id,d0c8966ab597ca517ee9fadd
+CCNL:Perc335,CCNL,NL,,Bussum,,Havenstraat 12 a,,52.2753,5.16548,cinema_context_wkt,historical_place_id,36b5bc429e393677cf81a1a3
+CCNL:Perc334,CCNL,NL,,Bussum,,Vlietlaan 4,,52.27571,5.15946,cinema_context_wkt,historical_place_id,58fbde2e2d1ca22b9f5f578a
+CCNL:Perc336,CCNL,NL,,Castricum,,Dorpsstraat 70,,52.547008,4.664621,cinema_context_wkt,historical_place_id,dadc2056347548fdc2b4cda2
+CCNL:Perc337,CCNL,NL,,Coevorden,,Bentheimerstraat 41,,52.65947,6.74151,cinema_context_wkt,historical_place_id,6bd736b7b111ccabfc8a0f14
+CCNL:Perc338,CCNL,NL,,Coevorden,,Stationstraat 42,,52.66538,6.73608,cinema_context_wkt,historical_place_id,d46621e5c19c8af1ec4b627d
+CCNL:Perc346,CCNL,NL,,Culemborg,,Markt 41,,51.957018,5.225444,cinema_context_wkt,historical_place_id,7491951f9bb1af2e28924b90
+CCNL:id1170807245261,CCNL,NL,,Culemborg,,Herenstraat 31,,51.95738,5.22392,cinema_context_wkt,historical_place_id,a9e42461652e12c280ba9867
+CCNL:Perc347,CCNL,NL,,Culemborg,,Ridderstraat 42,,51.958397,5.225709,cinema_context_wkt,historical_place_id,32dad048e90cfb3584370f09
+CCNL:Perc349,CCNL,NL,,Cuyk aan de Maas,,Grotestraat 62,,51.728422,5.881929,cinema_context_wkt,historical_place_id,7e6fd99154484353c0bd32a9
+CCNL:Perc350,CCNL,NL,,Delft,,Voldersgracht 12,,52.011988,4.35869,cinema_context_wkt,historical_place_id,17e23cb9558593eeab5affb7
+CCNL:Perc351,CCNL,NL,,Delft,,Binnenwatersloot 1,,52.00941,4.35597,cinema_context_wkt,historical_place_id,f6b5c5e0b9c8f375cf99ecf9
+CCNL:Perc357,CCNL,NL,,Delft,,Doelenplein 5,,52.01495,4.35716,cinema_context_wkt,historical_place_id,a8a7dfa8b76b7edc25ecd1a8
+CCNL:Perc353,CCNL,NL,,Delft,,Verwersdijk 1,,52.013985,4.357634,cinema_context_wkt,historical_place_id,067643560dea4238bfc28755
+CCNL:Perc354,CCNL,NL,,Delft,,Oude Delft 9,,52.00612,4.36032,cinema_context_wkt,historical_place_id,9e7c360949f3430b7ce2414a
+CCNL:Perc359,CCNL,NL,,Delfzijl,,Marktstraat 55,,53.33101,6.92841,cinema_context_wkt,historical_place_id,55c94d15eabf086f1fb19cb0
+CCNL:Perc360,CCNL,NL,,Delfzijl,,Marktstraat 11,,53.330981,6.928359,cinema_context_wkt,historical_place_id,f379e296bb6124749c0dcbd2
+CCNL:Perc361,CCNL,NL,,Denekamp,,Wilhelminastraat 4,,52.374579,7.005247,cinema_context_wkt,historical_place_id,c92e1d0124e4f8cc17703df4
+CCNL:Perc1408,CCNL,NL,,Deurne,,Helmondseweg 2 / hoek Markt,,51.464058,5.793834,cinema_context_wkt,historical_place_id,b50440d93f23f39b870c2661
+CCNL:Perc363,CCNL,NL,,Deurne,,Stationstraat 34,,51.462154,5.792563,cinema_context_wkt,historical_place_id,8fb73a8c04131cfb87d2435d
+CCNL:Perc364,CCNL,NL,,Deventer,,Smedenstraat 10,,52.25433,6.15845,cinema_context_wkt,historical_place_id,d86b5eb7ddf839d4224f19ce
+CCNL:Perc365,CCNL,NL,,Deventer,,Lange Bisschopsstraat 69,,52.25403,6.15846,cinema_context_wkt,historical_place_id,29f8341bf613ae93493f4fdf
+CCNL:Perc366,CCNL,NL,,Deventer,,Brink 20,,52.252634,6.161227,cinema_context_wkt,historical_place_id,9f35668cfcffd20556878196
+CCNL:Perc367,CCNL,NL,,Didam,,Raadhuisstraat 4,,51.938179,6.128009,cinema_context_wkt,historical_place_id,060f103348637431b71cde18
+CCNL:Perc368,CCNL,NL,,Didam,,Kosterstraat 2,,51.940148,6.12736,cinema_context_wkt,historical_place_id,dc5b8e65b546722920f1d9bb
+CCNL:Perc369,CCNL,NL,,Dieren (Gld),,Hoogegracht 5,,52.049295,6.099292,cinema_context_wkt,historical_place_id,4b73ea20888168e2ec207123
+CCNL:Perc370,CCNL,NL,,Dieren (Gld),,Zutphensestraatweg 2,,52.044214,6.10729,cinema_context_wkt,historical_place_id,430cbe3ee535f7b3ce751400
+CCNL:Perc371,CCNL,NL,,Dinteloord,,Westvoorstraat B62,,51.63761,4.372415,cinema_context_wkt,historical_place_id,c8679c1fce93e6be17c18bea
+CCNL:Perc373,CCNL,NL,,Dinxperlo (Gld),,Hogestraat A.56,,51.861552,6.488504,cinema_context_wkt,historical_place_id,f10ce4782f3fb4cc4a2dc83b
+CCNL:Perc376,CCNL,NL,,Doesburg,,gemeente,,52.014538,6.134523,cinema_context_wkt,historical_place_id,
+CCNL:Perc375,CCNL,NL,,Doesburg,,Koepoortstraat 1,,52.015212,6.133834,cinema_context_wkt,historical_place_id,28a24145b96697daac611a4c
+CCNL:Perc377,CCNL,NL,,Doetinchem,,Hamburgerstraat 71,,51.963885,6.290853,cinema_context_wkt,historical_place_id,84eebfb187a060a4c325c3be
+CCNL:Perc378,CCNL,NL,,Doetinchem,,Dr. Hubernoodstraat 76,,51.96642,6.294876,cinema_context_wkt,historical_place_id,97344d7506c426df4d5ddbeb
+CCNL:Perc379,CCNL,NL,,Dokkum,,stad,,53.326907,5.997978,cinema_context_wkt,historical_place_id,
+CCNL:Perc380,CCNL,NL,,Dokkum,,Lege Weg 31-33,,53.326058,5.995926,cinema_context_wkt,historical_place_id,a53e620f31197e8c14df105f
+CCNL:Perc382,CCNL,NL,,Domburg,,Badhuisweg 1,,51.565509,3.49565,cinema_context_wkt,historical_place_id,ad56a9edde3c15d7f9ea7074
+CCNL:Perc383,CCNL,NL,,Domburg,,Noorderstraat A.33,,51.565145,3.496152,cinema_context_wkt,historical_place_id,2f36e5d7b9da6b72730d8abb
+CCNL:Perc384,CCNL,NL,,Dongen,,Kerkstraat 43,,51.62341,4.93444,cinema_context_wkt,historical_place_id,97865813730bbba45091e2b8
+CCNL:Perc386,CCNL,NL,,Dongen,,Hoge Ham 126,,51.627057,4.94211,cinema_context_wkt,historical_place_id,eb76b3b77afe8424f00e933c
+CCNL:Perc388,CCNL,NL,,Doorn,,Woestduinlaan,,52.04137,5.330896,cinema_context_wkt,historical_place_id,
+CCNL:Perc389,CCNL,NL,,Doorn,,Accacialaan 14,,52.034879,5.34742,cinema_context_wkt,historical_place_id,2bb011288421e0095780ade5
+CCNL:Perc390,CCNL,NL,,Dordrecht,,Voorstraat 294,,51.8142,4.6656,cinema_context_wkt,historical_place_id,dc31217d9345ec8b6073acee
+CCNL:Perc1425,CCNL,NL,,Dordrecht,,Visstraat 6,,51.813377,4.666291,cinema_context_wkt,historical_place_id,d59027b0f963cf400e1d3060
+CCNL:Perc393,CCNL,NL,,Dordrecht,,Visstraat 50 (sinds 1986),,51.81358,4.66601,cinema_context_wkt,historical_place_id,251b8239e98960ad10d820da
+CCNL:Perc394,CCNL,NL,,Dordrecht,,Burgemeester de Raadtsingel 45,,51.807603,4.670499,cinema_context_wkt,historical_place_id,1fc8897b53698404232fdb13
+CCNL:Perc395,CCNL,NL,,Dordrecht,,Museumstraat 5,,51.815087,4.672224,cinema_context_wkt,historical_place_id,09c7cf8abb2e37dcdefaa6b5
+CCNL:Perc396,CCNL,NL,,Dordrecht,,Steegoversloot 36,,51.815621,4.671247,cinema_context_wkt,historical_place_id,7346d878473b057dddf972c2
+CCNL:Perc397,CCNL,NL,,Drachten (Smallingerland),,Zuiderbuurt 21,,53.10591,6.0982,cinema_context_wkt,historical_place_id,3ce6f50790f3f97a7a2ebc27
+CCNL:Perc398,CCNL,NL,,Driebergen-Rijsenburg,,Bosstraat 9,,52.053455,5.28154,cinema_context_wkt,historical_place_id,a235346e265a9536944fb0b5
+CCNL:Perc399,CCNL,NL,,Drouwen (Borger),,Hoofdstraat 23,,52.952285,6.795929,cinema_context_wkt,historical_place_id,11070239d604a69cd447cd73
+CCNL:Perc400,CCNL,NL,,Drunen,,Stationstraat 17,,51.690071,5.131746,cinema_context_wkt,historical_place_id,6bd2b20cc51c597778685242
+CCNL:Perc401,CCNL,NL,,Druten (Gld),,Nieuwstraat,,51.892255,5.613066,cinema_context_wkt,historical_place_id,
+CCNL:Perc402,CCNL,NL,,Druten (Gld),,Kattenburg 51,,51.892092,5.608464,cinema_context_wkt,historical_place_id,7d3e42b6aaf39d73a951b259
+CCNL:Perc403,CCNL,NL,,Druten (Gld),,Veerstraat,,51.894182,5.606256,cinema_context_wkt,historical_place_id,
+CCNL:Perc404,CCNL,NL,,Echt (L),,Peyerstraat 47 (41 tot 1960),,51.101772,5.87068,cinema_context_wkt,historical_place_id,e3150690c2e35891654d7d27
+CCNL:Perc405,CCNL,NL,,Echt (L),,Rijksweg,,51.10457,5.88825,cinema_context_wkt,historical_place_id,
+CCNL:Perc406,CCNL,NL,,Edam,,Voorhaven 75,,52.512916,5.053371,cinema_context_wkt,historical_place_id,8eca72914bef5b0a12ff7d03
+CCNL:Perc407,CCNL,NL,,Edam,,Hoogstraat 8,,52.512014,5.049273,cinema_context_wkt,historical_place_id,1e31722788a5c5df0be2a9fc
+CCNL:Perc408,CCNL,NL,,Edam,,Voorhaven 225,,52.513045,5.05393,cinema_context_wkt,historical_place_id,30f766553e7b0d95e12343d5
+CCNL:Perc409,CCNL,NL,,Ede,,Stationsweg 39,,52.038903,5.668633,cinema_context_wkt,historical_place_id,cb469f63bc49390e0d944ece
+CCNL:Perc410,CCNL,NL,,Ede,,Artilleriekazerne 2 A Brig.,,52.04166,5.66881,cinema_context_wkt,historical_place_id,0eaf1245059ed769e8995b0e
+CCNL:Perc411,CCNL,NL,,Ede,,Bennekomseweg 24,,52.02455,5.67153,cinema_context_wkt,historical_place_id,1613310cc646935cb2a6f155
+CCNL:Perc412,CCNL,NL,,Eerbeek (Brummen),,Loenenseweg 79 (1 sinds 1960),,52.105676,6.062108,cinema_context_wkt,historical_place_id,69e9d3aa84e5b162211ee1c1
+CCNL:Perc413,CCNL,NL,,Eersel,,Kerkstraat 27,,51.35727,5.319702,cinema_context_wkt,historical_place_id,3815109f58baf5233795a41b
+CCNL:Perc414,CCNL,NL,,Eersel,,?,,51.35904,5.308594,cinema_context_wkt,historical_place_id,
+CCNL:Perc418,CCNL,NL,,Egmond aan Zee,,Voorstraat 78,,52.618635,4.628895,cinema_context_wkt,historical_place_id,217200eda308e0de7ea5abcf
+CCNL:Perc419,CCNL,NL,,Eibergen,,Grotestraat 98,,52.103311,6.644525,cinema_context_wkt,historical_place_id,62d5e66f1d7de5d0f9afba81
+CCNL:Perc420,CCNL,NL,,Eindhoven,,Stratumsedijk 35,,51.432822,5.484756,cinema_context_wkt,historical_place_id,e427fdf544f3b112fff6f023
+CCNL:Perc422,CCNL,NL,,Eindhoven,,Rechtestraat 10,,51.43921,5.47761,cinema_context_wkt,historical_place_id,76bf74bfa1683a77940f1846
+CCNL:Perc423,CCNL,NL,,Eindhoven,,Kruisstraat 2,,51.44797,5.47526,cinema_context_wkt,historical_place_id,591584066a2a9342666a3625
+CCNL:Perc1385,CCNL,NL,,Eindhoven,,Boschdijk 53,,51.444938,5.470969,cinema_context_wkt,historical_place_id,844686162566bc82b20fd641
+CCNL:Perc425,CCNL,NL,,Eindhoven,,Dommelstraat 27,,51.440729,5.480754,cinema_context_wkt,historical_place_id,fb35c1973d6bf3a95977b466
+CCNL:Perc426,CCNL,NL,,Eindhoven,,Vrijstraat 22,,51.43882,5.47656,cinema_context_wkt,historical_place_id,f38c315e10db55b2cfb82550
+CCNL:Perc427,CCNL,NL,,Eindhoven,,Mathildelaan 81,,51.44146,5.46988,cinema_context_wkt,historical_place_id,12e653f0a3a20983b4e7105f
+CCNL:Perc428,CCNL,NL,,Eindhoven,,Leenderweg 65,,51.427141,5.488958,cinema_context_wkt,historical_place_id,f9d9901356f61f2564e536ef
+CCNL:Perc429,CCNL,NL,,Eindhoven,,Vrijstraat 44-48,,51.43846,5.47605,cinema_context_wkt,historical_place_id,1e470ea82027a65c234f4a65
+CCNL:Perc430,CCNL,NL,,Eindhoven,,Fredriklaan 108 (Strijp),,51.441748,5.456061,cinema_context_wkt,historical_place_id,9b7af66599e6c3976a0df011
+CCNL:Perc431,CCNL,NL,,Eindhoven,,Rivierstraat 22,,51.431285,5.470942,cinema_context_wkt,historical_place_id,10596fc97096e34a8bc656ad
+CCNL:Perc434,CCNL,NL,,Elst,,Dorpstraat 44,,51.919001,5.847775,cinema_context_wkt,historical_place_id,1907a2303e5c3c431e715896
+CCNL:Perc435,CCNL,NL,,Elten,,Zevenaarstraat 3,,51.872147,6.159455,cinema_context_wkt,historical_place_id,33696cc401fb050bef4b27a4
+CCNL:Perc436,CCNL,NL,,Emmeloord,,De Deel 1,,52.710173,5.753909,cinema_context_wkt,historical_place_id,a974ecd086f166bde90140ad
+CCNL:Perc437,CCNL,NL,,Emmeloord,,De Deel 20,,52.710802,5.753115,cinema_context_wkt,historical_place_id,e4978a6c15e871e2db766415
+CCNL:Perc438,CCNL,NL,,Emmen,,H.J. Oostingstraat 12,,52.784176,6.895002,cinema_context_wkt,historical_place_id,2f4cb7e949b7c23c0ef3e951
+CCNL:Perc439,CCNL,NL,,Emmen,,De Weiert 142 (sinds 2000 Monetpassage 176),,52.782703,6.894986,cinema_context_wkt,historical_place_id,632cd335b6d48b23124083f7
+CCNL:Perc440,CCNL,NL,,Emmen,,Marktplein 5,,52.78564,6.89329,cinema_context_wkt,historical_place_id,43c6b75c97b6de0c7f500f59
+CCNL:Perc441,CCNL,NL,,Emmen,,Stationstraat (Hoofdstraat),,52.786831,6.894614,cinema_context_wkt,historical_place_id,
+CCNL:Perc443,CCNL,NL,,Emmen,,?,,52.785072,6.894662,cinema_context_wkt,historical_place_id,
+CCNL:Perc444,CCNL,NL,,Emmer-Compascuum,,Hoofdkanaal W.Z. 7,,52.812243,7.048663,cinema_context_wkt,historical_place_id,a61fdfede5ddcf23cacc6c0a
+CCNL:Perc446,CCNL,NL,,Emmer-Compascuum,,E.C. 55,,52.81132,7.04622,cinema_context_wkt,historical_place_id,f2e57a9a0bba36330b36ce71
+CCNL:id1429267255677,CCNL,NL,,Enkhuizen,,Spaans Leger 13,,52.705808,5.287479,cinema_context_wkt,historical_place_id,bccbe0ef31393179db760846
+CCNL:Perc448,CCNL,NL,,Enkhuizen,,Westerstraat 125,,52.703139,5.287006,cinema_context_wkt,historical_place_id,669610ad3d76eeb2f9187938
+CCNL:Perc449,CCNL,NL,,Enschede,,Stadsgravenstraat 29-31,,52.22137,6.89518,cinema_context_wkt,historical_place_id,61718d6a16fc37658c4aba64
+CCNL:Perc450,CCNL,NL,,Enschede,,Haverstraatpassage 48 / hoek Noorderhagen,,52.220913,6.898159,cinema_context_wkt,historical_place_id,1712746a6d680897ac9ae49d
+CCNL:Perc451,CCNL,NL,,Enschede,,Noorderhagen 14,,52.221801,6.894677,cinema_context_wkt,historical_place_id,711f0d2c49a863d8135b0ac6
+CCNL:Perc452,CCNL,NL,,Enschede,,Langestraat 47,,52.219859,6.895626,cinema_context_wkt,historical_place_id,92afd17881c991fcefb07ab0
+CCNL:Perc454,CCNL,NL,,Enschede,,Van Lochemstraat 10,,52.22225,6.89795,cinema_context_wkt,historical_place_id,e8c8eccc4f8faf810ac33fe1
+CCNL:Perc455,CCNL,NL,,Enschede,,Oldenzaalsestraat 19-21,,52.219336,6.90014,cinema_context_wkt,historical_place_id,8c3bef0aeb3d61c017dc4348
+CCNL:Perc457,CCNL,NL,,Enschede,,Noorderhagen 49,,52.221688,6.896897,cinema_context_wkt,historical_place_id,36a01f7970d596a9c2977cd7
+CCNL:Perc458,CCNL,NL,,Epe,,Hoofdstraat B.13 (46 sinds 1955),,52.350494,5.98442,cinema_context_wkt,historical_place_id,171af02212eae5aaec070a2d
+CCNL:Perc459,CCNL,NL,,Epe,,?,,52.347792,5.985287,cinema_context_wkt,historical_place_id,
+CCNL:Perc460,CCNL,NL,,Etten-Leur,,Markt 23,,51.570596,4.63498,cinema_context_wkt,historical_place_id,2a95aa483d1369821694cf31
+CCNL:Perc461,CCNL,NL,,Etten-Leur,,Vincent van Goghplein 1,,51.572145,4.641604,cinema_context_wkt,historical_place_id,f249795f1d5392bf5ae32bf1
+CCNL:Perc462,CCNL,NL,,Eygelshoven (L),,Hoofdstraat 39,,50.86421,6.0666,cinema_context_wkt,historical_place_id,bb9e21a0e68ebcb88156c6c8
+CCNL:Perc463,CCNL,NL,,Eysden,,Wilhelminastraat 31 (73 sinds 1960),,50.773403,5.707753,cinema_context_wkt,historical_place_id,4b0875164d48ef5e1a612793
+CCNL:Perc464,CCNL,NL,,Finsterwolde,,Hoofdweg 164,,53.198231,7.08364,cinema_context_wkt,historical_place_id,7046bf8d47775de83a60a374
+CCNL:Perc465,CCNL,NL,,Franeker,,Voorstraat 9,,53.18655,5.54347,cinema_context_wkt,historical_place_id,157f62be32d25be9e4078549
+CCNL:Perc467,CCNL,NL,,Fijnaart,,Kadedijk 4,,51.634582,4.46641,cinema_context_wkt,historical_place_id,812cf137987e5dee86f1c797
+CCNL:Perc468,CCNL,NL,,Geertruidenberg,,Brandestraat 20,,51.70022,4.8625,cinema_context_wkt,historical_place_id,75f0c59ab56098a226eab0b9
+CCNL:Perc469,CCNL,NL,,Geldermalsen,,Herman Kuykstraat 36,,51.882383,5.28726,cinema_context_wkt,historical_place_id,e5a6ce7a30e8dffd206f9687
+CCNL:Perc471,CCNL,NL,,Geldermalsen,,?,,51.882881,5.288212,cinema_context_wkt,historical_place_id,
+CCNL:Perc472,CCNL,NL,,Geldrop,,Langstraat 2,,51.421961,5.561169,cinema_context_wkt,historical_place_id,e1bed001ef52e891b643485b
+CCNL:Perc473,CCNL,NL,,Geldrop,,Gemeente,,51.422108,5.557081,cinema_context_wkt,historical_place_id,
+CCNL:Perc474,CCNL,NL,,Geldrop,,Bogardeind 53,,51.41902,5.55838,cinema_context_wkt,historical_place_id,dbd90a224a9ed148ca8ec5cd
+CCNL:Perc475,CCNL,NL,,Geleen,,?,,51.422108,5.557081,cinema_context_wkt,historical_place_id,
+CCNL:Perc478,CCNL,NL,,Geleen,,Rijksweg Centrum 67,,50.96763,5.82876,cinema_context_wkt,historical_place_id,22e9a20b14485543bfa90e6b
+CCNL:Perc477,CCNL,NL,,Geleen,,Groenstraat 76,,50.97214,5.82847,cinema_context_wkt,historical_place_id,84dda07acc4169e49f8dafcd
+CCNL:Perc479,CCNL,NL,,Gemert,,Haageijk A.305,,51.558437,5.682445,cinema_context_wkt,historical_place_id,b3eae819501d146acfb3e5e7
+CCNL:Perc481,CCNL,NL,,Gennep,,Spoorstraat 135-141,,51.696173,5.97241,cinema_context_wkt,historical_place_id,ac5a1c50a94ffe56716786cd
+CCNL:Perc482,CCNL,NL,,Gennep,,Spoorstraat 147-149,,51.695449,5.972509,cinema_context_wkt,historical_place_id,79cbda8289fcc1068eb4ba51
+CCNL:Perc483,CCNL,NL,,Gilze,,Kerkstraat A.165,,51.540156,4.940968,cinema_context_wkt,historical_place_id,3f3606dc5a9fbe5813215012
+CCNL:Perc484,CCNL,NL,,Gilze,,Kerkstraat 32,,51.538598,4.941783,cinema_context_wkt,historical_place_id,36a38b1698c23367f0251596
+CCNL:Perc485,CCNL,NL,,Enschede - Glanerburg,,Tolstraat 22,,52.214141,6.974251,cinema_context_wkt,historical_place_id,8aaecc15c2aac19e2014aefd
+CCNL:id1216327973162,CCNL,NL,,Goes,,Korte Vorststraat 7-9,,51.504089,3.89151,cinema_context_wkt,historical_place_id,b1663f5d9ece9bf0e483ab80
+CCNL:Perc487,CCNL,NL,,Goes,,Grote Markt 38,,51.50409,3.89074,cinema_context_wkt,historical_place_id,a66935ec8d0b712b678e15fe
+CCNL:Perc1362,CCNL,NL,,Goes,,Singelstraat 5 a,,51.503229,3.889636,cinema_context_wkt,historical_place_id,0c74480665820c95abac3eac
+CCNL:Perc489,CCNL,NL,,Goes,,Schuttershof Schouwburg,,51.501719,3.889337,cinema_context_wkt,historical_place_id,
+CCNL:Perc490,CCNL,NL,,Goirle,,Tilburgseweg 106,,51.523959,5.065816,cinema_context_wkt,historical_place_id,d50399434d7a9f7f7258a28e
+CCNL:Perc491,CCNL,NL,,Goor,,Stationsplein B.107 (na 1945: Stationslaan 6),,52.23059,6.58545,cinema_context_wkt,historical_place_id,99c49fd9a790ccaff8d427f0
+CCNL:Perc493,CCNL,NL,,Gorinchem,,Molenstraat 30,,51.828407,4.974616,cinema_context_wkt,historical_place_id,3fe151450ec574fbf56d4388
+CCNL:Perc494,CCNL,NL,,Gorinchem,,Haarstraat 64,,51.831789,4.973916,cinema_context_wkt,historical_place_id,810df8d9edaae90aeaea867f
+CCNL:Perc495,CCNL,NL,,Gorinchem,,Appeldijk 59-61,,51.82841,4.97662,cinema_context_wkt,historical_place_id,07e98f3c3cd705a6b13d7026
+CCNL:Perc496,CCNL,NL,,Gorredijk (Fr),,dorp,,53.003702,6.065012,cinema_context_wkt,historical_place_id,
+CCNL:Perc497,CCNL,NL,,Gorredijk (Fr),,Hoofdstraat 35,,53.002902,6.064239,cinema_context_wkt,historical_place_id,1b5b799c0c943f4ac6f1f852
+CCNL:Perc498,CCNL,NL,,Gouda,,Kleiweg 103,,52.01513,4.7097,cinema_context_wkt,historical_place_id,46a35d4be15c2ff7d0fb52a9
+CCNL:Perc499,CCNL,NL,,Gouda,,Oosthaven 17,,52.00961,4.71166,cinema_context_wkt,historical_place_id,e3506f846b552d832e8e8356
+CCNL:Perc500,CCNL,NL,,Gouda,,Boelekade 67,,52.015856,4.710414,cinema_context_wkt,historical_place_id,9b076dac4ef07ee287b9de5b
+CCNL:Perc502,CCNL,NL,,Gouda,,Hoogstraat 16,,52.012605,4.709978,cinema_context_wkt,historical_place_id,4f6b702ecbf23549d2cc74c9
+CCNL:Perc503,CCNL,NL,,Gouda,,Kleiweg 43-45,,52.013869,4.709823,cinema_context_wkt,historical_place_id,ccddb950e32edc7c74478375
+CCNL:Perc504,CCNL,NL,,Gouderak (Ouderkerk),,J.G. Staringlaan 81,,51.983301,4.674772,cinema_context_wkt,historical_place_id,fa2064730bc67018773c7cbf
+CCNL:Perc505,CCNL,NL,,Grave,,Hoofdschestraat 1,,51.759905,5.739236,cinema_context_wkt,historical_place_id,c760734d66506609056e5403
+CCNL:Perc506,CCNL,NL,,Grave,,Maasstraat 12,,51.760269,5.741376,cinema_context_wkt,historical_place_id,b84f37401370046d4d4f45e2
+CCNL:Perc507,CCNL,NL,,Groenlo,,Mattelierstraat 27-29,,52.041287,6.618929,cinema_context_wkt,historical_place_id,1761b588ddfd34ef2a0bcc28
+CCNL:Perc508,CCNL,NL,,Groenlo,,Beltrumsestraat 280 a (div. adressen),,52.04278,6.61391,cinema_context_wkt,historical_place_id,f998aa13cf9f457562e8e4dd
+CCNL:Perc509,CCNL,NL,,Groesbeek,,Pannenstraat 4 (nr. 8 sinds 1955),,51.775918,5.932566,cinema_context_wkt,historical_place_id,1d61f8468ca5e3942ac170c2
+CCNL:Perc510,CCNL,NL,,Groningen,,A-Kerkhof 4,,53.2166,6.563661,cinema_context_wkt,historical_place_id,5b15fbda81852c12daa7e6ae
+CCNL:Perc511,CCNL,NL,,Groningen,,Hereplein 73,,53.213768,6.569154,cinema_context_wkt,historical_place_id,03d9c8371bc95227a30bde24
+CCNL:Perc512,CCNL,NL,,Groningen,,Guldenstraat 4,,53.21786,6.56569,cinema_context_wkt,historical_place_id,d277a884c53224696256c785
+CCNL:Perc513,CCNL,NL,,Groningen,,Willem Lodewijk Passage,,53.217852,6.568939,cinema_context_wkt,historical_place_id,
+CCNL:Perc514,CCNL,NL,,Groningen,,Poelestraat 30,,53.2184337,6.5705074,cinema_context_wkt,historical_place_id,a6896662fe843535068a9b48
+CCNL:Perc516,CCNL,NL,,Groningen,,Grote Markt 35,,53.218298,6.568636,cinema_context_wkt,historical_place_id,8cae66e2414b7c5889ac6969
+CCNL:Perc517,CCNL,NL,,Groningen,,Herestraat 74,,53.215618,6.568668,cinema_context_wkt,historical_place_id,0deef976da25cc35b73fd953
+CCNL:Perc518,CCNL,NL,,Heeze (NB),,Raadhuisplein,,51.349658,5.552658,cinema_context_wkt,historical_place_id,
+CCNL:Perc654,CCNL,NL,,Groningen,,Grote Markt 41,,53.21817,6.567708,cinema_context_wkt,historical_place_id,6e83118ca20617a1aab0dcb2
+CCNL:Perc522,CCNL,NL,,Groningen,,Schuitendiep 74,,53.217877,6.573767,cinema_context_wkt,historical_place_id,b85116c00b91db95e165556e
+CCNL:Perc523,CCNL,NL,,Grouw (Fr),,Nieuwe Kade 1,,53.097219,5.838839,cinema_context_wkt,historical_place_id,73777809c085d09340a7bf5b
+CCNL:Perc525,CCNL,NL,,Grouw (Fr),,Raadhuisstraat 9,,53.096358,5.839265,cinema_context_wkt,historical_place_id,ce47bff5e34255d15daa49fa
+CCNL:Perc527,CCNL,NL,,Gulpen,,Markt 1,,50.81548,5.8916,cinema_context_wkt,historical_place_id,1a1563683e3eb4831bb11649
+CCNL:Perc528,CCNL,NL,,Gulpen,,?,,50.815444,5.89159,cinema_context_wkt,historical_place_id,
+CCNL:Perc529,CCNL,NL,,Haaksbergen,,Markt,,52.153834,6.741352,cinema_context_wkt,historical_place_id,
+CCNL:Perc531,CCNL,NL,,Haaksbergen,,Poststeeg 3,,52.122883,6.705868,cinema_context_wkt,historical_place_id,2ca420beca44a21baefacbbf
+CCNL:Perc532,CCNL,NL,,Haamstede (Westerschouwen),,Noordstraat 2,,51.698244,3.743025,cinema_context_wkt,historical_place_id,225d0234a3569956e177e0ed
+CCNL:Perc533,CCNL,NL,,Haarlem,,Barteljorisstraat 10,,52.382489,4.635331,cinema_context_wkt,historical_place_id,5c963c2c7b3de0c8289085a0
+CCNL:Perc534,CCNL,NL,,Haarlem,,Zijlstraat 96 a,,52.381866,4.634262,cinema_context_wkt,historical_place_id,8f91b6df4ce3927a10af4ca1
+CCNL:Perc545,CCNL,NL,,Haarlem,,Kleine Houtstraat 77-79,,52.37742,4.63562,cinema_context_wkt,historical_place_id,c0612dd205314b8afbeb4529
+CCNL:Perc536,CCNL,NL,,Haarlem,,Grote Markt 25,,52.381464,4.636925,cinema_context_wkt,historical_place_id,14d9c6053a422381aa975796
+CCNL:Perc537,CCNL,NL,,Haarlem,,Frans Halsplein,,52.39005,4.64011,cinema_context_wkt,historical_place_id,
+CCNL:Perc538,CCNL,NL,,Haarlem,,Grote Markt 13-15,,52.38156,4.636,cinema_context_wkt,historical_place_id,0009ffa9c39436ad49f4e586
+CCNL:Perc539,CCNL,NL,,Haarlem,,Houtplein 19,,52.374997,4.630548,cinema_context_wkt,historical_place_id,ea9d16aa739d44c8a71f745b
+CCNL:Perc540,CCNL,NL,,Haarlem,,,,52.37759,4.63181,cinema_context_wkt,historical_place_id,
+CCNL:Perc542,CCNL,NL,,Haarlem,,Grote Houtstraat 111-113,,52.37823,4.63232,cinema_context_wkt,historical_place_id,d5398458a210070f055ecd2c
+CCNL:id1146764582828,CCNL,NL,,Haarlem,,Smedestraat 23,,52.382366,4.636042,cinema_context_wkt,historical_place_id,d753b1a616b09171e00c9bc4
+CCNL:Perc1465,CCNL,NL,,Haarlem,,Lange Begijnestraat 9,,52.381918,4.639082,cinema_context_wkt,historical_place_id,f7e15407f6d127c6ce739071
+CCNL:Perc550,CCNL,NL,,Hansweert,,Schoolstraat 2,,51.447687,4.005651,cinema_context_wkt,historical_place_id,2c6bddcd443b89cfb129ae56
+CCNL:Perc551,CCNL,NL,,Hapert (Hoogeloon),,Provincialeweg B.19 (2 sinds 1956),,51.370465,5.259375,cinema_context_wkt,historical_place_id,0a12abdf584a858583b2587a
+CCNL:Perc552,CCNL,NL,,Harderwijk,,Leuvenumscheweg,,52.31838,5.66152,cinema_context_wkt,historical_place_id,
+CCNL:Perc553,CCNL,NL,,Harderwijk,,Doelenstraat 3,,52.347946,5.618723,cinema_context_wkt,historical_place_id,c6e2cff4f0d096258112160c
+CCNL:Perc554,CCNL,NL,,Harlingen,,Lanen 2,,53.173893,5.415993,cinema_context_wkt,historical_place_id,b476204e9b191c5a8083d792
+CCNL:Perc555,CCNL,NL,,Harlingen,,Zuidoostersingel 1,,53.173708,5.425019,cinema_context_wkt,historical_place_id,4fa5d50963b7a2c5e41bb0bb
+CCNL:Perc557,CCNL,NL,,Hattem,,Eerste Kruisstraat A.335,,52.475033,6.069717,cinema_context_wkt,historical_place_id,869a08ecc318f76e391b1c35
+CCNL:Perc558,CCNL,NL,,Hattem,,Kerkhofstraat 365,,52.474342,6.070855,cinema_context_wkt,historical_place_id,a9e1ffcd458b325baa131872
+CCNL:Perc559,CCNL,NL,,Heemskerk,,Deutzstr. 10,,52.511066,4.670591,cinema_context_wkt,historical_place_id,b64366eb6134e7f5f9cde4f2
+CCNL:Perc560,CCNL,NL,,Heemstede,,Binnenweg 28-30,,52.351092,4.621655,cinema_context_wkt,historical_place_id,740da4c27c888cfff47ff24e
+CCNL:Perc561,CCNL,NL,,Heer,,Akersteenweg 49,,50.84347,5.728186,cinema_context_wkt,historical_place_id,d6d15799ac028d7c2d5b8ee6
+CCNL:Perc562,CCNL,NL,,s-Heerenberg (Gld),,Molenstraat 2,,51.875461,6.244027,cinema_context_wkt,historical_place_id,8cc2970d187f4b0534e57d75
+CCNL:Perc563,CCNL,NL,,s-Heerenhoek (Borssele),,Molendijk 15 C,,51.45579,3.768367,cinema_context_wkt,historical_place_id,f3ee33e84182a1a6f226f883
+CCNL:Perc564,CCNL,NL,,Heerenveen,,Fok 78,,52.96044,5.920705,cinema_context_wkt,historical_place_id,57c446e90d94ef3519d15d06
+CCNL:Perc565,CCNL,NL,,Heerenveen,,Crackstraat 4-6,,52.961597,5.921196,cinema_context_wkt,historical_place_id,cc7b8c0be4ba83f8dd9bf746
+CCNL:Perc566,CCNL,NL,,Heerenveen,,Vleesmarkt 4,,52.960345,5.922283,cinema_context_wkt,historical_place_id,360de34496307484ffcbd30f
+CCNL:Perc567,CCNL,NL,,Heerhugowaard,,Middenwaard 67,,52.662052,4.827651,cinema_context_wkt,historical_place_id,43e3f7046bcc47e2542c4469
+CCNL:Perc568,CCNL,NL,,Heerlen,,Gemeente,,50.887522,5.979579,cinema_context_wkt,historical_place_id,
+CCNL:Perc569,CCNL,NL,,Heerlen,,Lindeweg /Nobelstraat,,50.884359,5.979415,cinema_context_wkt,historical_place_id,
+CCNL:Perc577,CCNL,NL,,Heerlen,,Saroleastraat 19,,50.887977,5.97811,cinema_context_wkt,historical_place_id,881c383a64a66de94d73d093
+CCNL:Perc571,CCNL,NL,,Heerlen,,Saroleastraat 7,,50.888036,5.978224,cinema_context_wkt,historical_place_id,878ac160839d239368fee7bb
+CCNL:Perc572,CCNL,NL,,Heerlen,,Geleenstraat 9,,50.887136,5.978335,cinema_context_wkt,historical_place_id,77115c995589fa80d50226e5
+CCNL:Perc574,CCNL,NL,,Heerlen,,Wijers Passage 32,,50.887522,5.979579,cinema_context_wkt,historical_place_id,c381a7862039224f1e3e60e6
+CCNL:Perc575,CCNL,NL,,Heerlen,,Stationsplein 3,,50.889835,5.975361,cinema_context_wkt,historical_place_id,1c17791691bc62109a47e467
+CCNL:Perc576,CCNL,NL,,Heerlen,,Stationsplein 5,,50.889934,5.975478,cinema_context_wkt,historical_place_id,ad50ed44ef455ebd1fbb25ef
+CCNL:Perc583,CCNL,NL,,Heerlen,,Stationsstraat 9,,50.8898,5.97859,cinema_context_wkt,historical_place_id,745d54766199edbac6f68c11
+CCNL:Perc581,CCNL,NL,,Heerlen,,Klompstraat 12,,50.88911,5.98138,cinema_context_wkt,historical_place_id,5dbabc9896bc5385adbe3d81
+CCNL:Perc582,CCNL,NL,,Heerlen,,Saroleastraat 48,,50.889095,5.977305,cinema_context_wkt,historical_place_id,71feb4de39c11293684d487c
+CCNL:Perc584,CCNL,NL,,Heiloo,,Schoollaan 5,,52.606093,4.712929,cinema_context_wkt,historical_place_id,78b82e32c717e04422040d9f
+CCNL:Perc585,CCNL,NL,,Heiloo,,Kennemerstraat A.233,,52.595275,4.706397,cinema_context_wkt,historical_place_id,9ad6136c882b8b5440bf5637
+CCNL:Perc586,CCNL,NL,,Helden-Panningen (L),,Meyelseweg 4,,51.33877,5.9406,cinema_context_wkt,historical_place_id,983c4bd644159868c2696e88
+CCNL:Perc587,CCNL,NL,,Den Helder,,Kanaalweg 122,,52.962937,4.758782,cinema_context_wkt,historical_place_id,0da4227e1e8693fd34b4dc1a
+CCNL:Perc588,CCNL,NL,,Den Helder,,Spoorstraat 32-34,,52.9593,4.76249,cinema_context_wkt,historical_place_id,42199acc5b01f726757813e8
+CCNL:Perc589,CCNL,NL,,Den Helder,,Julianaplein 43,,52.957799,4.760839,cinema_context_wkt,historical_place_id,6efe814b55efabd0d763a238
+CCNL:id1297090283463,CCNL,NL,,Den Helder,,Kanaalweg 112,,52.962872,4.75661,cinema_context_wkt,historical_place_id,62bea8f58f20d4f70eddb53d
+CCNL:Perc591,CCNL,NL,,Den Helder,,Spoorgracht,,52.956685,4.769254,cinema_context_wkt,historical_place_id,
+CCNL:Perc1407,CCNL,NL,,Den Helder,,Molenstraat 76,,52.96165,4.76632,cinema_context_wkt,historical_place_id,937ae73812976d8acb462fe4
+CCNL:Perc593,CCNL,NL,,Den Helder,,Koningstraat 105-107,,52.96056,4.76287,cinema_context_wkt,historical_place_id,e626ba7d873592f92552cf97
+CCNL:Perc594,CCNL,NL,,Hellendoorn,,Dorpstraat 26,,52.389062,6.448428,cinema_context_wkt,historical_place_id,9066599f56b45fa95c856ab3
+CCNL:Perc595,CCNL,NL,,Hellevoetsluis (ZH),,Kerkstraat,,51.82285,4.129847,cinema_context_wkt,historical_place_id,
+CCNL:Perc596,CCNL,NL,,Hellevoetsluis (ZH),,Rijksstraatweg 42,,51.83574,4.13258,cinema_context_wkt,historical_place_id,1213738e684ab6b1ed44f940
+CCNL:Perc597,CCNL,NL,,Helmond,,Noord Koninginnewal 62,,51.47875,5.65766,cinema_context_wkt,historical_place_id,50595d5265b28ea2b6024257
+CCNL:Perc598,CCNL,NL,,Helmond,,Markt 18,,51.47958,5.65607,cinema_context_wkt,historical_place_id,5eeaa5826e834241bb9f438d
+CCNL:Perc599,CCNL,NL,,Helmond,,Marktstraat 15,,51.481521,5.657443,cinema_context_wkt,historical_place_id,457fe04380830747754e4517
+CCNL:Perc600,CCNL,NL,,Helmond,,Steenweg 17,,51.47932,5.65001,cinema_context_wkt,historical_place_id,81de43637568907ba2b373ec
+CCNL:Perc601,CCNL,NL,,Hengelo,,Beursstraat 4,,52.2628,6.79586,cinema_context_wkt,historical_place_id,f50eaac9c86d012987752f85
+CCNL:Perc602,CCNL,NL,,Hengelo,,Spalstraat 5,,52.051603,6.310542,cinema_context_wkt,historical_place_id,d9b75f2ca5aadfa365e8f2aa
+CCNL:id1455725890672,CCNL,NL,,Hengelo,,Enschedesestraat 7,,52.2651552,6.7939606,cinema_context_wkt,historical_place_id,f8396d962e7d9a51c93e0bae
+CCNL:Perc604,CCNL,NL,,Hengelo,,Burgemeester Jansenplein 20,,52.265653,6.792787,cinema_context_wkt,historical_place_id,271fd1013c004d4e2dd13501
+CCNL:Perc605,CCNL,NL,,Hengelo,,Enschedesestraat 21,,52.264946,6.794902,cinema_context_wkt,historical_place_id,84c21fd24455ca6c7d6b4f0b
+CCNL:Perc606,CCNL,NL,,Heythuysen (L),,Dorpstraat 65,,51.250007,5.900005,cinema_context_wkt,historical_place_id,f304d8b9cc44a689906096b4
+CCNL:Perc607,CCNL,NL,,Hillegom,,Hoofdstraat 94,,52.292238,4.578648,cinema_context_wkt,historical_place_id,f7f6bbab22f19dbbcf56b532
+CCNL:Perc608,CCNL,NL,,Hillegom,,Hoofdstraat,,52.291079,4.578722,cinema_context_wkt,historical_place_id,
+CCNL:Perc609,CCNL,NL,,Hilvarenbeek,,Doelenstraat A.339 (3 sinds 1963),,51.486555,5.137719,cinema_context_wkt,historical_place_id,28a133523e3fd2889a2cb091
+CCNL:Perc610,CCNL,NL,,Hilversum,,Luitgardeweg 10,,52.221448,5.177781,cinema_context_wkt,historical_place_id,9dde22b9d86aa2e1805225e3
+CCNL:Perc615,CCNL,NL,,Hilversum,,Naarderstraat 8,,52.227317,5.17692,cinema_context_wkt,historical_place_id,b24fa6a08769727ab0b46864
+CCNL:Perc612,CCNL,NL,,Hilversum,,Herenstraat 12,,52.22403,5.17629,cinema_context_wkt,historical_place_id,8573b364769dba17aaaebcc6
+CCNL:Perc613,CCNL,NL,,Hilversum,,Havenstraat 43,,52.22227,5.16925,cinema_context_wkt,historical_place_id,3020b90982a1055e185115ab
+CCNL:Perc617,CCNL,NL,,Hilversum,,Groest 23,,52.22567,5.17747,cinema_context_wkt,historical_place_id,5278ba87b785bbf2b3b68550
+CCNL:Perc619,CCNL,NL,,Hippolytushoef (NH),,Hoofdstraat 25,,52.90643,4.96113,cinema_context_wkt,historical_place_id,35786953a31154e1729b3386
+CCNL:Perc621,CCNL,NL,,Hoek van Holland,,Rietdijkstraat 96,,51.977811,4.129671,cinema_context_wkt,historical_place_id,0860ad54fa5d13a15bde4395
+CCNL:Perc622,CCNL,NL,,Hoek van Holland,,Harmoniestraat 17,,51.977593,4.130914,cinema_context_wkt,historical_place_id,b9a7bfb51bcb0fd5d27526c4
+CCNL:Perc623,CCNL,NL,,Hoensbroek,,Heisterberg 35,,50.92742,5.93794,cinema_context_wkt,historical_place_id,1375c8a74a0313565cf9432b
+CCNL:Perc625,CCNL,NL,,Hoensbroek,,Akerstraat 142,,50.92663,5.94237,cinema_context_wkt,historical_place_id,7f2b6b82ae1b2212b12e6937
+CCNL:Perc626,CCNL,NL,,Hoensbroek,,Heisterberg 3,,50.92798,5.9392,cinema_context_wkt,historical_place_id,884f4ad3efcd2a54012b153f
+CCNL:Perc627,CCNL,NL,,Hoensbroek,,Nieuwstraat 82,,50.92239,5.92911,cinema_context_wkt,historical_place_id,9ea8fb592dfc7ef8ebe79c6e
+CCNL:Perc629,CCNL,NL,,Hoeven,,St. Janstraat 21,,51.580006,4.588066,cinema_context_wkt,historical_place_id,70da8fd20a213d8b23a6f5ca
+CCNL:Perc630,CCNL,NL,,Hoofddorp (NH),,Kruisweg 1049,,52.307164,4.690124,cinema_context_wkt,historical_place_id,ed81e5a1e6ae6158ea01a4ee
+CCNL:Perc631,CCNL,NL,,Hoogeveen,,Grote Kerkstraat 32,,52.726078,6.479337,cinema_context_wkt,historical_place_id,96ee00ac8223715a9b1e5102
+CCNL:Perc634,CCNL,NL,,Hoogezand Sappemeer (Gr),,Hoofdstraat 124,,53.16363,6.76304,cinema_context_wkt,historical_place_id,fd6998e4669d37939429b22b
+CCNL:Perc635,CCNL,NL,,Hoogwoud (NH),,Zuideinde D.43,,52.715218,4.937695,cinema_context_wkt,historical_place_id,b2be26147fb40795dcc2efb7
+CCNL:Perc636,CCNL,NL,,Hoorn,,Grote Noord 37,,52.640517,5.05722,cinema_context_wkt,historical_place_id,8e296bbfaf090d90846dbbf3
+CCNL:Perc649,CCNL,NL,,Hoorn,,Grote Noord 2-4 / Rodesteen,,52.63954,5.05862,cinema_context_wkt,historical_place_id,3011130236e978561ed9c93e
+CCNL:Perc641,CCNL,NL,,Horst (L),,Schoolstraat B.227 (na 1948 Herstraat 2),,51.450612,6.052875,cinema_context_wkt,historical_place_id,b39baa53a07a17564b7513d3
+CCNL:Perc642,CCNL,NL,,Huissen (Gld),,Langestraat 58,,51.93878,5.94194,cinema_context_wkt,historical_place_id,5ad28001df23b55483a0735a
+CCNL:Perc643,CCNL,NL,,Huizen (NH),,Doolhofstraat,,52.30005,5.231321,cinema_context_wkt,historical_place_id,
+CCNL:Perc645,CCNL,NL,,Hulst,,Houtmarkt 2,,51.280325,4.055005,cinema_context_wkt,historical_place_id,60b67cf3a16a832a9b3895cf
+CCNL:Perc646,CCNL,NL,,Alkmaar,,Laat 120,,52.630412,4.747375,cinema_context_wkt,historical_place_id,931bd39872d12a5c7cab5da8
+CCNL:Perc647,CCNL,NL,,Amsterdam,,Coehoornstraat 6,,52.368479,4.926088,cinema_context_wkt,historical_place_id,674d04ca9528cd8f4e3b3360
+CCNL:Perc651,CCNL,NL,,Hilversum,,Emmastraat 52,,52.219428,5.18145,cinema_context_wkt,historical_place_id,e0931a0c572f4e9d55d20f45
+CCNL:Perc656,CCNL,NL,,Groningen,,Parklaan 27,,53.212346,6.574101,cinema_context_wkt,historical_place_id,2c1a77abc9875c30b193b1d8
+CCNL:Perc657,CCNL,NL,,Groningen,,Nieuwe Ebbingestraat,,53.224487,6.562324,cinema_context_wkt,historical_place_id,
+CCNL:Perc658,CCNL,NL,,Joure,,Midstraat 187,,52.965478,5.799313,cinema_context_wkt,historical_place_id,193d9ae13fe317afbd0c7ee3
+CCNL:Perc659,CCNL,NL,,Joure,,Midstraat A.300,,52.966623,5.79699,cinema_context_wkt,historical_place_id,57d74d0a6dc8697560128626
+CCNL:Perc660,CCNL,NL,,Joure,,Appelwijk 11,,52.969988,5.79216,cinema_context_wkt,historical_place_id,c1b9afd7a1d357dd5b599a9b
+CCNL:Perc661,CCNL,NL,,Kaatsheuvel (NB),,Peperstraat 25,,51.660215,5.032923,cinema_context_wkt,historical_place_id,ec708dd0afab92065aca8ba2
+CCNL:Perc662,CCNL,NL,,Kaatsheuvel (NB),,?,,51.660098,5.032913,cinema_context_wkt,historical_place_id,
+CCNL:Perc663,CCNL,NL,,Kampen,,Burgwal 84,,52.55837,5.91424,cinema_context_wkt,historical_place_id,2aef0f068614892107a86f52
+CCNL:Perc664,CCNL,NL,,Kampen,,Boven Nieuwstraat 115,,52.557917,5.915568,cinema_context_wkt,historical_place_id,15957436c632b30ffbb62e0b
+CCNL:Perc665,CCNL,NL,,Kampen,,--,,52.558495,5.915505,cinema_context_wkt,historical_place_id,
+CCNL:Perc666,CCNL,NL,,Katwijk aan Zee,,Emmaplein1,,52.20511,4.394751,cinema_context_wkt,historical_place_id,1f705c475b3629dceccfc934
+CCNL:Perc667,CCNL,NL,,Katwijk aan Zee,,Jan Tooropstraat 5,,52.208202,4.39882,cinema_context_wkt,historical_place_id,cd36379ed78c950f1b162e57
+CCNL:Perc668,CCNL,NL,,Katwijk aan Zee,,?,,52.199761,4.414214,cinema_context_wkt,historical_place_id,
+CCNL:Perc669,CCNL,NL,,Kerkdriel (Maasdriel),,Mgr. Zwijsenplein 19,,51.772776,5.34097,cinema_context_wkt,historical_place_id,1d13191558040069c78739ee
+CCNL:Perc670,CCNL,NL,,Kerkrade,,Hoofdstraat 55,,50.8638,6.06757,cinema_context_wkt,historical_place_id,fdbd9cca7010046af4360741
+CCNL:Perc671,CCNL,NL,,Kerkrade,,Markt 51,,50.86508,6.06205,cinema_context_wkt,historical_place_id,6a1559a5a9fe28e9b46551d5
+CCNL:Perc672,CCNL,NL,,Kerkrade,,Akerstraat 42 (Spekholzerheide),,50.857,6.02657,cinema_context_wkt,historical_place_id,8ff19f5589243b0ef3e6f4bf
+CCNL:Perc673,CCNL,NL,,Kerkrade,,Einderstraat 13,,50.8643,6.06246,cinema_context_wkt,historical_place_id,04a0111889da5a27cec63fc0
+CCNL:Perc675,CCNL,NL,,Klaaswaal,,Havenweg 336 (na 1958 Rijksstraatweg 30),,51.767339,4.44397,cinema_context_wkt,historical_place_id,bd23e6be11428463dd8e903e
+CCNL:Perc676,CCNL,NL,,Klazienaveen (Dr),,Jhr. De Jongestraat 15,,52.723924,6.989861,cinema_context_wkt,historical_place_id,9c71a3a6282f0f1aaefcff43
+CCNL:Perc677,CCNL,NL,,Klazienaveen (Dr),,Langestraat,,52.724477,6.992069,cinema_context_wkt,historical_place_id,
+CCNL:Perc678,CCNL,NL,,Klazienaveen (Dr),,?,,52.72514,6.98772,cinema_context_wkt,historical_place_id,
+CCNL:Perc679,CCNL,NL,,Kloosterzande (Hontenisse),,Hof te Zandeplein,,51.366546,4.021426,cinema_context_wkt,historical_place_id,
+CCNL:Perc680,CCNL,NL,,Krommenie,,Zuiderhoofdstraat 2 A,,52.4968,4.76705,cinema_context_wkt,historical_place_id,1941055149fbc0787cdb2b99
+CCNL:Perc681,CCNL,NL,,Laren (NH),,Eemnesserweg 11-13,,52.255524,5.228298,cinema_context_wkt,historical_place_id,f12390f4640e01d73a073d57
+CCNL:Perc682,CCNL,NL,,Laren (NH),,Oude Drift 1,,52.259579,5.222182,cinema_context_wkt,historical_place_id,402feaeb97eb53641416433f
+CCNL:Perc683,CCNL,NL,,Leek,,Tolberterstraat A.108 (63 sinds 1958),,53.165663,6.385043,cinema_context_wkt,historical_place_id,54944d38ce79f1407d06ac46
+CCNL:Perc684,CCNL,NL,,Leens,,Hoofdstraat A.400,,53.360338,6.373166,cinema_context_wkt,historical_place_id,0dd75577db9b4e35f69ead4d
+CCNL:Perc685,CCNL,NL,,Leerdam,,Nieuwstraat 51,,51.89152,5.09254,cinema_context_wkt,historical_place_id,1fa35c7c17273fc65f213437
+CCNL:Perc687,CCNL,NL,,Leersum,,Rijksstraatweg 97,,52.009755,5.434775,cinema_context_wkt,historical_place_id,e5e713e42c6838c9a1ae34dd
+CCNL:Perc688,CCNL,NL,,Leeuwarden,,Nieuwestad 85,,53.20098,5.79369,cinema_context_wkt,historical_place_id,9a8320250404882d5cc62f5f
+CCNL:Perc1301,CCNL,NL,,Leeuwarden,,Ruiterskwartier 4,,53.200094,5.789762,cinema_context_wkt,historical_place_id,2eca63d2721174664cb53039
+CCNL:Perc690,CCNL,NL,,Leeuwarden,,Nieuwestad 42,,53.20118,5.793,cinema_context_wkt,historical_place_id,31ceacb57a2eeea621cc5205
+CCNL:Perc691,CCNL,NL,,Leeuwarden,,Zaailand 80,,53.199713,5.789122,cinema_context_wkt,historical_place_id,994f4bf643b8267407d5ab69
+CCNL:Perc692,CCNL,NL,,Leeuwarden,,Wirdumerdijk 27,,53.19998,5.79691,cinema_context_wkt,historical_place_id,465d97fe1de71eb9e3552060
+CCNL:Perc695,CCNL,NL,,Leiden,,Hogewoerd 49,,52.15592,4.49543,cinema_context_wkt,historical_place_id,f195696ac2f1c7df7f777a10
+CCNL:Perc701,CCNL,NL,,Leiden,,Haarlemmerstraat 52,,52.16105,4.488,cinema_context_wkt,historical_place_id,2999683cdbd4f9a2923efe8f
+CCNL:Perc698,CCNL,NL,,Leiden,,Stationsweg 19,,52.164733,4.484276,cinema_context_wkt,historical_place_id,3793d15e0e6ba46b08b43d8b
+CCNL:Perc699,CCNL,NL,,Leiden,,Steenstraat 37,,52.162609,4.484461,cinema_context_wkt,historical_place_id,2591b2a9d43e9ef316d05ce8
+CCNL:Perc705,CCNL,NL,,Leiden,,Breestraat 31,,52.15992,4.48715,cinema_context_wkt,historical_place_id,8c15a52fc3a6c345781f0ba5
+CCNL:Perc709,CCNL,NL,,Leiden,,Rapenburg 10,,52.159559,4.485078,cinema_context_wkt,historical_place_id,045bd172f6d4fa4b07f6ff95
+CCNL:Perc710,CCNL,NL,,Leiden,,Mandenmakerssteeg 7,,52.159203,4.490001,cinema_context_wkt,historical_place_id,77856f15eb4bcde035de48f9
+CCNL:Perc715,CCNL,NL,,Leiden,,Oranjegracht 40-42,,52.157294,4.500805,cinema_context_wkt,historical_place_id,6c30784d3150dcee575156ab
+CCNL:Perc716,CCNL,NL,,Lekkerkerk,,?,,51.8947,4.68283,cinema_context_wkt,historical_place_id,
+CCNL:Perc717,CCNL,NL,,Lekkerkerk,,Raadhuisplein 1,,51.896126,4.683971,cinema_context_wkt,historical_place_id,86f563bb6e21b559a4a9b5fe
+CCNL:Perc718,CCNL,NL,,Lelystad,,Dukaatpassage 33 (Maerlant 12 voor 1980),,52.508797,5.475052,cinema_context_wkt,historical_place_id,19926c4cdfcff9106ed3d7db
+CCNL:Perc719,CCNL,NL,,Lemelerveld (Ov),,Schoolstraat 46,,52.445115,6.335327,cinema_context_wkt,historical_place_id,62714920615a8a0d046ea706
+CCNL:Perc720,CCNL,NL,,Lemmer,,Nieuwburen 30,,52.844402,5.711802,cinema_context_wkt,historical_place_id,56c5944f896fd02e9ccbd3b8
+CCNL:Perc721,CCNL,NL,,Lichtenvoorde,,Dijkstraat 20,,51.987268,6.570682,cinema_context_wkt,historical_place_id,88b51bea19e6e3bf3a0f8872
+CCNL:Perc722,CCNL,NL,,Lichtenvoorde,,Rapenburgsestraat A.229,,51.987514,6.565895,cinema_context_wkt,historical_place_id,7cc59c2a5a6a14efcc6fec00
+CCNL:Perc723,CCNL,NL,,Lisse,,Vierkant 246 (sinds 1960 Hereweg 246),,52.25888,4.553037,cinema_context_wkt,historical_place_id,7f7055dcb20f4108bfcd8697
+CCNL:Perc724,CCNL,NL,,Lobith,,Steiger 5,,51.863902,6.119402,cinema_context_wkt,historical_place_id,5f201c2958744a8a4ac0a470
+CCNL:Perc726,CCNL,NL,,Lochem (Gld),,Oosterwal 22,,52.160176,6.417683,cinema_context_wkt,historical_place_id,8a7de3b41ed0cb74a64e7d81
+CCNL:Perc727,CCNL,NL,,Losser (Ov),,?,,52.262657,7.004525,cinema_context_wkt,historical_place_id,
+CCNL:Perc728,CCNL,NL,,Losser (Ov),,?,,52.262657,7.004525,cinema_context_wkt,historical_place_id,
+CCNL:Perc729,CCNL,NL,,Losser (Ov),,?,,52.262657,7.004525,cinema_context_wkt,historical_place_id,
+CCNL:Perc730,CCNL,NL,,Losser (Ov),,?,,52.262657,7.004525,cinema_context_wkt,historical_place_id,
+CCNL:Perc731,CCNL,NL,,Losser (Ov),,O.354 (Overdinkel),,52.23795,7.03443,cinema_context_wkt,historical_place_id,de3387b29856b2406a145f32
+CCNL:Perc732,CCNL,NL,,Losser (Ov),,Gronausestraat M.139,,52.248706,7.009579,cinema_context_wkt,historical_place_id,2067125be5481b51755c5710
+CCNL:Perc733,CCNL,NL,,Lutjebroek,,P.J. Jongstraat 96,,52.697929,5.20121,cinema_context_wkt,historical_place_id,d8ee5351a109133d26dbff3f
+CCNL:Perc734,CCNL,NL,,Maarssen,,Kerkweg 23,,52.138191,5.04171,cinema_context_wkt,historical_place_id,e03aa0f6fb7244249af9239b
+CCNL:Perc735,CCNL,NL,,Sint Maartensdijk (Zld.),,Markt A.37,,51.549348,4.07826,cinema_context_wkt,historical_place_id,a05278a11524b86323753368
+CCNL:Perc736,CCNL,NL,,Maasbracht,,"Molenweg B.8a (A.36sinds 1943, 29 sinds 1951)",,51.146083,5.891565,cinema_context_wkt,historical_place_id,c3beb5ff9b32df5df0607ea4
+CCNL:Perc739,CCNL,NL,,Maassluis (ZH),,A. van der Horststraat 29,,51.919218,4.256982,cinema_context_wkt,historical_place_id,ceaf3ae63ecd213f8bb9e9b4
+CCNL:Perc747,CCNL,NL,,Maastricht,,Wijcker Brugstraat 1,,50.84946,5.69952,cinema_context_wkt,historical_place_id,37d0a2c47f6beb13449da4bc
+CCNL:Perc748,CCNL,NL,,Maastricht,,Kleine Gracht 24,,50.85252,5.69228,cinema_context_wkt,historical_place_id,b60a5a743456d5898f4fab84
+CCNL:Perc744,CCNL,NL,,Maastricht,,Brusselsestraat 74,,50.849582,5.681599,cinema_context_wkt,historical_place_id,4c366dd194a1bf53bd8bbc4b
+CCNL:Perc749,CCNL,NL,,Maastricht,,Grote Staat 55,,50.84976,5.68989,cinema_context_wkt,historical_place_id,efd44ead157eeae1400428c8
+CCNL:Perc750,CCNL,NL,,Maastricht,,Boschstraat 30a,,50.855678,5.689912,cinema_context_wkt,historical_place_id,03e2e95bc63b4385a7080fb4
+CCNL:Perc752,CCNL,NL,,Made (NB),,Nieuwstraat 60,,51.675575,4.788314,cinema_context_wkt,historical_place_id,8f29e5558395a5549d60b284
+CCNL:Perc753,CCNL,NL,,Maastricht,,Grote Markt 35,,50.851925,5.691038,cinema_context_wkt,historical_place_id,a4a867f409d67557ce2a5080
+CCNL:Perc754,CCNL,NL,,Maastricht,,Grote Markt 45,,50.851266,5.69179,cinema_context_wkt,historical_place_id,12138c8f9d88e966d1b9f799
+CCNL:Perc756,CCNL,NL,,Medemblik,,Nieuwstraat 9,,52.773238,5.106341,cinema_context_wkt,historical_place_id,89fd5fd76293eec04b255ff0
+CCNL:Perc1389,CCNL,NL,,Medemblik,,Bagijnhof 13,,52.772281,5.104789,cinema_context_wkt,historical_place_id,8da6ffdb30afd740d53584c5
+CCNL:Perc758,CCNL,NL,,Meerssen,,Bunderstraat 252 (123 tot 1946),,50.888954,5.742935,cinema_context_wkt,historical_place_id,da9502deb852b5b41f7c606d
+CCNL:Perc759,CCNL,NL,,Meppel,,Kleine Oever 12,,52.69699,6.18856,cinema_context_wkt,historical_place_id,1c39099d035f199d339e543c
+CCNL:Perc761,CCNL,NL,,St. Michielsgestel,,Stokhoek A.233,,51.647755,5.352459,cinema_context_wkt,historical_place_id,a519ddbece9bd703ae2b41b3
+CCNL:Perc1396,CCNL,NL,,St. Michielsgestel,,Ruwenbergstraat 12,,51.647755,5.352459,cinema_context_wkt,historical_place_id,34612bf5f31a7d2a780c9f91
+CCNL:Perc764,CCNL,NL,,Middelburg,,Lange Noordstraat 12,,51.499781,3.610899,cinema_context_wkt,historical_place_id,daf400833345e473268845d0
+CCNL:Perc765,CCNL,NL,,Middelburg,,Lange Delft 10,,51.498138,3.612991,cinema_context_wkt,historical_place_id,11e2dc91214f66a8e6115698
+CCNL:Perc766,CCNL,NL,,Middelburg,,Markt 79,,51.4984,3.61105,cinema_context_wkt,historical_place_id,b99ebbe57b785315d96bb412
+CCNL:Perc768,CCNL,NL,,Middelburg,,Molenwater 99,,51.504511,3.616592,cinema_context_wkt,historical_place_id,cbaa85c79e1070adeb9f574d
+CCNL:Perc1451,CCNL,NL,,Middelburg,,Schuttershofstraat 1,,51.498606,3.608285,cinema_context_wkt,historical_place_id,ef3219272ffac0ca64459695
+CCNL:Perc770,CCNL,NL,,Middelharnis,,Vingerling D.27 (sinds 1961 Vissersdijk 61),,51.761459,4.167387,cinema_context_wkt,historical_place_id,de854faa13bad561da196e4f
+CCNL:Perc771,CCNL,NL,,Mill,,Kerkstraat 13-15 (later 35-37 wegens omnummering),,51.686972,5.782178,cinema_context_wkt,historical_place_id,5ea62398ff4161520422518f
+CCNL:Perc773,CCNL,NL,,Millingen aan de Rijn,,B.149 (sinds 1960 Heerbaan 33),,51.860202,6.056974,cinema_context_wkt,historical_place_id,560febbb9f373da0be0dfe86
+CCNL:Perc774,CCNL,NL,,Moergestel,,Postelstraat 15,,51.544378,5.18536,cinema_context_wkt,historical_place_id,6897755307c59f8500813a5d
+CCNL:Perc775,CCNL,NL,,Monnikendam,,Noordeinde 45,,52.460913,5.03531,cinema_context_wkt,historical_place_id,04b0cd34746f06dc68b31dc5
+CCNL:Perc776,CCNL,NL,,Monster,,Havenstraat 7,,52.021333,4.172408,cinema_context_wkt,historical_place_id,21fb0d2664e9a2b5eb4d6e3d
+CCNL:Perc777,CCNL,NL,,Moordrecht,,Dorpsstraat 57,,51.985756,4.670665,cinema_context_wkt,historical_place_id,103ec1746fc2daa2b1982fbd
+CCNL:Perc778,CCNL,NL,,Musselkanaal (Gr),,Kruisstraat 7,,52.92684,7.01841,cinema_context_wkt,historical_place_id,889059a5832cbec88cb8a606
+CCNL:Perc779,CCNL,NL,,Musselkanaal (Gr),,A-weg 10,,52.925587,7.018131,cinema_context_wkt,historical_place_id,9fd9afaf268715e42b829f6b
+CCNL:Perc780,CCNL,NL,,Naaldwijk,,Havenstraat 43,,51.994779,4.207918,cinema_context_wkt,historical_place_id,2d3ad6dd05887bddf78f71f6
+CCNL:Perc781,CCNL,NL,,Nederweert,,Schansstraat F.65 (sinds 1951 St. Rochusstr. 3),,51.283664,5.757755,cinema_context_wkt,historical_place_id,d426bb7abf28e820f098f5b5
+CCNL:Perc782,CCNL,NL,,Neede (Gld),,Borculoseweg A.281 (sinds 1960?),,52.12907,6.58731,cinema_context_wkt,historical_place_id,9df9cf4cf63492d75158c81a
+CCNL:Perc783,CCNL,NL,,Emmen,,Vaart Zuidzijde 65,,52.7151,6.860438,cinema_context_wkt,historical_place_id,f4d23fd352c97aa5daeccb78
+CCNL:Perc784,CCNL,NL,,Landgraaf (L),,Hereweg 34 (Nieuwenhagen),,50.904404,6.039712,cinema_context_wkt,historical_place_id,04caa32f6bfeb0dd801f937a
+CCNL:Perc785,CCNL,NL,,Landgraaf (L),,Sun-pein 3 (Nieuwenhagen),,50.907394,6.035431,cinema_context_wkt,historical_place_id,750edf13706d81d73a6a4aeb
+CCNL:Perc786,CCNL,NL,,Nieuweschans (Gr),,?,,53.181464,7.206408,cinema_context_wkt,historical_place_id,
+CCNL:Perc787,CCNL,NL,,Nieuwkoop,,Nieuweveenseweg 21,,52.157509,4.781324,cinema_context_wkt,historical_place_id,828900ff5fba939c6e741c34
+CCNL:Perc788,CCNL,NL,,Noord-Scharwoude (NH),,Spoorstraat 34,,52.70928,4.81841,cinema_context_wkt,historical_place_id,8939184e683ad26ff62617b7
+CCNL:Perc789,CCNL,NL,,Noord-Scharwoude (NH),,Dorpstraat 268,,52.700847,4.810855,cinema_context_wkt,historical_place_id,66f6b4fe3fe5c15c12907a31
+CCNL:Perc790,CCNL,NL,,Noordwolde (F),,Hoofdstraat B.9,,52.890618,6.140149,cinema_context_wkt,historical_place_id,7dee859abbf0ac671bdf196a
+CCNL:Perc791,CCNL,NL,,Noordwijk,,Oude Zeeweg 7,,52.23579,4.437592,cinema_context_wkt,historical_place_id,2af30a57d2ae45c75df14135
+CCNL:Perc792,CCNL,NL,,Noordwijk,,Prins Bernhardstraat 54,,52.245551,4.437552,cinema_context_wkt,historical_place_id,211e2930bada23615d134da1
+CCNL:Perc793,CCNL,NL,,Noordwijk,,Voorstraat 76,,52.23251,4.44637,cinema_context_wkt,historical_place_id,d3104bb67f166bba3d02444f
+CCNL:Perc795,CCNL,NL,,Noordwijkerhout,,Dorpstraat 26,,52.262216,4.492441,cinema_context_wkt,historical_place_id,ad2632164911ac5c1c63a63d
+CCNL:Perc796,CCNL,NL,,Nuenen,,Park 107 (25 sinds 1963),,51.474708,5.549521,cinema_context_wkt,historical_place_id,615a93f881a0e2770bcf58a5
+CCNL:Perc797,CCNL,NL,,Numansdorp (ZH),,Molendijk 4,,51.726459,4.437103,cinema_context_wkt,historical_place_id,afbc3aa3ce1539650f0ffac1
+CCNL:Perc798,CCNL,NL,,Nunspeet,,Molijnstraat 10,,52.37929,5.791392,cinema_context_wkt,historical_place_id,37bc07241507e10a8c8a0672
+CCNL:Perc799,CCNL,NL,,Nuth,,Pastorijweg 24,,50.916813,5.88852,cinema_context_wkt,historical_place_id,f5b65fa0c192d0c23d29aeca
+CCNL:Perc1267,CCNL,NL,,Nuth,,Wilhelminastraat 3,,50.917608,5.885145,cinema_context_wkt,historical_place_id,4b1f944ea5587f2fbfaf2214
+CCNL:Perc801,CCNL,NL,,Nijkerk,,?,,52.222828,5.482751,cinema_context_wkt,historical_place_id,
+CCNL:Perc802,CCNL,NL,,Nijkerk,,?,,52.2223,5.4882,cinema_context_wkt,historical_place_id,
+CCNL:Perc803,CCNL,NL,,Nijmegen,,Groenestraat,,51.831178,5.84883,cinema_context_wkt,historical_place_id,
+CCNL:Perc804,CCNL,NL,,Nijmegen,,Krayenhofflaan 154,,51.84491,5.848922,cinema_context_wkt,historical_place_id,24124f7fc53f2840e3901715
+CCNL:Perc813,CCNL,NL,,Nijmegen,,Plein '44 28,,51.845772,5.862106,cinema_context_wkt,historical_place_id,0482d8e9af84012b46e2e9cf
+CCNL:Perc806,CCNL,NL,,Nijmegen,,Veemarkt,,51.848976,5.856057,cinema_context_wkt,historical_place_id,
+CCNL:Perc807,CCNL,NL,,Nijmegen,,Houtstraat 10,,51.846755,5.861886,cinema_context_wkt,historical_place_id,b48ac7a29ee73e852450e661
+CCNL:Perc808,CCNL,NL,,Nijmegen,,Broerstraat 40,,51.84652,5.86459,cinema_context_wkt,historical_place_id,44a9b2e1e1608e7a840d4a8c
+CCNL:Perc809,CCNL,NL,,Nijmegen,,Houtstraat 77,,51.84759,5.86152,cinema_context_wkt,historical_place_id,eaefb5c2c9df6954ad13fd84
+CCNL:Perc810,CCNL,NL,,Nijmegen,,Groenestraat 221,,51.831137,5.848432,cinema_context_wkt,historical_place_id,e6504089453448e1ce1ca81b
+CCNL:Perc815,CCNL,NL,,Nijmegen,,Grootestraat 8,,51.847583,5.864993,cinema_context_wkt,historical_place_id,d04445f306fba6527e4799c9
+CCNL:Perc812,CCNL,NL,,Nijmegen,,Pater Brugmanstraat 35,,51.842275,5.877568,cinema_context_wkt,historical_place_id,8352a4f301e3dd00324693d8
+CCNL:Perc819,CCNL,NL,,Nijmegen,,Bloemerstraat 113 / Plein '44,,51.845834,5.86148,cinema_context_wkt,historical_place_id,e450df6fa332a3e5cb6fcef4
+CCNL:Perc816,CCNL,NL,,Nijmegen,,Lange Burchtstraat 8,,51.84663,5.86724,cinema_context_wkt,historical_place_id,d03d1b2571299fbdc44c477b
+CCNL:Perc817,CCNL,NL,,Nijmegen,,Eiermarkt,,51.847313,5.867153,cinema_context_wkt,historical_place_id,
+CCNL:Perc818,CCNL,NL,,Nijmegen,,Keizer Karelplein,,51.84154,5.860681,cinema_context_wkt,historical_place_id,
+CCNL:Perc820,CCNL,NL,,Nijmegen,,Grootestraat 26,,51.848031,5.865152,cinema_context_wkt,historical_place_id,efba2ef22bb6ae5bc72c7899
+CCNL:Perc821,CCNL,NL,,Nijmegen,,"Walstraat, hoek Molenstraat",,51.84348,5.861282,cinema_context_wkt,historical_place_id,
+CCNL:Perc822,CCNL,NL,,St. Oedenrode,,Heuvel A.334,,51.562937,5.459512,cinema_context_wkt,historical_place_id,695bb82fda73781283587762
+CCNL:Perc823,CCNL,NL,,Oirschot,,Molenstraat 29,,51.502318,5.309173,cinema_context_wkt,historical_place_id,60ff0cd6d7f44a69aa998aae
+CCNL:Perc824,CCNL,NL,,Oirschot,,Markt A.410,,51.50324,5.308384,cinema_context_wkt,historical_place_id,5464b8910a6152d5f7ad74b6
+CCNL:Perc825,CCNL,NL,,Oisterwijk,,Lind 67,,51.58105,5.19778,cinema_context_wkt,historical_place_id,81ed6ade67fde3da76c9ac54
+CCNL:Perc828,CCNL,NL,,Oisterwijk,,Stationstraat 8,,51.580887,5.194109,cinema_context_wkt,historical_place_id,24d422d676ea32247d6e11c8
+CCNL:Perc830,CCNL,NL,,Oldebroek,,Zuiderzeestraatweg 143,,52.447481,5.898509,cinema_context_wkt,historical_place_id,f3f9bca4eec2f11aacfea197
+CCNL:Perc832,CCNL,NL,,Oldenzaal,,Molenstraat 4,,52.3154,6.93065,cinema_context_wkt,historical_place_id,8de2a1413db1dc2edd477021
+CCNL:Perc834,CCNL,NL,,Oldenzaal,,Lyceumstraat 7,,52.307084,6.928169,cinema_context_wkt,historical_place_id,8f8285ed627a0da1017cfade
+CCNL:Perc835,CCNL,NL,,Ommen,,Voorburg 1,,52.516639,6.422248,cinema_context_wkt,historical_place_id,3d2effacfe115714b1997269
+CCNL:Perc836,CCNL,NL,,Oostburg,,Markt,,51.32648,3.48978,cinema_context_wkt,historical_place_id,
+CCNL:Perc837,CCNL,NL,,Oostburg,,Ledelplein 17,,51.325579,3.489004,cinema_context_wkt,historical_place_id,5aff55db71ee2645c51dc79e
+CCNL:Perc838,CCNL,NL,,Oosterhout,,Leysenhoek C.45,,51.64502,4.86432,cinema_context_wkt,historical_place_id,d89736345ec7f1d92b5215c7
+CCNL:Perc840,CCNL,NL,,Oosterhout,,Wilhelminalaan 61,,51.643113,4.847644,cinema_context_wkt,historical_place_id,bb4a7069d344b77f34910837
+CCNL:Perc841,CCNL,NL,,Oosterwolde (F),,Stationstraat 1,,52.99105,6.29156,cinema_context_wkt,historical_place_id,69e1f7e815b8a04afa1fd58e
+CCNL:Perc842,CCNL,NL,,Oostvoorne,,Voorstraat 419 (na 1951 Burg. Letteweg 30),,51.915211,4.10364,cinema_context_wkt,historical_place_id,839c7c709c9f139010a1673c
+CCNL:Perc843,CCNL,NL,,Oostzaan,,Kerkbuurt,,52.442476,4.874354,cinema_context_wkt,historical_place_id,
+CCNL:Perc844,CCNL,NL,,Ootmarsum,,Kloosterstraat 6,,52.407777,6.898372,cinema_context_wkt,historical_place_id,7073187680f6cdf6eadccbc5
+CCNL:Perc845,CCNL,NL,,Oss,,Molenstraat 89,,51.763379,5.528622,cinema_context_wkt,historical_place_id,5a975eb279ace0946437def9
+CCNL:Perc847,CCNL,NL,,Oss,,Molenstraat 115,,51.76419,5.52812,cinema_context_wkt,historical_place_id,b12e97459952c5a3d9d58f58
+CCNL:Perc848,CCNL,NL,,Oss,,Bram van den Berghstraat 26,,51.7656,5.53082,cinema_context_wkt,historical_place_id,d2a2f08b2693569161684acd
+CCNL:Perc849,CCNL,NL,,Ossendrecht,,Hondseind A.108 (sinds 1951 Zr. Adolphinestr. 12),,51.395036,4.329779,cinema_context_wkt,historical_place_id,42dfbb3db0e087e764484165
+CCNL:Perc850,CCNL,NL,,Oudenbosch,,Kerkstraat A.306 (sinds 1963 Past. Hellemonstr. 3),,51.589541,4.528364,cinema_context_wkt,historical_place_id,cbe5906968cb664c95a0edd9
+CCNL:Perc852,CCNL,NL,,Oude Tonge,,Schoolstraat 13,,51.690819,4.206133,cinema_context_wkt,historical_place_id,301a0fe133320f7156cb2677
+CCNL:Perc854,CCNL,NL,,Oudewater (U),,Kapellestraat 1,,52.022265,4.872594,cinema_context_wkt,historical_place_id,360697e4ed93edfaec051186
+CCNL:Perc855,CCNL,NL,,Oud Gastel (NB),,Kerkstraat 27,,51.585828,4.460352,cinema_context_wkt,historical_place_id,04e801a9606a8f00fb3ba92c
+CCNL:Perc856,CCNL,NL,,Helden-Panningen (L),,Panningen,,51.32886,5.979201,cinema_context_wkt,historical_place_id,
+CCNL:Perc857,CCNL,NL,,Paterswolde (Dr),,Nieuwe Akkers 39,,53.148339,6.563307,cinema_context_wkt,historical_place_id,5b58e55f2eb3f59685692fd9
+CCNL:Perc858,CCNL,NL,,Philippine (Z),,?,,51.280127,3.759792,cinema_context_wkt,historical_place_id,
+CCNL:Perc859,CCNL,NL,,Posterholt (L),,Hoofdstraat 160,,51.119432,6.037684,cinema_context_wkt,historical_place_id,e6e89da674e4f3e39ca9ea86
+CCNL:Perc860,CCNL,NL,,Purmerend,,Dubbele Buurt 16,,52.50906,4.94859,cinema_context_wkt,historical_place_id,ff5d01cab6771ead1986f5da
+CCNL:Perc861,CCNL,NL,,Putten (Gld),,?,,52.258721,5.607479,cinema_context_wkt,historical_place_id,
+CCNL:Perc862,CCNL,NL,,Putten (Gld),,Harderwijkerstraat 19 (9 sinds 1960),,52.26264,5.611115,cinema_context_wkt,historical_place_id,54541009582f98810725fc43
+CCNL:Perc863,CCNL,NL,,Raalte,,Stationsstraat A.16,,52.389482,6.278521,cinema_context_wkt,historical_place_id,16d88b3928ef6f5182ada274
+CCNL:Perc864,CCNL,NL,,Raamsdonkveer (NB),,Markt,,51.694311,4.872813,cinema_context_wkt,historical_place_id,
+CCNL:Perc865,CCNL,NL,,Ravenstein,,Maasplein Wijk A.64,,51.795273,5.650505,cinema_context_wkt,historical_place_id,5b6199cf14332276f0adc4e3
+CCNL:Perc866,CCNL,NL,,Ravenstein,,Kesselplaats A.62,,51.795757,5.651739,cinema_context_wkt,historical_place_id,56b244f4e73591d5f0857c56
+CCNL:Perc868,CCNL,NL,,Reuver (L),,Rijksweg 18,,51.283768,6.078606,cinema_context_wkt,historical_place_id,5b67bfbff0f792da18db0be4
+CCNL:Perc870,CCNL,NL,,Rhenen,,Eikenlaan 46,,51.960347,5.571587,cinema_context_wkt,historical_place_id,46e21a82c1ba1f387afe14e9
+CCNL:Perc872,CCNL,NL,,Ridderkerk,,Molendijk 37,,51.871286,4.606772,cinema_context_wkt,historical_place_id,b9f3c505336fefdaa4d6cf6a
+CCNL:Perc873,CCNL,NL,,Rockanje,,Dorpsweg 17,,51.874617,4.070087,cinema_context_wkt,historical_place_id,36d529415c926a1bda162224
+CCNL:Perc874,CCNL,NL,,Roermond,,Hamstraat 5,,51.19266,5.99131,cinema_context_wkt,historical_place_id,9466a5f46e6245b65cfdba5a
+CCNL:Perc875,CCNL,NL,,Roermond,,Hamstraat 7a,,51.19274,5.99114,cinema_context_wkt,historical_place_id,8f8318f040ad00fdd57194e8
+CCNL:Perc876,CCNL,NL,,Roermond,,"Munsterplein, hoek Christoffelstraat",,51.193051,5.987781,cinema_context_wkt,historical_place_id,
+CCNL:Perc877,CCNL,NL,,Roosendaal,,Brugstraat 48,,51.53782,4.46188,cinema_context_wkt,historical_place_id,15ad1d97f80c9ae00acc444c
+CCNL:Perc879,CCNL,NL,,Roosendaal,,Kerkstraat 1,,51.533384,4.458819,cinema_context_wkt,historical_place_id,bb032282129ce36453c7518e
+CCNL:Perc880,CCNL,NL,,Roosendaal,,Damstraat 64,,51.53385,4.46255,cinema_context_wkt,historical_place_id,894853b8959310362c5515b9
+CCNL:Perc881,CCNL,NL,,Rossum (Maasdriel),,Rossum,,51.79967,5.338495,cinema_context_wkt,historical_place_id,
+CCNL:Perc882,CCNL,NL,,Ruurlo,,Dorpstraat B.5,,52.086333,6.449465,cinema_context_wkt,historical_place_id,ee09ec8db70e1c5f76520408
+CCNL:Perc883,CCNL,NL,,Rijen (Gilze),,Kerkstraat B.294 (na 1951 Hoofdstraat 72),,51.591835,4.917887,cinema_context_wkt,historical_place_id,8df68ba59d76a7182755c36e
+CCNL:Perc884,CCNL,NL,,Rijen (Gilze),,Tuinstraat 9,,51.590219,4.91978,cinema_context_wkt,historical_place_id,75a10b86623696bd651fc1b4
+CCNL:Perc885,CCNL,NL,,Rijssen (Ov),,Oosterhofweg 49,,52.3092,6.52717,cinema_context_wkt,historical_place_id,cb045feb59ca11ef53d6545e
+CCNL:Perc887,CCNL,NL,,Rijswijk (NB),,Vijfmorgen 2,,51.79628,5.027801,cinema_context_wkt,historical_place_id,30cfdebdd8a45985fc888abd
+CCNL:Perc908,CCNL,NL,,Rotterdam,,Schiedamseweg 19,,51.909974,4.447502,cinema_context_wkt,historical_place_id,2d578bf3ee3362ae5efc794a
+CCNL:Perc889,CCNL,NL,,Rotterdam,,Hoogstraat 161,,51.922442,4.492233,cinema_context_wkt,historical_place_id,12a77e4bbe3c8b6cc85fe85f
+CCNL:Perc890,CCNL,NL,,Rotterdam,,Coolsingel 221,,51.918395,4.480132,cinema_context_wkt,historical_place_id,2215856cbf7b7893d547fc3b
+CCNL:Perc891,CCNL,NL,,Rotterdam,,Bagijnenstraat 6,,51.92258,4.484248,cinema_context_wkt,historical_place_id,1a0b859f9f169fe210f13b32
+CCNL:Perc892,CCNL,NL,,Rotterdam,,Goudseweg 124,,51.927115,4.490731,cinema_context_wkt,historical_place_id,5b7e8ac422cd8078eda099df
+CCNL:Perc953,CCNL,NL,,Rotterdam,,Westkruiskade 26,,51.920413,4.469759,cinema_context_wkt,historical_place_id,388679605452e5153079afc7
+CCNL:Perc894,CCNL,NL,,Rotterdam,,Hoogstraat 160,,51.92268,4.493394,cinema_context_wkt,historical_place_id,c281e328c64b3d7256d42b23
+CCNL:Perc895,CCNL,NL,,Rotterdam,,Schiekade 203,,51.925309,4.477057,cinema_context_wkt,historical_place_id,e118cc0e02e58bb047b98701
+CCNL:Perc896,CCNL,NL,,Rotterdam,,Linker Rottekade 99 B,,51.931487,4.486827,cinema_context_wkt,historical_place_id,f2957b85c1ff9e36fdd9af09
+CCNL:Perc897,CCNL,NL,,Rotterdam,,Mauritsweg 5,,51.920851,4.472234,cinema_context_wkt,historical_place_id,7729cf365a2f942f6db823e7
+CCNL:Perc920,CCNL,NL,,Rotterdam,,Nieuwe Binnenweg 326,,51.912461,4.456938,cinema_context_wkt,historical_place_id,072694f5ed2220eab3dfb386
+CCNL:Perc899,CCNL,NL,,Rotterdam,,Binnenweg 34,,51.916386,4.470127,cinema_context_wkt,historical_place_id,a0b630f4baf48ca328fff7ee
+CCNL:Perc900,CCNL,NL,,Rotterdam,,Binnenweg 59,,51.917788,4.476196,cinema_context_wkt,historical_place_id,0bc6e268c9e5c477bde81a18
+CCNL:Perc954,CCNL,NL,,Rotterdam,,Coolsingel 17,,51.923342,4.477816,cinema_context_wkt,historical_place_id,291e087c3088440d192299ef
+CCNL:Perc902,CCNL,NL,,Rotterdam,,Coolsingel 103,,51.920821,4.479275,cinema_context_wkt,historical_place_id,0d11a35485d593a0792f2519
+CCNL:Perc903,CCNL,NL,,Rotterdam,,Coolsingel 60,,51.920549,4.480105,cinema_context_wkt,historical_place_id,265842e1b0f4569d714f053f
+CCNL:Perc958,CCNL,NL,,Rotterdam,,Westblaak 18,,51.917166,4.47885,cinema_context_wkt,historical_place_id,ea18fc85ddb271f78a18e33d
+CCNL:Perc906,CCNL,NL,,Rotterdam,,Hoogstraat 136,,51.922472,4.492656,cinema_context_wkt,historical_place_id,22efef5ca773f9217ff7fad9
+CCNL:Perc907,CCNL,NL,,Rotterdam,,Beijerlandselaan 80,,51.89701,4.51109,cinema_context_wkt,historical_place_id,e2d1b721721a5d5fbf2c4654
+CCNL:Perc909,CCNL,NL,,Rotterdam,,Coolsingel 89,,51.9214,4.47921,cinema_context_wkt,historical_place_id,06719ceec834967430c288f5
+CCNL:Perc910,CCNL,NL,,Rotterdam,,Kruiskade 22,,51.922708,4.476464,cinema_context_wkt,historical_place_id,0caae2d3aefedd65c6a417b8
+CCNL:Perc911,CCNL,NL,,Rotterdam Heyplaat,,Courzandseweg 40,,51.89334,4.420667,cinema_context_wkt,historical_place_id,7b4033d51b67ba8133f91712
+CCNL:Perc915,CCNL,NL,,Rotterdam,,Oranjeboomstraat 267,,51.906873,4.508673,cinema_context_wkt,historical_place_id,21f38390342e962aca69be85
+CCNL:Perc913,CCNL,NL,,Rotterdam,,Binnenweg 94,,51.916227,4.469759,cinema_context_wkt,historical_place_id,a4320b34762e256dd776d9b9
+CCNL:Perc914,CCNL,NL,,Rotterdam Kralingen,,Jardin Rozenburg,,51.928164,4.513327,cinema_context_wkt,historical_place_id,
+CCNL:Perc916,CCNL,NL,,Rotterdam,,Oppert 90,,51.92213,4.484162,cinema_context_wkt,historical_place_id,593bb25328acd17a48368d73
+CCNL:Perc917,CCNL,NL,,Rotterdam,,Weenaplein 9,,51.927847,4.481703,cinema_context_wkt,historical_place_id,33934c0e0571b51f71ba5490
+CCNL:Perc959,CCNL,NL,,Rotterdam,,Pompenburgsingel 9,,51.924847,4.479837,cinema_context_wkt,historical_place_id,fc66e1fcdbf9030018e961b1
+CCNL:Perc921,CCNL,NL,,Rotterdam,,Gaesbeekstraat 99,,51.89497,4.48788,cinema_context_wkt,historical_place_id,fa1ba9da342be72f125d7476
+CCNL:Perc922,CCNL,NL,,Rotterdam,,Binnenrotte 152,,51.923428,4.484341,cinema_context_wkt,historical_place_id,7ca1ec6c32c9512c18489416
+CCNL:Perc923,CCNL,NL,,Rotterdam,,Hoogstraat 398,,51.920154,4.482472,cinema_context_wkt,historical_place_id,94d29acfce37b6edb10fba13
+CCNL:Perc924,CCNL,NL,,Rotterdam,,Leuvehaven 77,,51.913826,4.482269,cinema_context_wkt,historical_place_id,1db153d911d1e71967493902
+CCNL:Perc927,CCNL,NL,,Rotterdam,,Hoogstraat 357,,51.920562,4.483497,cinema_context_wkt,historical_place_id,6302747be1f89d4a9f468cea
+CCNL:Perc928,CCNL,NL,,Rotterdam,,Haagseveer 23,,51.923587,4.48093,cinema_context_wkt,historical_place_id,6e4e96efe9f6bf9fe7c2a545
+CCNL:Perc929,CCNL,NL,,Rotterdam,,Stationsplein 45,,51.923404,4.469458,cinema_context_wkt,historical_place_id,485df160365878fd9c1c52c9
+CCNL:Perc930,CCNL,NL,,Rotterdam Hillegersberg,,Straatweg,,51.947472,4.485042,cinema_context_wkt,historical_place_id,
+CCNL:Perc931,CCNL,NL,,Rotterdam,,Coolsingel 83,,51.921558,4.47883,cinema_context_wkt,historical_place_id,57fe09988831987995a485be
+CCNL:Perc932,CCNL,NL,,Rotterdam,,Lijnbaan 45,,51.922691,4.475815,cinema_context_wkt,historical_place_id,955dd77a67af00639cab811a
+CCNL:Perc933,CCNL,NL,,Rotterdam,,Kruisplein 1,,51.922426,4.470718,cinema_context_wkt,historical_place_id,bd18b84509833907a4243492
+CCNL:Perc934,CCNL,NL,,Rotterdam,,Kruiskade 30,,51.92263,4.47624,cinema_context_wkt,historical_place_id,fcd088df719abcd7441f9351
+CCNL:Perc935,CCNL,NL,,Rotterdam,,Lijnbaan 210,,51.920912,4.476841,cinema_context_wkt,historical_place_id,ef649d63c595a9bd90c31822
+CCNL:Perc936,CCNL,NL,,Rotterdam,,Wolphaertsbocht 196,,51.890897,4.475265,cinema_context_wkt,historical_place_id,59ecac2cc21f9b697224e6d1
+CCNL:Perc937,CCNL,NL,,Rotterdam,,De Lugt 17,,51.939867,4.422115,cinema_context_wkt,historical_place_id,5d805466e867d4f6225dc317
+CCNL:Perc938,CCNL,NL,,Schiedam,,Nieuwe Haven 283,,51.916525,4.393205,cinema_context_wkt,historical_place_id,2e7aa2e30ce9552f72f2eda2
+CCNL:Perc940,CCNL,NL,,Schiedam,,Broersvest 55,,51.915737,4.402121,cinema_context_wkt,historical_place_id,147bef1ce2380c9a5acf1283
+CCNL:Perc941,CCNL,NL,,Schiedam,,"Hoogstraat, hoek Appelmarkt",,51.91588,4.39774,cinema_context_wkt,historical_place_id,
+CCNL:Perc942,CCNL,NL,,Rotterdam,,Binnenweg 46,,51.916315,4.470037,cinema_context_wkt,historical_place_id,5d078da05bf74b9cdf5d6c85
+CCNL:Perc943,CCNL,NL,,Rotterdam,,Sint Janstraat 21,,51.92298,4.49536,cinema_context_wkt,historical_place_id,acdd908c40f687516346231b
+CCNL:Perc944,CCNL,NL,,Rotterdam,,Meent 130,,51.921394,4.48028,cinema_context_wkt,historical_place_id,96def0541167a813bb9447c7
+CCNL:Perc946,CCNL,NL,,Rotterdam,,Zomerhofstraat 15,,51.929265,4.479404,cinema_context_wkt,historical_place_id,3ff9b221211daf619ee0a901
+CCNL:Perc947,CCNL,NL,,Rotterdam,,Korte Hoogstraat 28 A,,51.919226,4.482343,cinema_context_wkt,historical_place_id,f7ae2fc5a87f34325e7fc04e
+CCNL:Perc948,CCNL,NL,,Rotterdam,,Coolsingel 26,,51.922937,4.478313,cinema_context_wkt,historical_place_id,a14fb48e8c646075b3cbd258
+CCNL:Perc951,CCNL,NL,,Rotterdam,,Korte Hoogstraat 19,,51.919373,4.482284,cinema_context_wkt,historical_place_id,cdd24a1348198f40a1a70a29
+CCNL:Perc952,CCNL,NL,,Rotterdam,,1e Middellandstraat 115a,,51.918544,4.459749,cinema_context_wkt,historical_place_id,8ee06ce54f3dea93c8c0a69e
+CCNL:Perc955,CCNL,NL,,Rotterdam,,Hoogstraat 375,,51.920446,4.482789,cinema_context_wkt,historical_place_id,7e3b3fcae4a66b7a2eaa6a63
+CCNL:Perc956,CCNL,NL,,Rotterdam,,Kruiskade 60,,51.9226,4.47617,cinema_context_wkt,historical_place_id,89bdba01aa3d2d5c9f37380f
+CCNL:Perc961,CCNL,NL,,Rotterdam,,Coolvest 44,,51.922173,4.478938,cinema_context_wkt,historical_place_id,0f288fcd3c2bc73115a1cd3d
+CCNL:Perc962,CCNL,NL,,Rotterdam,,Hoogstraat 325,,51.920918,4.485214,cinema_context_wkt,historical_place_id,441d855a2894b84c2dec6833
+CCNL:Perc963,CCNL,NL,,Rotterdam,,Kruiskade 55,,51.922804,4.476197,cinema_context_wkt,historical_place_id,b09a91ea9723d1360074842d
+CCNL:Perc965,CCNL,NL,,Rotterdam,,Bergweg 108,,51.937837,4.479514,cinema_context_wkt,historical_place_id,597e511c3703659969a3bbad
+CCNL:Perc967,CCNL,NL,,Rotterdam,,Gouvernestraat 129-133,,51.91705,4.469597,cinema_context_wkt,historical_place_id,9200b581ca41dc1bd2a58d7c
+CCNL:Perc973,CCNL,NL,,Schiedam,,Passage 9,,51.91531,4.40121,cinema_context_wkt,historical_place_id,ea5e20eb4a3f14a72fc2547e
+CCNL:Perc974,CCNL,NL,,Sas van Gent,,Oostkade 10,,51.22749,3.80218,cinema_context_wkt,historical_place_id,8de3b718340cbf7e216dedb3
+CCNL:Perc975,CCNL,NL,,Landgraaf (L),,Markt 16 (Schaesberg),,50.89145,6.01631,cinema_context_wkt,historical_place_id,62bd397b7d8c99b22d2ec879
+CCNL:Perc976,CCNL,NL,,Schagen,,Markt,,52.786702,4.796709,cinema_context_wkt,historical_place_id,
+CCNL:Perc977,CCNL,NL,,Schagen,,Gedempte Gracht 51,,52.787242,4.7994,cinema_context_wkt,historical_place_id,410995de82d3af283e3fd8b1
+CCNL:Perc978,CCNL,NL,,Den Haag,,Gevers Deynootplein 30 (Scheveningen),,52.113177,4.281894,cinema_context_wkt,historical_place_id,b0ea631a98e72f69e3e71225
+CCNL:Perc979,CCNL,NL,,Den Haag,,Keizerstraat 38 (Scheveningen),,52.105998,4.273924,cinema_context_wkt,historical_place_id,a65ae6e061a57ab2e7bf2ccb
+CCNL:Perc980,CCNL,NL,,Schoonhoven,,?,,51.945312,4.85188,cinema_context_wkt,historical_place_id,
+CCNL:Perc981,CCNL,NL,,Schoonhoven,,Lopikerstraat 7,,51.94644,4.85232,cinema_context_wkt,historical_place_id,df466a59c110bdbe5460a065
+CCNL:Perc982,CCNL,NL,,Schoonhoven,,Koestraat 72,,51.945777,4.850637,cinema_context_wkt,historical_place_id,8d21c66c75abd4cb7cd6b16c
+CCNL:Perc983,CCNL,NL,,Schijndel (NB),,Hoofdstraat 145-147,,51.616628,5.438326,cinema_context_wkt,historical_place_id,f695fa1b3adf49e94f252de8
+CCNL:Perc984,CCNL,NL,,Siebengewald (L),,Gochsedijk 34,,51.641997,6.092677,cinema_context_wkt,historical_place_id,ee070a019e79c8a1b0a303ac
+CCNL:Perc985,CCNL,NL,,Simpelveld,,?,,50.83388,5.98203,cinema_context_wkt,historical_place_id,
+CCNL:Perc986,CCNL,NL,,Sittard,,Engelenkampstraat 68,,50.996751,5.865677,cinema_context_wkt,historical_place_id,9228f2518c4ba8935ec778b3
+CCNL:Perc987,CCNL,NL,,Sittard,,Rijksweg Noord 7,,50.99934,5.86412,cinema_context_wkt,historical_place_id,f6a12e74cb29cd9962436d38
+CCNL:Perc988,CCNL,NL,,Sittard,,Voorstad,,50.968591,5.824898,cinema_context_wkt,historical_place_id,
+CCNL:Perc989,CCNL,NL,,Sliedrecht,,Havenstraat 1 (sinds 1956 Langeveeltplein 28),,51.82029,4.76928,cinema_context_wkt,historical_place_id,7e445f3a412692090950a976
+CCNL:Perc991,CCNL,NL,,Sluis,,St. Annastraat 2,,51.309558,3.382501,cinema_context_wkt,historical_place_id,cabfe3c358a0705b4600a2da
+CCNL:Perc992,CCNL,NL,,Smilde,,C.274,,52.948636,6.447998,cinema_context_wkt,historical_place_id,17c1c0413e048bade2d21b55
+CCNL:Perc993,CCNL,NL,,Sneek,,Leeuwenburg,,53.03195,5.66017,cinema_context_wkt,historical_place_id,
+CCNL:Perc1266,CCNL,NL,,Sneek,,Leeuwenburg 12-14,,53.032017,5.660528,cinema_context_wkt,historical_place_id,6223fbc991170e82b5a601c8
+CCNL:Perc995,CCNL,NL,,Sneek,,Oosterdijk 8,,53.03354,5.664526,cinema_context_wkt,historical_place_id,aca96562c8f49864215fc9a3
+CCNL:Perc997,CCNL,NL,,Soestdijk (Soest),,Burg. Grothestraat 38,,52.187312,5.288823,cinema_context_wkt,historical_place_id,4da9ed35972b2068702ff5f0
+CCNL:Perc999,CCNL,NL,,Soesterberg (Soest),,?,,52.11934,5.28244,cinema_context_wkt,historical_place_id,
+CCNL:Perc1000,CCNL,NL,,Soesterberg (Soest),,?,,52.11934,5.28244,cinema_context_wkt,historical_place_id,
+CCNL:Perc1001,CCNL,NL,,Someren (NB),,Wilhelminaplein 3,,51.386053,5.712078,cinema_context_wkt,historical_place_id,9e6cb236bb3b0c470fc0accb
+CCNL:Perc1002,CCNL,NL,,Spijkenisse,,Voorstraat 35 (17 sinds 1960),,51.850959,4.326756,cinema_context_wkt,historical_place_id,4bea82a0d4b41c10a1dcb22b
+CCNL:Perc1003,CCNL,NL,,Spijkenisse,,Oostkade 4,,51.850193,4.327634,cinema_context_wkt,historical_place_id,aa98384a52f00b762c55d6e3
+CCNL:Perc1004,CCNL,NL,,Stadskanaal - Wildervank,,Handelsstraat 46,,52.9969,6.93732,cinema_context_wkt,historical_place_id,133703830416a111cd8b3886
+CCNL:Perc1005,CCNL,NL,,Steenbergen,,Grote Kerkstraat 1,,51.587256,4.318953,cinema_context_wkt,historical_place_id,9f44572fc21d67e3c4ff9200
+CCNL:Perc1006,CCNL,NL,,Steenwijk,,Onnastraat 1,,52.786397,6.116549,cinema_context_wkt,historical_place_id,86faf87d0dbd27370c111a92
+CCNL:Perc1007,CCNL,NL,,Steenwijk,,Goeman Borgesiusstraat 32 A,,52.787984,6.117537,cinema_context_wkt,historical_place_id,be5efaa48f32b8d95105324d
+CCNL:Perc1008,CCNL,NL,,Steenwijk,,Stationsstraat 2,,52.787871,6.120681,cinema_context_wkt,historical_place_id,a336d655f1802f22b5e77a29
+CCNL:Perc1010,CCNL,NL,,Steenwijk,,Gemeente,,52.786633,6.116381,cinema_context_wkt,historical_place_id,
+CCNL:Perc1012,CCNL,NL,,Stein (L),,Kruisstraat 60,,50.968051,5.759736,cinema_context_wkt,historical_place_id,5dfbc2f8bc9e9fbf3466a811
+CCNL:Perc1013,CCNL,NL,,Susteren (L),,?,,51.065828,5.853885,cinema_context_wkt,historical_place_id,
+CCNL:Perc1014,CCNL,NL,,Susteren (L),,Feurthstraat 54,,51.065357,5.857368,cinema_context_wkt,historical_place_id,19b724e25a27e9e77614ef50
+CCNL:Perc1015,CCNL,NL,,Susteren (L),,Marktstraat 12,,51.063632,5.851498,cinema_context_wkt,historical_place_id,fe894f1d79a68310dcfab47c
+CCNL:Perc1016,CCNL,NL,,Swalmen (L),,Stationstraat 33,,51.233906,6.036652,cinema_context_wkt,historical_place_id,e979836b88a0637712a6f08c
+CCNL:Perc1018,CCNL,NL,,Tegelen,,Wilhelminaplein 11,,51.34292,6.13745,cinema_context_wkt,historical_place_id,3868d7f2c680f9935707512d
+CCNL:Perc1019,CCNL,NL,,Ter Apel (Gr),,H.53,,52.876215,7.076086,cinema_context_wkt,historical_place_id,c280b5084f4e3bf28ecfbad1
+CCNL:Perc1020,CCNL,NL,,Ter Apel (Gr),,Hoofdstraat 47,,52.87386,7.06155,cinema_context_wkt,historical_place_id,1e5270ada92c225d9f7c5019
+CCNL:Perc1021,CCNL,NL,,Terborg,,Huize Vulkaansoord,,51.929353,6.339083,cinema_context_wkt,historical_place_id,
+CCNL:Perc1022,CCNL,NL,,Terborg,,Hoofdstraat A.211,,51.91934,6.35875,cinema_context_wkt,historical_place_id,72382f0dfe751d807e23e2b8
+CCNL:Perc1023,CCNL,NL,,Terneuzen,,Arsenaalstraat 4,,51.338788,3.826015,cinema_context_wkt,historical_place_id,50c28f36db71e6e55bea34d2
+CCNL:Perc1024,CCNL,NL,,Terneuzen,,Westkolkstraat 8,,51.33849,3.82219,cinema_context_wkt,historical_place_id,c511bfdd37e8c66a0985e15a
+CCNL:Perc1025,CCNL,NL,,Terschelling,,Heereweg 5,,53.385601,5.284847,cinema_context_wkt,historical_place_id,109c26650d3557bb77835a30
+CCNL:Perc1026,CCNL,NL,,Terschelling,,Torenstraat 15,,53.35863,5.21534,cinema_context_wkt,historical_place_id,32dcf8245f2f853ab80ee533
+CCNL:Perc1027,CCNL,NL,,Terschelling,,Torenstraat 318,,53.359094,5.214758,cinema_context_wkt,historical_place_id,2fcdb8888198da25b8881591
+CCNL:Perc1028,CCNL,NL,,Kerkrade,,Terwinselen,,50.866527,6.025268,cinema_context_wkt,historical_place_id,
+CCNL:Perc1029,CCNL,NL,,Thorn (L),,Wilhelminalaan 6,,51.162293,5.839133,cinema_context_wkt,historical_place_id,4d2e786dc2c2a3cca9005fba
+CCNL:Perc1030,CCNL,NL,,Tiel,,Burg. Hasselmanplein 4,,51.88854,5.430748,cinema_context_wkt,historical_place_id,6b022d6da660811027825efc
+CCNL:Perc1031,CCNL,NL,,Tiel,,Kerkstraat 78,,51.88688,5.43564,cinema_context_wkt,historical_place_id,e54f152ac448f51680174b6e
+CCNL:Perc1032,CCNL,NL,,Tiel,,Waterstraat 88,,51.88809,5.43395,cinema_context_wkt,historical_place_id,e0a5e14aa887728bbc6c3aff
+CCNL:Perc1034,CCNL,NL,,Tiel,,Agnietenstraat E.92 A,,51.885776,5.436263,cinema_context_wkt,historical_place_id,283a6e7b5f02c24b1c14711d
+CCNL:Perc1035,CCNL,NL,,Tilburg,,Willem II straat 29,,51.55835,5.08658,cinema_context_wkt,historical_place_id,a4bc0905f42cec562f620aad
+CCNL:Perc1036,CCNL,NL,,Tilburg,,Heuvel 78,,51.557363,5.091054,cinema_context_wkt,historical_place_id,8f74162b2fbfa2e668ffbe9e
+CCNL:Perc1037,CCNL,NL,,Tilburg,,Julianastraat 15,,51.58666,5.14293,cinema_context_wkt,historical_place_id,b166cbe5f49845011be5de50
+CCNL:Perc1040,CCNL,NL,,Tilburg,,Heuvel 12,,51.55726,5.09171,cinema_context_wkt,historical_place_id,f79a7b0b831460f1ca79101c
+CCNL:Perc1041,CCNL,NL,,Tilburg,,Stationstraat 28,,51.558758,5.08239,cinema_context_wkt,historical_place_id,f478ea9ac6d636c7e1414ff5
+CCNL:Perc1255,CCNL,NL,,Tilburg,,Heuvel 105,,51.555136,5.084018,cinema_context_wkt,historical_place_id,f935ceafcf832436ae1f7bdb
+CCNL:Perc1046,CCNL,NL,,Tilburg,,Heuvelring 108,,51.558405,5.090779,cinema_context_wkt,historical_place_id,c2af5cc44ea611bc6f1012b7
+CCNL:Perc1047,CCNL,NL,,Tilburg,,Veldhovenring 79,,51.567697,5.083572,cinema_context_wkt,historical_place_id,9a0615359e44da059d377144
+CCNL:Perc1049,CCNL,NL,,Tilburg,,Poirterstraat 2,,51.552686,5.063692,cinema_context_wkt,historical_place_id,3f6d0d15ed8c359b2481c981
+CCNL:Perc1051,CCNL,NL,,Tilburg,,Heuvel 97,,51.55726,5.09127,cinema_context_wkt,historical_place_id,df9eeba1c962790db4ee102b
+CCNL:Perc1052,CCNL,NL,,Tilburg,,Markt,,51.554739,5.084544,cinema_context_wkt,historical_place_id,
+CCNL:Perc1053,CCNL,NL,,Landgraaf (L),,Kerkstraat 21 (Ubach over Worms - Waubach),,50.91659,6.05193,cinema_context_wkt,historical_place_id,f73e81e490ca152701062d02
+CCNL:Perc1054,CCNL,NL,,Uden,,Marktplein 7,,51.656897,5.615058,cinema_context_wkt,historical_place_id,3723811415c3c2b2c0c9f175
+CCNL:Perc1055,CCNL,NL,,Uitgeest,,Verzetstraat 2,,52.524305,4.709688,cinema_context_wkt,historical_place_id,2ae550aac75253285e20d3e1
+CCNL:Perc1056,CCNL,NL,,Uitgeest,,?,,52.525721,4.710749,cinema_context_wkt,historical_place_id,
+CCNL:Perc1057,CCNL,NL,,Uitgeest,,?,,52.529179,4.710324,cinema_context_wkt,historical_place_id,
+CCNL:Perc1058,CCNL,NL,,Uithoorn,,Marktplein 18,,52.233015,4.832855,cinema_context_wkt,historical_place_id,d81a5d74a1a42077e15986ff
+CCNL:Perc1059,CCNL,NL,,Uithoorn,,Marktplein 17,,52.233039,4.832979,cinema_context_wkt,historical_place_id,da1974379ddb5b48d1966e16
+CCNL:Perc1060,CCNL,NL,,Uithuizen,,Leeuwstraat 12,,53.406982,6.677442,cinema_context_wkt,historical_place_id,15c256d6f72c3cfbf0fdbd77
+CCNL:Perc1062,CCNL,NL,,Ulft,,?,,51.890615,6.380076,cinema_context_wkt,historical_place_id,
+CCNL:Perc1063,CCNL,NL,,Ulft,,Ir. Sassenstraat 48,,51.894842,6.377667,cinema_context_wkt,historical_place_id,f3ad3b862d767900baa63690
+CCNL:Perc1068,CCNL,NL,,Utrecht,,Oudegracht 156,,52.09178,5.11829,cinema_context_wkt,historical_place_id,b50eec85b12d5b16b2028a25
+CCNL:Perc1065,CCNL,NL,,Utrecht,,Radboudkwartier 19,,52.090771,5.113092,cinema_context_wkt,historical_place_id,da8bb98a3fda5bf4a2f03eed
+CCNL:Perc1081,CCNL,NL,,Utrecht,,Oudegracht 255,,52.087001,5.121669,cinema_context_wkt,historical_place_id,679d8244ecc8b73a951757ce
+CCNL:Perc1067,CCNL,NL,,Utrecht,,Voorstraat 89,,52.095018,5.123279,cinema_context_wkt,historical_place_id,d3159f2fa27c8cacc5f2febd
+CCNL:Perc1069,CCNL,NL,,Utrecht,,Oudegracht 245,,52.08725,5.1216,cinema_context_wkt,historical_place_id,5376e124954db2b4651bb40b
+CCNL:Perc1070,CCNL,NL,,Utrecht,,Vreeburg 29,,52.093108,5.113061,cinema_context_wkt,historical_place_id,b482d67c27082d7ef95b042d
+CCNL:Perc1071,CCNL,NL,,Utrecht,,Amsterdamse Straatweg 350,,52.102838,5.096071,cinema_context_wkt,historical_place_id,1d78c1e8c9ab8efa789fcc83
+CCNL:Perc1073,CCNL,NL,,Utrecht,,Oudegracht 73,,52.093876,5.116273,cinema_context_wkt,historical_place_id,1940e28960f911e87ce18cfb
+CCNL:Perc1074,CCNL,NL,,Utrecht,,Lange Viestraat 12,,52.093273,5.116329,cinema_context_wkt,historical_place_id,21ae845a9f08d93fd2364203
+CCNL:Perc1076,CCNL,NL,,Utrecht,,"Centraal Station, Perron 1",,52.090339,5.110325,cinema_context_wkt,historical_place_id,e15a21378198a3b75ccb6f84
+CCNL:Perc1077,CCNL,NL,,Utrecht,,Oudegracht 154,,52.091805,5.118432,cinema_context_wkt,historical_place_id,b81fb3592112871dc4b33aad
+CCNL:Perc1078,CCNL,NL,,Utrecht,,Vreeburg 8,,52.092434,5.114877,cinema_context_wkt,historical_place_id,a61abbac7107b784fe71f982
+CCNL:Perc1079,CCNL,NL,,Utrecht,,Oudegracht 144,,52.091799,5.117769,cinema_context_wkt,historical_place_id,6b6684444d50f50deb73d7c5
+CCNL:Perc1083,CCNL,NL,,Utrecht,,Voorstraat 8,,52.093808,5.11858,cinema_context_wkt,historical_place_id,7fd90ea93988a5e79d9e563d
+CCNL:Perc1084,CCNL,NL,,Utrecht,,Steenweg 37,,52.090813,5.118126,cinema_context_wkt,historical_place_id,ceb3b4b72297a2aa511b268b
+CCNL:Perc1087,CCNL,NL,,Vaals,,Wilhelminaplein,,50.77272,6.01894,cinema_context_wkt,historical_place_id,
+CCNL:Perc1086,CCNL,NL,,Vaals,,?,,50.770262,6.019189,cinema_context_wkt,historical_place_id,
+CCNL:Perc1088,CCNL,NL,,Vaals,,Bosstraat 3,,50.772547,6.018288,cinema_context_wkt,historical_place_id,4bfc64bac8f592eb4afbf07a
+CCNL:Perc1089,CCNL,NL,,Valkenburg,,Grotestraat 9,,50.86135,5.77573,cinema_context_wkt,historical_place_id,9b7ceae660e6738308cd2187
+CCNL:Perc1090,CCNL,NL,,Valkenswaard,,Gemeente,,51.350029,5.458455,cinema_context_wkt,historical_place_id,
+CCNL:Perc1091,CCNL,NL,,Valkenswaard,,Leenderweg 55-59,,51.352215,5.465843,cinema_context_wkt,historical_place_id,9d6db29eba0b4864188b27f8
+CCNL:Perc1092,CCNL,NL,,Valthermond (Dr),,?,,52.875557,6.94732,cinema_context_wkt,historical_place_id,
+CCNL:Perc1093,CCNL,NL,,Veendam,,Kerkstraat 48,,53.105898,6.876776,cinema_context_wkt,historical_place_id,40a46eaeacd60b32b8e865f7
+CCNL:Perc1094,CCNL,NL,,Veendam,,Kerkstraat,,53.104659,6.878404,cinema_context_wkt,historical_place_id,
+CCNL:Perc1095,CCNL,NL,,Veendam,,Beneden Oosterdiep 11,,53.10469,6.879822,cinema_context_wkt,historical_place_id,5b5d9abd34089760ca8da9c9
+CCNL:Perc1096,CCNL,NL,,Veenendaal - Renswoude,,Vendelseweg 40,,52.033317,5.551889,cinema_context_wkt,historical_place_id,14f1b35ca4146e5ef512c7ce
+CCNL:Perc1097,CCNL,NL,,Veghel,,Hoofdstraat 36,,51.616474,5.54536,cinema_context_wkt,historical_place_id,8508fc0245c64693141c63a3
+CCNL:Perc1098,CCNL,NL,,Veghel,,Molenstraat 20,,51.617436,5.544551,cinema_context_wkt,historical_place_id,3abb80a1d0854bc87bf6a642
+CCNL:Perc1099,CCNL,NL,,Velden (Arcen en Velden),,Markt 75,,51.414754,6.164657,cinema_context_wkt,historical_place_id,e1cb66082df28780de047b43
+CCNL:Perc1100,CCNL,NL,,Veldhoven (NB),,Meiveld 3 (voor 1980 O.L. Vrouwedijk),,51.421435,5.405128,cinema_context_wkt,historical_place_id,92fcdd49ab2836a032647c88
+CCNL:Perc1268,CCNL,NL,,Velp,,Wilhelminastraat 3,,51.996191,5.968252,cinema_context_wkt,historical_place_id,e9f534248d651354f5a217f2
+CCNL:Perc1102,CCNL,NL,,Velsen,,Zeeweg 59-63,,52.45814,4.62674,cinema_context_wkt,historical_place_id,899637ad589ff54c7ccaa5f4
+CCNL:Perc1103,CCNL,NL,,Velsen,,Wijkeroog,,52.471372,4.649944,cinema_context_wkt,historical_place_id,
+CCNL:Perc1104,CCNL,NL,,Velsen,,Wijkerstraatweg 2,,52.468157,4.64619,cinema_context_wkt,historical_place_id,941bbb062eea236dfe5d5b2f
+CCNL:Perc1105,CCNL,NL,,Venhuizen,,St. Lucasstraat 4,,52.663718,5.200923,cinema_context_wkt,historical_place_id,8c4283ee5d9eb503063e99be
+CCNL:Perc1108,CCNL,NL,,Venlo,,Vleesstraat 46,,51.36869,6.16833,cinema_context_wkt,historical_place_id,fc0d08ae0de39f8178cd3472
+CCNL:Perc1110,CCNL,NL,,Venlo,,Maaskade 37,,51.373492,6.168702,cinema_context_wkt,historical_place_id,ffaa48bf1dadd9b689debe39
+CCNL:Perc1111,CCNL,NL,,Venlo,,Steenstraat 1,,51.3701,6.16852,cinema_context_wkt,historical_place_id,334e9cd512eaf04d2bc79a91
+CCNL:Perc1115,CCNL,NL,,Venlo,,Parade 59,,51.369,6.17094,cinema_context_wkt,historical_place_id,93f0b1a66bc67553dad97315
+CCNL:Perc1114,CCNL,NL,,Venlo,,Kaldenkerkerweg 55,,51.361236,6.176842,cinema_context_wkt,historical_place_id,a5a8eeeb84ef59055798ee43
+CCNL:Perc1116,CCNL,NL,,Venlo,,Steegstraat 19 (Blerick),,51.366311,6.15109,cinema_context_wkt,historical_place_id,3ce9be622f8aed4c3a4d9e75
+CCNL:Perc1118,CCNL,NL,,Venray,,Schouwburgplein 11,,51.52496,5.973327,cinema_context_wkt,historical_place_id,df50e5df61a3d9cc034a11c3
+CCNL:Perc1119,CCNL,NL,,Vianen,,Julianastraat 6,,51.991134,5.092726,cinema_context_wkt,historical_place_id,2a3446c7f673d65a97c036f8
+CCNL:Perc1120,CCNL,NL,,Vlaardingen,,Westhavenkade 43,,51.90651,4.34511,cinema_context_wkt,historical_place_id,4f8e4395ff2019df41141d75
+CCNL:Perc1121,CCNL,NL,,Vlaardingen,,Schiedamseweg 51,,51.909323,4.346567,cinema_context_wkt,historical_place_id,6d94a84502f2ae298485b2fe
+CCNL:Perc1122,CCNL,NL,,Vlagtwedde,,Wijk B.585,,53.026011,7.111604,cinema_context_wkt,historical_place_id,b6667bd97de3eda1a7081e02
+CCNL:Perc1123,CCNL,NL,,Vlieland,,Dorpstraat A.129 (88 sinds 1958),,53.295668,5.068984,cinema_context_wkt,historical_place_id,4b4032295e268424d9d8f465
+CCNL:Perc1127,CCNL,NL,,Vlissingen,,Coosje Buskenstraat 144,,51.444403,3.570559,cinema_context_wkt,historical_place_id,65cca45a961347e21ddbb8d7
+CCNL:Perc1125,CCNL,NL,,Vlissingen,,Bellamypark,,51.44149,3.5734,cinema_context_wkt,historical_place_id,
+CCNL:Perc1128,CCNL,NL,,Vlijmen,,Akkerstraat 10,,51.696457,5.218968,cinema_context_wkt,historical_place_id,db3fb7e2fc50182389e8d9c0
+CCNL:Perc1129,CCNL,NL,,Volendam,,Haven 35,,52.494476,5.077046,cinema_context_wkt,historical_place_id,5e7743513d094bb90aacf907
+CCNL:Perc1130,CCNL,NL,,Volendam,,Prins Bernhardlaan,,52.493721,5.069809,cinema_context_wkt,historical_place_id,
+CCNL:Perc1131,CCNL,NL,,Volendam,,Julianaweg 106,,52.495394,5.071002,cinema_context_wkt,historical_place_id,f45b68ce79c83adab1b79a61
+CCNL:Perc1132,CCNL,NL,,Voorburg,,Herenstraat 6,,52.06889,4.36635,cinema_context_wkt,historical_place_id,daafb1bca6059be0eef528c0
+CCNL:Perc1133,CCNL,NL,,Voorschoten,,Schoolstraat 23,,52.124604,4.445416,cinema_context_wkt,historical_place_id,e5b06083108c35f74bb12cd3
+CCNL:Perc1134,CCNL,NL,,Vught,,Taalstraat 217,,51.65927,5.301313,cinema_context_wkt,historical_place_id,472015255f8de8b2730238fd
+CCNL:Perc1135,CCNL,NL,,Vught,,?,,51.65845,5.29854,cinema_context_wkt,historical_place_id,
+CCNL:Perc1136,CCNL,NL,,Vught,,St. Elizabethstraat 1,,51.657495,5.297527,cinema_context_wkt,historical_place_id,4b597565b2fff6e0c4c00361
+CCNL:Perc1137,CCNL,NL,,Waalwijk,,Grotestraat 202,,51.690501,5.065813,cinema_context_wkt,historical_place_id,c2dfcaef66c32532a9e0535c
+CCNL:Perc1140,CCNL,NL,,Waalwijk,,Grotestraat 279,,51.690731,5.06766,cinema_context_wkt,historical_place_id,61f291cb0075e087c3b004e5
+CCNL:Perc1139,CCNL,NL,,Waalwijk,,Putstraat 2,,51.691024,5.07487,cinema_context_wkt,historical_place_id,ee48c18576cce27cea59e59b
+CCNL:Perc1144,CCNL,NL,,Wageningen,,Plantsoen 3,,51.966789,5.662088,cinema_context_wkt,historical_place_id,b253153f27d6f2ce14323037
+CCNL:Perc1145,CCNL,NL,,Wageningen,,Nieuwstraat 448,,51.965802,5.663493,cinema_context_wkt,historical_place_id,b1098c2572ffb541d811e486
+CCNL:Perc1146,CCNL,NL,,Wageningen,,Nieuwstraat,,51.965802,5.663493,cinema_context_wkt,historical_place_id,
+CCNL:Perc1147,CCNL,NL,,Wageningen,,Stationstraat 6,,51.967747,5.665506,cinema_context_wkt,historical_place_id,1d90cc9f9dee14b5830d10db
+CCNL:Perc1148,CCNL,NL,,Wageningen,,Hoogstraat 79,,51.96678,5.66413,cinema_context_wkt,historical_place_id,0bdb94825b6d6548a6ed17a4
+CCNL:Perc1150,CCNL,NL,,Wassenaar,,Langstraat 32,,52.144377,4.392923,cinema_context_wkt,historical_place_id,e6c1f74f27dbfe6e2116f945
+CCNL:Perc1151,CCNL,NL,,Wassenaar,,?,,52.144189,4.393349,cinema_context_wkt,historical_place_id,
+CCNL:Perc1152,CCNL,NL,,Watergraafsmeer,,Gemeente,,52.350717,4.935365,cinema_context_wkt,historical_place_id,
+CCNL:Perc1154,CCNL,NL,,Landgraaf (L),,Kantstraat 82 (Ubach over Worms - Waubach),,50.913917,6.040194,cinema_context_wkt,historical_place_id,52589d8acb5e6e8e47a601ed
+CCNL:Perc1155,CCNL,NL,,Landgraaf (L),,Nieuwenhagerheidestraat 73 (Ubach over Worms - Waubach),,50.912941,6.038993,cinema_context_wkt,historical_place_id,4421b1f41a633ae359f8f745
+CCNL:Perc1156,CCNL,NL,,Landgraaf (L),,Kloosterstraat 1 (Ubach over Worms - Waubach),,50.917682,6.052458,cinema_context_wkt,historical_place_id,2c9b5c001bdcb1c3492db514
+CCNL:Perc1157,CCNL,NL,,Weert,,Beekstraat 11,,51.254512,5.706174,cinema_context_wkt,historical_place_id,bff0ebc9ea0e68eb1d4fbe5e
+CCNL:Perc1159,CCNL,NL,,Weert,,Beekstraat 47,,51.255621,5.705622,cinema_context_wkt,historical_place_id,37e3e9b41c8df2ef711b026e
+CCNL:Perc1160,CCNL,NL,,Weert,,Korenmarkt 9,,51.253934,5.70755,cinema_context_wkt,historical_place_id,c93353c769f07630abc4e8e5
+CCNL:Perc1162,CCNL,NL,,Weesp,,Herengracht 23,,52.308738,5.039834,cinema_context_wkt,historical_place_id,0c281173a9dd1c99ec54a770
+CCNL:Perc1163,CCNL,NL,,Weesp,,Buitenveer 25,,52.30809,5.03624,cinema_context_wkt,historical_place_id,da2d5aeccb65e5d0b0014785
+CCNL:Perc1164,CCNL,NL,,Wehl (Gld),,Hoofdstraat 1,,51.961725,6.210572,cinema_context_wkt,historical_place_id,577e992e6ac4658e12c9dff8
+CCNL:Perc1165,CCNL,NL,,Well (L),,Grote Straat 60,,51.54857,6.090373,cinema_context_wkt,historical_place_id,9f58fc41ff4f303e4ec52881
+CCNL:Perc1166,CCNL,NL,,Werkendam,,Hoogstraat 30,,51.81412,4.89548,cinema_context_wkt,historical_place_id,354bde45f3504df57efa74ef
+CCNL:Perc1167,CCNL,NL,,Westerbork,,Wijk A.188,,52.849893,6.608039,cinema_context_wkt,historical_place_id,92ef60dd8f6064daa66c5d97
+CCNL:Perc1168,CCNL,NL,,Hippolytushoef (NH),,Koningstraat 6,,52.90575,4.96099,cinema_context_wkt,historical_place_id,edc2946d1fe746e0143a438e
+CCNL:Perc1169,CCNL,NL,,St. Willebrord (NB),,?,,51.55141,4.59126,cinema_context_wkt,historical_place_id,
+CCNL:Perc1170,CCNL,NL,,St. Willebrord (NB),,Dorpstraat 44,,51.54728,4.59171,cinema_context_wkt,historical_place_id,f6f38d46c1e9f42ec5513834
+CCNL:Perc1171,CCNL,NL,,Winschoten,,Langestraat 54,,53.14475,7.035746,cinema_context_wkt,historical_place_id,be320c8071dbb2b0da5a732e
+CCNL:Perc1172,CCNL,NL,,Winschoten,,Langestraat 1,,53.14311,7.038713,cinema_context_wkt,historical_place_id,ce795870db369be04e4dbaa9
+CCNL:Perc1173,CCNL,NL,,Winschoten,,Langestraat 59-61,,53.14473,7.03625,cinema_context_wkt,historical_place_id,3bd56722f924ed9e34bef43f
+CCNL:Perc1175,CCNL,NL,,Winterswijk,,Kottenseweg 8,,51.965581,6.722363,cinema_context_wkt,historical_place_id,b5ff6afadaa272c6ffc01d1f
+CCNL:Perc1176,CCNL,NL,,Winterswijk,,Meddosestraat 4-6,,51.97272,6.720016,cinema_context_wkt,historical_place_id,63712cac2279e534e0abdef8
+CCNL:Perc1177,CCNL,NL,,Winterswijk,,Zonnebrink 17-19,,51.971117,6.723559,cinema_context_wkt,historical_place_id,196ccc75f2f8df65fd9247e4
+CCNL:Perc1178,CCNL,NL,,Winterswijk,,Nieuwstraat 13,,51.97285,6.72116,cinema_context_wkt,historical_place_id,3048eac1b49d8349b2f39678
+CCNL:Perc1180,CCNL,NL,,Woerden,,Plantsoen 5 B,,52.086195,4.887733,cinema_context_wkt,historical_place_id,20260668804bfeda4be1dc1a
+CCNL:Perc1181,CCNL,NL,,Woerden,,Voorstraat 44,,52.086361,4.885611,cinema_context_wkt,historical_place_id,6320ecd635020c3bf4427269
+CCNL:Perc1182,CCNL,NL,,Wolvega,,Hoofdstraat - Oost 66,,52.87746,6.006256,cinema_context_wkt,historical_place_id,022b021045054ed4b0f1dcd7
+CCNL:Perc1183,CCNL,NL,,Wolvega,,Hoofdstraat - Oost 64,,52.87751,6.00605,cinema_context_wkt,historical_place_id,a6d8bf546932b137d111daf9
+CCNL:Perc1184,CCNL,NL,,Wormerveer,,Javastraat 43,,52.48633,4.80296,cinema_context_wkt,historical_place_id,d9b9273dfd5dc3ec61bced7e
+CCNL:Perc1185,CCNL,NL,,Wormerveer,,?,,52.494513,4.786426,cinema_context_wkt,historical_place_id,
+CCNL:Perc1186,CCNL,NL,,Wijchen (Gld.),,Markt A.178 (16 sinds 1955),,51.807194,5.725822,cinema_context_wkt,historical_place_id,4d4ac96e53d1618db4b60816
+CCNL:Perc1187,CCNL,NL,,Wijchen (Gld.),,Zandstraat A.162 (in 1946 Kasteellaan A.162),,51.809288,5.734408,cinema_context_wkt,historical_place_id,af6e5a398ded9097090adbc4
+CCNL:Perc1188,CCNL,NL,,Wijk bij Duurstede,,Markt 5,,51.97302,5.345193,cinema_context_wkt,historical_place_id,5313548016ed3a45171d7f5c
+CCNL:Perc1190,CCNL,NL,,"Wijk (Aalburg, NB)",,Bergstraat B.60 (5 sinds 1962),,51.760236,5.129587,cinema_context_wkt,historical_place_id,36919d5140cde451b67429f3
+CCNL:Perc1191,CCNL,NL,,Ierseke,,Lepelstraat 7,,51.492239,4.050465,cinema_context_wkt,historical_place_id,360264fcec307aa025ec5b73
+CCNL:Perc1193,CCNL,NL,,IJmuiden,,Kennemerlaan 89-91,,52.460296,4.608426,cinema_context_wkt,historical_place_id,0e44700d1a5adad80d0a95fc
+CCNL:Perc1194,CCNL,NL,,IJmuiden,,Visseringstraat,,52.462548,4.590266,cinema_context_wkt,historical_place_id,
+CCNL:Perc1195,CCNL,NL,,IJmuiden,,Kanaalstraat,,52.462678,4.595899,cinema_context_wkt,historical_place_id,
+CCNL:Perc1196,CCNL,NL,,IJmuiden,,Groeneweg 95,,52.457069,4.629268,cinema_context_wkt,historical_place_id,2e40a2f1824a653459d2b5bc
+CCNL:Perc1197,CCNL,NL,,IJmuiden,,Groeneweg 71,,52.456608,4.631108,cinema_context_wkt,historical_place_id,5a71476f18da8e0a818728c2
+CCNL:Perc1198,CCNL,NL,,IJmuiden,,Breesaapstraat 52,,52.4618,4.59174,cinema_context_wkt,historical_place_id,28deb145fc22a873ade6186f
+CCNL:Perc1200,CCNL,NL,,IJsselstein,,Hofstraat 10-12,,52.020371,5.043341,cinema_context_wkt,historical_place_id,5f87efda7801706f9ad7e566
+CCNL:Perc1201,CCNL,NL,,IJzendijke,,Koninginnestraat 37,,51.319899,3.617679,cinema_context_wkt,historical_place_id,e394d7bff255ab72fc3a1700
+CCNL:Perc1202,CCNL,NL,,Zaandam,,Dam 7,,52.43903,4.82442,cinema_context_wkt,historical_place_id,9afa0cf5336348ec425ea741
+CCNL:Perc1203,CCNL,NL,,Zaandam,,Vinkenstraat 2,,52.44707,4.81924,cinema_context_wkt,historical_place_id,648f268abcdcfa03f3aabe28
+CCNL:id1255783140737,CCNL,NL,,Zaandam,,Jan Sijbrandssteeg 12,,52.440837,4.825225,cinema_context_wkt,historical_place_id,d5f9c6c0147127edf9e0c7ba
+CCNL:Perc1205,CCNL,NL,,Zaandijk,,Lagedijk 40,,52.47219,4.81192,cinema_context_wkt,historical_place_id,865b4fbfc6de2a32484d80fb
+CCNL:Perc1207,CCNL,NL,,Zaltbommel,,Gasthuisstraat 22,,51.81385,5.24912,cinema_context_wkt,historical_place_id,77c296ce5811f738491dadd3
+CCNL:Perc1800,CCNL,NL,,Zandvoort,,Gemeente,,52.371848,4.530255,cinema_context_wkt,historical_place_id,
+CCNL:Perc1211,CCNL,NL,,Zandvoort,,Stationsplein 7,,52.37599,4.53038,cinema_context_wkt,historical_place_id,8ca36d2ebc8a51e4a987daa3
+CCNL:Perc1212,CCNL,NL,,Zandvoort,,Stationsplein 11 (15 sinds 1960),,52.376115,4.530452,cinema_context_wkt,historical_place_id,c6af3763caa361330634ec56
+CCNL:Perc1214,CCNL,NL,,Zandvoort,,Kerkstraat 19,,52.372106,4.527684,cinema_context_wkt,historical_place_id,61809528d2c9c9906ea4d25e
+CCNL:Perc1216,CCNL,NL,,Zeist,,1e Hogeweg 27,,52.085705,5.240844,cinema_context_wkt,historical_place_id,750229dca746d27338dc8f53
+CCNL:Perc1217,CCNL,NL,,Zeist,,Bergweg 8,,52.096558,5.245016,cinema_context_wkt,historical_place_id,74162b8473c54dfea91be2d8
+CCNL:Perc1218,CCNL,NL,,Zeist,,2e Dorpsstraat 29,,52.08172,5.23912,cinema_context_wkt,historical_place_id,9ab224a9bbde6e98884b2e95
+CCNL:Perc1220,CCNL,NL,,Zetten (Gld),,Hoofdstraat 18,,51.928939,5.713071,cinema_context_wkt,historical_place_id,b3adc5ff3cfe7baf819bb7f5
+CCNL:Perc1221,CCNL,NL,,Zevenaar,,Raadhuisplein 17,,51.928179,6.075874,cinema_context_wkt,historical_place_id,64ec4a031dbf246680b158d3
+CCNL:Perc1222,CCNL,NL,,Zevenaar,,Kerkstraat A.219,,51.925201,6.074897,cinema_context_wkt,historical_place_id,5c060afa133eea85382c5249
+CCNL:Perc1224,CCNL,NL,,Zevenbergen,,Gemeente,,51.643476,4.601481,cinema_context_wkt,historical_place_id,
+CCNL:Perc1225,CCNL,NL,,Zevenbergen,,Doelstraat 4,,51.643991,4.606065,cinema_context_wkt,historical_place_id,039c2fd9e99dad6a83abfda9
+CCNL:Perc1226,CCNL,NL,,Zierikzee,,Paardenstraat 4,,51.64886,3.9243,cinema_context_wkt,historical_place_id,367e13408171d806039dbeb3
+CCNL:Perc1227,CCNL,NL,,Zoetermeer,,Dorpsstraat 121,,52.055523,4.498503,cinema_context_wkt,historical_place_id,46901686c34546ce90232878
+CCNL:Perc1229,CCNL,NL,,Zoutkamp (Gr),,?,,53.337089,6.300668,cinema_context_wkt,historical_place_id,
+CCNL:Perc1230,CCNL,NL,,Zuidlaren,,Stationsweg 10,,53.093015,6.684668,cinema_context_wkt,historical_place_id,8257f81efa4b10779a52ab4f
+CCNL:Perc1231,CCNL,NL,,Zuidlaren,,Schoolstraat 2,,53.091504,6.684333,cinema_context_wkt,historical_place_id,603babbfed153cc68771eeb5
+CCNL:Perc1232,CCNL,NL,,Zundert,,Molenstraat 296 (4 sinds 1955),,51.47222,4.66418,cinema_context_wkt,historical_place_id,a07a1ae0ca4de77c5c7c0c69
+CCNL:Perc1233,CCNL,NL,,Zutphen,,Berkelkade 13,,52.14201,6.19226,cinema_context_wkt,historical_place_id,0edfda45d6e09ef11f3437f4
+CCNL:Perc1234,CCNL,NL,,Zutphen,,Houtmarkt 64,,52.141076,6.196222,cinema_context_wkt,historical_place_id,20373c64622753bfa11dff22
+CCNL:Perc1236,CCNL,NL,,Zutphen,,Oude Wand 18,,52.142266,6.197357,cinema_context_wkt,historical_place_id,123b0460c6183d9c7f45940e
+CCNL:Perc1237,CCNL,NL,,Zutphen,,Buitensingel 49,,52.135494,6.204518,cinema_context_wkt,historical_place_id,5edf86b929dbbbcb64b8935f
+CCNL:Perc1238,CCNL,NL,,Zwaagwesteinde (Fr),,Zuider Stationsstraat,,53.250807,6.03714,cinema_context_wkt,historical_place_id,
+CCNL:Perc1239,CCNL,NL,,Zwanenburg-Halfweg,,Dennenlaan 45,,52.379093,4.750515,cinema_context_wkt,historical_place_id,5695309829df2063c277538f
+CCNL:Perc1240,CCNL,NL,,Zwolle,,Stationsplein 1,,52.50609,6.09022,cinema_context_wkt,historical_place_id,f47e325afe799677be8a61e4
+CCNL:Perc1241,CCNL,NL,,Zwolle,,Diezerstraat 66,,52.51269,6.0961,cinema_context_wkt,historical_place_id,5fd4923d24ad9fb5bd71b8fd
+CCNL:Perc1242,CCNL,NL,,Zwolle,,Blijmarkt 25,,52.510462,6.091615,cinema_context_wkt,historical_place_id,d719e7e590d95d96fa7476dd
+CCNL:Perc1243,CCNL,NL,,Zwolle,,Station,,52.505824,6.089185,cinema_context_wkt,historical_place_id,
+CCNL:Perc1245,CCNL,NL,,Zwijndrecht,,Stoop van Zwijndrechtstraat 2,,51.819994,4.64489,cinema_context_wkt,historical_place_id,b77fceb2f9ae8ce120a1633c
+CCNL:Perc1246,CCNL,NL,,Bloemendaal,,Kerkplein 16,,52.406718,4.622458,cinema_context_wkt,historical_place_id,e45cfd9868444a40fddbe43a
+CCNL:Perc1247,CCNL,NL,,Delft,,Doelenstraat,,52.01556,4.358651,cinema_context_wkt,historical_place_id,
+CCNL:Perc1248,CCNL,NL,,Haarlem,,Stationstraat 1,,52.387446,4.638499,cinema_context_wkt,historical_place_id,e3f62bbd0e98551300209c62
+CCNL:Perc1249,CCNL,NL,,Zwijndrecht,,Langeweg,,51.822769,4.644456,cinema_context_wkt,historical_place_id,
+CCNL:Perc1253,CCNL,NL,,Tilburg,,Capucijnenstraat 47,,51.553847,5.077022,cinema_context_wkt,historical_place_id,a90262590dee1f9d002dc4e8
+CCNL:Perc1254,CCNL,NL,,Tilburg,,Koestraat 73,,51.565315,5.094625,cinema_context_wkt,historical_place_id,cb022f967bbf6073b0013a4d
+CCNL:Perc1257,CCNL,NL,,Groningen,,Gedempte Zuiderdiep 78,,53.214213,6.56593,cinema_context_wkt,historical_place_id,143de65a4002d601a8b7e45e
+CCNL:Perc1258,CCNL,NL,,Amsterdam,,Heiligeweg 34-36,,52.367537,4.890498,cinema_context_wkt,historical_place_id,00f121e5f4387d6e482809a9
+CCNL:Perc1261,CCNL,NL,,Utrecht,,Potterstraat 16,,52.09364,5.117832,cinema_context_wkt,historical_place_id,5da1b27304d30c739018def6
+CCNL:Perc1264,CCNL,NL,,Utrecht,,Hoogt 4,,52.093044,5.11981,cinema_context_wkt,historical_place_id,c549574ef85cf128957d6cd8
+CCNL:Perc1265,CCNL,NL,,Utrecht,,Springweg 50-52,,52.088149,5.119166,cinema_context_wkt,historical_place_id,9cef0f42a32b06c886e0e656
+CCNL:Perc1270,CCNL,NL,,Amsterdam,,Rembrandtplein 21-23,,52.366426,4.897005,cinema_context_wkt,historical_place_id,8a4ec2b7ebe0bd3bb6583efb
+CCNL:Perc1271,CCNL,NL,,Hoogezand Sappemeer (Gr),,Noorderstraat 139,,53.164219,6.789861,cinema_context_wkt,historical_place_id,54406f825648eb02d4d84a8e
+CCNL:Perc1272,CCNL,NL,,Stadskanaal - Onstwedde,,Hoofdstraat,,52.985483,6.954934,cinema_context_wkt,historical_place_id,
+CCNL:Perc1273,CCNL,NL,,Stadskanaal - Wildervank,,Handelsstraat ?,,53.083952,6.863977,cinema_context_wkt,historical_place_id,
+CCNL:Perc1274,CCNL,NL,,Winschoten,,Marktplein 8,,53.142465,7.040632,cinema_context_wkt,historical_place_id,f65b787b2019dbbdf4c7e522
+CCNL:Perc1275,CCNL,NL,,Stadskanaal,,Menistenplein 9,,52.989408,6.951814,cinema_context_wkt,historical_place_id,113ab9e8c73d413bcb2f1023
+CCNL:Perc1276,CCNL,NL,,Sittard,,Brandstraat,,50.998504,5.865946,cinema_context_wkt,historical_place_id,
+CCNL:Perc1277,CCNL,NL,,Sittard,,Putstraat,,50.997107,5.872653,cinema_context_wkt,historical_place_id,
+CCNL:Perc1278,CCNL,NL,,Amsterdam,,Sint Willibrordusstraat 19,,52.355011,4.90396,cinema_context_wkt,historical_place_id,92de266515c6a4719b02c1d6
+CCNL:Perc1280,CCNL,NL,,Oosterhout,,Klappeijstraat 4,,51.644422,4.861465,cinema_context_wkt,historical_place_id,4541d9383885d43e322b40ae
+CCNL:Perc1281,CCNL,NL,,Deventer,,Assenstraat 30,,52.251468,6.157938,cinema_context_wkt,historical_place_id,06c465c2b9c0418f70a627be
+CCNL:Perc1283,CCNL,NL,,Almelo,,Laan van Kortrijk 2,,52.3516,6.679208,cinema_context_wkt,historical_place_id,337cc579f2e6c0288229fdcc
+CCNL:Perc1284,CCNL,NL,,Almere,,Schrijverstraat 2,,52.372686,5.221757,cinema_context_wkt,historical_place_id,164347605c522a3bdfbc7a8e
+CCNL:Perc1285,CCNL,NL,,Alphen aan den Rijn,,Van Boetzelaerstraat 6,,52.128652,4.663533,cinema_context_wkt,historical_place_id,534694e4a47ed5c767026e60
+CCNL:Perc1287,CCNL,NL,,Arnhem,,Hoogstraat 10,,51.98165,5.903591,cinema_context_wkt,historical_place_id,358689a80eea00b3484dca5e
+CCNL:Perc233,CCNL,NL,,Arnhem,,Velperplein 10,,51.984348,5.911916,cinema_context_wkt,historical_place_id,0a10d36087754bb8b5364698
+CCNL:Perc1288,CCNL,NL,,Assen,,Vaart Noordzijde 4,,52.993878,6.558826,cinema_context_wkt,historical_place_id,82c017226bebb8e9d1c606ac
+CCNL:Perc1289,CCNL,NL,,Bergen op Zoom,,Potterstraat 30,,51.494241,4.285336,cinema_context_wkt,historical_place_id,54b9f03095072a4e75b94391
+CCNL:Perc1290,CCNL,NL,,Beverwijk,,Passage 1,,52.479637,4.654683,cinema_context_wkt,historical_place_id,94f5e9d2ee494023fa1873d3
+CCNL:Perc1292,CCNL,NL,,Eindhoven,,Vestdijk,,51.438081,5.482381,cinema_context_wkt,historical_place_id,
+CCNL:Perc1293,CCNL,NL,,Eindhoven,,Stratumseind 23,,51.436947,5.480364,cinema_context_wkt,historical_place_id,4b43303eca5653e9949df78b
+CCNL:Perc1294,CCNL,NL,,Alphen aan den Rijn,,Julianastraat 68,,52.129665,4.662144,cinema_context_wkt,historical_place_id,ee90170ae104fe086b8d9430
+CCNL:Perc1295,CCNL,NL,,Wageningen,,Hoogstraat 205,,51.966011,5.663212,cinema_context_wkt,historical_place_id,a2c6c16c5faea8d57944600a
+CCNL:Perc1296,CCNL,NL,,Zeist,,Boslaan 19,,52.08776,5.253883,cinema_context_wkt,historical_place_id,2d68b7bd4d0f2870a053f500
+CCNL:Perc1297,CCNL,NL,,Breda,,Lange Brugstraat 35,,51.588212,4.773924,cinema_context_wkt,historical_place_id,bffd67bdf9033aad29e359a6
+CCNL:Perc1299,CCNL,NL,,Breda,,Lange Brugstraat 44a,,51.58813,4.77303,cinema_context_wkt,historical_place_id,8a84e386be6d1d476739fed0
+CCNL:Perc1300,CCNL,NL,,Tiel,,Waterstraat 25,,51.887727,5.436186,cinema_context_wkt,historical_place_id,d44330656a39d1d679faf1c5
+CCNL:Perc1302,CCNL,NL,,Borne (O),,Parallelweg 11a,,52.299386,6.748561,cinema_context_wkt,historical_place_id,5e17b49b6b3374e0741aee9d
+CCNL:Perc1406,CCNL,NL,,Brielle,,Nobelstraat 65,,51.900678,4.16343,cinema_context_wkt,historical_place_id,795261132ccf91a033c95c1c
+CCNL:Perc1303,CCNL,NL,,Den Burg (Texel),,Gravenstraat 33,,53.054609,4.795609,cinema_context_wkt,historical_place_id,616bfa43c6d65cb2409b2b9c
+CCNL:Perc1305,CCNL,NL,,Doetinchem,,Schouwburgplein 224,,51.968151,6.292249,cinema_context_wkt,historical_place_id,ada4cd1b0a49cbfa5558ffee
+CCNL:Perc1307,CCNL,NL,,Dronten,,De Rede 80,,52.523811,5.718924,cinema_context_wkt,historical_place_id,0f32d078ad633d334548d89c
+CCNL:Perc1308,CCNL,NL,,Eindhoven,,Keizersgracht 19,,51.436978,5.477434,cinema_context_wkt,historical_place_id,a8a3463774c28b27ef6a5a1e
+CCNL:Perc1309,CCNL,NL,,Enkhuizen,,Verlaat 11,,52.705377,5.29235,cinema_context_wkt,historical_place_id,a5678545c51595dd277fddb2
+CCNL:Perc1310,CCNL,NL,,Emmeloord,,Beursstraat 1,,52.711062,5.753463,cinema_context_wkt,historical_place_id,ca7304dcc15ac70945526114
+CCNL:Perc1311,CCNL,NL,,Enschede,,Hofpassage 15,,52.218932,6.89812,cinema_context_wkt,historical_place_id,55200b948ac67ed91e41dcd8
+CCNL:Perc1312,CCNL,NL,,Gouda,,Agnietenstraat 21 (Kazernestraat 52),,52.014927,4.710652,cinema_context_wkt,historical_place_id,f51b58c9151f03a930142c5e
+CCNL:Perc1313,CCNL,NL,,Den Haag,,Stadhouderslaan 41,,52.089348,4.280534,cinema_context_wkt,historical_place_id,536bf6749f00d410772f2dfa
+CCNL:Perc1314,CCNL,NL,,Den Haag,,Koningin Julianaplein 30,,52.082295,4.324208,cinema_context_wkt,historical_place_id,1fea17b7a1b0179ffdc18045
+CCNL:Perc1315,CCNL,NL,,Den Haag,,Kurhausweg 2,,52.112457,4.283527,cinema_context_wkt,historical_place_id,e08d8be5c3489954a1d81981
+CCNL:Perc1316,CCNL,NL,,Haarlem,,Grote Markt 11 / Brinkmann Passage,,52.381801,4.635825,cinema_context_wkt,historical_place_id,894c4a3bc70cd9550595d005
+CCNL:Perc1317,CCNL,NL,,Harderwijk,,Strandboulevard 12 W,,52.350835,5.615855,cinema_context_wkt,historical_place_id,2c69af6b6c9bc2b447e8f19d
+CCNL:Perc1318,CCNL,NL,,Heerenveen,,Burg. Kuperusplein 52,,52.95753,5.927146,cinema_context_wkt,historical_place_id,23063e48e17ef8696b2bcec7
+CCNL:Perc1319,CCNL,NL,,Heerlen,,Promenade 8,,50.887719,5.977414,cinema_context_wkt,historical_place_id,8985bf566155193ead0a3f66
+CCNL:Perc1321,CCNL,NL,,Hoofddorp (NH),,Raadhuisplein 3,,52.301376,4.696735,cinema_context_wkt,historical_place_id,08dbfad0b0b65aca42d5b031
+CCNL:Perc1322,CCNL,NL,,Landgraaf (L),,Hofstraat 11 (Schaesberg),,50.882987,6.02026,cinema_context_wkt,historical_place_id,05eadf247d34ccd3e273e2a3
+CCNL:Perc1323,CCNL,NL,,Maastricht,,Wilhelminasingel 39,,50.851194,5.700886,cinema_context_wkt,historical_place_id,4ad1f96fd563b1efa7ba7614
+CCNL:Perc1324,CCNL,NL,,Meppel,,De Swaenenborg 39,,52.698268,6.188817,cinema_context_wkt,historical_place_id,80530bab800d8c51bea0ef5a
+CCNL:Perc1325,CCNL,NL,,Naaldwijk,,Stokdijkkade 3,,51.993882,4.209733,cinema_context_wkt,historical_place_id,1a702732dbc5d7ad61e8ebfd
+CCNL:Perc1326,CCNL,NL,,Nieuwegein,,Passage 102,,52.028343,5.080363,cinema_context_wkt,historical_place_id,be104c35a9d147879f9bac16
+CCNL:Perc1327,CCNL,NL,,Nijmegen,,Tweede Walstraat 16,,51.844183,5.866085,cinema_context_wkt,historical_place_id,afeb3bbb02c69aa7642ca9b9
+CCNL:Perc1328,CCNL,NL,,Oss,,Lievekamplaan 4-6,,51.764771,5.521389,cinema_context_wkt,historical_place_id,3b992981c8dc1d173ea95700
+CCNL:Perc1329,CCNL,NL,,Purmerend,,Geulenstraat 1,,52.503426,4.956458,cinema_context_wkt,historical_place_id,6c6696a1b6aca2a83db55cda
+CCNL:Perc1330,CCNL,NL,,Rotterdam,,Schouwburgplein 101,,51.920758,4.473458,cinema_context_wkt,historical_place_id,37ad0bfb7c47cc85a71a71b7
+CCNL:Perc1331,CCNL,NL,,Slagharen,,Prinses Marijkelaan 36,,52.626174,6.5516,cinema_context_wkt,historical_place_id,6762eb691f2c13eb0875dd88
+CCNL:Perc1332,CCNL,NL,,Spijkenisse,,Nieuwstraat 83,,51.849212,4.326177,cinema_context_wkt,historical_place_id,4448c6653255903257fad093
+CCNL:Perc1333,CCNL,NL,,Spijkenisse,,Groene Kruisweg 19,,51.853331,4.320513,cinema_context_wkt,historical_place_id,bd206f6d69c8c3a85a2815ef
+CCNL:Perc1334,CCNL,NL,,Tiel,,Walstraatje 4,,51.888319,5.433443,cinema_context_wkt,historical_place_id,6d93caa03ad5fe1337953483
+CCNL:Perc1335,CCNL,NL,,Tilburg,,Heuvelpoort 365,,51.556911,5.090864,cinema_context_wkt,historical_place_id,e2d60f2bd530f692649b03ec
+CCNL:Perc1336,CCNL,NL,,Veenendaal,,Kerkewijk 10,,52.024368,5.553366,cinema_context_wkt,historical_place_id,cb94fc5e0116a6847a729e2f
+CCNL:Perc1337,CCNL,NL,,Veenendaal,,Tuinstraat 10-12,,52.026896,5.557179,cinema_context_wkt,historical_place_id,893f8cb18118f99bbc4b922b
+CCNL:Perc1338,CCNL,NL,,Venlo,,Nieuwstraat 13,,51.36859,6.169449,cinema_context_wkt,historical_place_id,54fbcd7c57b032775a9b7180
+CCNL:Perc1340,CCNL,NL,,Voorschoten,,Prinses Marijkelaan 4,,52.128445,4.44422,cinema_context_wkt,historical_place_id,f03dff521e960d60f1e4b9d3
+CCNL:Perc1341,CCNL,NL,,Waalwijk,,Vredesplein 12,,51.687002,5.070704,cinema_context_wkt,historical_place_id,80d675d0a033260b4b3794e7
+CCNL:Perc1342,CCNL,NL,,Wageningen,,Molenstraat 1 B,,51.966858,5.665047,cinema_context_wkt,historical_place_id,ff3e4c580565844e75340e7c
+CCNL:Perc1343,CCNL,NL,,Werkendam,,Hooftlanden 1,,51.808433,4.893193,cinema_context_wkt,historical_place_id,f20c617e06ba0f34b6740275
+CCNL:Perc1344,CCNL,NL,,Wijchen (Gld.),,Markt 4,,51.807076,5.726338,cinema_context_wkt,historical_place_id,ce6d405b9cefcbdebc42a04f
+CCNL:Perc1345,CCNL,NL,,Zaandam,,Noorderkerkstraat 1-6,,52.440198,4.826397,cinema_context_wkt,historical_place_id,782945d4b8ca53a54c6996dc
+CCNL:Perc1346,CCNL,NL,,Zandvoort,,Gasthuisplein 5,,52.37253,4.528343,cinema_context_wkt,historical_place_id,cbb1f2451c1deec990330ef8
+CCNL:Perc1348,CCNL,NL,,Zevenaar,,Steenhuizen 4,,51.931256,6.080621,cinema_context_wkt,historical_place_id,2c8323c57157752fac6c3795
+CCNL:Perc1349,CCNL,NL,,Zoetermeer,,Promenade 7,,52.061116,4.487326,cinema_context_wkt,historical_place_id,b4115c341f5eca2b60afb9c1
+CCNL:Perc1811,CCNL,NL,,Zutphen,,Coehoornsingel 1,,52.147868,6.202137,cinema_context_wkt,historical_place_id,2ae70466c2d2c153e5543b9f
+CCNL:Perc1351,CCNL,NL,,Arnhem,,Korenmarkt 42,,51.982532,5.904507,cinema_context_wkt,historical_place_id,d12b381388e7d369966a2b85
+CCNL:Perc1352,CCNL,NL,,Breda,,Claudius Prinsenlaan 8,,51.58767,4.782451,cinema_context_wkt,historical_place_id,fe3dfb780ef40096a63c60dd
+CCNL:Perc1355,CCNL,NL,,Deventer,,Keizerstraat 78,,52.254999,6.160825,cinema_context_wkt,historical_place_id,08b8b90cef00199f2937a33c
+CCNL:Perc1356,CCNL,NL,,Enschede,,Oude Markt 15,,52.220892,6.89525,cinema_context_wkt,historical_place_id,c56573e2b9e08ff387dc129a
+CCNL:Perc1357,CCNL,NL,,Den Haag,,Spui 191,,52.076329,4.317194,cinema_context_wkt,historical_place_id,7acb200f2040f76ec2789f31
+CCNL:Perc1358,CCNL,NL,,Den Haag,,Denneweg 56,,52.084968,4.312706,cinema_context_wkt,historical_place_id,d74e990c88c7ba93d0b91a7f
+CCNL:Perc1359,CCNL,NL,,Maastricht,,Bogaardenstraat 40 B,,50.851875,5.688049,cinema_context_wkt,historical_place_id,3791ead16c231b80aca91bd6
+CCNL:Perc1360,CCNL,NL,,Nijmegen,,Mariënburg 59,,51.844655,5.867286,cinema_context_wkt,historical_place_id,17e92b0c820d25372f96f918
+CCNL:Perc1363,CCNL,NL,,Woudrichem,,Adriaan van Alkmaarstraat 2 A,,51.815056,4.997179,cinema_context_wkt,historical_place_id,a2345b95945c1283d0514833
+CCNL:Perc851,CCNL,NL,,Oude Pekela,,F. Clockstraat 509,,53.10428,7.013071,cinema_context_wkt,historical_place_id,0971ff01a031ef903ac09388
+CCNL:Perc1368,CCNL,NL,,Oude Pekela,,Hendrik Westerstr. 135,,53.102174,7.007997,cinema_context_wkt,historical_place_id,b7c33300848461bb1840c045
+CCNL:Perc1370,CCNL,NL,,Leiden,,Steenstraat 2,,52.163861,4.484455,cinema_context_wkt,historical_place_id,10b7d1f48eb7511c55c192a4
+CCNL:Perc1372,CCNL,NL,,Amsterdam,,Haarlemmerstraat 12 a,,52.37943,4.893838,cinema_context_wkt,historical_place_id,41deea8084cc14c443b07eb3
+CCNL:Perc1373,CCNL,NL,,Amsterdam,,Nieuwe Achtergracht 140-144,,52.362853,4.910293,cinema_context_wkt,historical_place_id,909b3c3b9e7fd18d50982f98
+CCNL:Perc1374,CCNL,NL,,Amsterdam,,Rapenburg 16 b,,52.371716,4.907675,cinema_context_wkt,historical_place_id,838ab2af474c9d938c1b3e97
+CCNL:Perc1375,CCNL,NL,,Amsterdam,,Goudsbloemstraat 86,,52.380682,4.88383,cinema_context_wkt,historical_place_id,f0739e60cb29ccf82a5a4558
+CCNL:Perc1376,CCNL,NL,,Amsterdam,,Kinkerstraat 309-311,,52.364897,4.863416,cinema_context_wkt,historical_place_id,2b6f4a5d17937caac0c0735b
+CCNL:Perc1377,CCNL,NL,,Nijmegen,,Burchtstraat 76,,51.846575,5.86763,cinema_context_wkt,historical_place_id,f155528efce8b35cc84654ff
+CCNL:Perc1378,CCNL,NL,,Nijmegen,,Mariënburg 25,,51.84544,5.86643,cinema_context_wkt,historical_place_id,d1f91577c729b94ee6e8c44c
+CCNL:Perc1379,CCNL,NL,,Tilburg,,Heuvelring 77,,51.556687,5.091106,cinema_context_wkt,historical_place_id,be3c632d51ecadb65d87a622
+CCNL:Perc1382,CCNL,NL,,Heemskerk,,Ruysdaelstraat 5,,52.510149,4.669997,cinema_context_wkt,historical_place_id,7c3b4fd3b134a6f0d752c2e9
+CCNL:Perc1383,CCNL,NL,,Gorinchem,,Westwagenstraat 44,,51.83056,4.97112,cinema_context_wkt,historical_place_id,2ab6d1a0567beecd6eb4f141
+CCNL:Perc1384,CCNL,NL,,Kerkrade,,Patronaatstraat 2 (Spekholzerheide),,50.856305,6.026585,cinema_context_wkt,historical_place_id,840ccfef0a3dbbc1bf09f6c8
+CCNL:Perc1386,CCNL,NL,,Den Helder,,Spoorstraat,,52.95973,4.76333,cinema_context_wkt,historical_place_id,
+CCNL:Perc1387,CCNL,NL,,Den Helder,,Vlamingstraat 69,,52.962041,4.765142,cinema_context_wkt,historical_place_id,bbed2bd0bcdab0c96368e0ba
+CCNL:Perc1388,CCNL,NL,,Delfzijl,,Molenberg 17,,53.330431,6.926014,cinema_context_wkt,historical_place_id,55cefb747838a7c464b3d663
+CCNL:Perc757,CCNL,NL,,Medemblik,,Nieuwstraat 34,,52.7725,5.10651,cinema_context_wkt,historical_place_id,63b2f4a2ec516efa2d0517a4
+CCNL:Perc1390,CCNL,NL,,Tiel,,Agnietenstraat 2,,51.885644,5.435662,cinema_context_wkt,historical_place_id,2b52c79a75dad247312073a8
+CCNL:Perc1393,CCNL,NL,,Uden,,Wilhelminastraat 3,,51.655251,5.610208,cinema_context_wkt,historical_place_id,f7f8debe0fdab2ea958089a8
+CCNL:Perc1394,CCNL,NL,,Boxtel,,Prins Bernhardstraat 27,,51.589054,5.320145,cinema_context_wkt,historical_place_id,023518b900d856b399e08822
+CCNL:Perc303,CCNL,NL,,Boxtel,,Kloosterstraat 7,,51.588865,5.320543,cinema_context_wkt,historical_place_id,53de45f689e8b551489d5278
+CCNL:Perc1398,CCNL,NL,,Anna Paulowna (NH),,Molenvaart 253,,52.868781,4.81366,cinema_context_wkt,historical_place_id,0b231522bde84678319277d8
+CCNL:Perc1401,CCNL,NL,,Beek (L),,Markt 6,,50.94061,5.795576,cinema_context_wkt,historical_place_id,ad55f6b534764c11ecb0beae
+CCNL:Perc1403,CCNL,NL,,Bodegraven,,Van Tolstraat 2,,52.084237,4.746768,cinema_context_wkt,historical_place_id,14ab7402ab2970b2b1b580ce
+CCNL:Perc1404,CCNL,NL,,Borne (O),,Deldenerstraat 150,,52.26607,6.7797,cinema_context_wkt,historical_place_id,b72578bdf259007a2b64cae1
+CCNL:Perc1409,CCNL,NL,,Dinxperlo (Gld),,Hogestraat 36,,51.862096,6.487862,cinema_context_wkt,historical_place_id,29845f7b79ad14fefaa8595d
+CCNL:Perc1410,CCNL,NL,,Doesburg,,Kerkstraat 11,,52.014796,6.135403,cinema_context_wkt,historical_place_id,24f7c9271034fd2c915f84f7
+CCNL:Perc1411,CCNL,NL,,Doetinchem,,Korte Heezenstraat 8,,51.965553,6.289742,cinema_context_wkt,historical_place_id,1f2ed5663925ce201383b0a3
+CCNL:Perc1412,CCNL,NL,,Dordrecht,,St. Jorisweg 76,,51.813646,4.676181,cinema_context_wkt,historical_place_id,f047734b70ea23dfbe72e905
+CCNL:Perc1413,CCNL,NL,,Terborg,,St. Jorisplein 11,,51.920086,6.361138,cinema_context_wkt,historical_place_id,045cffea7ab342163ac3be8c
+CCNL:Perc1414,CCNL,NL,,Gilze,,Kerkstraat 104,,51.540369,4.941023,cinema_context_wkt,historical_place_id,b617581d770d4e6460106ee5
+CCNL:Perc1415,CCNL,NL,,Gilze,,Kerkstraat 300,,51.539568,4.942018,cinema_context_wkt,historical_place_id,de73a78ca566478d57b791c3
+CCNL:Perc1416,CCNL,NL,,Groenlo,,Kerkstraat A.207a (nr. 4 sinds 1956),,52.041399,6.615238,cinema_context_wkt,historical_place_id,8bcf482ebdacab57476a4f29
+CCNL:Perc1418,CCNL,NL,,Alkmaar,,Doelenveld 1,,52.632875,4.74762,cinema_context_wkt,historical_place_id,ed0c9499b9318b70ffc0477f
+CCNL:Perc1419,CCNL,NL,,Zwolle,,Gasthuisplein 8,,52.512004,6.095598,cinema_context_wkt,historical_place_id,1709e94d6daa317811bedc29
+CCNL:Perc1421,CCNL,NL,,Eindhoven,,Stratumseind 32,,51.436494,5.481354,cinema_context_wkt,historical_place_id,b147f2056d50b31b2efb8eb4
+CCNL:Perc1422,CCNL,NL,,Hilversum,,Stationstraat 1,,52.227137,5.180526,cinema_context_wkt,historical_place_id,85d9d1ca117ee1f724ec0ea4
+CCNL:Perc1423,CCNL,NL,,Amstelveen,,Uilenstede 106,,52.320372,4.874389,cinema_context_wkt,historical_place_id,72d01913a746666b4b677a5a
+CCNL:Perc1426,CCNL,NL,,Enschede,,Colosseum 60,,52.238149,6.835419,cinema_context_wkt,historical_place_id,b326d1f3d69d967ee2262daf
+CCNL:Perc1427,CCNL,NL,,Apeldoorn,,Nieuwstraat 377,,52.215526,5.958895,cinema_context_wkt,historical_place_id,f6fc5bd63901b8da9cf72ed1
+CCNL:Perc1428,CCNL,NL,,Amsterdam,,Arena Boulevard,,52.312503,4.944744,cinema_context_wkt,historical_place_id,
+CCNL:Perc1429,CCNL,NL,,Ede,,Laan der Verenigde Naties 150,,52.015834,5.648077,cinema_context_wkt,historical_place_id,fba6a4b97cd10cb15dc0f23c
+CCNL:Perc1430,CCNL,NL,,Deventer,,Roggestraat,,52.252539,6.161562,cinema_context_wkt,historical_place_id,
+CCNL:Perc1431,CCNL,NL,,Vlissingen,,Spuikomweg 1,,51.444861,3.569259,cinema_context_wkt,historical_place_id,c8a71be4b75e38cef46e103a
+CCNL:Perc1434,CCNL,NL,,Rijswijk (NH),,Oranjelaan 2,,52.056701,4.338551,cinema_context_wkt,historical_place_id,d938f0949c56f2061cc91c59
+CCNL:Perc1435,CCNL,NL,,Den Haag,,Leidsestraatweg 15,,52.096738,4.345095,cinema_context_wkt,historical_place_id,722599edcfab601247f566fd
+CCNL:Perc1436,CCNL,NL,,Zoetermeer,,Oostwaarts 70,,52.061535,4.493745,cinema_context_wkt,historical_place_id,f64f4812326070fea84a8b76
+CCNL:Perc1437,CCNL,NL,,Den Haag,,President Kennedylaan 5,,52.089219,4.281904,cinema_context_wkt,historical_place_id,126b334081e991441b94fefa
+CCNL:Perc1438,CCNL,NL,,Doetinchem,,Hofstraat 155,,51.968069,6.287338,cinema_context_wkt,historical_place_id,10bd5d79c0b2acd677d380ba
+CCNL:Perc1439,CCNL,NL,,Schiedam,,Nieuwstraat 12,,51.916939,4.398122,cinema_context_wkt,historical_place_id,a6acb0ff2863dde2d45d0af7
+CCNL:Perc1440,CCNL,NL,,Bussum,,Molenlaan 11,,52.276184,5.166575,cinema_context_wkt,historical_place_id,8b6a4b2515aefad7a6fd0f4a
+CCNL:Perc1441,CCNL,NL,,Helmond,,F.J. van Thielpark 5,,51.477905,5.650955,cinema_context_wkt,historical_place_id,8a5aa7126579fd7678df9fbb
+CCNL:Perc1442,CCNL,NL,,Amsterdam,,Vijzelstraat 15,,52.366376,4.893425,cinema_context_wkt,historical_place_id,206f0bbfc675275ac1edf135
+CCNL:Perc1444,CCNL,NL,,Huizen (NH),,Plein 2000 5,,52.298942,5.242074,cinema_context_wkt,historical_place_id,cf942a8c6600e1caa07945a3
+CCNL:Perc1445,CCNL,NL,,IJsselstein,,Overtoom 3,,52.017833,5.040581,cinema_context_wkt,historical_place_id,cce8fda4dc2f16365dcf6a29
+CCNL:Perc1446,CCNL,NL,,Arnhem,,Willemsplein 1,,51.984312,5.90536,cinema_context_wkt,historical_place_id,4046551afd6f050affd4ef8e
+CCNL:Perc1447,CCNL,NL,,Venlo,,Vleesstraat 45,,51.368891,6.168408,cinema_context_wkt,historical_place_id,8e7fc281e8f078834965fdbe
+CCNL:Perc1448,CCNL,NL,,Alkmaar,,Verdronkenoord 12,,52.628656,4.754131,cinema_context_wkt,historical_place_id,3ea8b5318d1b70980e13b26d
+CCNL:Perc1449,CCNL,NL,,Arnhem,,Kortestraat 5,,51.981144,5.905285,cinema_context_wkt,historical_place_id,97221d8f46eaecba469ef2c3
+CCNL:Perc1450,CCNL,NL,,Helmond,,F.J. van Thielpark 6,,51.477976,5.650455,cinema_context_wkt,historical_place_id,577479e184252a5fc34935a4
+CCNL:Perc1452,CCNL,NL,,Maastricht,,St. Bernardusstraat 13,,50.846296,5.694187,cinema_context_wkt,historical_place_id,52f118d24396c03368f6f5d2
+CCNL:cc5c8bcfdbdd346,CCNL,NL,,Sittard,,Rijksweg Zuid 271,,50.985014,5.846298,cinema_context_wkt,historical_place_id,534409df0b38a342cdc5c9db
+CCNL:Perc1454,CCNL,NL,,Drachten (Smallingerland),,Noorderdwarsstraat 25,,53.10793,6.107638,cinema_context_wkt,historical_place_id,9687e5af61bb5a11a78414ba
+CCNL:Perc1455,CCNL,NL,,Enschede,,Haverstraat 37,,52.220658,6.896689,cinema_context_wkt,historical_place_id,8f3af33d17e43d4acbe0f42c
+CCNL:Perc1456,CCNL,NL,,Enschede,,Oude Markt 11,,52.22075,6.895217,cinema_context_wkt,historical_place_id,a1f7dbb778088d755537fc49
+CCNL:Perc1457,CCNL,NL,,Beverwijk,,Stationsplein 49,,52.477812,4.653757,cinema_context_wkt,historical_place_id,7ff0228360e8292748a0aae2
+CCNL:Perc1458,CCNL,NL,,Tilburg,,Louis Bouwmeesterplein 1,,51.554193,5.082264,cinema_context_wkt,historical_place_id,b4c8bf1e4ab703935366d9ad
+CCNL:Perc1459,CCNL,NL,,Rotterdam,,Kieboomplein 501,,51.896851,4.521907,cinema_context_wkt,historical_place_id,7a8ea906dc3d868b63e7d6b3
+CCNL:Perc1461,CCNL,NL,,Malden (Gld.),,Kerkplein 2,,51.780738,5.850683,cinema_context_wkt,historical_place_id,eb0cf199f8c102ef10990659
+CCNL:Perc1463,CCNL,NL,,Zevenaar,,Markt 8,,51.926479,6.075482,cinema_context_wkt,historical_place_id,1a05a0ce0c514a504e91af8b
+CCNL:Perc1464,CCNL,NL,,Leiden,,Vrouwenkerksteeg 10,,52.16117,4.489065,cinema_context_wkt,historical_place_id,92eceb07b3f437f745ca2430
+CCNL:Perc1466,CCNL,NL,,Amsterdam,,Vondelpark 3,,52.360906,4.874951,cinema_context_wkt,historical_place_id,170dffcd9b0ad7833b8abb48
+CCNL:Perc1467,CCNL,NL,,Hoorn,,Korte Achterstraat 2A,,52.641705,5.060337,cinema_context_wkt,historical_place_id,74e8502dbbe1a754bad6ba7d
+CCNL:Perc1468,CCNL,NL,,Den Helder,,Binnenhaven 2A,,52.95619,4.77299,cinema_context_wkt,historical_place_id,19683f8da0436377799fab33
+CCNL:Perc1469,CCNL,NL,,Den Helder,,Willemsoord 51,,52.960662,4.768578,cinema_context_wkt,historical_place_id,5120b98e76205199fe8ece3c
+CCNL:Perc1472,CCNL,NL,,Hengelo,,Beekstraat 41,,52.264292,6.791408,cinema_context_wkt,historical_place_id,1d8317b9fef06c3bdfc1d581
+CCNL:Perc1473,CCNL,NL,,Nijmegen,,Mariënburg 38-39,,51.844929,5.867192,cinema_context_wkt,historical_place_id,4177a0e1d7e7b6bb462fcfe3
+CCNL:Perc1474,CCNL,NL,,Maastricht,,Begijnenstraat 11-13,,50.845117,5.693047,cinema_context_wkt,historical_place_id,9bffbeeaf60697622e057e85
+CCNL:Perc1475,CCNL,NL,,Maastricht,,St. Servaasklooster 25,,50.848219,5.686722,cinema_context_wkt,historical_place_id,fb2bec381995e40511af96fe
+CCNL:Perc1476,CCNL,NL,,Maastricht,,Lage Barakken 22,,50.848263,5.701685,cinema_context_wkt,historical_place_id,b8ee682603b9b26d186307ee
+CCNL:Perc1478,CCNL,NL,,Maastricht,,Capucijnengang 3,,50.851545,5.688003,cinema_context_wkt,historical_place_id,a9093552ac941a59420397ed
+CCNL:Perc1479,CCNL,NL,,Woerden,,Frederik Hendriklaan 18,,52.089894,4.901103,cinema_context_wkt,historical_place_id,9791c9584a3451cc98f75d64
+CCNL:id1115108479033,CCNL,NL,,Rotterdam,,Goudseweg 120,,51.927115,4.490731,cinema_context_wkt,historical_place_id,2f4cb522afa84fcf345c1662
+CCNL:id1114084252705,CCNL,NL,,Rotterdam,,Coolsingel,,51.923769,4.478984,cinema_context_wkt,historical_place_id,
+CCNL:id1116412921342,CCNL,NL,,Rotterdam,,Mathenesserplein 38,,51.917201,4.445788,cinema_context_wkt,historical_place_id,a16ce9466bcacafee4a594ac
+CCNL:id1119264807405,CCNL,NL,,Rotterdam,,Oranjeboomstraat 261,,51.90697,4.50858,cinema_context_wkt,historical_place_id,a54afb582766325907b9e75c
+CCNL:id1121458801051,CCNL,NL,,Rotterdam,,Goudseweg 130-132,,51.927115,4.490731,cinema_context_wkt,historical_place_id,907089554aef4a645ccfe66d
+CCNL:id1122292865348,CCNL,NL,,Rotterdam,,Aert van Nesstraat,,51.920211,4.474126,cinema_context_wkt,historical_place_id,
+CCNL:id1124104777020,CCNL,NL,,Rotterdam,,Korte Hoogstraat 28 B,,51.919226,4.482343,cinema_context_wkt,historical_place_id,ee76ba7ba36470f5768fa5d7
+CCNL:Perc905,CCNL,NL,,Rotterdam,,Stationsplein 12,,51.923693,4.470229,cinema_context_wkt,historical_place_id,58dadc841ed7a44980275d5b
+CCNL:id1129342239024,CCNL,NL,,Utrecht,,Kruisstraat 1,,52.093671,5.129388,cinema_context_wkt,historical_place_id,d9f13a57fae1e8f3457c7fe3
+CCNL:id1129220261408,CCNL,NL,,Amsterdam,,Rozengracht 133,,52.372785,4.878773,cinema_context_wkt,historical_place_id,4b041a51676ab007611b8f9b
+CCNL:id1131978723042,CCNL,NL,,Rotterdam,,Stationsplein 10,,51.923693,4.470229,cinema_context_wkt,historical_place_id,d11ea6eefd19b72b1f0f3fcc
+CCNL:id1139991286377,CCNL,NL,,Groningen,,Lutkenieuwstraat 13,,53.217439,6.561238,cinema_context_wkt,historical_place_id,7fc3391c4ae335c0cd67395e
+CCNL:id1124916335678,CCNL,NL,,Den Bosch,,Boschdijkstraat 45,,51.695494,5.297672,cinema_context_wkt,historical_place_id,0f9f55b9c1aa6f41d8e03140
+CCNL:id1124916332278,CCNL,NL,,Utrecht,,Tolsteegbrug 1,,52.081678,5.124184,cinema_context_wkt,historical_place_id,e5395f105a0bcc7f0962a3ae
+CCNL:id1124919232663,CCNL,NL,,Hoofddorp (NH),,Cor van der Meerstraat 4,,52.301468,4.689481,cinema_context_wkt,historical_place_id,ad888cf9e89331f6f97e26bd
+CCNL:id1124923178085,CCNL,NL,,Hoofddorp (NH),,Raadhuisplein,,52.300746,4.696992,cinema_context_wkt,historical_place_id,
+CCNL:id1129070727431,CCNL,NL,,Terneuzen,,Markt 2,,51.336561,3.828103,cinema_context_wkt,historical_place_id,c7d4e46a903e5038137130f7
+CCNL:id1134343520650,CCNL,NL,,Amsterdam,,1e Constantijn Huygensstraat 20,,52.364707,4.873501,cinema_context_wkt,historical_place_id,925be742b39f79a2fe48550b
+CCNL:id1138624736482,CCNL,NL,,Alkmaar,,Laat 26,,52.628624,4.751818,cinema_context_wkt,historical_place_id,e739a1e8870df42ae7030424
+CCNL:Perc1643,CCNL,NL,,Dordrecht,,Groenmarkt 65,,51.814857,4.665996,cinema_context_wkt,historical_place_id,2d55c00beb6475d4fb6c8272
+CCNL:id1140184964282,CCNL,NL,,Helden-Panningen (L),,--,,51.328807,5.979312,cinema_context_wkt,historical_place_id,
+CCNL:id1140186500692,CCNL,NL,,Nijmegen,,Graafscheweg 35,,51.840557,5.856423,cinema_context_wkt,historical_place_id,19e90dda76080c823489a9a5
+CCNL:id1245879952707,CCNL,NL,,Gorinchem,,Nieuwstad 3,,51.829078,4.970826,cinema_context_wkt,historical_place_id,aa0d3f6f294a348ff89db319
+CCNL:id1141856807234,CCNL,NL,,Dordrecht,,Steegoversloot 37,,51.815678,4.670516,cinema_context_wkt,historical_place_id,67f9664cb3157ac91d16d7fa
+CCNL:id1146132689976,CCNL,NL,,Brunssum,,Treebeekplein (Treebeek),,50.935321,5.948711,cinema_context_wkt,historical_place_id,
+CCNL:id1146134841773,CCNL,NL,,Brunssum,,- -,,50.950451,5.970583,cinema_context_wkt,historical_place_id,
+CCNL:id1197157286173,CCNL,NL,,Roermond,,Munsterplein 56,,51.194,5.989793,cinema_context_wkt,historical_place_id,0d3d933ee1473244b6c8ab67
+CCNL:id1146255592356,CCNL,NL,,Kerkrade,,Grupellostraat,,50.863887,6.064113,cinema_context_wkt,historical_place_id,
+CCNL:id1146753133104,CCNL,NL,,Delft,,Vesteplein 5,,52.008623,4.362716,cinema_context_wkt,historical_place_id,7c099ba0c55122d27400412e
+CCNL:id1146753892400,CCNL,NL,,Groningen,,Boumaboulevard 53,,53.20606,6.589637,cinema_context_wkt,historical_place_id,dcb22629761a4ab9e605a174
+CCNL:id1149326768097,CCNL,NL,,Emmen,,Westeinde 70,,52.787933,6.887784,cinema_context_wkt,historical_place_id,ab39a991fb3d82a8cf9cbfce
+CCNL:id1152464091779,CCNL,NL,,Alphen aan den Rijn,,Rijnplein 1-3,,52.129431,4.662164,cinema_context_wkt,historical_place_id,541c2c7c29b114fa638ee7e1
+CCNL:id1152465426771,CCNL,NL,,Hoogezand Sappemeer (Gr),,Gorecht Oost 70,,53.154562,6.755528,cinema_context_wkt,historical_place_id,696e729c5c62dc7dcdc690df
+CCNL:id1157469803688,CCNL,NL,,Amsterdam,,Paulus Potterstraat 13,,52.358231,4.879574,cinema_context_wkt,historical_place_id,f575c34174c98f1cd8f51b57
+CCNL:Perc1808,CCNL,NL,,Zierikzee,,Lange Nobelstraat 2,,51.651067,3.920171,cinema_context_wkt,historical_place_id,eccf54926be7da13da0c5e67
+CCNL:id1168190311633,CCNL,NL,,Roosendaal,,Markt 56,,51.533202,4.45421,cinema_context_wkt,historical_place_id,3e2d92a77e395d905ea15862
+CCNL:id1167129263177,CCNL,NL,,Schagen,,Grotewallerweg 2,,52.782423,4.808431,cinema_context_wkt,historical_place_id,adab6cf251619a1cf8a7eaa0
+CCNL:id1168024399680,CCNL,NL,,Amsterdam,,Jodenbreestraat 8-14,,52.369353,4.901479,cinema_context_wkt,historical_place_id,bd803eadc3145eb94a378be8
+CCNL:id1188254648895,CCNL,NL,,Schagen,,Landbouwstraat,,52.785744,4.802871,cinema_context_wkt,historical_place_id,
+CCNL:id1190376271258,CCNL,NL,,Amsterdam,,Pazzanistraat 13,,52.386237,4.87359,cinema_context_wkt,historical_place_id,311cc4eea0f3463c9c71aa27
+CCNL:id1190996254883,CCNL,NL,,Oldenzaal,,Kortestraat,,52.311499,6.926572,cinema_context_wkt,historical_place_id,
+CCNL:id1138924897238,CCNL,NL,,Zandvoort,,Dr. Joh. G. Mezgerstraat,,52.37826,4.530496,cinema_context_wkt,historical_place_id,
+CCNL:id1195851235404,CCNL,NL,,Ede,,Nieuweweg 54,,52.031884,5.554256,cinema_context_wkt,historical_place_id,5faa9b23908d8e731b2c0eb1
+CCNL:id1196684351513,CCNL,NL,,Tilburg,,Pieter Vreedeplein 174,,51.557931,5.088026,cinema_context_wkt,historical_place_id,48daf502982cb50f5e769ab7
+CCNL:id1197158886804,CCNL,NL,,Weert,,Dries,,51.248094,5.702184,cinema_context_wkt,historical_place_id,
+CCNL:id1197159717059,CCNL,NL,,Roermond,,Markt 27,,51.196185,5.985487,cinema_context_wkt,historical_place_id,c52a24991062685832ef2d03
+CCNL:id1207831202858,CCNL,NL,,Den Haag,,Spuimarkt,,52.077158,4.315611,cinema_context_wkt,historical_place_id,
+CCNL:id1207833041137,CCNL,NL,,Helden-Panningen (L),,Raadhuisplein 6 (Panningen),,51.328218,5.980738,cinema_context_wkt,historical_place_id,f2bf77687c27c85c75eada73
+CCNL:id1207833635644,CCNL,NL,,Goes,,Da Vinciplein 2,,51.490699,3.873074,cinema_context_wkt,historical_place_id,7d27b2436a5b08ff1bf76939
+CCNL:id1219230895412,CCNL,NL,,Hilversum,,Groest 101a,,52.224591,5.177467,cinema_context_wkt,historical_place_id,9d5bcff2ef31aad93d8016dd
+CCNL:id1215958534541,CCNL,NL,,Hilversum,,Herenplein 5,,52.223674,5.176213,cinema_context_wkt,historical_place_id,ef5a55da45baded5f1155079
+CCNL:id1216469252719,CCNL,NL,,Tholen (Zeeland),,Visstraat 14,,51.531783,4.222684,cinema_context_wkt,historical_place_id,57a06406768539d461ea7fc7
+CCNL:id1224774919612,CCNL,NL,,Almelo,,Amaliaplein,,52.211072,6.395824,cinema_context_wkt,historical_place_id,
+CCNL:Perc1603,CCNL,NL,,Alphen aan den Rijn,,Van Boetzelaerstraat 48,,52.128898,4.665668,cinema_context_wkt,historical_place_id,3f30c7bde1ced66f9fd1f2ac
+CCNL:id1237233392584,CCNL,NL,,Brielle,,Turfkade 10,,51.90109,4.165315,cinema_context_wkt,historical_place_id,6b2a38190cb41282fc07c221
+CCNL:id1249382292159,CCNL,NL,,Alblasserdam,,Haven 4,,51.860987,4.657729,cinema_context_wkt,historical_place_id,9e0ce13479ca89dec9c91fb0
+CCNL:id1251124419992,CCNL,NL,,Zutphen,,Dreef 8,,52.147419,6.194585,cinema_context_wkt,historical_place_id,f91f803fa91e3859fd41136c
+CCNL:Perc1339,CCNL,NL,,Venray,,Henseniusstraat 13,,51.523949,5.97502,cinema_context_wkt,historical_place_id,a07f2569356e028f8d6e742e
+CCNL:id1264467179095,CCNL,NL,,Schiedam,,Tuinlaan 112,,51.91348,4.40145,cinema_context_wkt,historical_place_id,9e48cf72bc3f02553f9e6d09
+CCNL:id1264533080088,CCNL,NL,,Bergen (NH),,Eeuwigelaan 7,,52.667449,4.688756,cinema_context_wkt,historical_place_id,2a392a2f7a4a812d823313a8
+CCNL:id1270554617652,CCNL,NL,,Woerden,,Rosmolenlaan 1,,52.075983,4.884146,cinema_context_wkt,historical_place_id,ca689d14421196eedc79114f
+CCNL:id1270557913254,CCNL,NL,,Hardenberg,,Badhuisplein 3,,52.577451,6.617422,cinema_context_wkt,historical_place_id,3e0a226f3e577ef156a03309
+CCNL:id1270569557791,CCNL,NL,,Roermond,,Kazerneplein 4,,51.19602,5.986484,cinema_context_wkt,historical_place_id,316f092c9825a7542a8cabbe
+CCNL:id1270571498640,CCNL,NL,,Enschede,,Bolwerkstraat 2,,52.221464,6.895304,cinema_context_wkt,historical_place_id,a24a4c5ba435b796c3dad395
+CCNL:id1270598089444,CCNL,NL,,Etten-Leur,,Binnentuin 2,,51.569786,4.634379,cinema_context_wkt,historical_place_id,5bcedf5c170dc8c0021bdbef
+CCNL:id1270839044988,CCNL,NL,,Amsterdam,,Timorplein 62,,52.365292,4.935468,cinema_context_wkt,historical_place_id,5963dc9828403de088f52e0e
+CCNL:id1271348046573,CCNL,NL,,Enkhuizen,,Westerstraat 173,,52.702656,5.283039,cinema_context_wkt,historical_place_id,04370ddbb6f482b165b77205
+CCNL:id1272234208368,CCNL,NL,,Breda,,Chasséveld 15,,51.589484,4.78528,cinema_context_wkt,historical_place_id,cb11e20455ee221b86334c61
+CCNL:id1272893679917,CCNL,NL,,Terneuzen,,Nieuwstraat 41,,51.339176,3.8241,cinema_context_wkt,historical_place_id,5126dad7ef1e8a0d31e21be3
+CCNL:id1275989740614,CCNL,NL,,Goirle (NB),,Dorpsstraat 1,,51.52374,5.065821,cinema_context_wkt,historical_place_id,dc42cad332f5ca52add00d53
+CCNL:id1277195358879,CCNL,NL,,Zaandam,,Hermitage 140,,52.437839,4.81604,cinema_context_wkt,historical_place_id,2a6acbce8447195f4395abf6
+CCNL:id1278337083779,CCNL,NL,,Katwijk aan Zee,,Badstraat 36,,52.205005,4.396347,cinema_context_wkt,historical_place_id,b6db184e6e0564b5baa9380f
+CCNL:id1278412119490,CCNL,NL,,Oss,,Spoorlaan 23,,51.765087,5.529135,cinema_context_wkt,historical_place_id,52a4d2984b3499a196352bfc
+CCNL:id1278967399143,CCNL,NL,,Houten,,Onderdoor 4,,52.034556,5.16934,cinema_context_wkt,historical_place_id,98386c6e95573c499880d109
+CCNL:id1288465753941,CCNL,NL,,Rotterdam,,Otto Reuchlinweg 996,,51.904997,4.487188,cinema_context_wkt,historical_place_id,31eb99ac78bd9b0131658344
+CCNL:cc5c8a2a28660eb,CCNL,NL,,Haarlem,,Zijlvest 41-43,,52.3817341,4.6285998,cinema_context_wkt,historical_place_id,33b06baa91b7bdc6eed4e72c
+CCNL:id1317987476486,CCNL,NL,,Rotterdam,,Haringvliet 68,,51.919877,4.495937,cinema_context_wkt,historical_place_id,25b02d02a66940633714e417
+CCNL:id1317987486066,CCNL,NL,,Rotterdam,,Goudsestraat,,51.92793,4.4861,cinema_context_wkt,historical_place_id,
+CCNL:Perc548,CCNL,NL,,Haarlem,,Schoterweg 49 D,,52.392099,4.640561,cinema_context_wkt,historical_place_id,8e5466fd9fff703afce15978
+CCNL:id1350861222291,CCNL,NL,,Amersfoort,,Lieve Vrouwestraat 13,,52.155484,5.388251,cinema_context_wkt,historical_place_id,af4f98c7f523900dc3d2a6ed
+CCNL:id1353364137422,CCNL,NL,,Deventer,,Boreelplein 36,,52.25278,6.16651,cinema_context_wkt,historical_place_id,7f1b83b665ffcda53bbeda1d
+CCNL:id1358002073795,CCNL,NL,,Amersfoort,,Eemplein 2,,52.1596,5.381726,cinema_context_wkt,historical_place_id,7dc28cd80f4c5391203346ad
+CCNL:id1358025843657,CCNL,NL,,Tilburg,,Olympiaplein 2,,51.539439,5.075952,cinema_context_wkt,historical_place_id,d4a61f2121298ec44241280f
+CCNL:id1360156228354,CCNL,NL,,Amersfoort,,Valkestraat 14,,52.1554099,5.390746,cinema_context_wkt,historical_place_id,3fc97a128b3b5759aa632f86
+CCNL:id1365781936419,CCNL,NL,,Leeuwarden,,Wilhelminaplein 92,,53.199617,5.795163,cinema_context_wkt,historical_place_id,c114c3e0d63fef65e9c7623e
+CCNL:id1377906914963,CCNL,NL,,Eindhoven,,Kastanjelaan 500,,51.445807,5.454377,cinema_context_wkt,historical_place_id,066952aa930b97992f003d8e
+CCNL:id1396435703031,CCNL,NL,,Amsterdam,,IJpromenade 1,,52.3842029,4.9006527,cinema_context_wkt,historical_place_id,7fd9fe37d29899a29cedc7f7
+CCNL:id1405416311596,CCNL,NL,,Hoorn,,Westfriese Parkweg 3,,52.651579,5.039313,cinema_context_wkt,historical_place_id,666db94e25b4fb2a39929827
+CCNL:id1405416298001,CCNL,NL,,Hoorn,,Krententuin 25,,52.635432,5.062792,cinema_context_wkt,historical_place_id,f02ac94820767de41d33131c
+CCNL:id1405420470204,CCNL,NL,,Helmond,,Cacaokade 1,,51.473307,5.654658,cinema_context_wkt,historical_place_id,39caa4626d9bd601909cf5aa
+CCNL:id1416184216166,CCNL,NL,,Amsterdam,,Hannie Dankbaarpassage 12,,52.366444,4.867636,cinema_context_wkt,historical_place_id,68b58c3d5c0ba18ffd33d08f
+CCNL:id1416185422441,CCNL,NL,,Hilversum,,Langgewenst 20,,52.22769,5.178458,cinema_context_wkt,historical_place_id,05e341eb16bdd4ba1170286e
+CCNL:id1478883087011,CCNL,NL,,Harderwijk,,Hoofdweg 2,,52.344813,5.626359,cinema_context_wkt,historical_place_id,fea83e92f207a9bb37b82111
+CCNL:id1478885009093,CCNL,NL,,Amsterdam,,Aambeeldstraat 24,,52.383406,4.928919,cinema_context_wkt,historical_place_id,2a03d3863d86077d003536cf
+CCNL:id1464192892089,CCNL,NL,,Breda,,Tolbrugstraat 24,,51.588341,4.772101,cinema_context_wkt,historical_place_id,d2a427d5dd1a036d6d30961e
+CCNL:Perc222,CCNL,NL,,Apeldoorn,,Stationsstraat 88,,52.209726,5.968473,cinema_context_wkt,historical_place_id,e5c36abb67112cb5d65e2e1a
+CCNL:id1478887843149,CCNL,NL,,Bergen op Zoom,,Burgemeester Van de Laarstraat 25,,51.489964,4.27514,cinema_context_wkt,historical_place_id,90aae9a825a8635984e5d636
+CCNL:id1442532734064,CCNL,NL,,Utrecht,,Berlijnplein 100,,52.097266,5.068536,cinema_context_wkt,historical_place_id,fb55b43ecc6916bcf413bb76
+CCNL:id1457001369150,CCNL,NL,,Arnhem,,Oude Stationsstraat 20,,51.984183,5.904467,cinema_context_wkt,historical_place_id,fcc1735de645db4ea487b6cc
+CCNL:id1478910406070,CCNL,NL,,Dordrecht,,Lijnbaan 200,,51.815606,4.681737,cinema_context_wkt,historical_place_id,2d814a2b04f1ddeebf4e2b66
+CCNL:id1429365696633,CCNL,NL,,Enkhuizen,,Kaasmarkt 9,,52.705126,5.293852,cinema_context_wkt,historical_place_id,d68af4d083be9ffa56476c57
+CCNL:cc5bd06e668da8f,CCNL,NL,,Amsterdam,,Kerkstraat 311,,52.3625889,4.8931961,cinema_context_wkt,historical_place_id,786958eebf5f21ca5b27ea54
+CCNL:cc5bd05f86dcdf3,CCNL,NL,,Amsterdam,,Haarlemmerweg 201,,52.3852758,4.8682022,cinema_context_wkt,historical_place_id,927e70cb13abc75a2dcf2083
+CCNL:cc5c90bb10ea3bb,CCNL,NL,,Alkmaar,,Pettemerstraat 1,,52.63758,4.74979,cinema_context_wkt,historical_place_id,87cdbc4ad69a9c8948388443
+CCNL:cc5cd419e0b6dae,CCNL,NL,,Maastricht,,Bassin 88,,50.8567063,5.6891278,cinema_context_wkt,historical_place_id,42ec76497c32f3e4d37c1397
+CCNL:cc5cdbc66386539,CCNL,NL,,Breda,,Bavelseparklaan 4,,51.5801,4.834837,cinema_context_wkt,historical_place_id,91a72aeaf20bdc25196f68ef
+CCNL:cc5c8bc0c30f9cb,CCNL,NL,,Bussum,,Brediusweg 1,,52.280326,5.163115,cinema_context_wkt,historical_place_id,59981b24dfc1049508f3e31b
+CCNL:cc5cdbcd57afefb,CCNL,NL,,Alkmaar,,Pettemerstraat 3,,52.6375658,4.7480353,cinema_context_wkt,historical_place_id,4e6932d2cac989722aa769cc
+CCNL:cc5cd421dc92ba4,CCNL,NL,,Hoofddorp,,Raadhuisplein 12,,52.3018141,4.6954241,cinema_context_wkt,historical_place_id,c34cce007a282366ac9c7fd0

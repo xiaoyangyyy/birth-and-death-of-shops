@@ -1,0 +1,733 @@
+establishment_id,location_id,source,source_id,operator_id,name,brand,brand_id,category_code,category_raw,first_observed,last_observed,identity_basis
+SLV:00152a1791096c229191c8ae,SLV:00152a1791096c229191c8ae,SLV,102102,,DOONBERG CASTLE,,,16,historical_licensed_hotel_or_pub,1900,1916,name_location_suburb_candidate
+SLV:00aa46c99dfe9c1d6bd5aa36,SLV:L:e121dd467defc619e2ee295e,SLV,110863,,PRINCE ALFRED,,,16,historical_licensed_hotel_or_pub,1901,1926-10,name_location_suburb_candidate
+SLV:00def89205ddae96f3d68bbc,SLV:00def89205ddae96f3d68bbc,SLV,103354,,EXPLORATION,,,16,historical_licensed_hotel_or_pub,1903-04,1912-12,name_location_suburb_candidate
+SLV:014ed7cb0e9ac2536f35ad2a,SLV:014ed7cb0e9ac2536f35ad2a,SLV,99332,,BUCKINGHAM,,,16,historical_licensed_hotel_or_pub,1902,1914,name_location_suburb_candidate
+SLV:01a01ac1f6268525e30b00c5,SLV:01a01ac1f6268525e30b00c5,SLV,117484,,WATERMAN'S ARMS,,,16,historical_licensed_hotel_or_pub,1902-02,1924-12,name_location_suburb_candidate
+SLV:01cbcc2db531d878b8952b18,SLV:L:d6474eb4c18eeea9c0e6b302,SLV,111862,,RAILWAY CLUB,,,16,historical_licensed_hotel_or_pub,1901,1914,name_location_suburb_candidate
+SLV:01d436866d2b0df9128fe3ba,SLV:01d436866d2b0df9128fe3ba,SLV,112465,,ROBERT BURNS,,,16,historical_licensed_hotel_or_pub,1902,1904,name_location_suburb_candidate
+SLV:02168375cb9f349dff4e92bd,SLV:02168375cb9f349dff4e92bd,SLV,105160,,GREENVALE,,,16,historical_licensed_hotel_or_pub,1905,1913,name_location_suburb_candidate
+SLV:0253239b13762c8aa06a407f,SLV:0253239b13762c8aa06a407f,SLV,113478,,ROYAL GEORGE,,,16,historical_licensed_hotel_or_pub,1900,1920,name_location_suburb_candidate
+SLV:026b1ac360a98abe6bce6a5c,SLV:L:58c188dfe813ad2503c5b717,SLV,115332,,STATION,,,16,historical_licensed_hotel_or_pub,1929,1936-06,name_location_suburb_candidate
+SLV:02a440b3aa5a7ef9811411ce,SLV:L:6751f49f7b2c530962370901,SLV,97337,,ANCHOR & HOPE,,,16,historical_licensed_hotel_or_pub,1904-09,1904-09,name_location_suburb_candidate
+SLV:02c6f8b0620691b446734772,SLV:02c6f8b0620691b446734772,SLV,101069,,COMMERCIAL,,,16,historical_licensed_hotel_or_pub,1900,1921,name_location_suburb_candidate
+SLV:032fc59f7bdac52144bbc974,SLV:032fc59f7bdac52144bbc974,SLV,102972,,EMPIRE,,,16,historical_licensed_hotel_or_pub,1910,1939,name_location_suburb_candidate
+SLV:0367026e9b3e83d23ffa415e,SLV:L:d27bdec5f8451a3b9da67e4c,SLV,115494,,SUFFOLK,,,16,historical_licensed_hotel_or_pub,1901,1904-11,name_location_suburb_candidate
+SLV:036b43374a78bf4e827dcf50,SLV:036b43374a78bf4e827dcf50,SLV,102367,,DUKE OF KENT,,,16,historical_licensed_hotel_or_pub,1906,1931,name_location_suburb_candidate
+SLV:03825e242ea4f539b67c0508,SLV:03825e242ea4f539b67c0508,SLV,116966,,VICTORIA,,,16,historical_licensed_hotel_or_pub,1914,1944,name_location_suburb_candidate
+SLV:040c36a639f3de8ae6eb93c5,SLV:040c36a639f3de8ae6eb93c5,SLV,108691,,MT. PLEASANT,,,16,historical_licensed_hotel_or_pub,1918,1918,name_location_suburb_candidate
+SLV:04112117e11d3c4223cafc76,SLV:04112117e11d3c4223cafc76,SLV,106231,,IVANHOE,,,16,historical_licensed_hotel_or_pub,1904-09,1928-07,name_location_suburb_candidate
+SLV:04481a633b095d5b7a0487a3,SLV:04481a633b095d5b7a0487a3,SLV,109843,,OLD LONDON TAVERN,,,16,historical_licensed_hotel_or_pub,1908,1926,name_location_suburb_candidate
+SLV:04c515c83da9c5dc66404b68,SLV:04c515c83da9c5dc66404b68,SLV,101100,,COMMONWEALTH,,,16,historical_licensed_hotel_or_pub,1900,1936,name_location_suburb_candidate
+SLV:04f607c5764f4b2801cbb80a,SLV:04f607c5764f4b2801cbb80a,SLV,115894,,TEMPLE COURT,,,16,historical_licensed_hotel_or_pub,1901-12,1919-12,name_location_suburb_candidate
+SLV:051fbd9a0085b202be2da962,SLV:051fbd9a0085b202be2da962,SLV,113196,,ROYAL,,,16,historical_licensed_hotel_or_pub,1900,1913-12,name_location_suburb_candidate
+SLV:052dc4f4fe302f2f045046ea,SLV:L:6d533efaf3e33996e665ae6f,SLV,107529,,MAC'S,,,16,historical_licensed_hotel_or_pub,1902-06,1912-09,name_location_suburb_candidate
+SLV:0554468c0fceca03231ab679,SLV:0554468c0fceca03231ab679,SLV,99530,,BULL'S HEAD,,,16,historical_licensed_hotel_or_pub,1974-07,1974-07,name_location_suburb_candidate
+SLV:0635c9f5b253cc8a29ff5c08,SLV:L:37c15a3ce72e68cae2df960e,SLV,106061,,IMPERIAL,,,16,historical_licensed_hotel_or_pub,1900,1906,name_location_suburb_candidate
+SLV:06e3f42f93864c8248617531,SLV:06e3f42f93864c8248617531,SLV,107405,,LOTHIAN,,,16,historical_licensed_hotel_or_pub,1911,1911,name_location_suburb_candidate
+SLV:0766c31c421d628060b3476b,SLV:0766c31c421d628060b3476b,SLV,110571,,PLENTY BRIDGE,,,16,historical_licensed_hotel_or_pub,1901,1928-04,name_location_suburb_candidate
+SLV:08259efbea2755de39f9616a,SLV:08259efbea2755de39f9616a,SLV,97552,,ASCOT VALE,,,16,historical_licensed_hotel_or_pub,1906,1924,name_location_suburb_candidate
+SLV:08b5307d11cee5fd9e537863,SLV:L:f969890940fb3c674088c7dc,SLV,111252,,PRINCE PATRICK,,,16,historical_licensed_hotel_or_pub,1902-03,1925-08,name_location_suburb_candidate
+SLV:08d0657c4ab90b7db99e2655,SLV:08d0657c4ab90b7db99e2655,SLV,116323,,TREASURY FAMILY,,,16,historical_licensed_hotel_or_pub,1914-06,1916-12,name_location_suburb_candidate
+SLV:098c8af31103d09ef26bf8af,SLV:L:f11c7bc998ea4ad7b73ed14c,SLV,100885,,COMMERCIAL,,,16,historical_licensed_hotel_or_pub,1909-09,1909-09,name_location_suburb_candidate
+SLV:09e8788ce01e2fa48d31cd26,SLV:09e8788ce01e2fa48d31cd26,SLV,118315,,YORICK CLUB (KINGS),,,16,historical_licensed_hotel_or_pub,1918,1918,name_location_suburb_candidate
+SLV:0a3f00bab5d92358c408b692,SLV:0a3f00bab5d92358c408b692,SLV,100259,,CHELTENHAM,,,16,historical_licensed_hotel_or_pub,1911-08,1921-12,name_location_suburb_candidate
+SLV:0a756e1c243ca40b95873f5c,SLV:0a756e1c243ca40b95873f5c,SLV,113270,,ROYAL ARTILLERY,,,16,historical_licensed_hotel_or_pub,1900,1939-03,name_location_suburb_candidate
+SLV:0b5c97c4d0e21a7fee5b2e47,SLV:0b5c97c4d0e21a7fee5b2e47,SLV,103297,,EXCHANGE,,,16,historical_licensed_hotel_or_pub,1919-02,1927-08,name_location_suburb_candidate
+SLV:0c251002e0f94533b28a7f52,SLV:0c251002e0f94533b28a7f52,SLV,114670,,SOUTER JOHNNIE,,,16,historical_licensed_hotel_or_pub,1901,1901,name_location_suburb_candidate
+SLV:0c90c52c307da6465e0455da,SLV:L:36d3204a7346f871078311c3,SLV,116187,,TRADES,,,16,historical_licensed_hotel_or_pub,1901-12,1923-12,name_location_suburb_candidate
+SLV:0cda2b0b12c9a4b60ece943a,SLV:0cda2b0b12c9a4b60ece943a,SLV,98147,,BEAUFORT,,,16,historical_licensed_hotel_or_pub,1901-04,1926-01,name_location_suburb_candidate
+SLV:0d04b320ad4a61c19de6deb9,SLV:L:356dbd171af4745bc085ea2d,SLV,97257,,ALMA,,,16,historical_licensed_hotel_or_pub,1902-05,1907-08,name_location_suburb_candidate
+SLV:0d7d8e981c69a49567662ebe,SLV:0d7d8e981c69a49567662ebe,SLV,103456,,FARMERS CLUB,,,16,historical_licensed_hotel_or_pub,1902,1910,name_location_suburb_candidate
+SLV:0e3600109cfb9cb53b54b4ec,SLV:L:2eb89f6a470d11336000cfcf,SLV,106277,,JIKA JIKA,,,16,historical_licensed_hotel_or_pub,1904-07,1927-08,name_location_suburb_candidate
+SLV:0e5f86154b9cf87b9542c213,SLV:0e5f86154b9cf87b9542c213,SLV,106476,,KEILOR INN,,,16,historical_licensed_hotel_or_pub,1907,1914,name_location_suburb_candidate
+SLV:0e679fc7faa04c1ab4b867e8,SLV:0e679fc7faa04c1ab4b867e8,SLV,109816,,OLD LAMB INN,,,16,historical_licensed_hotel_or_pub,1901,1910-06,name_location_suburb_candidate
+SLV:0e89c5853fe5a6ea6b4755d8,SLV:0e89c5853fe5a6ea6b4755d8,SLV,97480,,ARGYLE,,,16,historical_licensed_hotel_or_pub,1909,1909,name_location_suburb_candidate
+SLV:0eef7822da8c87e1a5b53dfb,SLV:0eef7822da8c87e1a5b53dfb,SLV,107413,,LOTHIAN,,,16,historical_licensed_hotel_or_pub,1911,1911,name_location_suburb_candidate
+SLV:0f2d9f1def67b2f13d007048,SLV:0f2d9f1def67b2f13d007048,SLV,97136,,ALEXANDER'S,,,16,historical_licensed_hotel_or_pub,1926-12,1926-12,name_location_suburb_candidate
+SLV:0f66a9e5d60020f5b59993e9,SLV:0f66a9e5d60020f5b59993e9,SLV,107440,,LOUGHMORE,,,16,historical_licensed_hotel_or_pub,1900,1904,name_location_suburb_candidate
+SLV:0f6a5c5eaab890d0f9acdc3b,SLV:L:5237b3d66f9fb54eda59a476,SLV,107316,,LONDONDERRY,,,16,historical_licensed_hotel_or_pub,1901,1920-05,name_location_suburb_candidate
+SLV:0fc7110f8cdf89cc0059acac,SLV:0fc7110f8cdf89cc0059acac,SLV,105283,,GROSVENOR,,,16,historical_licensed_hotel_or_pub,1909-10,1909-10,name_location_suburb_candidate
+SLV:10b126cac9445708fe5801d9,SLV:10b126cac9445708fe5801d9,SLV,107369,,LORD NEWRY,,,16,historical_licensed_hotel_or_pub,1918-09,1918-09,name_location_suburb_candidate
+SLV:116c41be400aa92b6eceaf6d,SLV:116c41be400aa92b6eceaf6d,SLV,109588,,NOTTING HILL,,,16,historical_licensed_hotel_or_pub,1900,1927-09,name_location_suburb_candidate
+SLV:117bc0f386f2b040e1306a61,SLV:117bc0f386f2b040e1306a61,SLV,106667,,KIRK'S,,,16,historical_licensed_hotel_or_pub,1900,1923-04,name_location_suburb_candidate
+SLV:11da75302da2890c09150439,SLV:11da75302da2890c09150439,SLV,106497,,KENSINGTON R.C.,,,16,historical_licensed_hotel_or_pub,1905,1905,name_location_suburb_candidate
+SLV:135e1d9924c17c6c75deab96,SLV:135e1d9924c17c6c75deab96,SLV,115416,,STORK,,,16,historical_licensed_hotel_or_pub,1900,1918-09,name_location_suburb_candidate
+SLV:136a6941457b2ea6496cdda0,SLV:136a6941457b2ea6496cdda0,SLV,114869,,SPOTTISWOODE,,,16,historical_licensed_hotel_or_pub,1901,1946,name_location_suburb_candidate
+SLV:1399c8465bd38c51a17aa8eb,SLV:1399c8465bd38c51a17aa8eb,SLV,110508,,PIER,,,16,historical_licensed_hotel_or_pub,1901-12,1936-06,name_location_suburb_candidate
+SLV:13eaef31b2ccf62fdd4890ff,SLV:13eaef31b2ccf62fdd4890ff,SLV,102417,,DUKE OF WELLINGTON,,,16,historical_licensed_hotel_or_pub,1903,1927,name_location_suburb_candidate
+SLV:13ec7122e0625dac7da250df,SLV:L:55da39060c27391ceb091fa8,SLV,114707,,SOUTH PARK,,,16,historical_licensed_hotel_or_pub,1900,1924-09,name_location_suburb_candidate
+SLV:141cdaf364faa9a80030c927,SLV:141cdaf364faa9a80030c927,SLV,100413,,CITY OF NORWICH,,,16,historical_licensed_hotel_or_pub,1965-10,1965-10,name_location_suburb_candidate
+SLV:1463f1e1d355a8a0609ea77e,SLV:1463f1e1d355a8a0609ea77e,SLV,101485,,COURT HOUSE,,,16,historical_licensed_hotel_or_pub,1902,1913,name_location_suburb_candidate
+SLV:14cc59b97290767066a79245,SLV:L:74bd15d8630066bc8164883d,SLV,100278,,CHEQUERS,,,16,historical_licensed_hotel_or_pub,1908-06,1928-04,name_location_suburb_candidate
+SLV:14d6db58b17507ce95bcdd95,SLV:14d6db58b17507ce95bcdd95,SLV,97461,,ARGUS,,,16,historical_licensed_hotel_or_pub,1925,1939,name_location_suburb_candidate
+SLV:14f52f194c080402c2fc1b94,SLV:14f52f194c080402c2fc1b94,SLV,98030,,BAY VIEW,,,16,historical_licensed_hotel_or_pub,1900,1925,name_location_suburb_candidate
+SLV:15186fd74f9bf32da2c769ce,SLV:15186fd74f9bf32da2c769ce,SLV,97699,,AUSTRALIAN,,,16,historical_licensed_hotel_or_pub,1900,1927-12,name_location_suburb_candidate
+SLV:16586905e47ce4a67a2b14a2,SLV:16586905e47ce4a67a2b14a2,SLV,98858,,BRIDGE,,,16,historical_licensed_hotel_or_pub,1912,1927-02,name_location_suburb_candidate
+SLV:165964200203417b896cf699,SLV:165964200203417b896cf699,SLV,99373,,BUCK'S HEAD,,,16,historical_licensed_hotel_or_pub,1900,1913-12,name_location_suburb_candidate
+SLV:166ba32cf735f0423a0ee227,SLV:166ba32cf735f0423a0ee227,SLV,109280,,NEW ZEALANDER,,,16,historical_licensed_hotel_or_pub,1900,1913-12,name_location_suburb_candidate
+SLV:178025d67dec78b5cf75b4d4,SLV:178025d67dec78b5cf75b4d4,SLV,114388,,SIR GARN. WOLSELEY,,,16,historical_licensed_hotel_or_pub,1904,1912-12,name_location_suburb_candidate
+SLV:17a80e5cbe103ccfa1e4d0a1,SLV:17a80e5cbe103ccfa1e4d0a1,SLV,112695,,ROSE OF AUSTRALIA,,,16,historical_licensed_hotel_or_pub,1900,1927-02,name_location_suburb_candidate
+SLV:1887310cc840c1782a239753,SLV:1887310cc840c1782a239753,SLV,98608,,BOUNDARY,,,16,historical_licensed_hotel_or_pub,1904,1904,name_location_suburb_candidate
+SLV:18c6e81ce9634b16e2707f47,SLV:L:0905b9e971cf0631cfc1cd27,SLV,110138,,PALMERSTON,,,16,historical_licensed_hotel_or_pub,1913-09,1925-03,name_location_suburb_candidate
+SLV:1907ecd5104ef71a13833549,SLV:L:877bcd1d6b9a1c3fc799f1e5,SLV,113020,,ROYAL,,,16,historical_licensed_hotel_or_pub,1905,1919-09,name_location_suburb_candidate
+SLV:190d8033348c2f140a3d91c4,SLV:L:530b7647140f6d423227c68a,SLV,104467,,GLASGOW ARMS,,,16,historical_licensed_hotel_or_pub,1901-12,1909-01,name_location_suburb_candidate
+SLV:194ecd7f63587bef77c6bc07,SLV:L:527a658c80411bb63f41c26a,SLV,102985,,EMPRESS OF INDIA,,,16,historical_licensed_hotel_or_pub,1913,1918-09,name_location_suburb_candidate
+SLV:196f6352827d1cbe31d85e2e,SLV:196f6352827d1cbe31d85e2e,SLV,97030,,ALBION,,,16,historical_licensed_hotel_or_pub,1901,1913,name_location_suburb_candidate
+SLV:19f948ea6dc3da7aeef456dc,SLV:19f948ea6dc3da7aeef456dc,SLV,107323,,LONSDALE CLUB,,,16,historical_licensed_hotel_or_pub,1913,1936,name_location_suburb_candidate
+SLV:1b1cf6a0bdad3102eb62f553,SLV:1b1cf6a0bdad3102eb62f553,SLV,104845,,GORDON,,,16,historical_licensed_hotel_or_pub,1904-08,1907-04,name_location_suburb_candidate
+SLV:1b92cbb144ec56b65bb420eb,SLV:L:3f6738e35e8dc57177f5d465,SLV,104706,,GOLDEN FLEECE,,,16,historical_licensed_hotel_or_pub,1901,1926-08,name_location_suburb_candidate
+SLV:1c063e242ced4545cc94a2e7,SLV:1c063e242ced4545cc94a2e7,SLV,108259,,MIDDLE PARK,,,16,historical_licensed_hotel_or_pub,1901,1936-06,name_location_suburb_candidate
+SLV:1c0e7d2db127833d9f733349,SLV:1c0e7d2db127833d9f733349,SLV,100199,,CENTRAL CLUB,,,16,historical_licensed_hotel_or_pub,1900-04,1907-05,name_location_suburb_candidate
+SLV:1d34e587bea901b46cecae52,SLV:1d34e587bea901b46cecae52,SLV,104380,,GEORGE,,,16,historical_licensed_hotel_or_pub,1900,1908,name_location_suburb_candidate
+SLV:1d833261e08eccc4d8820f02,SLV:L:5b3addfc37bca365928e6090,SLV,102590,,EARL OF LINCOLN,,,16,historical_licensed_hotel_or_pub,1904-05,1904-05,name_location_suburb_candidate
+SLV:1d91e519a02f4b603c003a5f,SLV:1d91e519a02f4b603c003a5f,SLV,107761,,MARINE,,,16,historical_licensed_hotel_or_pub,1901,1927-05,name_location_suburb_candidate
+SLV:1fa81ccc4c29b2d6cdc9d513,SLV:L:99774903aa4af6ea451f630b,SLV,113882,,RYAN'S,,,16,historical_licensed_hotel_or_pub,1900,1915-12,name_location_suburb_candidate
+SLV:2059423eb896bf74726a240f,SLV:L:d5a2f72abded2ab83bec3795,SLV,116249,,TRANSIT OF VENUS,,,16,historical_licensed_hotel_or_pub,1901-12,1912-10,name_location_suburb_candidate
+SLV:20efffe0649a7ca8a21bf377,SLV:L:f37d4fa3688b8f2958eb9e85,SLV,104330,,GEORGE,,,16,historical_licensed_hotel_or_pub,1909-09,1909-09,name_location_suburb_candidate
+SLV:2106e5bba92dfce59e69537e,SLV:2106e5bba92dfce59e69537e,SLV,99865,,CANNON'S,,,16,historical_licensed_hotel_or_pub,1912-10,1927-03,name_location_suburb_candidate
+SLV:224d15d8f8823b9ec623d869,SLV:224d15d8f8823b9ec623d869,SLV,113792,,ROYAL PARK,,,16,historical_licensed_hotel_or_pub,1901,1939,name_location_suburb_candidate
+SLV:22e3159b4f601a25469e77c7,SLV:22e3159b4f601a25469e77c7,SLV,100896,,COMMERCIAL,,,16,historical_licensed_hotel_or_pub,1901,1913,name_location_suburb_candidate
+SLV:2321a6c8b9b042f99360c6a2,SLV:2321a6c8b9b042f99360c6a2,SLV,105807,,HOMEBUSH,,,16,historical_licensed_hotel_or_pub,1900,1914,name_location_suburb_candidate
+SLV:239fc5d82e0b09cc58dfae5a,SLV:239fc5d82e0b09cc58dfae5a,SLV,108467,,MOONEE VALLEY,,,16,historical_licensed_hotel_or_pub,1900,1911,name_location_suburb_candidate
+SLV:23a68f39bad88bb27cbbe5e8,SLV:23a68f39bad88bb27cbbe5e8,SLV,103077,,ESSENDON,,,16,historical_licensed_hotel_or_pub,1919,1939,name_location_suburb_candidate
+SLV:255ea099d90fc4064b6fa394,SLV:255ea099d90fc4064b6fa394,SLV,109194,,NEW SUPREME COURT,,,16,historical_licensed_hotel_or_pub,1900,1906-11,name_location_suburb_candidate
+SLV:25686470fb047d441371c2ba,SLV:25686470fb047d441371c2ba,SLV,96722,,ABBOTSFORD,,,16,historical_licensed_hotel_or_pub,1900,1913,name_location_suburb_candidate
+SLV:25eeb316fd9898e826a0b2a0,SLV:25eeb316fd9898e826a0b2a0,SLV,108602,,MORTON'S,,,16,historical_licensed_hotel_or_pub,1903-08,1927-07,name_location_suburb_candidate
+SLV:261302a906f2034a13909fe4,SLV:261302a906f2034a13909fe4,SLV,111560,,QUEENSTOWN,,,16,historical_licensed_hotel_or_pub,1908-12,1908-12,name_location_suburb_candidate
+SLV:2645ec8f164f85d3cdc901b1,SLV:2645ec8f164f85d3cdc901b1,SLV,108059,,MELBOURNE CUP,,,16,historical_licensed_hotel_or_pub,1900,1900,name_location_suburb_candidate
+SLV:267c65a499e2b90340fef390,SLV:L:07f8628040aa53b4907706b9,SLV,118269,,YARRABERG,,,16,historical_licensed_hotel_or_pub,1900,1917-12,name_location_suburb_candidate
+SLV:27b2b283fec1ac2dac9d5641,SLV:27b2b283fec1ac2dac9d5641,SLV,117180,,VICTORIAN RAILWAYS,,,16,historical_licensed_hotel_or_pub,1900,1906,name_location_suburb_candidate
+SLV:282c4b3f3bfa7dd92b7d1184,SLV:282c4b3f3bfa7dd92b7d1184,SLV,97624,,AUSTRALIA,,,16,historical_licensed_hotel_or_pub,1934-11,1934-11,name_location_suburb_candidate
+SLV:282fbec7d37d20a75f54b3e4,SLV:282fbec7d37d20a75f54b3e4,SLV,102816,,ELDORADO,,,16,historical_licensed_hotel_or_pub,1902,1913,name_location_suburb_candidate
+SLV:29176206897b5e48ee3cd789,SLV:29176206897b5e48ee3cd789,SLV,110334,,PEACOCK INN,,,16,historical_licensed_hotel_or_pub,1910-10,1927-03,name_location_suburb_candidate
+SLV:292b4bd1f4615f2c4e1cfcb2,SLV:L:7476f920eb56edbb2accad26,SLV,111093,,PRINCE OF WALES,,,16,historical_licensed_hotel_or_pub,1902,1920,name_location_suburb_candidate
+SLV:29450baa5abb855f2af3d982,SLV:29450baa5abb855f2af3d982,SLV,98519,,BLEAK HOUSE,,,16,historical_licensed_hotel_or_pub,1913-06,1936-06,name_location_suburb_candidate
+SLV:2951afaf588fd0af57cd2f2d,SLV:2951afaf588fd0af57cd2f2d,SLV,107986,,MEDIC,,,16,historical_licensed_hotel_or_pub,1905,1905,name_location_suburb_candidate
+SLV:297834041d7fb85db7f74365,SLV:L:1672ef533cb9b3f8ade69da9,SLV,114513,,SIR ROBERT PEEL,,,16,historical_licensed_hotel_or_pub,1900,1948-02,name_location_suburb_candidate
+SLV:29bacdf248f63001e742f9db,SLV:29bacdf248f63001e742f9db,SLV,103733,,FLINDERS,,,16,historical_licensed_hotel_or_pub,1900-10,1911-12,name_location_suburb_candidate
+SLV:2b54b2984571045dd512930d,SLV:2b54b2984571045dd512930d,SLV,111490,,QUEEN'S HALL,,,16,historical_licensed_hotel_or_pub,1901,1909-10,name_location_suburb_candidate
+SLV:2ba2d417e2e9739362b6efc0,SLV:2ba2d417e2e9739362b6efc0,SLV,116156,,TOWN HALL,,,16,historical_licensed_hotel_or_pub,1900,1936-09,name_location_suburb_candidate
+SLV:2bbb7e9cfc9bfca27f9f5fc2,SLV:2bbb7e9cfc9bfca27f9f5fc2,SLV,101916,,CUSTOM HOUSE,,,16,historical_licensed_hotel_or_pub,1949,1949,name_location_suburb_candidate
+SLV:2bef458847e8578174706bee,SLV:2bef458847e8578174706bee,SLV,114431,,SIR HENRY BARKLY,,,16,historical_licensed_hotel_or_pub,1904-12,1913-12,name_location_suburb_candidate
+SLV:2c328016600d93a922a0ce87,SLV:2c328016600d93a922a0ce87,SLV,110723,,POST OFFICE CLUB,,,16,historical_licensed_hotel_or_pub,1909-03,1924-06,name_location_suburb_candidate
+SLV:2cd684440f17c339aea684f5,SLV:2cd684440f17c339aea684f5,SLV,96682,,A.H.A,,,16,historical_licensed_hotel_or_pub,1904,1904,name_location_suburb_candidate
+SLV:2d01c20c637f7ed70ffc6922,SLV:2d01c20c637f7ed70ffc6922,SLV,101222,,CORNER,,,16,historical_licensed_hotel_or_pub,1909-10,1909-10,name_location_suburb_candidate
+SLV:2d09ec818e62a57f19d8823b,SLV:2d09ec818e62a57f19d8823b,SLV,115974,,TERMINUS,,,16,historical_licensed_hotel_or_pub,1900,1914,name_location_suburb_candidate
+SLV:2d6475ea796a1e1e14bf6d9d,SLV:2d6475ea796a1e1e14bf6d9d,SLV,114801,,SOUTHERN CROSS,,,16,historical_licensed_hotel_or_pub,1900,1923-01,name_location_suburb_candidate
+SLV:2d892758f6e212a7438c0563,SLV:L:aca14055e42c3fe916250665,SLV,100604,,CLARENDON,,,16,historical_licensed_hotel_or_pub,1900,1906-05,name_location_suburb_candidate
+SLV:2de124d354bc39679d1b878f,SLV:2de124d354bc39679d1b878f,SLV,109100,,NEW GRAND CENTRAL,,,16,historical_licensed_hotel_or_pub,1913-12,1914-05,name_location_suburb_candidate
+SLV:2df505776f64758661335c10,SLV:L:fc411278bd0f566547203224,SLV,108653,,MOUNT GAMBIER,,,16,historical_licensed_hotel_or_pub,1902-11,1903,name_location_suburb_candidate
+SLV:2e87d22ffd26ef524a4b466e,SLV:2e87d22ffd26ef524a4b466e,SLV,97561,,ASTORIA,,,16,historical_licensed_hotel_or_pub,1931-05,1931-05,name_location_suburb_candidate
+SLV:2ebcfaf4b63e80bedb1a2fef,SLV:2ebcfaf4b63e80bedb1a2fef,SLV,110697,,POST OFFICE,,,16,historical_licensed_hotel_or_pub,1903,1927-12,name_location_suburb_candidate
+SLV:2ebda1398e7a44a74df0207f,SLV:2ebda1398e7a44a74df0207f,SLV,101946,,DAREBIN BRIDGE,,,16,historical_licensed_hotel_or_pub,1900,1914-02,name_location_suburb_candidate
+SLV:2f43366bb489d4b52664abbc,SLV:2f43366bb489d4b52664abbc,SLV,100704,,CLIFTON,,,16,historical_licensed_hotel_or_pub,1904-03,1907,name_location_suburb_candidate
+SLV:2f456adedd1aa4328800d7b7,SLV:2f456adedd1aa4328800d7b7,SLV,116637,,UNITED SERV. CLUB,,,16,historical_licensed_hotel_or_pub,1909-07,1911-11,name_location_suburb_candidate
+SLV:2fcd546fb58facfb3f7de094,SLV:2fcd546fb58facfb3f7de094,SLV,118322,,YORK,,,16,historical_licensed_hotel_or_pub,1902-07,1915-10,name_location_suburb_candidate
+SLV:304af748e1729c18acb97463,SLV:304af748e1729c18acb97463,SLV,97379,,ANTONIO'S,,,16,historical_licensed_hotel_or_pub,1911,1926,name_location_suburb_candidate
+SLV:306b4e836741a4a18cb0b3e6,SLV:306b4e836741a4a18cb0b3e6,SLV,114186,,SHANNON & SHAM.,,,16,historical_licensed_hotel_or_pub,1904,1904,name_location_suburb_candidate
+SLV:30e78b34391112a43b91c6a4,SLV:30e78b34391112a43b91c6a4,SLV,101780,,CROWN & ANCHOR,,,16,historical_licensed_hotel_or_pub,1900,1909-06,name_location_suburb_candidate
+SLV:31a0ca7f9176da36104c600e,SLV:L:577456ff9675ce21c7c39f5a,SLV,112257,,RISING SUN,,,16,historical_licensed_hotel_or_pub,1900,1927-11,name_location_suburb_candidate
+SLV:31a69069cdc32fcdeedb08c6,SLV:31a69069cdc32fcdeedb08c6,SLV,115356,,STATION,,,16,historical_licensed_hotel_or_pub,1900,1915,name_location_suburb_candidate
+SLV:320636e74bde6ecebcf305da,SLV:320636e74bde6ecebcf305da,SLV,102695,,EAST COLLINGWOOD,,,16,historical_licensed_hotel_or_pub,1900-07,1912-10,name_location_suburb_candidate
+SLV:3228eb98cfd967908695b628,SLV:3228eb98cfd967908695b628,SLV,105130,,GREAT NORTHERN,,,16,historical_licensed_hotel_or_pub,1909,1909,name_location_suburb_candidate
+SLV:32b9d891f93621669a9f269a,SLV:32b9d891f93621669a9f269a,SLV,118424,,YOUNG QUEEN,,,16,historical_licensed_hotel_or_pub,1903,1913,name_location_suburb_candidate
+SLV:32c4470901373f0faf4ee90b,SLV:32c4470901373f0faf4ee90b,SLV,109968,,ORIENTAL,,,16,historical_licensed_hotel_or_pub,1901,1952,name_location_suburb_candidate
+SLV:33682b8d698b4f62811ffccc,SLV:33682b8d698b4f62811ffccc,SLV,102287,,DUKE OF ALBANY,,,16,historical_licensed_hotel_or_pub,1902-02,1924-12,name_location_suburb_candidate
+SLV:349cfe31232b80c308120b45,SLV:349cfe31232b80c308120b45,SLV,117055,,VICTORIA,,,16,historical_licensed_hotel_or_pub,1901,1910,name_location_suburb_candidate
+SLV:34c3362b88942fd4895b631b,SLV:34c3362b88942fd4895b631b,SLV,103221,,EXCHANGE,,,16,historical_licensed_hotel_or_pub,1900,1911,name_location_suburb_candidate
+SLV:35164cd8c81809445cf53d23,SLV:35164cd8c81809445cf53d23,SLV,116921,,VICTORIA,,,16,historical_licensed_hotel_or_pub,1908-12,1908-12,name_location_suburb_candidate
+SLV:35ec9ebf522cdcd3c9e0c955,SLV:35ec9ebf522cdcd3c9e0c955,SLV,105867,,HORSEMARKET,,,16,historical_licensed_hotel_or_pub,1900,1905,name_location_suburb_candidate
+SLV:36ff887eda1df40d09eebe62,SLV:L:32f681ea7dd5392ebf646647,SLV,107283,,LONDON TAVERN,,,16,historical_licensed_hotel_or_pub,1900,1925-09,name_location_suburb_candidate
+SLV:37026464f0283300387cb004,SLV:L:8ffe12a81a53ea5550e2a61f,SLV,111338,,PROSPECT HILL,,,16,historical_licensed_hotel_or_pub,1948,1948,name_location_suburb_candidate
+SLV:3752c307eb0bd1fa646e1695,SLV:3752c307eb0bd1fa646e1695,SLV,101159,,COOPER'S ARMS,,,16,historical_licensed_hotel_or_pub,1900-05,1908-12,name_location_suburb_candidate
+SLV:37956eecb2b29c100529a695,SLV:37956eecb2b29c100529a695,SLV,118377,,YOUNG AUST.,,,16,historical_licensed_hotel_or_pub,1900,1910,name_location_suburb_candidate
+SLV:37dc0cca43c039381e44465d,SLV:37dc0cca43c039381e44465d,SLV,100091,,CASTLEMAINE CLUB,,,16,historical_licensed_hotel_or_pub,1900,1903-08,name_location_suburb_candidate
+SLV:38092efb6264cfa6967df21e,SLV:L:530b7647140f6d423227c68a,SLV,103492,,FEDERAL,,,16,historical_licensed_hotel_or_pub,1913-03,1927-11,name_location_suburb_candidate
+SLV:3814e5d66da1c2e901196442,SLV:3814e5d66da1c2e901196442,SLV,109223,,NEW TREASURY,,,16,historical_licensed_hotel_or_pub,1917-05,1931-10,name_location_suburb_candidate
+SLV:38874d8a5162b18fbbb9b317,SLV:L:3f565cf6b6adb33e24de9f7b,SLV,102922,,EMERALD,,,16,historical_licensed_hotel_or_pub,1900,1908,name_location_suburb_candidate
+SLV:38fcb407eae5c4e8801db329,SLV:38fcb407eae5c4e8801db329,SLV,101524,,COURT HOUSE,,,16,historical_licensed_hotel_or_pub,1901,1915,name_location_suburb_candidate
+SLV:392bf5467a8c626f5105c7a3,SLV:392bf5467a8c626f5105c7a3,SLV,106410,,JUNCTION,,,16,historical_licensed_hotel_or_pub,1952,1952,name_location_suburb_candidate
+SLV:39d9ef0220a1565336d4d147,SLV:L:d0507136c10cdf72493d0d05,SLV,108374,,MONDE'S ROYAL,,,16,historical_licensed_hotel_or_pub,1901,1924-08,name_location_suburb_candidate
+SLV:3a1a972721412566d4531383,SLV:3a1a972721412566d4531383,SLV,99715,,CAFE BINI,,,16,historical_licensed_hotel_or_pub,1906-03,1906-03,name_location_suburb_candidate
+SLV:3a80f35a8a4637c187372e87,SLV:L:a9ae71ae733c71e7b1089546,SLV,104345,,GEORGE,,,16,historical_licensed_hotel_or_pub,1915-04,1923-10,name_location_suburb_candidate
+SLV:3b6f6961fdb129e7102c5a7c,SLV:3b6f6961fdb129e7102c5a7c,SLV,109791,,OLD HAYMARKET,,,16,historical_licensed_hotel_or_pub,1900,1939,name_location_suburb_candidate
+SLV:3b934628740e929ca299d77d,SLV:3b934628740e929ca299d77d,SLV,99856,,CANBERRA,,,16,historical_licensed_hotel_or_pub,1913-08,1913-12,name_location_suburb_candidate
+SLV:3ba8f8cdb968a366baf79089,SLV:L:53649745b65733488f1b9fac,SLV,107843,,MARQUIS OF LORNE,,,16,historical_licensed_hotel_or_pub,1946,1946,name_location_suburb_candidate
+SLV:3bb87385e5695e3a4b176e05,SLV:3bb87385e5695e3a4b176e05,SLV,98441,,BLACK EAGLE,,,16,historical_licensed_hotel_or_pub,1905,1908,name_location_suburb_candidate
+SLV:3c00e3a74dd054a1b45eec3f,SLV:3c00e3a74dd054a1b45eec3f,SLV,124963,,LONDON TAVERN,,,16,historical_licensed_hotel_or_pub,1907,1907,name_location_suburb_candidate
+SLV:3c68d158a4f4cfa303e448e6,SLV:3c68d158a4f4cfa303e448e6,SLV,99695,,BUTCHER'S ARMS,,,16,historical_licensed_hotel_or_pub,1902,1902,name_location_suburb_candidate
+SLV:3cb5f02690c28147e845c111,SLV:3cb5f02690c28147e845c111,SLV,109658,,OCCIDENTAL,,,16,historical_licensed_hotel_or_pub,1911-11,1928-04,name_location_suburb_candidate
+SLV:3d20a861fa45f718abe37c2c,SLV:L:db2a714b33feeadeb177b98a,SLV,116213,,TRAMWAY,,,16,historical_licensed_hotel_or_pub,1901,1907-07,name_location_suburb_candidate
+SLV:3da510cf607914c9d6e06ebe,SLV:L:a332574704fe2a595ff63544,SLV,116063,,TOWER,,,16,historical_licensed_hotel_or_pub,1913-02,1921-02,name_location_suburb_candidate
+SLV:3f64534789b42ce594ccaff6,SLV:3f64534789b42ce594ccaff6,SLV,113443,,ROYAL GEORGE,,,16,historical_licensed_hotel_or_pub,1904,1904,name_location_suburb_candidate
+SLV:3fa7af0b1ac01494e2b67184,SLV:3fa7af0b1ac01494e2b67184,SLV,109760,,OLD ENGLAND,,,16,historical_licensed_hotel_or_pub,1901,1913-02,name_location_suburb_candidate
+SLV:3fb26017b6e77b409971c78f,SLV:3fb26017b6e77b409971c78f,SLV,110107,,PALACE,,,16,historical_licensed_hotel_or_pub,1901,1913,name_location_suburb_candidate
+SLV:3fcac96c22ea50e9befacd78,SLV:3fcac96c22ea50e9befacd78,SLV,113421,,ROYAL EXCHANGE,,,16,historical_licensed_hotel_or_pub,1911,1911,name_location_suburb_candidate
+SLV:4017e83b3038d9e7fb0763c3,SLV:L:08f3953d588aa80de49ae505,SLV,104829,,GOLDEN GATE,,,16,historical_licensed_hotel_or_pub,1912-06,1927-10,name_location_suburb_candidate
+SLV:408c101bc297a1f3e1157cc9,SLV:408c101bc297a1f3e1157cc9,SLV,116510,,UNION,,,16,historical_licensed_hotel_or_pub,1902,1926,name_location_suburb_candidate
+SLV:40bf5939a7e95a034edf06c7,SLV:40bf5939a7e95a034edf06c7,SLV,101580,,CRICKET CLUB,,,16,historical_licensed_hotel_or_pub,1900,1911,name_location_suburb_candidate
+SLV:413824dd95e36b8a8a91108e,SLV:413824dd95e36b8a8a91108e,SLV,114641,,SOMERSET ARMS,,,16,historical_licensed_hotel_or_pub,1918-09,1918-09,name_location_suburb_candidate
+SLV:4138406f1dff8ea638c30eeb,SLV:4138406f1dff8ea638c30eeb,SLV,106362,,JUNCTION,,,16,historical_licensed_hotel_or_pub,1914-05,1920-08,name_location_suburb_candidate
+SLV:414eb9ad3360ab0c82458c0f,SLV:414eb9ad3360ab0c82458c0f,SLV,106978,,LEITRINA,,,16,historical_licensed_hotel_or_pub,1900,1907-12,name_location_suburb_candidate
+SLV:426a2b65925cf2367994b452,SLV:L:2f86da24967d07fbe6d0d138,SLV,109056,,NEW BRIDGE,,,16,historical_licensed_hotel_or_pub,1912-10,1947-08,name_location_suburb_candidate
+SLV:4301ae1bc536f74860032ff5,SLV:L:19c73a1600b772981553000f,SLV,117571,,WAYSIDE INN,,,16,historical_licensed_hotel_or_pub,1904-12,1925-08,name_location_suburb_candidate
+SLV:43376434e01a2c29c19e6a01,SLV:L:719009a02cdc9d0c543e5439,SLV,116728,,UNIVERSAL,,,16,historical_licensed_hotel_or_pub,1922-01,1928-08,name_location_suburb_candidate
+SLV:43bbf4032f7b2ce45dfc4a9c,SLV:43bbf4032f7b2ce45dfc4a9c,SLV,98680,,BRANDON,,,16,historical_licensed_hotel_or_pub,1932,1932,name_location_suburb_candidate
+SLV:442a6f01adb3c10e91710b52,SLV:442a6f01adb3c10e91710b52,SLV,113129,,ROYAL,,,16,historical_licensed_hotel_or_pub,1901,1927,name_location_suburb_candidate
+SLV:44dcd9ab61f13cba9299e1f4,SLV:44dcd9ab61f13cba9299e1f4,SLV,117630,,WEST BOURKE CLUB,,,16,historical_licensed_hotel_or_pub,1900,1911-08,name_location_suburb_candidate
+SLV:457ffef129ee4850e3ef14cc,SLV:457ffef129ee4850e3ef14cc,SLV,101738,,CROWN,,,16,historical_licensed_hotel_or_pub,1900-10,1916-12,name_location_suburb_candidate
+SLV:45b25c49def454a8db036729,SLV:L:e5683c7c335d1c0478b8fe34,SLV,117595,,WEIGHBRIDGE,,,16,historical_licensed_hotel_or_pub,1914-02,1926-12,name_location_suburb_candidate
+SLV:45d5e17107ee2a78b7952ef3,SLV:L:64d125abfd443a9015fd76e3,SLV,99573,,BURTON'S FAMILY,,,16,historical_licensed_hotel_or_pub,1906-03,1917-03,name_location_suburb_candidate
+SLV:46555030d297acf04808486b,SLV:46555030d297acf04808486b,SLV,99251,,BROADMEADOWS,,,16,historical_licensed_hotel_or_pub,1903,1910,name_location_suburb_candidate
+SLV:4789478739e763742e2425e1,SLV:L:968a7ab5e82b17e96e98c0f3,SLV,97803,,BAKER'S ARMS,,,16,historical_licensed_hotel_or_pub,1937-07,1937-07,name_location_suburb_candidate
+SLV:4802bb3d2ff3115fbf9f93d9,SLV:4802bb3d2ff3115fbf9f93d9,SLV,106182,,INVERNESS,,,16,historical_licensed_hotel_or_pub,1907,1914,name_location_suburb_candidate
+SLV:4813e7a0452ad28083caf3d1,SLV:L:e3c8ab645851c74cd3dfdd7b,SLV,115040,,STANDARD,,,16,historical_licensed_hotel_or_pub,1901,1911-07,name_location_suburb_candidate
+SLV:48faf90fe1e8110f401c97cc,SLV:48faf90fe1e8110f401c97cc,SLV,108359,,MOIRA ARMS,,,16,historical_licensed_hotel_or_pub,1901,1904,name_location_suburb_candidate
+SLV:4919fce6cf6bd4354aa28967,SLV:4919fce6cf6bd4354aa28967,SLV,109069,,NEW EMPIRE,,,16,historical_licensed_hotel_or_pub,1900,1904,name_location_suburb_candidate
+SLV:49415b92f07653f2444b2f36,SLV:49415b92f07653f2444b2f36,SLV,100832,,COLONIAL BANK,,,16,historical_licensed_hotel_or_pub,1901,1927-11,name_location_suburb_candidate
+SLV:4a89c6020e352e76afc359e9,SLV:4a89c6020e352e76afc359e9,SLV,111482,,QUEEN'S ARMS,,,16,historical_licensed_hotel_or_pub,1911-11,1923-12,name_location_suburb_candidate
+SLV:4ae4950ffbe1b08fa1d7ebdd,SLV:4ae4950ffbe1b08fa1d7ebdd,SLV,112289,,RISING SUN,,,16,historical_licensed_hotel_or_pub,1900,1910,name_location_suburb_candidate
+SLV:4ba0079bbf01013cbf6c3a5a,SLV:4ba0079bbf01013cbf6c3a5a,SLV,96864,,ALBERT,,,16,historical_licensed_hotel_or_pub,1900,1907,name_location_suburb_candidate
+SLV:4ba35aaaefc44a15f223e1fa,SLV:4ba35aaaefc44a15f223e1fa,SLV,100235,,CHANCERY LUNCHEON,,,16,historical_licensed_hotel_or_pub,1900-07,1910-12,name_location_suburb_candidate
+SLV:4d1bb78b658cc0c7abd3cb0e,SLV:L:de30d91d1a645885f8248f1b,SLV,104233,,GARDINER'S ARMS,,,16,historical_licensed_hotel_or_pub,1901-04,1923-12,name_location_suburb_candidate
+SLV:4d25d75dfdedae6f4b2f2727,SLV:4d25d75dfdedae6f4b2f2727,SLV,98755,,BRICKMAKERS,,,16,historical_licensed_hotel_or_pub,1903,1940,name_location_suburb_candidate
+SLV:4d3d302c3f3238df907b47c3,SLV:4d3d302c3f3238df907b47c3,SLV,114743,,SOUTH YARRA CLUB,,,16,historical_licensed_hotel_or_pub,1912-08,1912-08,name_location_suburb_candidate
+SLV:4dcbd038424f4b66058ee689,SLV:4dcbd038424f4b66058ee689,SLV,99959,,CARRIERS ARMS,,,16,historical_licensed_hotel_or_pub,1900,1925,name_location_suburb_candidate
+SLV:4dde2241bca9b12ee88413fd,SLV:4dde2241bca9b12ee88413fd,SLV,99669,,BUSY BEE,,,16,historical_licensed_hotel_or_pub,1901,1901,name_location_suburb_candidate
+SLV:4e01f66bd39db74afbcd570f,SLV:4e01f66bd39db74afbcd570f,SLV,98107,,BAZAAR,,,16,historical_licensed_hotel_or_pub,1901,1928-08,name_location_suburb_candidate
+SLV:4ea47751c3518d5ea766f4d7,SLV:4ea47751c3518d5ea766f4d7,SLV,96745,,ADAM & EVE,,,16,historical_licensed_hotel_or_pub,1905,1914-12,name_location_suburb_candidate
+SLV:4eb4e7e70cabe7439257da7c,SLV:L:b672f08875bed86d470a447e,SLV,96975,,ALBION,,,16,historical_licensed_hotel_or_pub,1905-05,1926-07,name_location_suburb_candidate
+SLV:4ebc0944fdadb883069ce135,SLV:L:0774ad6e9edbba8d43703f6a,SLV,100717,,CLUB,,,16,historical_licensed_hotel_or_pub,1903-12,1924-09,name_location_suburb_candidate
+SLV:4edf91a129273927866cd8fd,SLV:L:f77a569416b5bc9f85d16c2a,SLV,108416,,MOONE VALLEY,,,16,historical_licensed_hotel_or_pub,1901,1935-09,name_location_suburb_candidate
+SLV:4f81be99703a8cb57df028a1,SLV:4f81be99703a8cb57df028a1,SLV,109573,,NORTHCOTE,,,16,historical_licensed_hotel_or_pub,1904-08,1916-12,name_location_suburb_candidate
+SLV:4fa0f9912512aab6287e100d,SLV:4fa0f9912512aab6287e100d,SLV,116374,,TURF CLUB,,,16,historical_licensed_hotel_or_pub,1900,1914,name_location_suburb_candidate
+SLV:5081246a64274d93c65a5b22,SLV:5081246a64274d93c65a5b22,SLV,115065,,STANDARD,,,16,historical_licensed_hotel_or_pub,1902-11,1920-12,name_location_suburb_candidate
+SLV:50917ec0c80f87c1f815650a,SLV:L:dd87f6ec0f052d063df24eee,SLV,101591,,CRICKETERS' ARMS,,,16,historical_licensed_hotel_or_pub,1912,1913,name_location_suburb_candidate
+SLV:50abc14a74a69adb70e244c4,SLV:L:c4ed9158793b0945877f4e5b,SLV,117800,,WESTMINSTER CLUB,,,16,historical_licensed_hotel_or_pub,1901-12,1901-12,name_location_suburb_candidate
+SLV:50d97f510d29197f6c7cdfd2,SLV:L:8ff7b0484051735d4ea2267d,SLV,110903,,PRINCE ALFRED,,,16,historical_licensed_hotel_or_pub,1926-12,1926-12,name_location_suburb_candidate
+SLV:51dbd765b3e76788694e7335,SLV:51dbd765b3e76788694e7335,SLV,101574,,CRICKET CLUB,,,16,historical_licensed_hotel_or_pub,1924-05,1924-05,name_location_suburb_candidate
+SLV:522424287ae2198bcf39cb9b,SLV:L:dbe17a39de99d1988e5bab2a,SLV,115241,,STAR & GARTER,,,16,historical_licensed_hotel_or_pub,1901-12,1928-06,name_location_suburb_candidate
+SLV:52371bdd6ae341f9e2433ddf,SLV:L:a3f7615c33d67ad85e7c6031,SLV,101632,,CRITERION,,,16,historical_licensed_hotel_or_pub,1906-11,1913-07,name_location_suburb_candidate
+SLV:525cc063c17bdde5b3b76459,SLV:L:9a3b025540008fa26645a0f9,SLV,118038,,WILLOW TREE,,,16,historical_licensed_hotel_or_pub,1907-06,1921-05,name_location_suburb_candidate
+SLV:52a1dd3ec24e2d03205fd762,SLV:52a1dd3ec24e2d03205fd762,SLV,99726,,CAFE DENAT,,,16,historical_licensed_hotel_or_pub,1904-09,1904-09,name_location_suburb_candidate
+SLV:52c7111c6cb34cd5f16b2758,SLV:52c7111c6cb34cd5f16b2758,SLV,98943,,BRISTOL,,,16,historical_licensed_hotel_or_pub,1904,1904,name_location_suburb_candidate
+SLV:5321d590aff13c8a0c2d00e8,SLV:5321d590aff13c8a0c2d00e8,SLV,117740,,WESTERN FAMILY,,,16,historical_licensed_hotel_or_pub,1901-10,1923-02,name_location_suburb_candidate
+SLV:5329180e6c73f465d11ca9ca,SLV:5329180e6c73f465d11ca9ca,SLV,110297,,PASTORAL,,,16,historical_licensed_hotel_or_pub,1908-06,1911-04,name_location_suburb_candidate
+SLV:533d82d9e9e170af722c330c,SLV:L:a31eb0f8a079425c2c64953d,SLV,113653,,ROYAL OAK,,,16,historical_licensed_hotel_or_pub,1904-07,1904-07,name_location_suburb_candidate
+SLV:53b60ac076e685b9b81b37e3,SLV:L:7f085eb593c1c4e5d616fc25,SLV,103636,,FITZROY CLUB,,,16,historical_licensed_hotel_or_pub,1900,1989,name_location_suburb_candidate
+SLV:53ecd7d8e18b4fd1a2bb32c8,SLV:53ecd7d8e18b4fd1a2bb32c8,SLV,116523,,UNION,,,16,historical_licensed_hotel_or_pub,1904-04,1904-04,name_location_suburb_candidate
+SLV:549245e90ab013d58e681464,SLV:L:1699bd4631bdf8dcae7d5071,SLV,110432,,PHOENIX,,,16,historical_licensed_hotel_or_pub,1902-03,1910-08,name_location_suburb_candidate
+SLV:5510c961660acded5844c94a,SLV:L:1e42dad7a06aca1091eea6c2,SLV,111662,,RAILWAY,,,16,historical_licensed_hotel_or_pub,1901,1927-10,name_location_suburb_candidate
+SLV:5530357fb1a3803b16d203f7,SLV:5530357fb1a3803b16d203f7,SLV,104947,,GOWERVILLE,,,16,historical_licensed_hotel_or_pub,1900,1926-11,name_location_suburb_candidate
+SLV:553f5904420e07c30d87014a,SLV:553f5904420e07c30d87014a,SLV,98797,,BRIDGE,,,16,historical_licensed_hotel_or_pub,1901-04,1918-09,name_location_suburb_candidate
+SLV:55da0f27ff2345f39530ecab,SLV:L:6a5a43f479909d3a961f627b,SLV,107980,,MEDIC,,,16,historical_licensed_hotel_or_pub,1901,1905-12,name_location_suburb_candidate
+SLV:5623d1c10cc1195ede4f62c7,SLV:5623d1c10cc1195ede4f62c7,SLV,109398,,NEWPORT,,,16,historical_licensed_hotel_or_pub,1902,1921,name_location_suburb_candidate
+SLV:569d7e1a8ccdc7f3edd34691,SLV:569d7e1a8ccdc7f3edd34691,SLV,115831,,TAVISTOCK,,,16,historical_licensed_hotel_or_pub,1900,1914-12,name_location_suburb_candidate
+SLV:56bfc3c5183fe33d61426551,SLV:56bfc3c5183fe33d61426551,SLV,117088,,VICTORIA INN,,,16,historical_licensed_hotel_or_pub,1939,1939,name_location_suburb_candidate
+SLV:56e328f35a05c89dbf493c9e,SLV:L:7945679b97ab70719ceedee9,SLV,99601,,BUSH INN,,,16,historical_licensed_hotel_or_pub,1901,1926-08,name_location_suburb_candidate
+SLV:57138010cb663fb5c15b414f,SLV:57138010cb663fb5c15b414f,SLV,100104,,CATHEDRAL,,,16,historical_licensed_hotel_or_pub,1900,1927-03,name_location_suburb_candidate
+SLV:572bcde655a44b3649d65e7d,SLV:L:c489d1d1539b2fcc9e7ddf61,SLV,110185,,PARADE,,,16,historical_licensed_hotel_or_pub,1904-03,1914,name_location_suburb_candidate
+SLV:5738a6ee715b06de3cbf88cd,SLV:L:b7a9bfdb48c1e652f520deb4,SLV,112593,,ROSE,,,16,historical_licensed_hotel_or_pub,1918-10,1918-10,name_location_suburb_candidate
+SLV:574f478b64ad74d57e295dbf,SLV:574f478b64ad74d57e295dbf,SLV,106147,,INTERNATIONAL,,,16,historical_licensed_hotel_or_pub,1901,1939,name_location_suburb_candidate
+SLV:57861c388a9199e333ce7001,SLV:57861c388a9199e333ce7001,SLV,104062,,FREEMASON'S,,,16,historical_licensed_hotel_or_pub,1902,1904,name_location_suburb_candidate
+SLV:57a6f73e1c7b92fa03ababa7,SLV:57a6f73e1c7b92fa03ababa7,SLV,102621,,EARL OF ZETLAND,,,16,historical_licensed_hotel_or_pub,1909-06,1920-12,name_location_suburb_candidate
+SLV:57f8630f7c43584b8b677938,SLV:57f8630f7c43584b8b677938,SLV,103309,,EXCHANGE TAVERN,,,16,historical_licensed_hotel_or_pub,1902,1919,name_location_suburb_candidate
+SLV:5898eb3dc71d80fec65c42f0,SLV:5898eb3dc71d80fec65c42f0,SLV,110914,,PRINCE ALFRED,,,16,historical_licensed_hotel_or_pub,1905,1905,name_location_suburb_candidate
+SLV:58f8efdfd7cf44a639efd83c,SLV:58f8efdfd7cf44a639efd83c,SLV,116099,,TOWER,,,16,historical_licensed_hotel_or_pub,1901,1927,name_location_suburb_candidate
+SLV:5957d4e8ac1b7a236b14f971,SLV:5957d4e8ac1b7a236b14f971,SLV,104593,,GLOBE,,,16,historical_licensed_hotel_or_pub,1906,1906,name_location_suburb_candidate
+SLV:5a39271cddfcf68cd19d5e8d,SLV:5a39271cddfcf68cd19d5e8d,SLV,117154,,VICTORIAN,,,16,historical_licensed_hotel_or_pub,1903,1927-05,name_location_suburb_candidate
+SLV:5abffbc009f51a0a7d2bd596,SLV:L:62730a9112b229fb0cbc17b9,SLV,105097,,GREAT BRITAIN,,,16,historical_licensed_hotel_or_pub,1904-03,1952-08,name_location_suburb_candidate
+SLV:5b2d0e7094ed1bebdece384a,SLV:5b2d0e7094ed1bebdece384a,SLV,102481,,DUKE'S CAFE,,,16,historical_licensed_hotel_or_pub,1914-07,1918-06,name_location_suburb_candidate
+SLV:5be6a5427ee04ec5dada14ab,SLV:5be6a5427ee04ec5dada14ab,SLV,103269,,EXCHANGE,,,16,historical_licensed_hotel_or_pub,1906,1906,name_location_suburb_candidate
+SLV:5cc88e0dff30466129b8c5ba,SLV:5cc88e0dff30466129b8c5ba,SLV,103536,,FEDERATION,,,16,historical_licensed_hotel_or_pub,1901,1910,name_location_suburb_candidate
+SLV:5d43ceffb3f30f733f65efe5,SLV:L:53913e47b9b73571568c7971,SLV,109932,,ORIENT,,,16,historical_licensed_hotel_or_pub,1902-02,1913-12,name_location_suburb_candidate
+SLV:5d63af59a3fc4b61793c9651,SLV:5d63af59a3fc4b61793c9651,SLV,111314,,PRINCESS'S THEATRE,,,16,historical_licensed_hotel_or_pub,1900,1919-12,name_location_suburb_candidate
+SLV:5d7f560c96c71096c295b5c4,SLV:L:cfdbb5a42cad2ac0ea6d6711,SLV,102184,,DOVER CASTLE,,,16,historical_licensed_hotel_or_pub,1904-09,1904-09,name_location_suburb_candidate
+SLV:5d978980598f37a4452b8c78,SLV:5d978980598f37a4452b8c78,SLV,104774,,GOLDEN FLEECE,,,16,historical_licensed_hotel_or_pub,1900,1939-05,name_location_suburb_candidate
+SLV:5e3a46f2d08ef3c7c4f4d279,SLV:5e3a46f2d08ef3c7c4f4d279,SLV,108821,,N. MELBOURNE,,,16,historical_licensed_hotel_or_pub,1905,1905,name_location_suburb_candidate
+SLV:5e95acb6a157da4c7ced46ae,SLV:5e95acb6a157da4c7ced46ae,SLV,107973,,MECHANIC'S ARMS,,,16,historical_licensed_hotel_or_pub,1902-10,1908,name_location_suburb_candidate
+SLV:5ead1c749220fadc48026699,SLV:L:b2730691c150481eb39ee90c,SLV,98398,,BIRMINGHAM,,,16,historical_licensed_hotel_or_pub,1935-04,1935-04,name_location_suburb_candidate
+SLV:5f26fa0ed34ca5edfd094f79,SLV:L:1700cb6fc65954388c1852d2,SLV,115612,,SWAN,,,16,historical_licensed_hotel_or_pub,1918-09,1918-09,name_location_suburb_candidate
+SLV:5f7605bbaa490c6e97c5dfa9,SLV:L:4d1649b26f7ca88826bb9282,SLV,101564,,CRICKET CLUB,,,16,historical_licensed_hotel_or_pub,1909-02,1928-02,name_location_suburb_candidate
+SLV:5fa741fc570c4a582e0af48f,SLV:5fa741fc570c4a582e0af48f,SLV,110637,,PORT PHILLIP CLUB,,,16,historical_licensed_hotel_or_pub,1908,1927,name_location_suburb_candidate
+SLV:5fd0bf960925d6bcbf9e9c4f,SLV:5fd0bf960925d6bcbf9e9c4f,SLV,102647,,EARLY BIRD,,,16,historical_licensed_hotel_or_pub,1900,1910,name_location_suburb_candidate
+SLV:5fd2bb8389c7dbc4caf22cc6,SLV:5fd2bb8389c7dbc4caf22cc6,SLV,103930,,FOUNTAIN INN,,,16,historical_licensed_hotel_or_pub,1900,1904,name_location_suburb_candidate
+SLV:601980290f3d6ff4af08257b,SLV:601980290f3d6ff4af08257b,SLV,110023,,OXFORD,,,16,historical_licensed_hotel_or_pub,1902,1904,name_location_suburb_candidate
+SLV:60749c71d2c0ca11149a2121,SLV:60749c71d2c0ca11149a2121,SLV,116986,,VICTORIA,,,16,historical_licensed_hotel_or_pub,1901,1914,name_location_suburb_candidate
+SLV:60987caa58f6320d5a4b4b82,SLV:60987caa58f6320d5a4b4b82,SLV,105038,,GRANDVIEW,,,16,historical_licensed_hotel_or_pub,1900,1925-06,name_location_suburb_candidate
+SLV:60aa699e860e2307a4d1f80f,SLV:60aa699e860e2307a4d1f80f,SLV,117190,,VIENNA CAFE,,,16,historical_licensed_hotel_or_pub,1901,1921-11,name_location_suburb_candidate
+SLV:60dcbbe5514a75a829bea48f,SLV:60dcbbe5514a75a829bea48f,SLV,107566,,MAC'S,,,16,historical_licensed_hotel_or_pub,1903-12,1927-11,name_location_suburb_candidate
+SLV:60e177715e616362ad7201ab,SLV:L:51d54c8df1af3a99524d0775,SLV,116406,,UNION,,,16,historical_licensed_hotel_or_pub,1901,1918-05,name_location_suburb_candidate
+SLV:611ff8b4566c5c57301c82e0,SLV:611ff8b4566c5c57301c82e0,SLV,101408,,COUNCIL CLUB,,,16,historical_licensed_hotel_or_pub,1902-08,1910-10,name_location_suburb_candidate
+SLV:614ab0dd44dc889fa55e2d60,SLV:L:60113fe60953a250a7626dae,SLV,108588,,MORROW'S,,,16,historical_licensed_hotel_or_pub,1913-04,1913-04,name_location_suburb_candidate
+SLV:615d236dbd08ac7cfb27334f,SLV:615d236dbd08ac7cfb27334f,SLV,97738,,AUSTRALIAN ARMS,,,16,historical_licensed_hotel_or_pub,1900-12,1912-12,name_location_suburb_candidate
+SLV:619fc3e5e1b7d53028afbf34,SLV:L:0ddb4172eba9cdcb4bcb3a5e,SLV,107747,,MARINE,,,16,historical_licensed_hotel_or_pub,1902-12,1918-02,name_location_suburb_candidate
+SLV:61dad3e5685bca0f7aca7e1d,SLV:61dad3e5685bca0f7aca7e1d,SLV,115400,,STONEY CREEK,,,16,historical_licensed_hotel_or_pub,1907,1910,name_location_suburb_candidate
+SLV:6204e04b8015c9461fdfdc1a,SLV:6204e04b8015c9461fdfdc1a,SLV,99733,,CAFE RITZ,,,16,historical_licensed_hotel_or_pub,1909-09,1913-07,name_location_suburb_candidate
+SLV:629f27ae5917e7cd5cbf9c76,SLV:629f27ae5917e7cd5cbf9c76,SLV,115747,,TALLY HO,,,16,historical_licensed_hotel_or_pub,1908,1908,name_location_suburb_candidate
+SLV:634466541c6f0efc091a9916,SLV:634466541c6f0efc091a9916,SLV,115464,,STUDLEY PARK,,,16,historical_licensed_hotel_or_pub,1922-11,1922-11,name_location_suburb_candidate
+SLV:636f97dfae7fc5330b3809ea,SLV:636f97dfae7fc5330b3809ea,SLV,113073,,ROYAL,,,16,historical_licensed_hotel_or_pub,1903,1915,name_location_suburb_candidate
+SLV:63b6a28a9d6a01170346e8ca,SLV:63b6a28a9d6a01170346e8ca,SLV,102463,,DUKE OF YORK,,,16,historical_licensed_hotel_or_pub,1901,1925,name_location_suburb_candidate
+SLV:6433e8f0aad4a21a06ea0952,SLV:6433e8f0aad4a21a06ea0952,SLV,108313,,MISTLETOE,,,16,historical_licensed_hotel_or_pub,1903,1903,name_location_suburb_candidate
+SLV:648761c5ff5089abbb2aac17,SLV:648761c5ff5089abbb2aac17,SLV,97933,,BATH'S,,,16,historical_licensed_hotel_or_pub,1902,1910,name_location_suburb_candidate
+SLV:64a2c86919b1347f55a50fd9,SLV:L:965bd62c999310957b699d49,SLV,109673,,O'CONNELL CENTEN.,,,16,historical_licensed_hotel_or_pub,1902-06,1923-07,name_location_suburb_candidate
+SLV:65672635cb9654989d38beaa,SLV:65672635cb9654989d38beaa,SLV,109633,,OAKLEIGH INN,,,16,historical_licensed_hotel_or_pub,1912,1912,name_location_suburb_candidate
+SLV:6594294e6c4612e224fe8c8e,SLV:6594294e6c4612e224fe8c8e,SLV,112004,,RED BLUFF,,,16,historical_licensed_hotel_or_pub,1912-09,1912-09,name_location_suburb_candidate
+SLV:6617e01d5fda4bd0c9ab4b9f,SLV:6617e01d5fda4bd0c9ab4b9f,SLV,103527,,FEDERAL CLUB,,,16,historical_licensed_hotel_or_pub,1900,1913-09,name_location_suburb_candidate
+SLV:66d6575b092c1918f12b13d2,SLV:L:1b4a79c3474c9fe647d15035,SLV,108276,,MILE END GATE,,,16,historical_licensed_hotel_or_pub,1901,1907-05,name_location_suburb_candidate
+SLV:67b346a4e16f0ac8ef6909cb,SLV:L:b4927d2620fd73c6b5ad55c1,SLV,108723,,MUNSTER ARMS,,,16,historical_licensed_hotel_or_pub,1900,1924-11,name_location_suburb_candidate
+SLV:67da221b24f9c208d001b80b,SLV:67da221b24f9c208d001b80b,SLV,98223,,BELGRAVIA,,,16,historical_licensed_hotel_or_pub,1912,1950,name_location_suburb_candidate
+SLV:6840dfede2c32b3eec33ecfb,SLV:L:d89f593f9f813b157d5bf8f3,SLV,112965,,ROYAL,,,16,historical_licensed_hotel_or_pub,1900,1927-05,name_location_suburb_candidate
+SLV:6927eac66540e310f7bdbfe7,SLV:L:8490e6043ad626620a0f240c,SLV,101908,,CUSTOM HOUSE,,,16,historical_licensed_hotel_or_pub,1900-02,1909-08,name_location_suburb_candidate
+SLV:693948e1bf7e0b5bcb19e030,SLV:693948e1bf7e0b5bcb19e030,SLV,117357,,VOLUNTEER'S,,,16,historical_licensed_hotel_or_pub,1900,1904,name_location_suburb_candidate
+SLV:69517cfcb2114194f028fef2,SLV:L:cc997ef0d27ddccf62f1772e,SLV,114445,,SIR JOHN FRANKLIN,,,16,historical_licensed_hotel_or_pub,1905-07,1923-12,name_location_suburb_candidate
+SLV:69ac4136f8361007b9606909,SLV:69ac4136f8361007b9606909,SLV,103335,,EXHIBITION,,,16,historical_licensed_hotel_or_pub,1912,1912,name_location_suburb_candidate
+SLV:6a17bb9227c71c52b5e734d5,SLV:6a17bb9227c71c52b5e734d5,SLV,104689,,GOLDEN CROSS,,,16,historical_licensed_hotel_or_pub,1903,1921,name_location_suburb_candidate
+SLV:6a5d34112bb27f08be3aef59,SLV:L:7ecfac7477bb1ed0018633f1,SLV,115272,,STAR & GARTER,,,16,historical_licensed_hotel_or_pub,1903,1903-12,name_location_suburb_candidate
+SLV:6a6fc319b78e2cccfbfbcbc8,SLV:6a6fc319b78e2cccfbfbcbc8,SLV,100407,,CITY FAMILY,,,16,historical_licensed_hotel_or_pub,1913-03,1917-10,name_location_suburb_candidate
+SLV:6a7128a49ae9ea8935e1c5cd,SLV:L:a62cd31dd023563347c503a2,SLV,109305,,NEWMARKET,,,16,historical_licensed_hotel_or_pub,1900,1904-10,name_location_suburb_candidate
+SLV:6ad537321da1c04a21a91d77,SLV:6ad537321da1c04a21a91d77,SLV,99651,,BUSH INN,,,16,historical_licensed_hotel_or_pub,1915,1923,name_location_suburb_candidate
+SLV:6c0032443e83dbb51b653a03,SLV:6c0032443e83dbb51b653a03,SLV,117688,,WEST MELBOURNE,,,16,historical_licensed_hotel_or_pub,1901,1901,name_location_suburb_candidate
+SLV:6c5da0501da22e993486b9d0,SLV:L:805fd4fd1dad27c6b5257fa7,SLV,114956,,ST. DAVID'S,,,16,historical_licensed_hotel_or_pub,1912-09,1912-09,name_location_suburb_candidate
+SLV:6c8804ab05ac4c693c8c1c46,SLV:L:0c259ba9b6924b1f1029b0c5,SLV,111648,,RAILWAY,,,16,historical_licensed_hotel_or_pub,1906-11,1928-07,name_location_suburb_candidate
+SLV:6d76616b5581e2a432e48ed3,SLV:6d76616b5581e2a432e48ed3,SLV,104351,,GEORGE,,,16,historical_licensed_hotel_or_pub,1905-04,1905-04,name_location_suburb_candidate
+SLV:6dc76bdcf44b0c568aecc0d5,SLV:6dc76bdcf44b0c568aecc0d5,SLV,115811,,TASMANIAN CLUB,,,16,historical_licensed_hotel_or_pub,1900,1912-12,name_location_suburb_candidate
+SLV:6dfd65015cf088fb49d15f2e,SLV:6dfd65015cf088fb49d15f2e,SLV,97644,,AUSTRALIA FELIX,,,16,historical_licensed_hotel_or_pub,1900,1913,name_location_suburb_candidate
+SLV:6f899274f6a3dfa7128973f3,SLV:6f899274f6a3dfa7128973f3,SLV,111930,,RAILWAY VIADUCT,,,16,historical_licensed_hotel_or_pub,1902,1907,name_location_suburb_candidate
+SLV:7040585a8e19ed5c36183cdd,SLV:7040585a8e19ed5c36183cdd,SLV,109434,,NIAGARA,,,16,historical_licensed_hotel_or_pub,1903,1937,name_location_suburb_candidate
+SLV:704eb1da806cfb1df4f21cff,SLV:L:1f161b9f66a9be37d6a50e14,SLV,107619,,MAIN POINT,,,16,historical_licensed_hotel_or_pub,1900,1925-05,name_location_suburb_candidate
+SLV:709302f5bdd52b2c8f118940,SLV:L:62af76817fac9004db3c1602,SLV,108850,,NAPIER,,,16,historical_licensed_hotel_or_pub,1902-08,1928-07,name_location_suburb_candidate
+SLV:709905dc5fe7d94aac2babc9,SLV:709905dc5fe7d94aac2babc9,SLV,107294,,LONDON TAVERN,,,16,historical_licensed_hotel_or_pub,1913-04,1924-03,name_location_suburb_candidate
+SLV:70a12592c0f93300ad016188,SLV:70a12592c0f93300ad016188,SLV,111197,,PRINCE OF WALES,,,16,historical_licensed_hotel_or_pub,1901,1931,name_location_suburb_candidate
+SLV:70d68c74345b2c49d6f63073,SLV:70d68c74345b2c49d6f63073,SLV,111903,,RAILWAY CLUB,,,16,historical_licensed_hotel_or_pub,1939,1939,name_location_suburb_candidate
+SLV:70eaec05645a4c61462d52be,SLV:70eaec05645a4c61462d52be,SLV,110989,,PRINCE GEORGE,,,16,historical_licensed_hotel_or_pub,1900,1919-12,name_location_suburb_candidate
+SLV:723377a38a0d960fff664cfb,SLV:723377a38a0d960fff664cfb,SLV,105153,,GREENSBOROUGH,,,16,historical_licensed_hotel_or_pub,1931,1932,name_location_suburb_candidate
+SLV:7240017260cbcf4b0aaa1962,SLV:7240017260cbcf4b0aaa1962,SLV,115535,,SUNSHINE,,,16,historical_licensed_hotel_or_pub,1924-04,1924-04,name_location_suburb_candidate
+SLV:725cd0a37b342195b72da3e6,SLV:725cd0a37b342195b72da3e6,SLV,106694,,KLONDYKE,,,16,historical_licensed_hotel_or_pub,1900,1900,name_location_suburb_candidate
+SLV:727598095739f1dfdbc184c0,SLV:727598095739f1dfdbc184c0,SLV,108484,,MORDIALLOC,,,16,historical_licensed_hotel_or_pub,1908-05,1928-06,name_location_suburb_candidate
+SLV:72bb672d3c6c01257f4f8f1a,SLV:L:93d0ee8779727a596c2b3325,SLV,116870,,VICTORIA,,,16,historical_licensed_hotel_or_pub,1900,1912-01,name_location_suburb_candidate
+SLV:7349f86ab50c3b6fcd5784ef,SLV:7349f86ab50c3b6fcd5784ef,SLV,104039,,FREEMASON'S,,,16,historical_licensed_hotel_or_pub,1900,1901,name_location_suburb_candidate
+SLV:736fbc9c432595e7e24587d3,SLV:L:83f1d36e7b4947e554866efc,SLV,105736,,HIT OR MISS,,,16,historical_licensed_hotel_or_pub,1901-12,1907-09,name_location_suburb_candidate
+SLV:7388a7b398ad6f016ad5774d,SLV:7388a7b398ad6f016ad5774d,SLV,108241,,METROPOLITAN,,,16,historical_licensed_hotel_or_pub,1900,1923-11,name_location_suburb_candidate
+SLV:744b2c5479176225809099e2,SLV:744b2c5479176225809099e2,SLV,106607,,KINGS,,,16,historical_licensed_hotel_or_pub,1908,1908,name_location_suburb_candidate
+SLV:74e921d958f142f59aa8007a,SLV:74e921d958f142f59aa8007a,SLV,114848,,SPORTMEN'S CLUB,,,16,historical_licensed_hotel_or_pub,1901-11,1906-05,name_location_suburb_candidate
+SLV:74e953286bce06238154c6af,SLV:74e953286bce06238154c6af,SLV,108365,,MONA CASTLE,,,16,historical_licensed_hotel_or_pub,1918,1918,name_location_suburb_candidate
+SLV:755b0256f06345d4f3dae984,SLV:755b0256f06345d4f3dae984,SLV,106295,,JOHN BULL TAVERN,,,16,historical_licensed_hotel_or_pub,1902-02,1920-12,name_location_suburb_candidate
+SLV:757e7e3c682eeaad2c5f3ba3,SLV:757e7e3c682eeaad2c5f3ba3,SLV,117402,,WARRNAMBOOL,,,16,historical_licensed_hotel_or_pub,1908-08,1908-08,name_location_suburb_candidate
+SLV:75acf1b58c322d68f1c5f961,SLV:L:8849ebaf2a175c272c39866a,SLV,108992,,NAUGHTEN'S,,,16,historical_licensed_hotel_or_pub,1904-07,1904-07,name_location_suburb_candidate
+SLV:76162f58e8f292df9cfaa9b9,SLV:76162f58e8f292df9cfaa9b9,SLV,104999,,GRAND,,,16,historical_licensed_hotel_or_pub,1900-09,1927-05,name_location_suburb_candidate
+SLV:765ae9e5b3c2c5861c2b1c5d,SLV:765ae9e5b3c2c5861c2b1c5d,SLV,107347,,LORD CLYDE,,,16,historical_licensed_hotel_or_pub,1900,1915,name_location_suburb_candidate
+SLV:768963072129e48012bd32d1,SLV:768963072129e48012bd32d1,SLV,100364,,CITY ARMS,,,16,historical_licensed_hotel_or_pub,1909-04,1939-03,name_location_suburb_candidate
+SLV:76d003e31d95e1a206aedb80,SLV:76d003e31d95e1a206aedb80,SLV,105701,,HILL,,,16,historical_licensed_hotel_or_pub,1905,1905,name_location_suburb_candidate
+SLV:771b371049c317958c1dd3dc,SLV:771b371049c317958c1dd3dc,SLV,103779,,FOOTSCRAY,,,16,historical_licensed_hotel_or_pub,1903,1939,name_location_suburb_candidate
+SLV:771f04ec11dfea02d428e670,SLV:771f04ec11dfea02d428e670,SLV,97427,,APOLLO,,,16,historical_licensed_hotel_or_pub,1901,1914,name_location_suburb_candidate
+SLV:77f4ab3a4abb7b9c96b99ee2,SLV:77f4ab3a4abb7b9c96b99ee2,SLV,111533,,QUEEN'S MANSION,,,16,historical_licensed_hotel_or_pub,1902-06,1914-10,name_location_suburb_candidate
+SLV:783be17cc2b23092ff2cd982,SLV:L:9f7c63b9bd43a43aeeaadb49,SLV,106726,,LABOUR IN VAIN,,,16,historical_licensed_hotel_or_pub,1909-09,1909-09,name_location_suburb_candidate
+SLV:7a4366a727c01c6cfce9b306,SLV:7a4366a727c01c6cfce9b306,SLV,115524,,SUNBEAM,,,16,historical_licensed_hotel_or_pub,1913-03,1916-12,name_location_suburb_candidate
+SLV:7a7a9df746c5dcf90ee1a92c,SLV:7a7a9df746c5dcf90ee1a92c,SLV,99220,,BRITISH LION,,,16,historical_licensed_hotel_or_pub,1900-11,1912-12,name_location_suburb_candidate
+SLV:7aed2d4eaf1eb5099632ab42,SLV:7aed2d4eaf1eb5099632ab42,SLV,101665,,CROSS KEYS,,,16,historical_licensed_hotel_or_pub,1904,1926,name_location_suburb_candidate
+SLV:7b1824025c34b50865138cb3,SLV:L:14345632c8e29c52dc40220e,SLV,107200,,LONDON,,,16,historical_licensed_hotel_or_pub,1900,1918-12,name_location_suburb_candidate
+SLV:7b30001e93530f083257b553,SLV:7b30001e93530f083257b553,SLV,103771,,FOOTSCRAY,,,16,historical_licensed_hotel_or_pub,1913,1913,name_location_suburb_candidate
+SLV:7b5b263a5b0d0b35b2b68320,SLV:7b5b263a5b0d0b35b2b68320,SLV,101002,,COMMERCIAL,,,16,historical_licensed_hotel_or_pub,1900,1923,name_location_suburb_candidate
+SLV:7b8cf463c7aa92e57fc4cf45,SLV:7b8cf463c7aa92e57fc4cf45,SLV,106407,,JUNCTION,,,16,historical_licensed_hotel_or_pub,1908,1914,name_location_suburb_candidate
+SLV:7bd88d745054ce7981f0fc85,SLV:7bd88d745054ce7981f0fc85,SLV,115642,,SWANSTON FAMILY,,,16,historical_licensed_hotel_or_pub,1906-04,1930-09,name_location_suburb_candidate
+SLV:7c2ae945672476d03f9d89fc,SLV:7c2ae945672476d03f9d89fc,SLV,113273,,ROYAL ARTILLERY,,,16,historical_licensed_hotel_or_pub,1931,1931,name_location_suburb_candidate
+SLV:7c541b23bc6c44fa065ad53f,SLV:7c541b23bc6c44fa065ad53f,SLV,111686,,RAILWAY,,,16,historical_licensed_hotel_or_pub,1900,1910,name_location_suburb_candidate
+SLV:7c8ac670314bcd5e3f82a2db,SLV:7c8ac670314bcd5e3f82a2db,SLV,105477,,HARP OF ERIN,,,16,historical_licensed_hotel_or_pub,1900-10,1922-03,name_location_suburb_candidate
+SLV:7d06e9ab0b4a5bf1d315d1bc,SLV:L:50acff6c3b23979ddc795851,SLV,97782,,BADEN POWELL,,,16,historical_licensed_hotel_or_pub,1900,1911-02,name_location_suburb_candidate
+SLV:7dd6c44f3ec1ecf504a62ff8,SLV:7dd6c44f3ec1ecf504a62ff8,SLV,115008,,STAFFORDSHIRE,,,16,historical_licensed_hotel_or_pub,1900,1904,name_location_suburb_candidate
+SLV:7e31500551bf864f43a91f8e,SLV:L:a75940f9f033516c04416534,SLV,115665,,SYDENHAM,,,16,historical_licensed_hotel_or_pub,1921-03,1927-08,name_location_suburb_candidate
+SLV:7e5ae59ddab5edbce68e7ade,SLV:7e5ae59ddab5edbce68e7ade,SLV,108004,,MELBOURNE,,,16,historical_licensed_hotel_or_pub,1901,1931-10,name_location_suburb_candidate
+SLV:7ecde68bf8616cebe7d62edc,SLV:7ecde68bf8616cebe7d62edc,SLV,114274,,SHIP INN,,,16,historical_licensed_hotel_or_pub,1906,1914,name_location_suburb_candidate
+SLV:7ed4be7e33b91ab1dffd5cd4,SLV:7ed4be7e33b91ab1dffd5cd4,SLV,101986,,DEEP CREEK,,,16,historical_licensed_hotel_or_pub,1907,1913,name_location_suburb_candidate
+SLV:7f0093754a3aa87769f23c1e,SLV:7f0093754a3aa87769f23c1e,SLV,106887,,LAUREL,,,16,historical_licensed_hotel_or_pub,1902,1928,name_location_suburb_candidate
+SLV:7f034d760494acfb510e864a,SLV:7f034d760494acfb510e864a,SLV,105510,,HARVEST HOME,,,16,historical_licensed_hotel_or_pub,1931,1931,name_location_suburb_candidate
+SLV:7f181eb066937f23820fef29,SLV:7f181eb066937f23820fef29,SLV,113914,,SABLONNIERE,,,16,historical_licensed_hotel_or_pub,1902-11,1936-01,name_location_suburb_candidate
+SLV:7f442fc5856072da203f3db9,SLV:7f442fc5856072da203f3db9,SLV,98177,,BEECH TREE,,,16,historical_licensed_hotel_or_pub,1908,1910,name_location_suburb_candidate
+SLV:7f57190d8287c2c8050cf37a,SLV:7f57190d8287c2c8050cf37a,SLV,114206,,SHANNON & SHAMROCK,,,16,historical_licensed_hotel_or_pub,1908-07,1922-03,name_location_suburb_candidate
+SLV:7fc4949dbf47dcccc0eab395,SLV:7fc4949dbf47dcccc0eab395,SLV,108976,,NATIONAL,,,16,historical_licensed_hotel_or_pub,1907-10,1917-11,name_location_suburb_candidate
+SLV:800b7261786a591df60db1a8,SLV:800b7261786a591df60db1a8,SLV,117944,,WHITE HORSE,,,16,historical_licensed_hotel_or_pub,1919,1920,name_location_suburb_candidate
+SLV:802005dce59b775bcecf8253,SLV:802005dce59b775bcecf8253,SLV,103470,,FASOLI,,,16,historical_licensed_hotel_or_pub,1907,1914,name_location_suburb_candidate
+SLV:80bf30d07ada239936b2473b,SLV:80bf30d07ada239936b2473b,SLV,118251,,YARRA BANK,,,16,historical_licensed_hotel_or_pub,1906-07,1912-11,name_location_suburb_candidate
+SLV:80f6b702c7f223062cb3a849,SLV:L:53e0e29e14c589525292d716,SLV,102330,,DUKE OF EDINBURGH,,,16,historical_licensed_hotel_or_pub,1912-10,1912-10,name_location_suburb_candidate
+SLV:815a079975e1424a1a90f9f8,SLV:815a079975e1424a1a90f9f8,SLV,107873,,MAYFAIR,,,16,historical_licensed_hotel_or_pub,1949,1949,name_location_suburb_candidate
+SLV:819edde45763215b6aeb8ba3,SLV:L:7bc79b662976e4316fad63ad,SLV,108349,,MOARI CHIEF,,,16,historical_licensed_hotel_or_pub,1902-01,1927-08,name_location_suburb_candidate
+SLV:82e8987ce1d0401cbf9955f9,SLV:82e8987ce1d0401cbf9955f9,SLV,116236,,TRAMWAY,,,16,historical_licensed_hotel_or_pub,1908-06,1927-04,name_location_suburb_candidate
+SLV:82fa6cfe260d80afe699e910,SLV:82fa6cfe260d80afe699e910,SLV,98550,,BLUE BELL INN,,,16,historical_licensed_hotel_or_pub,1903-09,1911-12,name_location_suburb_candidate
+SLV:8312740d8ec3be4d3772669b,SLV:L:91285124626f64832a94cb52,SLV,112360,,ROB ROY,,,16,historical_licensed_hotel_or_pub,1952-08,1952-08,name_location_suburb_candidate
+SLV:83408d3336d8a376874ebc8e,SLV:83408d3336d8a376874ebc8e,SLV,101385,,COUNCIL CLUB,,,16,historical_licensed_hotel_or_pub,1902,1925-10,name_location_suburb_candidate
+SLV:83559d77ba00b9bd4278571f,SLV:83559d77ba00b9bd4278571f,SLV,110206,,PARADE,,,16,historical_licensed_hotel_or_pub,1918-09,1926-03,name_location_suburb_candidate
+SLV:83b3613d9c57d3d77b8b3d32,SLV:83b3613d9c57d3d77b8b3d32,SLV,103262,,EXCHANGE,,,16,historical_licensed_hotel_or_pub,1900,1911-02,name_location_suburb_candidate
+SLV:84051b4b12f130abf3fdecc4,SLV:84051b4b12f130abf3fdecc4,SLV,106816,,LANGHAM,,,16,historical_licensed_hotel_or_pub,1900,1901,name_location_suburb_candidate
+SLV:8487f93a695cce6810d1bd5f,SLV:8487f93a695cce6810d1bd5f,SLV,108674,,MOUNTAIN VIEW,,,16,historical_licensed_hotel_or_pub,1903,1914,name_location_suburb_candidate
+SLV:849b24be6a8fb0805624bf29,SLV:L:6d533efaf3e33996e665ae6f,SLV,106443,,KALGOORIE,,,16,historical_licensed_hotel_or_pub,1914-08,1918-05,name_location_suburb_candidate
+SLV:84b33a5b07f818b411d492f9,SLV:84b33a5b07f818b411d492f9,SLV,98825,,BRIDGE,,,16,historical_licensed_hotel_or_pub,1900,1910,name_location_suburb_candidate
+SLV:8502556a86ca3ba9c3bfebf6,SLV:L:f312ee7de0043eed57a89bed,SLV,108509,,MORNING STAR,,,16,historical_licensed_hotel_or_pub,1905-02,1924-02,name_location_suburb_candidate
+SLV:8582fb97b718bf48bcae42ae,SLV:8582fb97b718bf48bcae42ae,SLV,100495,,CLARE CASTLE,,,16,historical_licensed_hotel_or_pub,1901,1921-03,name_location_suburb_candidate
+SLV:86e174a643ea1fd2ecc109ab,SLV:86e174a643ea1fd2ecc109ab,SLV,100138,,CAULFIELD CLUB,,,16,historical_licensed_hotel_or_pub,1937-10,1937-10,name_location_suburb_candidate
+SLV:86ee31ed3986da53fe5e7204,SLV:86ee31ed3986da53fe5e7204,SLV,99445,,BUILDERS ARMS,,,16,historical_licensed_hotel_or_pub,1904,1904,name_location_suburb_candidate
+SLV:877f7f8f3a197857330aecae,SLV:L:b4bedc125713ca9f9020c61f,SLV,98023,,BAY VIEW,,,16,historical_licensed_hotel_or_pub,1901-10,1915-01,name_location_suburb_candidate
+SLV:8794dbf4d06e49a7999928f0,SLV:8794dbf4d06e49a7999928f0,SLV,106537,,KERRY FAMILY,,,16,historical_licensed_hotel_or_pub,1900,1949,name_location_suburb_candidate
+SLV:87b164415afd2551b28d049b,SLV:87b164415afd2551b28d049b,SLV,101135,,CONTINENTAL,,,16,historical_licensed_hotel_or_pub,1900,1919,name_location_suburb_candidate
+SLV:87b949e69f3823cda3a92de3,SLV:87b949e69f3823cda3a92de3,SLV,114406,,SIR HENRY BARCLAY,,,16,historical_licensed_hotel_or_pub,1924-05,1924-05,name_location_suburb_candidate
+SLV:87c6f5e71dad35403da7a7d8,SLV:87c6f5e71dad35403da7a7d8,SLV,113771,,ROYAL ORIENT,,,16,historical_licensed_hotel_or_pub,1901,1913-12,name_location_suburb_candidate
+SLV:885125481e4d7e48b3618954,SLV:885125481e4d7e48b3618954,SLV,101818,,CRYSTAL CAFE,,,16,historical_licensed_hotel_or_pub,1911,1915,name_location_suburb_candidate
+SLV:8888a25ee05505bb05b57352,SLV:8888a25ee05505bb05b57352,SLV,106369,,JUNCTION,,,16,historical_licensed_hotel_or_pub,1901,1928,name_location_suburb_candidate
+SLV:88bdac5890d96ff0f10af29c,SLV:88bdac5890d96ff0f10af29c,SLV,105286,,GUIDING STAR,,,16,historical_licensed_hotel_or_pub,1939,1939,name_location_suburb_candidate
+SLV:88f3b17795a8ec9f55242291,SLV:88f3b17795a8ec9f55242291,SLV,112639,,ROSE & CROWN,,,16,historical_licensed_hotel_or_pub,1909,1909,name_location_suburb_candidate
+SLV:88f7afc95d08218b3af5e59d,SLV:88f7afc95d08218b3af5e59d,SLV,115942,,TEMPLEMORE,,,16,historical_licensed_hotel_or_pub,1912,1912,name_location_suburb_candidate
+SLV:899de67f010eaa059760a977,SLV:899de67f010eaa059760a977,SLV,110305,,PASTORAL,,,16,historical_licensed_hotel_or_pub,1902,1936,name_location_suburb_candidate
+SLV:89a375a38bb093d6989fc987,SLV:89a375a38bb093d6989fc987,SLV,100396,,CITY COURT,,,16,historical_licensed_hotel_or_pub,1911,1918,name_location_suburb_candidate
+SLV:89a8fdde50904e43c221e433,SLV:89a8fdde50904e43c221e433,SLV,106876,,LAUREL,,,16,historical_licensed_hotel_or_pub,1904,1906,name_location_suburb_candidate
+SLV:89ec5e9e245e4ec2f980f8f7,SLV:89ec5e9e245e4ec2f980f8f7,SLV,105759,,HIT OR MISS,,,16,historical_licensed_hotel_or_pub,1901,1904,name_location_suburb_candidate
+SLV:8a34f1f9fddf38160114ccc2,SLV:L:2459ecbc5dd9eec0e7efc6ec,SLV,107861,,MASSIE'S,,,16,historical_licensed_hotel_or_pub,1900,1906-02,name_location_suburb_candidate
+SLV:8ad8ff4ac5ea284f4c1f39e8,SLV:8ad8ff4ac5ea284f4c1f39e8,SLV,111484,,QUEEN'S BRIDGE,,,16,historical_licensed_hotel_or_pub,1914-08,1928-07,name_location_suburb_candidate
+SLV:8b464f524d68fd0f3f88e6c7,SLV:L:0bd6855e32694e3e5076bf45,SLV,115177,,STAR,,,16,historical_licensed_hotel_or_pub,1900,1924-01,name_location_suburb_candidate
+SLV:8b564cf91dd8bb76906f68ba,SLV:L:8011801b2d7615180508f9cd,SLV,118053,,WINDSOR,,,16,historical_licensed_hotel_or_pub,1916-03,1926-10,name_location_suburb_candidate
+SLV:8b5c8fc6e78d1240b8510511,SLV:8b5c8fc6e78d1240b8510511,SLV,99824,,CAMBERWELL INN,,,16,historical_licensed_hotel_or_pub,1911,1911,name_location_suburb_candidate
+SLV:8b603a5ac0c371cb851c7bac,SLV:L:629ebdf73f578729dbefd02c,SLV,117283,,VINE,,,16,historical_licensed_hotel_or_pub,1900,1918-04,name_location_suburb_candidate
+SLV:8c1314a87091c87e1c419c08,SLV:8c1314a87091c87e1c419c08,SLV,102112,,DOUGLAS,,,16,historical_licensed_hotel_or_pub,1901-12,1907-02,name_location_suburb_candidate
+SLV:8c80e288e5aa423407a18b44,SLV:L:b43e72caf206484e3a2642c9,SLV,114755,,SOUTHERN CROSS,,,16,historical_licensed_hotel_or_pub,1908-12,1946-10,name_location_suburb_candidate
+SLV:8d01f0c1ea714f7ac6b2ae84,SLV:L:a060fffc6b6adb94ab58a7d7,SLV,117711,,WEST OF ENGLAND,,,16,historical_licensed_hotel_or_pub,1900,1923-11,name_location_suburb_candidate
+SLV:8d318e30a489220d05fc5b19,SLV:8d318e30a489220d05fc5b19,SLV,101236,,CORNISH ARMS,,,16,historical_licensed_hotel_or_pub,1901,1939,name_location_suburb_candidate
+SLV:8d3a35b8e1fcf09e9a02ae48,SLV:8d3a35b8e1fcf09e9a02ae48,SLV,100588,,CLARENCE,,,16,historical_licensed_hotel_or_pub,1914-11,1919-12,name_location_suburb_candidate
+SLV:8da2c71ff07e94c25b490f14,SLV:8da2c71ff07e94c25b490f14,SLV,108137,,MENTONE,,,16,historical_licensed_hotel_or_pub,1900,1927-11,name_location_suburb_candidate
+SLV:8dee13ee16d7b1d62bbaea5f,SLV:8dee13ee16d7b1d62bbaea5f,SLV,104140,,FRIENDLY SOC.,,,16,historical_licensed_hotel_or_pub,1907,1914,name_location_suburb_candidate
+SLV:8df3dd3123f36c207224db4c,SLV:8df3dd3123f36c207224db4c,SLV,111120,,PRINCE OF WALES,,,16,historical_licensed_hotel_or_pub,1903,1903,name_location_suburb_candidate
+SLV:8e0a9c1d1d531cc0547572ba,SLV:8e0a9c1d1d531cc0547572ba,SLV,105008,,GRAND DUCHESS,,,16,historical_licensed_hotel_or_pub,1900,1904,name_location_suburb_candidate
+SLV:8e29078130ebd89e49aa3f36,SLV:L:af7ee8d53d732d17bcc774f9,SLV,109011,,NELSON,,,16,historical_licensed_hotel_or_pub,1901-12,1923-10,name_location_suburb_candidate
+SLV:8e513128165c459058c87a3d,SLV:8e513128165c459058c87a3d,SLV,102117,,DOUTTA GALLA,,,16,historical_licensed_hotel_or_pub,1904,1919,name_location_suburb_candidate
+SLV:8e577a785c79202e707aaccb,SLV:L:db2a714b33feeadeb177b98a,SLV,112597,,ROSE,,,16,historical_licensed_hotel_or_pub,1900,1900,name_location_suburb_candidate
+SLV:8e953319b5acc65278e50bc3,SLV:8e953319b5acc65278e50bc3,SLV,100393,,CITY CLUB,,,16,historical_licensed_hotel_or_pub,1904,1904,name_location_suburb_candidate
+SLV:8e9ea87368571558e4c9a548,SLV:L:18935a15a50c48a11233da8d,SLV,107886,,MEAGHER'S FAMILY,,,16,historical_licensed_hotel_or_pub,1900,1922-09,name_location_suburb_candidate
+SLV:8eb311fe19cb94d275adfa8d,SLV:8eb311fe19cb94d275adfa8d,SLV,103618,,FITZROY ARMS,,,16,historical_licensed_hotel_or_pub,1903,1916,name_location_suburb_candidate
+SLV:8f176c93009834e337dea81e,SLV:8f176c93009834e337dea81e,SLV,109973,,ORIENTAL,,,16,historical_licensed_hotel_or_pub,1904-04,1923-12,name_location_suburb_candidate
+SLV:8f299d45becd04d79629c86e,SLV:8f299d45becd04d79629c86e,SLV,117547,,WAVERLEY,,,16,historical_licensed_hotel_or_pub,1900,1925-03,name_location_suburb_candidate
+SLV:909e7738644eced584d26cee,SLV:909e7738644eced584d26cee,SLV,117662,,WEST END,,,16,historical_licensed_hotel_or_pub,1903-04,1920-12,name_location_suburb_candidate
+SLV:90caa0bff02cced06b7c5e8d,SLV:L:2464d57d3c9aadd00b235e04,SLV,98001,,BAY VIEW,,,16,historical_licensed_hotel_or_pub,1908-01,1926-05,name_location_suburb_candidate
+SLV:9197a9eeb0c71e72147c7ba8,SLV:L:ee55b99f10837adca7495ee9,SLV,99045,,BRITANNIA INN,,,16,historical_licensed_hotel_or_pub,1901-07,1919-09,name_location_suburb_candidate
+SLV:91cd4e325b1da5a654ab6487,SLV:91cd4e325b1da5a654ab6487,SLV,96817,,AGRICULTURAL,,,16,historical_licensed_hotel_or_pub,1903-09,1912-01,name_location_suburb_candidate
+SLV:929249c73f05c98fe15924e8,SLV:929249c73f05c98fe15924e8,SLV,98639,,BOURKE'S CORONATION,,,16,historical_licensed_hotel_or_pub,1901,1903,name_location_suburb_candidate
+SLV:9319b9a8c438be4f4f976477,SLV:9319b9a8c438be4f4f976477,SLV,103477,,FAWKNER CLUB,,,16,historical_licensed_hotel_or_pub,1946-06,1946-06,name_location_suburb_candidate
+SLV:931c573e3566b483f0eab685,SLV:L:caca1e156517df46d9b95191,SLV,99196,,BRITISH LION,,,16,historical_licensed_hotel_or_pub,1901,1910,name_location_suburb_candidate
+SLV:9339f65e4c28bc4b2d268aa9,SLV:9339f65e4c28bc4b2d268aa9,SLV,97294,,ALMA,,,16,historical_licensed_hotel_or_pub,1911,1920,name_location_suburb_candidate
+SLV:9392bd95f6c1307a2ea734e5,SLV:L:e9051a82472307f150c1a1ce,SLV,107597,,MAGPIE,,,16,historical_licensed_hotel_or_pub,1900,1908-12,name_location_suburb_candidate
+SLV:93ac7b6248d0b37bec155a74,SLV:L:bc813d27770a164ac1d78ef4,SLV,96887,,ALBERT PARK,,,16,historical_licensed_hotel_or_pub,1910-04,1934-12,name_location_suburb_candidate
+SLV:93dcb2dfbad6f0c56c8efdc1,SLV:93dcb2dfbad6f0c56c8efdc1,SLV,98159,,BEAUMARIS,,,16,historical_licensed_hotel_or_pub,1914-04,1928-07,name_location_suburb_candidate
+SLV:94270ab524ac8147273f11a6,SLV:94270ab524ac8147273f11a6,SLV,111326,,PRINTER'S ARMS,,,16,historical_licensed_hotel_or_pub,1901,1907,name_location_suburb_candidate
+SLV:9436e89be69966cd5aba562f,SLV:9436e89be69966cd5aba562f,SLV,107740,,MARIBYRNONG Br.,,,16,historical_licensed_hotel_or_pub,1900,1915,name_location_suburb_candidate
+SLV:9446af2d5d32352e2751aa17,SLV:9446af2d5d32352e2751aa17,SLV,103661,,FLAFSTAFF,,,16,historical_licensed_hotel_or_pub,1937-02,1937-02,name_location_suburb_candidate
+SLV:947c438bd5a031fbf99986ff,SLV:947c438bd5a031fbf99986ff,SLV,98591,,BOULEVARD,,,16,historical_licensed_hotel_or_pub,1909,1909,name_location_suburb_candidate
+SLV:949fd789e5ff39cee50fb361,SLV:949fd789e5ff39cee50fb361,SLV,110082,,PADDINGTON,,,16,historical_licensed_hotel_or_pub,1900,1911-12,name_location_suburb_candidate
+SLV:9538ef6dadd8cead5ee98830,SLV:9538ef6dadd8cead5ee98830,SLV,105031,,GRAND NATIONAL,,,16,historical_licensed_hotel_or_pub,1904,1919,name_location_suburb_candidate
+SLV:955dfdc3f610855a03a49179,SLV:955dfdc3f610855a03a49179,SLV,106640,,KING'S ARMS,,,16,historical_licensed_hotel_or_pub,1900,1904,name_location_suburb_candidate
+SLV:95a125a3a669613ebf6d8fb3,SLV:95a125a3a669613ebf6d8fb3,SLV,109397,,NEWPORT,,,16,historical_licensed_hotel_or_pub,1900,1908-12,name_location_suburb_candidate
+SLV:95a3f866e2f75f77bcadb065,SLV:95a3f866e2f75f77bcadb065,SLV,99023,,BRITANNIA,,,16,historical_licensed_hotel_or_pub,1900-09,1928-03,name_location_suburb_candidate
+SLV:965971e9734a1b7e95687637,SLV:L:4b425ca0690ce3edecb30f7e,SLV,100890,,COMMERCIAL,,,16,historical_licensed_hotel_or_pub,1918-10,1918-10,name_location_suburb_candidate
+SLV:965fcbe8b8301f9fcc6f2781,SLV:965fcbe8b8301f9fcc6f2781,SLV,111894,,RAILWAY CLUB,,,16,historical_licensed_hotel_or_pub,1900,1927-10,name_location_suburb_candidate
+SLV:9671e10b77b339f8db63285a,SLV:L:5bb1983795a13186f0d7e9b9,SLV,113407,,ROYAL EXCHANGE,,,16,historical_licensed_hotel_or_pub,1903-10,1905-03,name_location_suburb_candidate
+SLV:96a80e815bf16d6ed6882245,SLV:96a80e815bf16d6ed6882245,SLV,106250,,JAMES WATT,,,16,historical_licensed_hotel_or_pub,1914-09,1927-10,name_location_suburb_candidate
+SLV:96cbc91b82360010e0edd5ad,SLV:96cbc91b82360010e0edd5ad,SLV,109343,,NEWMARKET,,,16,historical_licensed_hotel_or_pub,1906,1909,name_location_suburb_candidate
+SLV:97b1c3feb43fe33f00fe41b6,SLV:L:c600bfe82cf6d3c645f95d23,SLV,110213,,PARK,,,16,historical_licensed_hotel_or_pub,1900,1901-10,name_location_suburb_candidate
+SLV:97d61008c1a8451a23a17f93,SLV:L:e99214edfff85d9b363ecaf0,SLV,109294,,NEWBRIDGE,,,16,historical_licensed_hotel_or_pub,1909-10,1909-10,name_location_suburb_candidate
+SLV:9868e173ca8497c73fb04602,SLV:L:4dbe885df25547f58e910416,SLV,106043,,HURLING CLUB,,,16,historical_licensed_hotel_or_pub,1900,1912-08,name_location_suburb_candidate
+SLV:98d50d6cb0120c8b5720d19b,SLV:L:3ce0218ecf100d9f73b1c53b,SLV,103863,,FOUNDARY,,,16,historical_licensed_hotel_or_pub,1901-08,1908-02,name_location_suburb_candidate
+SLV:991216d59a4d9221dfdb9078,SLV:991216d59a4d9221dfdb9078,SLV,116304,,TRAVELLRS' REST,,,16,historical_licensed_hotel_or_pub,1905,1905,name_location_suburb_candidate
+SLV:99368a4b00c76d12c726f0e3,SLV:L:88006ea16cca487cdb7222ea,SLV,101550,,CRESCENT,,,16,historical_licensed_hotel_or_pub,1911,1920-12,name_location_suburb_candidate
+SLV:993df4961e6ca6664497167d,SLV:993df4961e6ca6664497167d,SLV,101928,,DANIEL O'CONNEL,,,16,historical_licensed_hotel_or_pub,1939,1939,name_location_suburb_candidate
+SLV:99639600566c392b69a8a7d5,SLV:99639600566c392b69a8a7d5,SLV,108039,,MELBOURNE CLUB,,,16,historical_licensed_hotel_or_pub,1902-10,1928-05,name_location_suburb_candidate
+SLV:99cdd708f490b0a94cc09856,SLV:L:5a780c7d4a20764eda0842c5,SLV,114086,,SHAMROCK,,,16,historical_licensed_hotel_or_pub,1901-10,1911-06,name_location_suburb_candidate
+SLV:9a101ddb4b10504e65508750,SLV:L:8eeca4e154af92db1a3164a0,SLV,102135,,DOVE,,,16,historical_licensed_hotel_or_pub,1900,1973-09,name_location_suburb_candidate
+SLV:9a14a44b41b76b4d3404430a,SLV:9a14a44b41b76b4d3404430a,SLV,104149,,GAIETY,,,16,historical_licensed_hotel_or_pub,1901,1904,name_location_suburb_candidate
+SLV:9a94398fd523c3d145413ef8,SLV:9a94398fd523c3d145413ef8,SLV,100014,,CARTER'S ARMS,,,16,historical_licensed_hotel_or_pub,1905-08,1927-10,name_location_suburb_candidate
+SLV:9b51ea7c567a5b3bb3f13d3e,SLV:9b51ea7c567a5b3bb3f13d3e,SLV,115118,,STANLEY ARMS,,,16,historical_licensed_hotel_or_pub,1902,1915,name_location_suburb_candidate
+SLV:9bbbc39a940595d667886d37,SLV:9bbbc39a940595d667886d37,SLV,102705,,EAST MELBOURNE,,,16,historical_licensed_hotel_or_pub,1907-11,1907-11,name_location_suburb_candidate
+SLV:9bcdc9d5d3d0879125514dd3,SLV:9bcdc9d5d3d0879125514dd3,SLV,113604,,ROYAL MAIL,,,16,historical_licensed_hotel_or_pub,1930,1931,name_location_suburb_candidate
+SLV:9bd0905a7e78d24eaec6c4a6,SLV:9bd0905a7e78d24eaec6c4a6,SLV,110098,,PALACE,,,16,historical_licensed_hotel_or_pub,1904,1912-01,name_location_suburb_candidate
+SLV:9bd15b3319f396d361a9fb38,SLV:9bd15b3319f396d361a9fb38,SLV,102398,,DUKE OF ROTHSAY,,,16,historical_licensed_hotel_or_pub,1906-02,1909-06,name_location_suburb_candidate
+SLV:9c079b13f6436909aa5de4f7,SLV:9c079b13f6436909aa5de4f7,SLV,112677,,ROSE OF AUST.,,,16,historical_licensed_hotel_or_pub,1901,1904,name_location_suburb_candidate
+SLV:9c64f3a571434014fa20df7b,SLV:9c64f3a571434014fa20df7b,SLV,102719,,EDINBURGH CASTLE,,,16,historical_licensed_hotel_or_pub,1904,1948,name_location_suburb_candidate
+SLV:9d5d92cc4881b1a2132ab566,SLV:L:9fcfd3a31db77e673b8658d5,SLV,117814,,WEXFORD ARMS,,,16,historical_licensed_hotel_or_pub,1905-08,1914-08,name_location_suburb_candidate
+SLV:9db11fe876f3f3ea5e738133,SLV:L:3e20c174e881cf4c2bd22f26,SLV,114252,,SHEPPARD'S,,,16,historical_licensed_hotel_or_pub,1913-08,1913-08,name_location_suburb_candidate
+SLV:9f16ccc33c0d0d2763e8fc9a,SLV:9f16ccc33c0d0d2763e8fc9a,SLV,114685,,SOUTH AUSTRALIAN CLUB,,,16,historical_licensed_hotel_or_pub,1900,1908,name_location_suburb_candidate
+SLV:a036ffd0f8db12355f1957e9,SLV:a036ffd0f8db12355f1957e9,SLV,105565,,HEN & CHICKENS,,,16,historical_licensed_hotel_or_pub,1900-08,1907-07,name_location_suburb_candidate
+SLV:a103611470458f7b1b00ddfe,SLV:a103611470458f7b1b00ddfe,SLV,102835,,ELEPHANT & CASTLE,,,16,historical_licensed_hotel_or_pub,1901,1906,name_location_suburb_candidate
+SLV:a128ecf65064f3d605b584af,SLV:a128ecf65064f3d605b584af,SLV,101979,,DEAN'S,,,16,historical_licensed_hotel_or_pub,1907,1910,name_location_suburb_candidate
+SLV:a1426e06b721cfb238f9f57c,SLV:a1426e06b721cfb238f9f57c,SLV,110600,,PLOUGH INN,,,16,historical_licensed_hotel_or_pub,1906,1914,name_location_suburb_candidate
+SLV:a16d61f641799cae93822cee,SLV:a16d61f641799cae93822cee,SLV,108127,,MELROSE,,,16,historical_licensed_hotel_or_pub,1900,1938,name_location_suburb_candidate
+SLV:a17d76a3f6c77274ca764bfe,SLV:L:3e28fd2b3c437c010a93699e,SLV,96733,,ABERDEEN,,,16,historical_licensed_hotel_or_pub,1906-02,1925-11,name_location_suburb_candidate
+SLV:a1c392da7da5785b1ad16891,SLV:L:674cb61d84a04617181d3817,SLV,96710,,ABBOTSFORD,,,16,historical_licensed_hotel_or_pub,1905-09,1921-06,name_location_suburb_candidate
+SLV:a1d2aa7bde6a82949ff8d45e,SLV:a1d2aa7bde6a82949ff8d45e,SLV,114131,,SHAMROCK,,,16,historical_licensed_hotel_or_pub,1900,1934,name_location_suburb_candidate
+SLV:a1fab8701612a70793730201,SLV:a1fab8701612a70793730201,SLV,110453,,PHOENIX,,,16,historical_licensed_hotel_or_pub,1907,1950,name_location_suburb_candidate
+SLV:a28f3f26df14ce42ea2908e5,SLV:a28f3f26df14ce42ea2908e5,SLV,105059,,GRANTHAM,,,16,historical_licensed_hotel_or_pub,1909-09,1913-12,name_location_suburb_candidate
+SLV:a3cb125221802c6236c187c9,SLV:L:627e419c97c015ec256d59a4,SLV,112755,,ROSE OF DENMARK,,,16,historical_licensed_hotel_or_pub,1900,1917-01,name_location_suburb_candidate
+SLV:a40c2eb13e35b93efc164b7c,SLV:a40c2eb13e35b93efc164b7c,SLV,108325,,MITRE TAVERN,,,16,historical_licensed_hotel_or_pub,1901,1949-11,name_location_suburb_candidate
+SLV:a44d0416ec9bb621724d320e,SLV:a44d0416ec9bb621724d320e,SLV,113302,,ROYAL CAFE,,,16,historical_licensed_hotel_or_pub,1903-04,1917-11,name_location_suburb_candidate
+SLV:a463c08f6e298eba1891786a,SLV:a463c08f6e298eba1891786a,SLV,106588,,KILKENNY INN,,,16,historical_licensed_hotel_or_pub,1901,1927,name_location_suburb_candidate
+SLV:a48c259506fe78a15bc22d90,SLV:a48c259506fe78a15bc22d90,SLV,109242,,NEW YORK,,,16,historical_licensed_hotel_or_pub,1901,1927-06,name_location_suburb_candidate
+SLV:a4dc314dfd1e3aace22d10a9,SLV:L:5a58247261e7535ad3ca5aad,SLV,97488,,ARMADALE,,,16,historical_licensed_hotel_or_pub,1912-05,1926-02,name_location_suburb_candidate
+SLV:a4e381b439e702dfd2522412,SLV:a4e381b439e702dfd2522412,SLV,115867,,TELEGRAPH,,,16,historical_licensed_hotel_or_pub,1900,1916-12,name_location_suburb_candidate
+SLV:a6247660f1eb8f807599c445,SLV:a6247660f1eb8f807599c445,SLV,98078,,BAY VIEW,,,16,historical_licensed_hotel_or_pub,1903-11,1926-03,name_location_suburb_candidate
+SLV:a66986bf134676aabc9db780,SLV:a66986bf134676aabc9db780,SLV,104898,,GOVERNOR ARTHUR,,,16,historical_licensed_hotel_or_pub,1900-12,1916-12,name_location_suburb_candidate
+SLV:a74e13e32b318a791002176c,SLV:a74e13e32b318a791002176c,SLV,118302,,YARRAWONGA CLUB,,,16,historical_licensed_hotel_or_pub,1900,1916-12,name_location_suburb_candidate
+SLV:a7dca192478b5fc86d56324e,SLV:a7dca192478b5fc86d56324e,SLV,97100,,ALBION,,,16,historical_licensed_hotel_or_pub,1901,1909-12,name_location_suburb_candidate
+SLV:a89413ccc23f23554815b075,SLV:L:f7d1755d49382c644a12f4ea,SLV,108779,,MYRTLE,,,16,historical_licensed_hotel_or_pub,1911-12,1917-02,name_location_suburb_candidate
+SLV:a93959203253d89be2e54a2c,SLV:a93959203253d89be2e54a2c,SLV,111267,,PRINCE'S BRIDGE,,,16,historical_licensed_hotel_or_pub,1909,1931,name_location_suburb_candidate
+SLV:a9862364373eafc21db35419,SLV:L:2ec4f423ab907fab4cba1f83,SLV,112144,,REGATTA CLUB,,,16,historical_licensed_hotel_or_pub,1900,1907-03,name_location_suburb_candidate
+SLV:aaaf4d832dd9a69c1ac4720d,SLV:aaaf4d832dd9a69c1ac4720d,SLV,103385,,FARMER'S,,,16,historical_licensed_hotel_or_pub,1905,1916,name_location_suburb_candidate
+SLV:ac1b8d9dfc0b18437d5fd31e,SLV:ac1b8d9dfc0b18437d5fd31e,SLV,98692,,BRAY'S,,,16,historical_licensed_hotel_or_pub,1903,1939,name_location_suburb_candidate
+SLV:ac303606d763e02e84b06d22,SLV:ac303606d763e02e84b06d22,SLV,102478,,DUKE OF YORK,,,16,historical_licensed_hotel_or_pub,1901,1904,name_location_suburb_candidate
+SLV:acf7ff12d656854fb425e3d6,SLV:L:e22820efdd8a05a67ee1e602,SLV,112015,,RED LION,,,16,historical_licensed_hotel_or_pub,1900,1926-12,name_location_suburb_candidate
+SLV:ad1eb0a075d2fcbc00cb230f,SLV:ad1eb0a075d2fcbc00cb230f,SLV,116539,,UNION,,,16,historical_licensed_hotel_or_pub,1900-01,1927-08,name_location_suburb_candidate
+SLV:adb1f2e4766a0f91102ca8e5,SLV:adb1f2e4766a0f91102ca8e5,SLV,102747,,EDINBURGH CASTLE,,,16,historical_licensed_hotel_or_pub,1939,1939,name_location_suburb_candidate
+SLV:ae90d68338ad09e794d60b88,SLV:ae90d68338ad09e794d60b88,SLV,105215,,GREYHOUND,,,16,historical_licensed_hotel_or_pub,1904-03,1927-08,name_location_suburb_candidate
+SLV:af13e00deb8d584947aa7bd5,SLV:L:de9f63794d8a60093dd1776d,SLV,101379,,COUNCIL CLUB,,,16,historical_licensed_hotel_or_pub,1903-10,1927-02,name_location_suburb_candidate
+SLV:af59011029758168e0e5d8f2,SLV:af59011029758168e0e5d8f2,SLV,113232,,ROYAL ARCADE,,,16,historical_licensed_hotel_or_pub,1900,1925-10,name_location_suburb_candidate
+SLV:af5c6e2f67d0dd6f16973565,SLV:af5c6e2f67d0dd6f16973565,SLV,117389,,WAREHOUSEMAN'S,,,16,historical_licensed_hotel_or_pub,1907,1911-12,name_location_suburb_candidate
+SLV:af7f4651f7a91e2bc6381747,SLV:af7f4651f7a91e2bc6381747,SLV,118287,,YARRAVILLE,,,16,historical_licensed_hotel_or_pub,1901,1950,name_location_suburb_candidate
+SLV:af85a8c927816c5fcb3d23f3,SLV:L:90337fbed6f78d0bb63584b0,SLV,98897,,BRIDGE INN,,,16,historical_licensed_hotel_or_pub,1902-03,1927-06,name_location_suburb_candidate
+SLV:b0761487e45d7ec4fcb81f2a,SLV:b0761487e45d7ec4fcb81f2a,SLV,100214,,CENTRAL CLUB,,,16,historical_licensed_hotel_or_pub,1903,1932,name_location_suburb_candidate
+SLV:b0e79f2231c298113eb3dd45,SLV:b0e79f2231c298113eb3dd45,SLV,116430,,UNION,,,16,historical_licensed_hotel_or_pub,1902-05,1902-11,name_location_suburb_candidate
+SLV:b0f0da8c0275b1e7849ce03c,SLV:b0f0da8c0275b1e7849ce03c,SLV,99945,,CARLYON'S,,,16,historical_licensed_hotel_or_pub,1910-10,1936-06,name_location_suburb_candidate
+SLV:b0f7d96b33b6b16b2fbdd580,SLV:b0f7d96b33b6b16b2fbdd580,SLV,108109,,MELFORT INN,,,16,historical_licensed_hotel_or_pub,1903,1914,name_location_suburb_candidate
+SLV:b10ac8425817f9859a1f95ae,SLV:b10ac8425817f9859a1f95ae,SLV,100496,,CLARE CASTLE,,,16,historical_licensed_hotel_or_pub,1939,1950,name_location_suburb_candidate
+SLV:b13537f2b77d1ebb8f95a240,SLV:b13537f2b77d1ebb8f95a240,SLV,97600,,AUSTRAL,,,16,historical_licensed_hotel_or_pub,1900,1918-07,name_location_suburb_candidate
+SLV:b17f0d4f1819ab0da7d247a1,SLV:b17f0d4f1819ab0da7d247a1,SLV,104616,,GLOBE,,,16,historical_licensed_hotel_or_pub,1901-03,1927-05,name_location_suburb_candidate
+SLV:b1aa60707693bc166b04c388,SLV:b1aa60707693bc166b04c388,SLV,107638,,MAISON DORE,,,16,historical_licensed_hotel_or_pub,1900,1900,name_location_suburb_candidate
+SLV:b1bc35f0a05a7444a5603450,SLV:b1bc35f0a05a7444a5603450,SLV,98463,,BLACK PRINCE,,,16,historical_licensed_hotel_or_pub,1900,1925,name_location_suburb_candidate
+SLV:b204ee47491dafe8d6a9b30b,SLV:b204ee47491dafe8d6a9b30b,SLV,116932,,VICTORIA,,,16,historical_licensed_hotel_or_pub,1904-12,1918-09,name_location_suburb_candidate
+SLV:b2efb8c0c6d952a3812686a5,SLV:b2efb8c0c6d952a3812686a5,SLV,105887,,HOSIE'S,,,16,historical_licensed_hotel_or_pub,1900,1915,name_location_suburb_candidate
+SLV:b31aa58d47952982c03215a8,SLV:b31aa58d47952982c03215a8,SLV,100343,,CITY,,,16,historical_licensed_hotel_or_pub,1909-02,1920-07,name_location_suburb_candidate
+SLV:b33c56d4c40d4e60bc2eb258,SLV:b33c56d4c40d4e60bc2eb258,SLV,106021,,HUNT CLUB,,,16,historical_licensed_hotel_or_pub,1900-07,1949-01,name_location_suburb_candidate
+SLV:b3b5359979919ed0702c8a76,SLV:b3b5359979919ed0702c8a76,SLV,108822,,N.MELB. CLUB,,,16,historical_licensed_hotel_or_pub,1910,1912,name_location_suburb_candidate
+SLV:b3d6bfd3762e58b42df60c8e,SLV:L:c996c7fb5b46122cd0516e3f,SLV,108399,,MONTAGUE,,,16,historical_licensed_hotel_or_pub,1903-02,1924-03,name_location_suburb_candidate
+SLV:b4878dcbd4a5c7e652b677a4,SLV:b4878dcbd4a5c7e652b677a4,SLV,99659,,BUSH INN,,,16,historical_licensed_hotel_or_pub,1901-03,1903-10,name_location_suburb_candidate
+SLV:b493278cb473ddb1364b22ed,SLV:b493278cb473ddb1364b22ed,SLV,102239,,DRUID'S,,,16,historical_licensed_hotel_or_pub,1908-12,1908-12,name_location_suburb_candidate
+SLV:b4d7c74c124b9715d60c3628,SLV:b4d7c74c124b9715d60c3628,SLV,106307,,JOLLY ANGLER,,,16,historical_licensed_hotel_or_pub,1903,1922,name_location_suburb_candidate
+SLV:b505bac35ffbd1b797497a77,SLV:b505bac35ffbd1b797497a77,SLV,110651,,PORTLAND,,,16,historical_licensed_hotel_or_pub,1903-07,1907,name_location_suburb_candidate
+SLV:b52f2d36fbbaace8df49738d,SLV:b52f2d36fbbaace8df49738d,SLV,101306,,COSMOPOLITAN,,,16,historical_licensed_hotel_or_pub,1926-02,1926-02,name_location_suburb_candidate
+SLV:b573a4ff6cc0a5774bc72e2e,SLV:b573a4ff6cc0a5774bc72e2e,SLV,108224,,METROPOLITAN,,,16,historical_licensed_hotel_or_pub,1900,1939,name_location_suburb_candidate
+SLV:b644386bd2ea4025f5f28e58,SLV:b644386bd2ea4025f5f28e58,SLV,101123,,CONFERENCE,,,16,historical_licensed_hotel_or_pub,1912,1923,name_location_suburb_candidate
+SLV:b6797cf7e3f110cf92c18367,SLV:b6797cf7e3f110cf92c18367,SLV,106413,,JUNCTION,,,16,historical_licensed_hotel_or_pub,1901-12,1927-06,name_location_suburb_candidate
+SLV:b6f483ca483c8b95670784a5,SLV:b6f483ca483c8b95670784a5,SLV,102576,,EAGLE,,,16,historical_licensed_hotel_or_pub,1900-05,1907-12,name_location_suburb_candidate
+SLV:b7b8b6f1568894dc35b7b8f7,SLV:b7b8b6f1568894dc35b7b8f7,SLV,108150,,MENZIES,,,16,historical_licensed_hotel_or_pub,1900,1943,name_location_suburb_candidate
+SLV:b7daa1ea43a831754662d6ee,SLV:L:ee83eaa01720b03bdb331685,SLV,104095,,FREEMASONS' TAVERN,,,16,historical_licensed_hotel_or_pub,1902-05,1911-12,name_location_suburb_candidate
+SLV:b8278090cb99bb252bc5e159,SLV:b8278090cb99bb252bc5e159,SLV,116010,,THEATRE ROYAL,,,16,historical_licensed_hotel_or_pub,1908,1909,name_location_suburb_candidate
+SLV:b8fad29efa278dab6c597220,SLV:b8fad29efa278dab6c597220,SLV,108208,,METROPOLE,,,16,historical_licensed_hotel_or_pub,1906-06,1928-06,name_location_suburb_candidate
+SLV:b99794258b2f47944831d3f8,SLV:b99794258b2f47944831d3f8,SLV,114579,,SIR WALTER SCOTT,,,16,historical_licensed_hotel_or_pub,1900,1954,name_location_suburb_candidate
+SLV:b9bc1a82559e3020778c6037,SLV:b9bc1a82559e3020778c6037,SLV,101812,,CROXTON PARK,,,16,historical_licensed_hotel_or_pub,1901-09,1927-09,name_location_suburb_candidate
+SLV:b9f3687fa8e36250f011d630,SLV:L:b0bfc967dbd532b25401462c,SLV,102232,,DRUID'S,,,16,historical_licensed_hotel_or_pub,1905-09,1919-11,name_location_suburb_candidate
+SLV:ba4601256fceec802ea1a557,SLV:ba4601256fceec802ea1a557,SLV,116280,,TRAVELLER'S HOME,,,16,historical_licensed_hotel_or_pub,1919-04,1926-08,name_location_suburb_candidate
+SLV:ba8f63576f2dd7f99e505b0d,SLV:ba8f63576f2dd7f99e505b0d,SLV,107132,,LINCOLNSHIRE,,,16,historical_licensed_hotel_or_pub,1901,1927,name_location_suburb_candidate
+SLV:bb9ae98d3f48e9e618618728,SLV:bb9ae98d3f48e9e618618728,SLV,99508,,BULL & MOUTH,,,16,historical_licensed_hotel_or_pub,1910-08,1927-03,name_location_suburb_candidate
+SLV:bc2feff118628b5f2f581646,SLV:bc2feff118628b5f2f581646,SLV,97126,,ALBION FAMILY,,,16,historical_licensed_hotel_or_pub,1900-08,1925-12,name_location_suburb_candidate
+SLV:bc768180b72b8acec2de5e53,SLV:L:d99e63357471a3ad60bd45a5,SLV,115149,,STAR,,,16,historical_licensed_hotel_or_pub,1903-02,1928-05,name_location_suburb_candidate
+SLV:bd299374494cb774fb136799,SLV:bd299374494cb774fb136799,SLV,110388,,PHAIR'S CLAREMONT,,,16,historical_licensed_hotel_or_pub,1904,1934,name_location_suburb_candidate
+SLV:bd3ba36683ac3950a5d279e7,SLV:L:fd47fedc300e5d2afc60b852,SLV,103601,,FITZROY,,,16,historical_licensed_hotel_or_pub,1900-10,1914-10,name_location_suburb_candidate
+SLV:bdd575ed6d07594687c0f16e,SLV:L:1abe2f956404c1bb3d670da6,SLV,99766,,CALEDONIAN,,,16,historical_licensed_hotel_or_pub,1901-08,1919-12,name_location_suburb_candidate
+SLV:be2f18a011b6e3f3d86dba18,SLV:be2f18a011b6e3f3d86dba18,SLV,109922,,OPERA HOUSE,,,16,historical_licensed_hotel_or_pub,1918-09,1919-04,name_location_suburb_candidate
+SLV:be37cb164c3cb0c02d026f57,SLV:be37cb164c3cb0c02d026f57,SLV,99109,,BRITISH,,,16,historical_licensed_hotel_or_pub,1901-12,1909-12,name_location_suburb_candidate
+SLV:be63e794f5086c3f601de3fe,SLV:L:e41e9f645cd689c4cbed07e0,SLV,97678,,AUSTRALIAN,,,16,historical_licensed_hotel_or_pub,1912-02,1917-05,name_location_suburb_candidate
+SLV:be6503b0d8c52cfb0573d05e,SLV:be6503b0d8c52cfb0573d05e,SLV,105068,,GRAPE VINE,,,16,historical_licensed_hotel_or_pub,1901,1907,name_location_suburb_candidate
+SLV:bf344fea35a97252221f4148,SLV:bf344fea35a97252221f4148,SLV,97133,,ALBURY,,,16,historical_licensed_hotel_or_pub,1902,1904-09,name_location_suburb_candidate
+SLV:bff1b9e4e9da6b2d52565482,SLV:L:9780df44c7fa88b637b420fc,SLV,108832,,NAPIER,,,16,historical_licensed_hotel_or_pub,1918-10,1934-10,name_location_suburb_candidate
+SLV:c0849a7d7c030785c7db3661,SLV:c0849a7d7c030785c7db3661,SLV,118081,,WINDSOR CASTLE,,,16,historical_licensed_hotel_or_pub,1910-11,1911-12,name_location_suburb_candidate
+SLV:c0876d120b58c04a66610500,SLV:L:606c64cf7a3371dd3726b201,SLV,102897,,EMERALD,,,16,historical_licensed_hotel_or_pub,1924-02,1924-02,name_location_suburb_candidate
+SLV:c08f170831525da8d2a5ffb8,SLV:c08f170831525da8d2a5ffb8,SLV,97144,,ALEXANDER'S FAMILY,,,16,historical_licensed_hotel_or_pub,1904-06,1921-05,name_location_suburb_candidate
+SLV:c0f17b2a71f77083b99969c0,SLV:c0f17b2a71f77083b99969c0,SLV,102015,,DERHAM'S,,,16,historical_licensed_hotel_or_pub,1907,1914,name_location_suburb_candidate
+SLV:c11727a9efc2de329e37b02b,SLV:c11727a9efc2de329e37b02b,SLV,106103,,IMPERIAL,,,16,historical_licensed_hotel_or_pub,1901-12,1928-03,name_location_suburb_candidate
+SLV:c187cd33d94073c66feb92c9,SLV:c187cd33d94073c66feb92c9,SLV,102864,,ELMS FAMILY,,,16,historical_licensed_hotel_or_pub,1900,1926-05,name_location_suburb_candidate
+SLV:c374c527b04a104a36d136e9,SLV:c374c527b04a104a36d136e9,SLV,100558,,CLARENCE,,,16,historical_licensed_hotel_or_pub,1901,1905,name_location_suburb_candidate
+SLV:c3b38a8bf2bad9e760a85687,SLV:c3b38a8bf2bad9e760a85687,SLV,116809,,VIC. RACING CLUB,,,16,historical_licensed_hotel_or_pub,1918-01,1920-12,name_location_suburb_candidate
+SLV:c423db9a17bfdfef4c9344af,SLV:c423db9a17bfdfef4c9344af,SLV,110030,,OXFORD,,,16,historical_licensed_hotel_or_pub,1901,1927-03,name_location_suburb_candidate
+SLV:c448c1a358fd2f0e7b3a8b3c,SLV:c448c1a358fd2f0e7b3a8b3c,SLV,112192,,RICHARDSON'S,,,16,historical_licensed_hotel_or_pub,1923,1928,name_location_suburb_candidate
+SLV:c46efccd18bc5000979215ec,SLV:c46efccd18bc5000979215ec,SLV,106689,,KIRK'S BAZAAR,,,16,historical_licensed_hotel_or_pub,1902-12,1909-12,name_location_suburb_candidate
+SLV:c4b662fbadd87ed3fa4d1e9c,SLV:c4b662fbadd87ed3fa4d1e9c,SLV,104439,,GIPPSLAND,,,16,historical_licensed_hotel_or_pub,1901,1920-12,name_location_suburb_candidate
+SLV:c4e91a54571df2dc48d55690,SLV:c4e91a54571df2dc48d55690,SLV,104529,,GLENFERRIE,,,16,historical_licensed_hotel_or_pub,1934-09,1934-09,name_location_suburb_candidate
+SLV:c67147a62da838689859ccaa,SLV:L:34ff8da0202591f60d2809a2,SLV,115845,,TELEGRAPH,,,16,historical_licensed_hotel_or_pub,1902,1905-11,name_location_suburb_candidate
+SLV:c6b30ead4732afaa7626b11b,SLV:c6b30ead4732afaa7626b11b,SLV,110168,,PALMERSTON,,,16,historical_licensed_hotel_or_pub,1900,1905,name_location_suburb_candidate
+SLV:c6cfc67ee4b3854f718cbf3d,SLV:c6cfc67ee4b3854f718cbf3d,SLV,112571,,ROSCREA,,,16,historical_licensed_hotel_or_pub,1900,1928-01,name_location_suburb_candidate
+SLV:c6d246ac55462b5dd99a1f22,SLV:c6d246ac55462b5dd99a1f22,SLV,112939,,ROWENA,,,16,historical_licensed_hotel_or_pub,1903,1924,name_location_suburb_candidate
+SLV:c6eed2268ad3b8e94f4f0b07,SLV:c6eed2268ad3b8e94f4f0b07,SLV,113522,,ROYAL HIGHLANDER,,,16,historical_licensed_hotel_or_pub,1900,1910,name_location_suburb_candidate
+SLV:c73d714e3cd1612c42fde2af,SLV:c73d714e3cd1612c42fde2af,SLV,97320,,AMERICAN,,,16,historical_licensed_hotel_or_pub,1900,1918-11,name_location_suburb_candidate
+SLV:c756d154d55bdd6aa7e6c826,SLV:c756d154d55bdd6aa7e6c826,SLV,112857,,"ROSE,SHAMrOCK,THIS",,,16,historical_licensed_hotel_or_pub,1905-10,1927-03,name_location_suburb_candidate
+SLV:c771693b16efb0dcb2838d14,SLV:c771693b16efb0dcb2838d14,SLV,110949,,PRINCE CHARLES,,,16,historical_licensed_hotel_or_pub,1948-12,1949-01,name_location_suburb_candidate
+SLV:c774c73b05109ac6e7d374a9,SLV:c774c73b05109ac6e7d374a9,SLV,112129,,REFORM CLUB,,,16,historical_licensed_hotel_or_pub,1901,1914-12,name_location_suburb_candidate
+SLV:c808a3de59369b52845cf686,SLV:c808a3de59369b52845cf686,SLV,106811,,LANGHAM,,,16,historical_licensed_hotel_or_pub,1913-03,1913-03,name_location_suburb_candidate
+SLV:c812ddcf2bffd2160bee9df7,SLV:L:3f960e7bad7202a0c10b15bf,SLV,115923,,TEMPLEMORE,,,16,historical_licensed_hotel_or_pub,1901,1917-12,name_location_suburb_candidate
+SLV:c8566db62b2346507011ae92,SLV:L:841d22748e888aa35c3717d2,SLV,117268,,VINE,,,16,historical_licensed_hotel_or_pub,1902-08,1915-12,name_location_suburb_candidate
+SLV:c8710f2af1d4bdc56fc1c022,SLV:c8710f2af1d4bdc56fc1c022,SLV,101863,,CURLEW,,,16,historical_licensed_hotel_or_pub,1901,1914-09,name_location_suburb_candidate
+SLV:c8a85561ed7781630fa418b1,SLV:c8a85561ed7781630fa418b1,SLV,116578,,UNION CLUB,,,16,historical_licensed_hotel_or_pub,1900,1924,name_location_suburb_candidate
+SLV:c8d5a4cf9801ac95e3b71952,SLV:c8d5a4cf9801ac95e3b71952,SLV,118100,,WOOD'S,,,16,historical_licensed_hotel_or_pub,1900,1901,name_location_suburb_candidate
+SLV:c90deee86c4627d4ca6736dd,SLV:c90deee86c4627d4ca6736dd,SLV,97569,,ATHLETIC CLUB,,,16,historical_licensed_hotel_or_pub,1900,1904,name_location_suburb_candidate
+SLV:ca304ed7a11bfe15328d725e,SLV:ca304ed7a11bfe15328d725e,SLV,103707,,FLEMINGTON,,,16,historical_licensed_hotel_or_pub,1900,1913,name_location_suburb_candidate
+SLV:ca43ad76aef6f2d926409032,SLV:ca43ad76aef6f2d926409032,SLV,112343,,RISING SUN,,,16,historical_licensed_hotel_or_pub,1906-10,1919-12,name_location_suburb_candidate
+SLV:ca57ec261d714297a07eb478,SLV:L:bbf9f4377cf82cef33f99f94,SLV,118229,,YARRA,,,16,historical_licensed_hotel_or_pub,1900,1908,name_location_suburb_candidate
+SLV:cacc12ab22ff515a8e0ff740,SLV:cacc12ab22ff515a8e0ff740,SLV,99306,,BRUNSWICK,,,16,historical_licensed_hotel_or_pub,1907,1907,name_location_suburb_candidate
+SLV:cb25929a1b0e0f65a2460c9d,SLV:L:694124bd5256af917b7a67a4,SLV,100434,,CITY ROAD,,,16,historical_licensed_hotel_or_pub,1900-03,1913-10,name_location_suburb_candidate
+SLV:cb5204d801da6ffca4c82491,SLV:L:b43e081a581a3d9e5b14192f,SLV,117099,,VICTORIA PARADE,,,16,historical_licensed_hotel_or_pub,1900,1905-08,name_location_suburb_candidate
+SLV:cb66f9f436b91c862f65ced4,SLV:cb66f9f436b91c862f65ced4,SLV,101024,,COMMERCIAL,,,16,historical_licensed_hotel_or_pub,1946,1946,name_location_suburb_candidate
+SLV:cb6a95d5e377d863da8993a4,SLV:cb6a95d5e377d863da8993a4,SLV,113871,,RUBIRA'S,,,16,historical_licensed_hotel_or_pub,1927,1927,name_location_suburb_candidate
+SLV:cc4c14b5e7591e67eee0d72e,SLV:L:3701e175eda4fcca249db224,SLV,111085,,PRINCE OF WALES,,,16,historical_licensed_hotel_or_pub,1905-12,1934-09,name_location_suburb_candidate
+SLV:cc7635de815938c0623b597d,SLV:cc7635de815938c0623b597d,SLV,111366,,PUNT,,,16,historical_licensed_hotel_or_pub,1901,1909,name_location_suburb_candidate
+SLV:cc864375a4e75ebd39f7f8a5,SLV:cc864375a4e75ebd39f7f8a5,SLV,100922,,COMMERCIAL,,,16,historical_licensed_hotel_or_pub,1906-10,1906-10,name_location_suburb_candidate
+SLV:ccc463dca9553cbd19ada73f,SLV:ccc463dca9553cbd19ada73f,SLV,111988,,RECREATION CLUB,,,16,historical_licensed_hotel_or_pub,1900,1927-08,name_location_suburb_candidate
+SLV:cd0d382a9b263a8a1d511dd9,SLV:L:613ab25d07d7f12d47925165,SLV,98285,,BENDIGO,,,16,historical_licensed_hotel_or_pub,1900,1920-06,name_location_suburb_candidate
+SLV:cd97a1d0db1390a4ed3d9e40,SLV:cd97a1d0db1390a4ed3d9e40,SLV,116609,,UNITED CLUB,,,16,historical_licensed_hotel_or_pub,1912,1912,name_location_suburb_candidate
+SLV:cda60b9251c5e5a2f601a7f0,SLV:cda60b9251c5e5a2f601a7f0,SLV,109746,,OLD ENGLAND,,,16,historical_licensed_hotel_or_pub,1900,1916-10,name_location_suburb_candidate
+SLV:cdb045213d934e8cbeedce96,SLV:cdb045213d934e8cbeedce96,SLV,109562,,NORTH STAR,,,16,historical_licensed_hotel_or_pub,1903,1904,name_location_suburb_candidate
+SLV:ce356f368accf374f42b254d,SLV:L:37010e9fb4f732a792421405,SLV,96932,,ALBION,,,16,historical_licensed_hotel_or_pub,1904-04,1904-04,name_location_suburb_candidate
+SLV:ce3fdc47e9a5a76052cba7f4,SLV:ce3fdc47e9a5a76052cba7f4,SLV,104662,,GOLDEN AGE,,,16,historical_licensed_hotel_or_pub,1902,1926,name_location_suburb_candidate
+SLV:cea6110e1492474c2f6f710e,SLV:cea6110e1492474c2f6f710e,SLV,106776,,LALLA ROOKH,,,16,historical_licensed_hotel_or_pub,1910,1915,name_location_suburb_candidate
+SLV:ceb9066d88ffdacbe99f32c5,SLV:ceb9066d88ffdacbe99f32c5,SLV,97839,,BALLARAT STAR,,,16,historical_licensed_hotel_or_pub,1916-01,1923-03,name_location_suburb_candidate
+SLV:cebdcec3174ee6d267ef4fc0,SLV:cebdcec3174ee6d267ef4fc0,SLV,105634,,HIBERNIAN,,,16,historical_licensed_hotel_or_pub,1900,1907,name_location_suburb_candidate
+SLV:cecaa4c08426724da1852957,SLV:L:e03e6724bee5f9528701c096,SLV,117108,,VICTORIA PARK,,,16,historical_licensed_hotel_or_pub,1902,1938,name_location_suburb_candidate
+SLV:ced3285dafd1105c71a3b3fe,SLV:L:6a5a43f479909d3a961f627b,SLV,115313,,STAR OF THE SOUTH,,,16,historical_licensed_hotel_or_pub,1900,1900,name_location_suburb_candidate
+SLV:cf52272dc8750f020057532f,SLV:cf52272dc8750f020057532f,SLV,113600,,ROYAL MAIL,,,16,historical_licensed_hotel_or_pub,1900,1927-04,name_location_suburb_candidate
+SLV:cf7d5c573c335d076df4252e,SLV:L:818d224353829a2f0a081e41,SLV,112404,,ROBERT BURNS,,,16,historical_licensed_hotel_or_pub,1900,1925-06,name_location_suburb_candidate
+SLV:cf89e2f01bdeb5efec8efcb3,SLV:L:cc0c5cf8d2006668e4bfa5cc,SLV,97511,,ARMY & NAVY,,,16,historical_licensed_hotel_or_pub,1900,1913-02,name_location_suburb_candidate
+SLV:cf9e605cb49d42530e40cae4,SLV:cf9e605cb49d42530e40cae4,SLV,115549,,SUPREME COURT,,,16,historical_licensed_hotel_or_pub,1902,1910,name_location_suburb_candidate
+SLV:cfbf777a9a667c2dbe7e5ab4,SLV:cfbf777a9a667c2dbe7e5ab4,SLV,105298,,HALF WAY,,,16,historical_licensed_hotel_or_pub,1900,1900,name_location_suburb_candidate
+SLV:cfcfae1b9561c23bd29c6224,SLV:cfcfae1b9561c23bd29c6224,SLV,113116,,ROYAL,,,16,historical_licensed_hotel_or_pub,1900,1931,name_location_suburb_candidate
+SLV:cfec0411d2bd63bc9cd513b6,SLV:cfec0411d2bd63bc9cd513b6,SLV,116765,,UNIVERSITY,,,16,historical_licensed_hotel_or_pub,1939,1939,name_location_suburb_candidate
+SLV:d08ee7641578f900f4534ea5,SLV:d08ee7641578f900f4534ea5,SLV,98273,,BENALLA CLUB,,,16,historical_licensed_hotel_or_pub,1909-12,1909-12,name_location_suburb_candidate
+SLV:d0a1d80b0c57fb4a8f29a5ea,SLV:d0a1d80b0c57fb4a8f29a5ea,SLV,103323,,EXFORD ARMS,,,16,historical_licensed_hotel_or_pub,1908-03,1928-04,name_location_suburb_candidate
+SLV:d0c6ef720b5257fd995e56a2,SLV:d0c6ef720b5257fd995e56a2,SLV,111576,,RACECOURSE,,,16,historical_licensed_hotel_or_pub,1900,1927,name_location_suburb_candidate
+SLV:d152fe6145f268c04aae50ae,SLV:d152fe6145f268c04aae50ae,SLV,105653,,HIBERNIAN,,,16,historical_licensed_hotel_or_pub,1904,1904,name_location_suburb_candidate
+SLV:d19d3422c787d60f0d3b6941,SLV:d19d3422c787d60f0d3b6941,SLV,102515,,E/BURGH CASTLE,,,16,historical_licensed_hotel_or_pub,1900,1944,name_location_suburb_candidate
+SLV:d21b6c05d585dbb4d51ea115,SLV:d21b6c05d585dbb4d51ea115,SLV,114067,,SHAKESPEARE,,,16,historical_licensed_hotel_or_pub,1907,1910,name_location_suburb_candidate
+SLV:d221522262b0560840e1ab03,SLV:d221522262b0560840e1ab03,SLV,110793,,PRESTON ARMS,,,16,historical_licensed_hotel_or_pub,1905-09,1925-06,name_location_suburb_candidate
+SLV:d2631ef5ecf322bd71c7cf89,SLV:d2631ef5ecf322bd71c7cf89,SLV,107666,,MANCHESTER ARMS,,,16,historical_licensed_hotel_or_pub,1901-12,1934-09,name_location_suburb_candidate
+SLV:d272b649e93580f18be242f3,SLV:d272b649e93580f18be242f3,SLV,109490,,NORFOLK,,,16,historical_licensed_hotel_or_pub,1902-12,1908-02,name_location_suburb_candidate
+SLV:d39b1f6862737b88bfde8ddf,SLV:d39b1f6862737b88bfde8ddf,SLV,109380,,NEWMARKET,,,16,historical_licensed_hotel_or_pub,1903,1913,name_location_suburb_candidate
+SLV:d3ec514a4ecc156a483417f4,SLV:L:8af9273eae970163842518fa,SLV,117977,,WHITTINGTON,,,16,historical_licensed_hotel_or_pub,1900,1913-01,name_location_suburb_candidate
+SLV:d426d2382a50bafb03087cbc,SLV:L:a9c7fb08a247b75bfb774426,SLV,115636,,SWAN,,,16,historical_licensed_hotel_or_pub,1902-11,1922-11,name_location_suburb_candidate
+SLV:d43d2302dbfff992bf97d5d3,SLV:d43d2302dbfff992bf97d5d3,SLV,111347,,PT.PHILLIP SCOTT'S?,,,16,historical_licensed_hotel_or_pub,1903,1927,name_location_suburb_candidate
+SLV:d469b7b137abb93ede0be9a5,SLV:L:46b1eb14c52bfb10c53bc733,SLV,97215,,ALL NATIONS,,,16,historical_licensed_hotel_or_pub,1903,1922-05,name_location_suburb_candidate
+SLV:d489f2ff52106f8c872fcde7,SLV:d489f2ff52106f8c872fcde7,SLV,105137,,GREAT WESTERN,,,16,historical_licensed_hotel_or_pub,1909,1939,name_location_suburb_candidate
+SLV:d53c2c7bcd547f53ca88077f,SLV:d53c2c7bcd547f53ca88077f,SLV,96829,,AIREY,,,16,historical_licensed_hotel_or_pub,1904,1920,name_location_suburb_candidate
+SLV:d5cc1f4bb4a2cd54aae0e368,SLV:d5cc1f4bb4a2cd54aae0e368,SLV,112491,,ROBERT BURNS,,,16,historical_licensed_hotel_or_pub,1901,1909,name_location_suburb_candidate
+SLV:d5e9349d3446e0659eb28171,SLV:L:e2fbda3f45b18f330f30493f,SLV,114769,,SOUTHERN CROSS,,,16,historical_licensed_hotel_or_pub,1900,1928-11,name_location_suburb_candidate
+SLV:d6a9efb91ebf84785ae60aa5,SLV:d6a9efb91ebf84785ae60aa5,SLV,99059,,BRITISH,,,16,historical_licensed_hotel_or_pub,1901,1910,name_location_suburb_candidate
+SLV:d7b45b14349f9fd3904676ad,SLV:d7b45b14349f9fd3904676ad,SLV,99276,,BRUEN'S,,,16,historical_licensed_hotel_or_pub,1904-05,1908-12,name_location_suburb_candidate
+SLV:d856cbc8a78da689c2a706b6,SLV:L:d75fe3f58953359d7b04b9a0,SLV,104976,,GRACE DARLING,,,16,historical_licensed_hotel_or_pub,1909-02,1924-06,name_location_suburb_candidate
+SLV:d893dc9531784fffc9a20692,SLV:L:e995d4f6cceca8e844977cde,SLV,112736,,ROSE OF DENMARK,,,16,historical_licensed_hotel_or_pub,1900,1906-02,name_location_suburb_candidate
+SLV:d8fbfe426d11542d314f803e,SLV:L:d24abae9ad8a99c9d68c22ff,SLV,108985,,NATIONAL FAMILY,,,16,historical_licensed_hotel_or_pub,1909-10,1937,name_location_suburb_candidate
+SLV:d98a196c51ea16e493bba356,SLV:L:ac1895e60ae86875478541f7,SLV,105610,,HIBERNIA,,,16,historical_licensed_hotel_or_pub,1903-10,1928-02,name_location_suburb_candidate
+SLV:d9d2cc56d04b9fefde04a2c7,SLV:d9d2cc56d04b9fefde04a2c7,SLV,112098,,RED LION,,,16,historical_licensed_hotel_or_pub,1901,1913,name_location_suburb_candidate
+SLV:d9e972e1dac26df1ec2f9490,SLV:d9e972e1dac26df1ec2f9490,SLV,100185,,CENTRAL,,,16,historical_licensed_hotel_or_pub,1914-08,1927-03,name_location_suburb_candidate
+SLV:da0ca78a1445139717d285c0,SLV:da0ca78a1445139717d285c0,SLV,98684,,BRANDON,,,16,historical_licensed_hotel_or_pub,1906-07,1913-08,name_location_suburb_candidate
+SLV:da2c39f390cc12dcbfe1e441,SLV:da2c39f390cc12dcbfe1e441,SLV,106430,,JUNCTION,,,16,historical_licensed_hotel_or_pub,1900,1914,name_location_suburb_candidate
+SLV:dab671fa57bcf9e41cfeea30,SLV:dab671fa57bcf9e41cfeea30,SLV,115205,,STAR,,,16,historical_licensed_hotel_or_pub,1901,1911,name_location_suburb_candidate
+SLV:dac4cc44912cde17b2f27a66,SLV:dac4cc44912cde17b2f27a66,SLV,111810,,RAILWAY,,,16,historical_licensed_hotel_or_pub,1903,1922,name_location_suburb_candidate
+SLV:daf9d9c249f3504b6fd0f7a9,SLV:L:8d7870a6090194a815e08d0b,SLV,115340,,STATION,,,16,historical_licensed_hotel_or_pub,1912-05,1927-04,name_location_suburb_candidate
+SLV:db1df759de948ecf945852d5,SLV:db1df759de948ecf945852d5,SLV,107245,,LONDON INN,,,16,historical_licensed_hotel_or_pub,1900,1928,name_location_suburb_candidate
+SLV:db886f6ec53c04ce79886b12,SLV:db886f6ec53c04ce79886b12,SLV,108097,,MELBOURNE TAVERN,,,16,historical_licensed_hotel_or_pub,1912,1912,name_location_suburb_candidate
+SLV:dc1b3487265fd7aa7bb9db50,SLV:dc1b3487265fd7aa7bb9db50,SLV,97307,,ALPHINGTON,,,16,historical_licensed_hotel_or_pub,1903-03,1923-06,name_location_suburb_candidate
+SLV:dc22de5c9984998da75bac28,SLV:dc22de5c9984998da75bac28,SLV,107977,,MECHANIC'S REST',,,16,historical_licensed_hotel_or_pub,1904-03,1919-05,name_location_suburb_candidate
+SLV:dd05084221f927ed8c32a5a1,SLV:L:350f8cd28cf4e89e9b9b8ee5,SLV,112204,,RICHMOND CLUB,,,16,historical_licensed_hotel_or_pub,1949-06,1949-06,name_location_suburb_candidate
+SLV:dd155af756a60b6a2b8f2a05,SLV:dd155af756a60b6a2b8f2a05,SLV,98737,,BRICKLAYERS ARMS,,,16,historical_licensed_hotel_or_pub,1900,1911-07,name_location_suburb_candidate
+SLV:dd7b76d767a0cc87ad1a2d5b,SLV:dd7b76d767a0cc87ad1a2d5b,SLV,108743,,MUNSTER ARMS,,,16,historical_licensed_hotel_or_pub,1902-12,1916-12,name_location_suburb_candidate
+SLV:dd8bc314016330b5d0e883e9,SLV:dd8bc314016330b5d0e883e9,SLV,113700,,ROYAL OAK,,,16,historical_licensed_hotel_or_pub,1900,1925-12,name_location_suburb_candidate
+SLV:def0a12002ff455db49f9ce1,SLV:def0a12002ff455db49f9ce1,SLV,103954,,FOUR COURTS,,,16,historical_licensed_hotel_or_pub,1917-03,1926-07,name_location_suburb_candidate
+SLV:df65058c7936ff96e5e594c9,SLV:df65058c7936ff96e5e594c9,SLV,99987,,CARRON'S,,,16,historical_licensed_hotel_or_pub,1906-02,1928-07,name_location_suburb_candidate
+SLV:dfb3b127bf5436668e25b1c1,SLV:dfb3b127bf5436668e25b1c1,SLV,110244,,PARK VIEW,,,16,historical_licensed_hotel_or_pub,1901,1905,name_location_suburb_candidate
+SLV:dfdddf69edf6071786d693ac,SLV:dfdddf69edf6071786d693ac,SLV,109944,,ORIENT,,,16,historical_licensed_hotel_or_pub,1914,1926,name_location_suburb_candidate
+SLV:e05faf6885d8547b4a9130ba,SLV:e05faf6885d8547b4a9130ba,SLV,105694,,HIGHLAND CHIEF,,,16,historical_licensed_hotel_or_pub,1902-12,1912-12,name_location_suburb_candidate
+SLV:e08af21c3f23ff6674673489,SLV:e08af21c3f23ff6674673489,SLV,106459,,KEADY'S,,,16,historical_licensed_hotel_or_pub,1900,1920-03,name_location_suburb_candidate
+SLV:e092db327a93e7a999a57506,SLV:L:bcd080519e8eaf1d8ed6cd76,SLV,110408,,PHILADELPHIA,,,16,historical_licensed_hotel_or_pub,1900,1903-10,name_location_suburb_candidate
+SLV:e09936b3e23c59bd91fbd452,SLV:e09936b3e23c59bd91fbd452,SLV,116076,,TOWER,,,16,historical_licensed_hotel_or_pub,1900,1928-05,name_location_suburb_candidate
+SLV:e0bd12797e38527bd7cc48d4,SLV:e0bd12797e38527bd7cc48d4,SLV,105960,,HOUSE OF COMMONS,,,16,historical_licensed_hotel_or_pub,1902,1946,name_location_suburb_candidate
+SLV:e14dc8cfda5e06b2e54365e8,SLV:L:d9ba0132ea437109be56b361,SLV,103041,,ENGINEER'S ARMS,,,16,historical_licensed_hotel_or_pub,1902-12,1914-12,name_location_suburb_candidate
+SLV:e25776630b0df7864b070f64,SLV:e25776630b0df7864b070f64,SLV,108447,,MOONEE PONDS,,,16,historical_licensed_hotel_or_pub,1900,1923,name_location_suburb_candidate
+SLV:e2592ea1261ae6cadd3ee166,SLV:e2592ea1261ae6cadd3ee166,SLV,116784,,VEMDOME,,,16,historical_licensed_hotel_or_pub,1903-07,1924-12,name_location_suburb_candidate
+SLV:e280836bd2502a918cc256ba,SLV:e280836bd2502a918cc256ba,SLV,115426,,STRAND,,,16,historical_licensed_hotel_or_pub,1900,1918,name_location_suburb_candidate
+SLV:e2b71b3f05511957a948d77b,SLV:L:a8ba41767ddc41cd4e5e0c0c,SLV,101656,,CROSS KEYS,,,16,historical_licensed_hotel_or_pub,1900,1913,name_location_suburb_candidate
+SLV:e316f8cf3e5e53d890e7a4f3,SLV:e316f8cf3e5e53d890e7a4f3,SLV,115724,,SYLVANIA,,,16,historical_licensed_hotel_or_pub,1950,1950,name_location_suburb_candidate
+SLV:e33c98a6a85e93d5be14dfcb,SLV:e33c98a6a85e93d5be14dfcb,SLV,104410,,GILMORE'S,,,16,historical_licensed_hotel_or_pub,1902,1952,name_location_suburb_candidate
+SLV:e3f00a8e9d0dfcbdc5555553,SLV:e3f00a8e9d0dfcbdc5555553,SLV,103186,,EXCHANGE,,,16,historical_licensed_hotel_or_pub,1901,1904,name_location_suburb_candidate
+SLV:e45a7e06fe2275e8035b881a,SLV:L:d0507136c10cdf72493d0d05,SLV,113541,,ROYAL MAIL,,,16,historical_licensed_hotel_or_pub,1902,1912-08,name_location_suburb_candidate
+SLV:e47d2e36978ce79aef8c62fe,SLV:e47d2e36978ce79aef8c62fe,SLV,112321,,RISING SUN,,,16,historical_licensed_hotel_or_pub,1939,1939,name_location_suburb_candidate
+SLV:e5078f7b1416bbb4cd65531c,SLV:e5078f7b1416bbb4cd65531c,SLV,108529,,MORNING STAR,,,16,historical_licensed_hotel_or_pub,1901,1939,name_location_suburb_candidate
+SLV:e551b5396cd11a00bae5f43a,SLV:L:69dd9158162c452f57e30fca,SLV,105763,,HOBART CLUB,,,16,historical_licensed_hotel_or_pub,1900,1908,name_location_suburb_candidate
+SLV:e636158adf373247ac79f183,SLV:e636158adf373247ac79f183,SLV,117044,,VICTORIA,,,16,historical_licensed_hotel_or_pub,1939,1939,name_location_suburb_candidate
+SLV:e6d2f3484a76be9bf4f19b6e,SLV:e6d2f3484a76be9bf4f19b6e,SLV,107222,,LONDON & BARNARVON,,,16,historical_licensed_hotel_or_pub,1900,1915,name_location_suburb_candidate
+SLV:e751d07aa12449eca4db720c,SLV:L:5c3c1d63e281e7a25a7c02fb,SLV,100331,,CITY,,,16,historical_licensed_hotel_or_pub,1933,1933,name_location_suburb_candidate
+SLV:e7705d96b458e0e9d0267e88,SLV:e7705d96b458e0e9d0267e88,SLV,118188,,Y/ YARRA STEAM PACKET,,,16,historical_licensed_hotel_or_pub,1900,1942,name_location_suburb_candidate
+SLV:e7741eda16d885e85c8b4140,SLV:e7741eda16d885e85c8b4140,SLV,106495,,KENSINGTON,,,16,historical_licensed_hotel_or_pub,1915,1932,name_location_suburb_candidate
+SLV:e7ec2a8fdf999f887cff4a1c,SLV:e7ec2a8fdf999f887cff4a1c,SLV,108493,,MORELAND,,,16,historical_licensed_hotel_or_pub,1937,1948,name_location_suburb_candidate
+SLV:e7fa6c024c7f4330d070afe2,SLV:e7fa6c024c7f4330d070afe2,SLV,103691,,FLEMING'S,,,16,historical_licensed_hotel_or_pub,1939,1939,name_location_suburb_candidate
+SLV:e878c84999e3df2840db6a28,SLV:L:73006f5772f834a33388ac0a,SLV,97175,,ALL ENGLAND X1,,,16,historical_licensed_hotel_or_pub,1904,1914,name_location_suburb_candidate
+SLV:e9838095c50cfc491de0edcf,SLV:L:fe2bc3255d703f4722da0f19,SLV,102539,,EAGLE,,,16,historical_licensed_hotel_or_pub,1900,1907-08,name_location_suburb_candidate
+SLV:e985c5b7afadacfc939ee573,SLV:L:b63900ffb8ebd1cace061ac6,SLV,105707,,HILL'S,,,16,historical_licensed_hotel_or_pub,1900,1928-01,name_location_suburb_candidate
+SLV:eaa650c4826fa70e1388a30f,SLV:eaa650c4826fa70e1388a30f,SLV,106618,,KING'S ARMS,,,16,historical_licensed_hotel_or_pub,1901-12,1927-01,name_location_suburb_candidate
+SLV:eab713c93002c02609b41594,SLV:L:1e1b336a5c3d621b0ae4deb4,SLV,113341,,ROYAL DOMAIN,,,16,historical_licensed_hotel_or_pub,1901,1925-11,name_location_suburb_candidate
+SLV:eabc152630a642f988cf2f28,SLV:L:c645a0eccfd58bd8dda25c53,SLV,115457,,STUDLEY ARMS,,,16,historical_licensed_hotel_or_pub,1900,1905-12,name_location_suburb_candidate
+SLV:eac20914f9de0f0842335013,SLV:eac20914f9de0f0842335013,SLV,116387,,TYRONE,,,16,historical_licensed_hotel_or_pub,1918-09,1918-09,name_location_suburb_candidate
+SLV:ead740ceb032fa5bcd04c755,SLV:ead740ceb032fa5bcd04c755,SLV,113983,,SARAH SANDS,,,16,historical_licensed_hotel_or_pub,1900,1939,name_location_suburb_candidate
+SLV:eaf6fde2a1aeb42546563d45,SLV:eaf6fde2a1aeb42546563d45,SLV,105579,,HER MAJESTY'S,,,16,historical_licensed_hotel_or_pub,1901-12,1927,name_location_suburb_candidate
+SLV:eb8c3ae27eb8a4034b876f25,SLV:eb8c3ae27eb8a4034b876f25,SLV,103970,,FRANKLIN,,,16,historical_licensed_hotel_or_pub,1900,1908,name_location_suburb_candidate
+SLV:ec06a00ed3c41bd17b827f4c,SLV:ec06a00ed3c41bd17b827f4c,SLV,110070,,OXFORD CLUB,,,16,historical_licensed_hotel_or_pub,1903,1908,name_location_suburb_candidate
+SLV:ec3457a85d779b74960cf4b0,SLV:ec3457a85d779b74960cf4b0,SLV,111804,,RAILWAY,,,16,historical_licensed_hotel_or_pub,1900,1924,name_location_suburb_candidate
+SLV:ec34f61e896b67a039c44596,SLV:L:d2645ea6d8c5138d855d7912,SLV,97268,,ALMA,,,16,historical_licensed_hotel_or_pub,1903,1914,name_location_suburb_candidate
+SLV:ed10826731e14a40046ca55c,SLV:L:4799a71ceda7ed450391351a,SLV,111632,,RAILWAY,,,16,historical_licensed_hotel_or_pub,1902-02,1924-01,name_location_suburb_candidate
+SLV:ed2f517914e71d924193db0c,SLV:L:3e3003daa968637857d27eaa,SLV,113818,,ROYAL SAXON,,,16,historical_licensed_hotel_or_pub,1904-07,1904-07,name_location_suburb_candidate
+SLV:ed8c97fe04ecd4c1ca4d27fa,SLV:ed8c97fe04ecd4c1ca4d27fa,SLV,112105,,RED LION,,,16,historical_licensed_hotel_or_pub,1945,1945,name_location_suburb_candidate
+SLV:eda3abc3f3fa0fb6804fb93e,SLV:L:91af787625b4165665b877c4,SLV,109160,,NEW LONDON,,,16,historical_licensed_hotel_or_pub,1900,1905-05,name_location_suburb_candidate
+SLV:ee12680b25a3784b244741fd,SLV:ee12680b25a3784b244741fd,SLV,97953,,BATMAN'S HILL,,,16,historical_licensed_hotel_or_pub,1901-10,1918-05,name_location_suburb_candidate
+SLV:ee14f805f5a6ab87396f5717,SLV:ee14f805f5a6ab87396f5717,SLV,118111,,WOOL EXCHANGE,,,16,historical_licensed_hotel_or_pub,1930-10,1930-10,name_location_suburb_candidate
+SLV:ee26bca0c09bfc7559759197,SLV:ee26bca0c09bfc7559759197,SLV,113757,,ROYAL OAK,,,16,historical_licensed_hotel_or_pub,1900,1927-04,name_location_suburb_candidate
+SLV:ee2ca698400dcfce8b777335,SLV:ee2ca698400dcfce8b777335,SLV,117231,,VILLAGE BELLE,,,16,historical_licensed_hotel_or_pub,1903-06,1926-05,name_location_suburb_candidate
+SLV:ee3273d0a5f8137127c78a08,SLV:L:3b4025d751af15919446a857,SLV,116119,,TOWN HALL,,,16,historical_licensed_hotel_or_pub,1900,1913-11,name_location_suburb_candidate
+SLV:ee7f0aa3a86616a15e8a6944,SLV:ee7f0aa3a86616a15e8a6944,SLV,115021,,STALLBRIDGE ARMS,,,16,historical_licensed_hotel_or_pub,1901,1902-01,name_location_suburb_candidate
+SLV:eeb9e28e66a038cf056e9326,SLV:eeb9e28e66a038cf056e9326,SLV,97873,,BARKLY,,,16,historical_licensed_hotel_or_pub,1900,1928,name_location_suburb_candidate
+SLV:f05379f8b0d865c060d25e8e,SLV:f05379f8b0d865c060d25e8e,SLV,117064,,VICTORIA,,,16,historical_licensed_hotel_or_pub,1902,1911,name_location_suburb_candidate
+SLV:f05bb4da1a496d919c2e7118,SLV:f05bb4da1a496d919c2e7118,SLV,109263,,NEW ZEALAND,,,16,historical_licensed_hotel_or_pub,1910,1910,name_location_suburb_candidate
+SLV:f0cbe2d683898ea370ca0e2f,SLV:L:21544a822bbbc6bef7dd62e0,SLV,102318,,DUKE OF DEVONSHIRE,,,16,historical_licensed_hotel_or_pub,1918-10,1918-10,name_location_suburb_candidate
+SLV:f0d2a88c5ac4a0dfc5a83699,SLV:f0d2a88c5ac4a0dfc5a83699,SLV,106851,,LATROBE ARMS,,,16,historical_licensed_hotel_or_pub,1901-04,1920-11,name_location_suburb_candidate
+SLV:f11c0852e28c6731e4059ac6,SLV:f11c0852e28c6731e4059ac6,SLV,108463,,MOONEE VALLEY,,,16,historical_licensed_hotel_or_pub,1900,1901,name_location_suburb_candidate
+SLV:f12831bba1a3f4d3562a809b,SLV:f12831bba1a3f4d3562a809b,SLV,101182,,COOPER'S FAMILY,,,16,historical_licensed_hotel_or_pub,1900,1912-12,name_location_suburb_candidate
+SLV:f12a17f916408f2fac9ac138,SLV:f12a17f916408f2fac9ac138,SLV,97412,,APOLLO,,,16,historical_licensed_hotel_or_pub,1904-03,1925-03,name_location_suburb_candidate
+SLV:f12e274d7a12c05220593492,SLV:f12e274d7a12c05220593492,SLV,112640,,ROSE & CROWN,,,16,historical_licensed_hotel_or_pub,1911,1913,name_location_suburb_candidate
+SLV:f1a7266b8fcdffa480e40978,SLV:f1a7266b8fcdffa480e40978,SLV,116436,,UNION,,,16,historical_licensed_hotel_or_pub,1903,1917,name_location_suburb_candidate
+SLV:f1a8c5fd1df93b1e34d7f0a5,SLV:L:9cca65bee17dc4aa4e2b5cfd,SLV,104114,,FREER'S FAMILY,,,16,historical_licensed_hotel_or_pub,1904-03,1927-08,name_location_suburb_candidate
+SLV:f1b18b42ed505512f49c438e,SLV:f1b18b42ed505512f49c438e,SLV,97560,,ASTOR,,,16,historical_licensed_hotel_or_pub,1938,1938,name_location_suburb_candidate
+SLV:f1c30f6b5a66612c84a82fee,SLV:L:9d2a58e05b37bece12bb4d81,SLV,111054,,PRINCE OF WALES,,,16,historical_licensed_hotel_or_pub,1900,1905-11,name_location_suburb_candidate
+SLV:f21363a03d44d21b60f579a4,SLV:L:6dc4a844b7e771ad5fe75cd6,SLV,106319,,JOLLY HATTER,,,16,historical_licensed_hotel_or_pub,1908,1908,name_location_suburb_candidate
+SLV:f38a7a1e6cc104bf856ce07c,SLV:f38a7a1e6cc104bf856ce07c,SLV,111196,,PRINCE OF WALES,,,16,historical_licensed_hotel_or_pub,1901,1926,name_location_suburb_candidate
+SLV:f3a7147753ee4b00812a9148,SLV:L:523e64770265402096b746e3,SLV,117928,,WHITE HORSE,,,16,historical_licensed_hotel_or_pub,1901-12,1916-04,name_location_suburb_candidate
+SLV:f40f072af56291347ff6c13d,SLV:f40f072af56291347ff6c13d,SLV,105121,,GREAT BRITAIN,,,16,historical_licensed_hotel_or_pub,1905,1911,name_location_suburb_candidate
+SLV:f4fe3bcc599837fa2dfe503d,SLV:f4fe3bcc599837fa2dfe503d,SLV,101534,,COWEN'S FAMILY,,,16,historical_licensed_hotel_or_pub,1912-10,1912-10,name_location_suburb_candidate
+SLV:f50472015b68ad2dcdb3b1aa,SLV:f50472015b68ad2dcdb3b1aa,SLV,106351,,JUNCTION,,,16,historical_licensed_hotel_or_pub,1908,1913,name_location_suburb_candidate
+SLV:f5a20aebc8d613ed1491e6b8,SLV:L:19df1d38b74bdc42d21d1aa0,SLV,116651,,UNITED SERVICES,,,16,historical_licensed_hotel_or_pub,1901-12,1908-04,name_location_suburb_candidate
+SLV:f610e7d0367dbf3c165ab651,SLV:f610e7d0367dbf3c165ab651,SLV,99801,,CALEDONIAN,,,16,historical_licensed_hotel_or_pub,1901-12,1916-12,name_location_suburb_candidate
+SLV:f65bbf033eb142cf688dc8c8,SLV:L:35f004f5cade51350bc72c56,SLV,103815,,FORESTERS' ARMS,,,16,historical_licensed_hotel_or_pub,1902-08,1909-07,name_location_suburb_candidate
+SLV:f6a9eb1d5d48d1ba49689692,SLV:L:313825bdac307b568aee2ea7,SLV,116894,,VICTORIA,,,16,historical_licensed_hotel_or_pub,1900,1920-10,name_location_suburb_candidate
+SLV:f6b75ac64337f957b13bc387,SLV:f6b75ac64337f957b13bc387,SLV,100746,,CLUB,,,16,historical_licensed_hotel_or_pub,1904-01,1904-01,name_location_suburb_candidate
+SLV:f72302648a49a5da082e8a5a,SLV:L:e0cd8f584133317f977e610e,SLV,108666,,MOUNTAIN VIEW,,,16,historical_licensed_hotel_or_pub,1948-02,1948-02,name_location_suburb_candidate
+SLV:f731eed594094992e7226492,SLV:f731eed594094992e7226492,SLV,101094,,COMMERCIAL,,,16,historical_licensed_hotel_or_pub,1900,1913,name_location_suburb_candidate
+SLV:f7c7faa0685ed84f7b453c08,SLV:f7c7faa0685ed84f7b453c08,SLV,117501,,WATERSIDE,,,16,historical_licensed_hotel_or_pub,1915,1928,name_location_suburb_candidate
+SLV:f7e44d4f9f2a66c33f9cf954,SLV:f7e44d4f9f2a66c33f9cf954,SLV,105243,,GREYHOUND,,,16,historical_licensed_hotel_or_pub,1901,1905,name_location_suburb_candidate
+SLV:f8150d4ca3bbc9d71c140b21,SLV:f8150d4ca3bbc9d71c140b21,SLV,111418,,QUEEN'S,,,16,historical_licensed_hotel_or_pub,1909-09,1910-12,name_location_suburb_candidate
+SLV:f8467bc6c26f6a2f21d9fbc5,SLV:f8467bc6c26f6a2f21d9fbc5,SLV,115709,,SYDNEY,,,16,historical_licensed_hotel_or_pub,1919-08,1926-12,name_location_suburb_candidate
+SLV:f87cd3a743b44bc864d6d441,SLV:f87cd3a743b44bc864d6d441,SLV,98982,,BRITANNIA,,,16,historical_licensed_hotel_or_pub,1939,1939,name_location_suburb_candidate
+SLV:f8aaf51097a85e08f93ef755,SLV:f8aaf51097a85e08f93ef755,SLV,117445,,WATERLOO CUP,,,16,historical_licensed_hotel_or_pub,1909,1920,name_location_suburb_candidate
+SLV:f8c55e9e942f8c776ae59339,SLV:f8c55e9e942f8c776ae59339,SLV,100048,,CASTLEMAINE,,,16,historical_licensed_hotel_or_pub,1900,1928-06,name_location_suburb_candidate
+SLV:f91391893a87b579db86f905,SLV:L:efc95c3b835886e451984262,SLV,113335,,ROYAL DERBY,,,16,historical_licensed_hotel_or_pub,1927-05,1927-05,name_location_suburb_candidate
+SLV:f98bf3444cf2705512f49750,SLV:L:257f26dea704e3629ca5ccf9,SLV,107028,,LIMERICK ARMS,,,16,historical_licensed_hotel_or_pub,1908-04,1926-04,name_location_suburb_candidate
+SLV:fb814010c442152e0e7401e7,SLV:L:8076ca9da394804145513031,SLV,96943,,ALBION,,,16,historical_licensed_hotel_or_pub,1900-04,1927-03,name_location_suburb_candidate
+SLV:fbbbb985a0f23a0d9fa2ba8f,SLV:fbbbb985a0f23a0d9fa2ba8f,SLV,109834,,OLD LINCOLN INN,,,16,historical_licensed_hotel_or_pub,1939,1939,name_location_suburb_candidate
+SLV:fbd7ee6e4b49c54ce94135fc,SLV:fbd7ee6e4b49c54ce94135fc,SLV,100176,,CECIL,,,16,historical_licensed_hotel_or_pub,1903,1949-03,name_location_suburb_candidate
+SLV:fc8f22fa0a7cd2cca44acde3,SLV:fc8f22fa0a7cd2cca44acde3,SLV,110960,,PRINCE CHARLIE,,,16,historical_licensed_hotel_or_pub,1902,1915,name_location_suburb_candidate
+SLV:fca12e8fccc7913fa5b4c04f,SLV:fca12e8fccc7913fa5b4c04f,SLV,109726,,ODDFELLOWS,,,16,historical_licensed_hotel_or_pub,1909-11,1912-12,name_location_suburb_candidate
+SLV:fd5c27b1d2600b1639009cf8,SLV:fd5c27b1d2600b1639009cf8,SLV,100545,,CLAREMONT,,,16,historical_licensed_hotel_or_pub,1901-08,1923-12,name_location_suburb_candidate
+SLV:fd718af1094b4d08b54a7c11,SLV:fd718af1094b4d08b54a7c11,SLV,102783,,EGAN'S RAILWAY,,,16,historical_licensed_hotel_or_pub,1900,1904,name_location_suburb_candidate
+SLV:fd8539d510c0e4b97ee3c0f3,SLV:fd8539d510c0e4b97ee3c0f3,SLV,101746,,CROWN,,,16,historical_licensed_hotel_or_pub,1912-10,1923-12,name_location_suburb_candidate
+SLV:fdb7930121733f2929a7bd3f,SLV:L:a020676e53ed174637b8b8e3,SLV,112436,,ROBERT BURNS,,,16,historical_licensed_hotel_or_pub,1902-08,1925-08,name_location_suburb_candidate
+SLV:fdbea1b84a67d73e9d2a3c42,SLV:fdbea1b84a67d73e9d2a3c42,SLV,117641,,WEST BRUNSWICK,,,16,historical_licensed_hotel_or_pub,1948,1948,name_location_suburb_candidate
+SLV:fe13a2a73ed34d9b5a32aaba,SLV:fe13a2a73ed34d9b5a32aaba,SLV,103562,,FIRE BRIGADE,,,16,historical_licensed_hotel_or_pub,1902,1912,name_location_suburb_candidate
+SLV:fe2c2ee63c66bbbebc667d65,SLV:fe2c2ee63c66bbbebc667d65,SLV,113856,,ROYAL STANDARD,,,16,historical_licensed_hotel_or_pub,1912-12,1918-09,name_location_suburb_candidate
+SLV:ff1b6d48e61c203dd4969260,SLV:ff1b6d48e61c203dd4969260,SLV,98256,,BELLE VUE,,,16,historical_licensed_hotel_or_pub,1918,1918,name_location_suburb_candidate
+SLV:ff48acb91d6a7eaf7b7b1eb2,SLV:L:62149fd10e9d46fadb0876e0,SLV,101540,,CREMEAN'S FAMILY,,,16,historical_licensed_hotel_or_pub,1904,1904,name_location_suburb_candidate
+SLV:ffc9dadf8084ad4d73a0c3fc,SLV:ffc9dadf8084ad4d73a0c3fc,SLV,102089,,DONCASTER,,,16,historical_licensed_hotel_or_pub,1918-03,1918-03,name_location_suburb_candidate

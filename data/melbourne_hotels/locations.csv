@@ -1,0 +1,728 @@
+location_id,source,country_code,region,locality,postcode,address,unit,latitude,longitude,geometry_basis,identity_basis,address_key
+SLV:00152a1791096c229191c8ae,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:e121dd467defc619e2ee295e,SLV,AU,Victoria,Port Melbourne,,"267 Bay, Port Melbourne",,,,,numbered_address,e121dd467defc619e2ee295e
+SLV:00def89205ddae96f3d68bbc,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:014ed7cb0e9ac2536f35ad2a,SLV,AU,Victoria,Footscray,,"Buckingham, Footscray",,,,,named_premises_reference,
+SLV:01a01ac1f6268525e30b00c5,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:d6474eb4c18eeea9c0e6b302,SLV,AU,Victoria,Port Melbourne,,"219 Princes, Port Melbourne",,,,,numbered_address,d6474eb4c18eeea9c0e6b302
+SLV:01d436866d2b0df9128fe3ba,SLV,AU,Victoria,North Melbourne,,"Courtney, North Melbourne",,,,,named_premises_reference,
+SLV:02168375cb9f349dff4e92bd,SLV,AU,Victoria,Greenvale,,Not Identified,,,,,named_premises_reference,
+SLV:0253239b13762c8aa06a407f,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:58c188dfe813ad2503c5b717,SLV,AU,Victoria,Richmond,,"66 Swan, Richmond",,,,,numbered_address,58c188dfe813ad2503c5b717
+SLV:L:6751f49f7b2c530962370901,SLV,AU,Victoria,Richmond,,"481 Church, Richmond",,,,,numbered_address,6751f49f7b2c530962370901
+SLV:02c6f8b0620691b446734772,SLV,AU,Victoria,North Melbourne,,"Provost, North Melbourne",,,,,named_premises_reference,
+SLV:032fc59f7bdac52144bbc974,SLV,AU,Victoria,Latrobe,,Not Identified,,,,,named_premises_reference,
+SLV:L:d27bdec5f8451a3b9da67e4c,SLV,AU,Victoria,Collingwood,,"55 Stanley, Collingwood",,,,,numbered_address,d27bdec5f8451a3b9da67e4c
+SLV:036b43374a78bf4e827dcf50,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:03825e242ea4f539b67c0508,SLV,AU,Victoria,Yarraville,,"Hyde, Yarraville",,,,,named_premises_reference,
+SLV:040c36a639f3de8ae6eb93c5,SLV,AU,Victoria,Carlton,,Not Identified,,,,,named_premises_reference,
+SLV:04112117e11d3c4223cafc76,SLV,AU,Victoria,Ivanhoe,,"H/berg, Ivanhoe",,,,,named_premises_reference,
+SLV:04481a633b095d5b7a0487a3,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:04c515c83da9c5dc66404b68,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:04f607c5764f4b2801cbb80a,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:051fbd9a0085b202be2da962,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:6d533efaf3e33996e665ae6f,SLV,AU,Victoria,Collingwood,,"172 Smith, Collingwood",,,,,numbered_address,6d533efaf3e33996e665ae6f
+SLV:0554468c0fceca03231ab679,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:37c15a3ce72e68cae2df960e,SLV,AU,Victoria,South Melbourne,,"129 Moray, South Melbourne",,,,,numbered_address,37c15a3ce72e68cae2df960e
+SLV:06e3f42f93864c8248617531,SLV,AU,Victoria,Ascot Vale,,"Lothian, Ascot Vale",,,,,named_premises_reference,
+SLV:0766c31c421d628060b3476b,SLV,AU,Victoria,Heidelberg,,"Plenty, Heidelberg",,,,,named_premises_reference,
+SLV:08259efbea2755de39f9616a,SLV,AU,Victoria,Ascot Vale,,"Mt Alexander, Ascot Vale",,,,,named_premises_reference,
+SLV:L:f969890940fb3c674088c7dc,SLV,AU,Victoria,Collingwood,,"129 Victoria, Collingwood",,,,,numbered_address,f969890940fb3c674088c7dc
+SLV:08d0657c4ab90b7db99e2655,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:f11c7bc998ea4ad7b73ed14c,SLV,AU,Victoria,Collingwood,,"62 Smith, Collingwood",,,,,numbered_address,f11c7bc998ea4ad7b73ed14c
+SLV:09e8788ce01e2fa48d31cd26,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:0a3f00bab5d92358c408b692,SLV,AU,Victoria,Cheltenham,,"Pt.Nepean, Cheltenham",,,,,named_premises_reference,
+SLV:0a756e1c243ca40b95873f5c,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:0b5c97c4d0e21a7fee5b2e47,SLV,AU,Victoria,Cheltenham,,"Pt.Nepean, Cheltenham",,,,,named_premises_reference,
+SLV:0c251002e0f94533b28a7f52,SLV,AU,Victoria,North Melbourne,,"Curzon, North Melbourne",,,,,named_premises_reference,
+SLV:L:36d3204a7346f871078311c3,SLV,AU,Victoria,South Melbourne,,"151 City Rd, South Melbourne",,,,,numbered_address,36d3204a7346f871078311c3
+SLV:0cda2b0b12c9a4b60ece943a,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:356dbd171af4745bc085ea2d,SLV,AU,Victoria,South Melbourne,,"174 Moray, South Melbourne",,,,,numbered_address,356dbd171af4745bc085ea2d
+SLV:0d7d8e981c69a49567662ebe,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:2eb89f6a470d11336000cfcf,SLV,AU,Victoria,Fitzroy,,"1 Rae, Fitzroy",,,,,numbered_address,2eb89f6a470d11336000cfcf
+SLV:0e5f86154b9cf87b9542c213,SLV,AU,Victoria,Keilor,,Not Identified,,,,,named_premises_reference,
+SLV:0e679fc7faa04c1ab4b867e8,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:0e89c5853fe5a6ea6b4755d8,SLV,AU,Victoria,Carlton,,Not Identified,,,,,named_premises_reference,
+SLV:0eef7822da8c87e1a5b53dfb,SLV,AU,Victoria,North Melbourne,,"Lothian, North Melbourne",,,,,named_premises_reference,
+SLV:0f2d9f1def67b2f13d007048,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:0f66a9e5d60020f5b59993e9,SLV,AU,Victoria,North Melbourne,,"Arden, North Melbourne",,,,,named_premises_reference,
+SLV:L:5237b3d66f9fb54eda59a476,SLV,AU,Victoria,Collingwood,,"224 Wellington, Collingwood",,,,,numbered_address,5237b3d66f9fb54eda59a476
+SLV:0fc7110f8cdf89cc0059acac,SLV,AU,Victoria,Abbotsford,,"Grosvenor, Abbotsford",,,,,named_premises_reference,
+SLV:10b126cac9445708fe5801d9,SLV,AU,Victoria,Fitzroy,,"Brunswick, Fitzroy",,,,,named_premises_reference,
+SLV:116c41be400aa92b6eceaf6d,SLV,AU,Victoria,Notting Hill,,Not Identified,,,,,named_premises_reference,
+SLV:117bc0f386f2b040e1306a61,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:11da75302da2890c09150439,SLV,AU,Victoria,Flemington,,"Macauley, Flemington",,,,,named_premises_reference,
+SLV:135e1d9924c17c6c75deab96,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:136a6941457b2ea6496cdda0,SLV,AU,Victoria,Spotswood,,Not Identified,,,,,named_premises_reference,
+SLV:1399c8465bd38c51a17aa8eb,SLV,AU,Victoria,Port Melbourne,,"Bay, Port Melbourne",,,,,named_premises_reference,
+SLV:13eaef31b2ccf62fdd4890ff,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:55da39060c27391ceb091fa8,SLV,AU,Victoria,South Melbourne,,"333 Moray, South Melbourne",,,,,numbered_address,55da39060c27391ceb091fa8
+SLV:141cdaf364faa9a80030c927,SLV,AU,Victoria,Collingwood,,"Smith, Collingwood",,,,,named_premises_reference,
+SLV:1463f1e1d355a8a0609ea77e,SLV,AU,Victoria,Footscray,,"Nicholson, Footscray",,,,,named_premises_reference,
+SLV:L:74bd15d8630066bc8164883d,SLV,AU,Victoria,Port Melbourne,,"316 Bay, Port Melbourne",,,,,numbered_address,74bd15d8630066bc8164883d
+SLV:14d6db58b17507ce95bcdd95,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:14f52f194c080402c2fc1b94,SLV,AU,Victoria,Footscray,,"Hopkins, Footscray",,,,,named_premises_reference,
+SLV:15186fd74f9bf32da2c769ce,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:16586905e47ce4a67a2b14a2,SLV,AU,Victoria,Mordialloc,,"Pt.Nepean, Mordialloc",,,,,named_premises_reference,
+SLV:165964200203417b896cf699,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:166ba32cf735f0423a0ee227,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:178025d67dec78b5cf75b4d4,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:17a80e5cbe103ccfa1e4d0a1,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:1887310cc840c1782a239753,SLV,AU,Victoria,North Melbourne,,"Boundary, North Melbourne",,,,,named_premises_reference,
+SLV:L:0905b9e971cf0631cfc1cd27,SLV,AU,Victoria,South Melbourne,,"52 Palmerston, South Melbourne",,,,,numbered_address,0905b9e971cf0631cfc1cd27
+SLV:L:877bcd1d6b9a1c3fc799f1e5,SLV,AU,Victoria,Collingwood,,"394 Smith, Collingwood",,,,,numbered_address,877bcd1d6b9a1c3fc799f1e5
+SLV:L:530b7647140f6d423227c68a,SLV,AU,Victoria,South Melbourne,,"97 Clarendon, South Melbourne",,,,,numbered_address,530b7647140f6d423227c68a
+SLV:L:527a658c80411bb63f41c26a,SLV,AU,Victoria,Fitzroy,,"338 Nicholson, Fitzroy",,,,,numbered_address,527a658c80411bb63f41c26a
+SLV:196f6352827d1cbe31d85e2e,SLV,AU,Victoria,North Melbourne,,"Curzon, North Melbourne",,,,,named_premises_reference,
+SLV:19f948ea6dc3da7aeef456dc,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:1b1cf6a0bdad3102eb62f553,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:3f6738e35e8dc57177f5d465,SLV,AU,Victoria,South Melbourne,,"54 Montague, South Melbourne",,,,,numbered_address,3f6738e35e8dc57177f5d465
+SLV:1c063e242ced4545cc94a2e7,SLV,AU,Victoria,Middle Park,,"Canterbury, Middle Park",,,,,named_premises_reference,
+SLV:1c0e7d2db127833d9f733349,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:1d34e587bea901b46cecae52,SLV,AU,Victoria,North Melbourne,,"Victoria, North Melbourne",,,,,named_premises_reference,
+SLV:L:5b3addfc37bca365928e6090,SLV,AU,Victoria,Richmond,,"59 Church, Richmond",,,,,numbered_address,5b3addfc37bca365928e6090
+SLV:1d91e519a02f4b603c003a5f,SLV,AU,Victoria,Brighton,,"New & Park, Brighton",,,,,named_premises_reference,
+SLV:L:99774903aa4af6ea451f630b,SLV,AU,Victoria,Windsor,,"88 Peel, Windsor",,,,,numbered_address,99774903aa4af6ea451f630b
+SLV:L:d5a2f72abded2ab83bec3795,SLV,AU,Victoria,South Melbourne,,"145 Thistlewaite, South Melbourne",,,,,numbered_address,d5a2f72abded2ab83bec3795
+SLV:L:f37d4fa3688b8f2958eb9e85,SLV,AU,Victoria,Fitzroy,,"164 George, Fitzroy",,,,,numbered_address,f37d4fa3688b8f2958eb9e85
+SLV:2106e5bba92dfce59e69537e,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:224d15d8f8823b9ec623d869,SLV,AU,Victoria,North Melbourne,,"Howard, North Melbourne",,,,,named_premises_reference,
+SLV:22e3159b4f601a25469e77c7,SLV,AU,Victoria,Footscray,,"Ballarat, Footscray",,,,,named_premises_reference,
+SLV:2321a6c8b9b042f99360c6a2,SLV,AU,Victoria,North Melbourne,,"Abbotsford, North Melbourne",,,,,named_premises_reference,
+SLV:239fc5d82e0b09cc58dfae5a,SLV,AU,Victoria,Yarraville,,"Whitehall, Yarraville",,,,,named_premises_reference,
+SLV:23a68f39bad88bb27cbbe5e8,SLV,AU,Victoria,Essendon,,"Mt.Alexander, Essendon",,,,,named_premises_reference,
+SLV:255ea099d90fc4064b6fa394,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:25686470fb047d441371c2ba,SLV,AU,Victoria,North Melbourne,,"Abbotsford, North Melbourne",,,,,named_premises_reference,
+SLV:25eeb316fd9898e826a0b2a0,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:261302a906f2034a13909fe4,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:2645ec8f164f85d3cdc901b1,SLV,AU,Victoria,North Melbourne,,"Flemington, North Melbourne",,,,,named_premises_reference,
+SLV:L:07f8628040aa53b4907706b9,SLV,AU,Victoria,Richmond,,"76 Crown, Richmond",,,,,numbered_address,07f8628040aa53b4907706b9
+SLV:27b2b283fec1ac2dac9d5641,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:282c4b3f3bfa7dd92b7d1184,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:282fbec7d37d20a75f54b3e4,SLV,AU,Victoria,North Melbourne,,"Leveson, North Melbourne",,,,,named_premises_reference,
+SLV:29176206897b5e48ee3cd789,SLV,AU,Victoria,Northcote,,"High, Northcote",,,,,named_premises_reference,
+SLV:L:7476f920eb56edbb2accad26,SLV,AU,Victoria,South Melbourne,,"61 Dorcas, South Melbourne",,,,,numbered_address,7476f920eb56edbb2accad26
+SLV:29450baa5abb855f2af3d982,SLV,AU,Victoria,Albert Park,,"Victoria, Albert Park",,,,,named_premises_reference,
+SLV:2951afaf588fd0af57cd2f2d,SLV,AU,Victoria,South Melbourne,,"York, South Melbourne",,,,,named_premises_reference,
+SLV:L:1672ef533cb9b3f8ade69da9,SLV,AU,Victoria,Collingwood,,"111 Wellington, Collingwood",,,,,numbered_address,1672ef533cb9b3f8ade69da9
+SLV:29bacdf248f63001e742f9db,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:2b54b2984571045dd512930d,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:2ba2d417e2e9739362b6efc0,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:2bbb7e9cfc9bfca27f9f5fc2,SLV,AU,Victoria,Williamstown,,Not Identified,,,,,named_premises_reference,
+SLV:2bef458847e8578174706bee,SLV,AU,Victoria,Richmond,,"Punt, Richmond",,,,,named_premises_reference,
+SLV:2c328016600d93a922a0ce87,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:2cd684440f17c339aea684f5,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:2d01c20c637f7ed70ffc6922,SLV,AU,Victoria,St. Kilda,,"Fitzroy, St. Kilda",,,,,named_premises_reference,
+SLV:2d09ec818e62a57f19d8823b,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:2d6475ea796a1e1e14bf6d9d,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:aca14055e42c3fe916250665,SLV,AU,Victoria,South Melbourne,,"281 Clarendon, South Melbourne",,,,,numbered_address,aca14055e42c3fe916250665
+SLV:2de124d354bc39679d1b878f,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:fc411278bd0f566547203224,SLV,AU,Victoria,Fitzroy,,"27 Palmer, Fitzroy",,,,,numbered_address,fc411278bd0f566547203224
+SLV:2e87d22ffd26ef524a4b466e,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:2ebcfaf4b63e80bedb1a2fef,SLV,AU,Victoria,Wheeler'S Hill,,Not Identified,,,,,named_premises_reference,
+SLV:2ebda1398e7a44a74df0207f,SLV,AU,Victoria,Alphington,,Not Identified,,,,,named_premises_reference,
+SLV:2f43366bb489d4b52664abbc,SLV,AU,Victoria,Collingwood,,"Oxford, Collingwood",,,,,named_premises_reference,
+SLV:2f456adedd1aa4328800d7b7,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:2fcd546fb58facfb3f7de094,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:304af748e1729c18acb97463,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:306b4e836741a4a18cb0b3e6,SLV,AU,Victoria,North Melbourne,,"Queensberry, North Melbourne",,,,,named_premises_reference,
+SLV:30e78b34391112a43b91c6a4,SLV,AU,Victoria,Collingwood,,"Langridge, Collingwood",,,,,named_premises_reference,
+SLV:L:577456ff9675ce21c7c39f5a,SLV,AU,Victoria,South Melbourne,,"44 Eastern, South Melbourne",,,,,numbered_address,577456ff9675ce21c7c39f5a
+SLV:31a69069cdc32fcdeedb08c6,SLV,AU,Victoria,Footscray,,"Napier, Footscray",,,,,named_premises_reference,
+SLV:320636e74bde6ecebcf305da,SLV,AU,Victoria,Abbotsford,,"Victoria, Abbotsford",,,,,named_premises_reference,
+SLV:3228eb98cfd967908695b628,SLV,AU,Victoria,Carlton,,Not Identified,,,,,named_premises_reference,
+SLV:32b9d891f93621669a9f269a,SLV,AU,Victoria,Carlton,,Not Identified,,,,,named_premises_reference,
+SLV:32c4470901373f0faf4ee90b,SLV,AU,Victoria,Williamstown,,Not Identified,,,,,named_premises_reference,
+SLV:33682b8d698b4f62811ffccc,SLV,AU,Victoria,Abbotsford,,"Victoria, Abbotsford",,,,,named_premises_reference,
+SLV:349cfe31232b80c308120b45,SLV,AU,Victoria,Footscray,,"Victoria, Footscray",,,,,named_premises_reference,
+SLV:34c3362b88942fd4895b631b,SLV,AU,Victoria,Footscray,,"Napier, Footscray",,,,,named_premises_reference,
+SLV:35164cd8c81809445cf53d23,SLV,AU,Victoria,Port Melbourne,,"Bay, Port Melbourne",,,,,named_premises_reference,
+SLV:35ec9ebf522cdcd3c9e0c955,SLV,AU,Victoria,North Melbourne,,"Flemington, North Melbourne",,,,,named_premises_reference,
+SLV:L:32f681ea7dd5392ebf646647,SLV,AU,Victoria,South Melbourne,,"56 Moray, South Melbourne",,,,,numbered_address,32f681ea7dd5392ebf646647
+SLV:L:8ffe12a81a53ea5550e2a61f,SLV,AU,Victoria,Kew,,"175 High, Kew",,,,,numbered_address,8ffe12a81a53ea5550e2a61f
+SLV:3752c307eb0bd1fa646e1695,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:37956eecb2b29c100529a695,SLV,AU,Victoria,North Melbourne,,"Queensberry, North Melbourne",,,,,named_premises_reference,
+SLV:37dc0cca43c039381e44465d,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:3814e5d66da1c2e901196442,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:3f565cf6b6adb33e24de9f7b,SLV,AU,Victoria,South Melbourne,,"72 Clarendon, South Melbourne",,,,,numbered_address,3f565cf6b6adb33e24de9f7b
+SLV:38fcb407eae5c4e8801db329,SLV,AU,Victoria,North Melbourne,,"Queensberry, North Melbourne",,,,,named_premises_reference,
+SLV:392bf5467a8c626f5105c7a3,SLV,AU,Victoria,Carlton,,Not Identified,,,,,named_premises_reference,
+SLV:L:d0507136c10cdf72493d0d05,SLV,AU,Victoria,South Melbourne,,"44 City Rd, South Melbourne",,,,,numbered_address,d0507136c10cdf72493d0d05
+SLV:3a1a972721412566d4531383,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:a9ae71ae733c71e7b1089546,SLV,AU,Victoria,South Melbourne,,"99 Cecil, South Melbourne",,,,,numbered_address,a9ae71ae733c71e7b1089546
+SLV:3b6f6961fdb129e7102c5a7c,SLV,AU,Victoria,North Melbourne,,"Flemington, North Melbourne",,,,,named_premises_reference,
+SLV:3b934628740e929ca299d77d,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:53649745b65733488f1b9fac,SLV,AU,Victoria,Fitzroy,,"411 George, Fitzroy",,,,,numbered_address,53649745b65733488f1b9fac
+SLV:3bb87385e5695e3a4b176e05,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:3c00e3a74dd054a1b45eec3f,SLV,AU,Victoria,,,Beechworth (vic.). Camp Street,,,,,named_premises_reference,
+SLV:3c68d158a4f4cfa303e448e6,SLV,AU,Victoria,North Melbourne,,"Blackwood, North Melbourne",,,,,named_premises_reference,
+SLV:3cb5f02690c28147e845c111,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:db2a714b33feeadeb177b98a,SLV,AU,Victoria,South Melbourne,,"25 City Rd, South Melbourne",,,,,numbered_address,db2a714b33feeadeb177b98a
+SLV:L:a332574704fe2a595ff63544,SLV,AU,Victoria,Collingwood,,"329 Wellington, Collingwood",,,,,numbered_address,a332574704fe2a595ff63544
+SLV:3f64534789b42ce594ccaff6,SLV,AU,Victoria,North Melbourne,,"Cobden, North Melbourne",,,,,named_premises_reference,
+SLV:3fa7af0b1ac01494e2b67184,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:3fb26017b6e77b409971c78f,SLV,AU,Victoria,Flemington,,"Racecourse, Flemington",,,,,named_premises_reference,
+SLV:3fcac96c22ea50e9befacd78,SLV,AU,Victoria,North Melbourne,,"Victoria, North Melbourne",,,,,named_premises_reference,
+SLV:L:08f3953d588aa80de49ae505,SLV,AU,Victoria,South Melbourne,,"132 Clarendon, South Melbourne",,,,,numbered_address,08f3953d588aa80de49ae505
+SLV:408c101bc297a1f3e1157cc9,SLV,AU,Victoria,Carlton,,Not Identified,,,,,named_premises_reference,
+SLV:40bf5939a7e95a034edf06c7,SLV,AU,Victoria,Flemington,,Not Identified,,,,,named_premises_reference,
+SLV:413824dd95e36b8a8a91108e,SLV,AU,Victoria,South Yarra,,"Toorak, South Yarra",,,,,named_premises_reference,
+SLV:4138406f1dff8ea638c30eeb,SLV,AU,Victoria,Preston,,"High & Plenty, Preston",,,,,named_premises_reference,
+SLV:414eb9ad3360ab0c82458c0f,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:2f86da24967d07fbe6d0d138,SLV,AU,Victoria,South Yarra,,"599 Chapel, South Yarra",,,,,numbered_address,2f86da24967d07fbe6d0d138
+SLV:L:19c73a1600b772981553000f,SLV,AU,Victoria,South Melbourne,,"51 City Rd, South Melbourne",,,,,numbered_address,19c73a1600b772981553000f
+SLV:L:719009a02cdc9d0c543e5439,SLV,AU,Victoria,Fitzroy,,"419 Smith, Fitzroy",,,,,numbered_address,719009a02cdc9d0c543e5439
+SLV:43bbf4032f7b2ce45dfc4a9c,SLV,AU,Victoria,Carlton,,Not Identified,,,,,named_premises_reference,
+SLV:442a6f01adb3c10e91710b52,SLV,AU,Victoria,Essendon,,"Mt.Alexander, Essendon",,,,,named_premises_reference,
+SLV:44dcd9ab61f13cba9299e1f4,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:457ffef129ee4850e3ef14cc,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:e5683c7c335d1c0478b8fe34,SLV,AU,Victoria,Collingwood,,"183 Johnston, Collingwood",,,,,numbered_address,e5683c7c335d1c0478b8fe34
+SLV:L:64d125abfd443a9015fd76e3,SLV,AU,Victoria,Fitzroy,,"135 Victoria, Fitzroy",,,,,numbered_address,64d125abfd443a9015fd76e3
+SLV:46555030d297acf04808486b,SLV,AU,Victoria,Broadmeadows,,Not Identified,,,,,named_premises_reference,
+SLV:L:968a7ab5e82b17e96e98c0f3,SLV,AU,Victoria,Abbotsford,,"347 Victoria, Abbotsford",,,,,numbered_address,968a7ab5e82b17e96e98c0f3
+SLV:4802bb3d2ff3115fbf9f93d9,SLV,AU,Victoria,Bulla,,Not Identified,,,,,named_premises_reference,
+SLV:L:e3c8ab645851c74cd3dfdd7b,SLV,AU,Victoria,South Melbourne,,"93 Dorcas, South Melbourne",,,,,numbered_address,e3c8ab645851c74cd3dfdd7b
+SLV:48faf90fe1e8110f401c97cc,SLV,AU,Victoria,North Melbourne,,"Harker, North Melbourne",,,,,named_premises_reference,
+SLV:4919fce6cf6bd4354aa28967,SLV,AU,Victoria,North Melbourne,,"Errol, North Melbourne",,,,,named_premises_reference,
+SLV:49415b92f07653f2444b2f36,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:4a89c6020e352e76afc359e9,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:4ae4950ffbe1b08fa1d7ebdd,SLV,AU,Victoria,Footscray,,"Geelong, Footscray",,,,,named_premises_reference,
+SLV:4ba0079bbf01013cbf6c3a5a,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:4ba35aaaefc44a15f223e1fa,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:de30d91d1a645885f8248f1b,SLV,AU,Victoria,Richmond,,"43 Brighton, Richmond",,,,,numbered_address,de30d91d1a645885f8248f1b
+SLV:4d25d75dfdedae6f4b2f2727,SLV,AU,Victoria,Essendon,,"Mt.Alexander, Essendon",,,,,named_premises_reference,
+SLV:4d3d302c3f3238df907b47c3,SLV,AU,Victoria,South Yarra,,"Toorak, South Yarra",,,,,named_premises_reference,
+SLV:4dcbd038424f4b66058ee689,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:4dde2241bca9b12ee88413fd,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:4e01f66bd39db74afbcd570f,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:4ea47751c3518d5ea766f4d7,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:b672f08875bed86d470a447e,SLV,AU,Victoria,Collingwood,,"314 Smith, Collingwood",,,,,numbered_address,b672f08875bed86d470a447e
+SLV:L:0774ad6e9edbba8d43703f6a,SLV,AU,Victoria,St. Kilda,,"263 High, St. Kilda",,,,,numbered_address,0774ad6e9edbba8d43703f6a
+SLV:L:f77a569416b5bc9f85d16c2a,SLV,AU,Victoria,Fitzroy,,"374 Brunswick, Fitzroy",,,,,numbered_address,f77a569416b5bc9f85d16c2a
+SLV:4f81be99703a8cb57df028a1,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:4fa0f9912512aab6287e100d,SLV,AU,Victoria,North Melbourne,,"Flemington, North Melbourne",,,,,named_premises_reference,
+SLV:5081246a64274d93c65a5b22,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:dd87f6ec0f052d063df24eee,SLV,AU,Victoria,Port Melbourne,,"27 Cruikshank, Port Melbourne",,,,,numbered_address,dd87f6ec0f052d063df24eee
+SLV:L:c4ed9158793b0945877f4e5b,SLV,AU,Victoria,Fitzroy,,"21 Brunswick, Fitzroy",,,,,numbered_address,c4ed9158793b0945877f4e5b
+SLV:L:8ff7b0484051735d4ea2267d,SLV,AU,Victoria,Richmond,,"63 Buckingham, Richmond",,,,,numbered_address,8ff7b0484051735d4ea2267d
+SLV:51dbd765b3e76788694e7335,SLV,AU,Victoria,St. Kilda,,"Fitzroy, St. Kilda",,,,,named_premises_reference,
+SLV:L:dbe17a39de99d1988e5bab2a,SLV,AU,Victoria,South Melbourne,,"109 Dorcas, South Melbourne",,,,,numbered_address,dbe17a39de99d1988e5bab2a
+SLV:L:a3f7615c33d67ad85e7c6031,SLV,AU,Victoria,South Melbourne,,"77 Clarendon, South Melbourne",,,,,numbered_address,a3f7615c33d67ad85e7c6031
+SLV:L:9a3b025540008fa26645a0f9,SLV,AU,Victoria,Collingwood,,"79 Vere, Collingwood",,,,,numbered_address,9a3b025540008fa26645a0f9
+SLV:52a1dd3ec24e2d03205fd762,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:52c7111c6cb34cd5f16b2758,SLV,AU,Victoria,Carlton,,Not Identified,,,,,named_premises_reference,
+SLV:5321d590aff13c8a0c2d00e8,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:5329180e6c73f465d11ca9ca,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:a31eb0f8a079425c2c64953d,SLV,AU,Victoria,Richmond,,"527 Bridge, Richmond",,,,,numbered_address,a31eb0f8a079425c2c64953d
+SLV:L:7f085eb593c1c4e5d616fc25,SLV,AU,Victoria,Fitzroy,,"382 Brunswick, Fitzroy",,,,,numbered_address,7f085eb593c1c4e5d616fc25
+SLV:53ecd7d8e18b4fd1a2bb32c8,SLV,AU,Victoria,Warrandyte,,Not Identified,,,,,named_premises_reference,
+SLV:L:1699bd4631bdf8dcae7d5071,SLV,AU,Victoria,Collingwood,,"259 Wellington, Collingwood",,,,,numbered_address,1699bd4631bdf8dcae7d5071
+SLV:L:1e42dad7a06aca1091eea6c2,SLV,AU,Victoria,South Melbourne,,"43 Bank, South Melbourne",,,,,numbered_address,1e42dad7a06aca1091eea6c2
+SLV:5530357fb1a3803b16d203f7,SLV,AU,Victoria,Preston,,"High, Preston",,,,,named_premises_reference,
+SLV:553f5904420e07c30d87014a,SLV,AU,Victoria,Northcote,,"High, Northcote",,,,,named_premises_reference,
+SLV:L:6a5a43f479909d3a961f627b,SLV,AU,Victoria,South Melbourne,,"32 York, South Melbourne",,,,,numbered_address,6a5a43f479909d3a961f627b
+SLV:5623d1c10cc1195ede4f62c7,SLV,AU,Victoria,Newport,,Not Identified,,,,,named_premises_reference,
+SLV:569d7e1a8ccdc7f3edd34691,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:56bfc3c5183fe33d61426551,SLV,AU,Victoria,Williamstown,,Not Identified,,,,,named_premises_reference,
+SLV:L:7945679b97ab70719ceedee9,SLV,AU,Victoria,Toorak,,"505 Malvern, Toorak",,,,,numbered_address,7945679b97ab70719ceedee9
+SLV:57138010cb663fb5c15b414f,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:c489d1d1539b2fcc9e7ddf61,SLV,AU,Victoria,Richmond,,"476 Bridge, Richmond",,,,,numbered_address,c489d1d1539b2fcc9e7ddf61
+SLV:L:b7a9bfdb48c1e652f520deb4,SLV,AU,Victoria,Fitzroy,,"145 Leicester, Fitzroy",,,,,numbered_address,b7a9bfdb48c1e652f520deb4
+SLV:574f478b64ad74d57e295dbf,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:57861c388a9199e333ce7001,SLV,AU,Victoria,North Melbourne,,"Victoria, North Melbourne",,,,,named_premises_reference,
+SLV:57a6f73e1c7b92fa03ababa7,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:57f8630f7c43584b8b677938,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:5898eb3dc71d80fec65c42f0,SLV,AU,Victoria,Carlton,,Not Identified,,,,,named_premises_reference,
+SLV:58f8efdfd7cf44a639efd83c,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:5957d4e8ac1b7a236b14f971,SLV,AU,Victoria,Carlton,,Not Identified,,,,,named_premises_reference,
+SLV:5a39271cddfcf68cd19d5e8d,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:62730a9112b229fb0cbc17b9,SLV,AU,Victoria,Richmond,,"447 Church, Richmond",,,,,numbered_address,62730a9112b229fb0cbc17b9
+SLV:5b2d0e7094ed1bebdece384a,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:5be6a5427ee04ec5dada14ab,SLV,AU,Victoria,Williamstown,,Not Identified,,,,,named_premises_reference,
+SLV:5cc88e0dff30466129b8c5ba,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:53913e47b9b73571568c7971,SLV,AU,Victoria,South Melbourne,,"114 Clarendon, South Melbourne",,,,,numbered_address,53913e47b9b73571568c7971
+SLV:5d63af59a3fc4b61793c9651,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:cfdbb5a42cad2ac0ea6d6711,SLV,AU,Victoria,Richmond,,"408 Bridge, Richmond",,,,,numbered_address,cfdbb5a42cad2ac0ea6d6711
+SLV:5d978980598f37a4452b8c78,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:5e3a46f2d08ef3c7c4f4d279,SLV,AU,Victoria,North Melbourne,,"Howard, North Melbourne",,,,,named_premises_reference,
+SLV:5e95acb6a157da4c7ced46ae,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:b2730691c150481eb39ee90c,SLV,AU,Victoria,Fitzroy,,"335 Smith, Fitzroy",,,,,numbered_address,b2730691c150481eb39ee90c
+SLV:L:1700cb6fc65954388c1852d2,SLV,AU,Victoria,Richmond,,"124 Swan, Richmond",,,,,numbered_address,1700cb6fc65954388c1852d2
+SLV:L:4d1649b26f7ca88826bb9282,SLV,AU,Victoria,South Melbourne,,"311 Clarendon, South Melbourne",,,,,numbered_address,4d1649b26f7ca88826bb9282
+SLV:5fa741fc570c4a582e0af48f,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:5fd0bf960925d6bcbf9e9c4f,SLV,AU,Victoria,Abbotsford,,"Johnston, Abbotsford",,,,,named_premises_reference,
+SLV:5fd2bb8389c7dbc4caf22cc6,SLV,AU,Victoria,North Melbourne,,"Howard, North Melbourne",,,,,named_premises_reference,
+SLV:601980290f3d6ff4af08257b,SLV,AU,Victoria,North Melbourne,,"Errol, North Melbourne",,,,,named_premises_reference,
+SLV:60749c71d2c0ca11149a2121,SLV,AU,Victoria,Essendon,,"Mt.Alexander, Essendon",,,,,named_premises_reference,
+SLV:60987caa58f6320d5a4b4b82,SLV,AU,Victoria,Fairfield,,"H/berg, Fairfield",,,,,named_premises_reference,
+SLV:60aa699e860e2307a4d1f80f,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:60dcbbe5514a75a829bea48f,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:51d54c8df1af3a99524d0775,SLV,AU,Victoria,South Melbourne,,"204 Moray, South Melbourne",,,,,numbered_address,51d54c8df1af3a99524d0775
+SLV:611ff8b4566c5c57301c82e0,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:60113fe60953a250a7626dae,SLV,AU,Victoria,Windsor,,"82 High, Windsor",,,,,numbered_address,60113fe60953a250a7626dae
+SLV:615d236dbd08ac7cfb27334f,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:0ddb4172eba9cdcb4bcb3a5e,SLV,AU,Victoria,South Melbourne,,"92 York, South Melbourne",,,,,numbered_address,0ddb4172eba9cdcb4bcb3a5e
+SLV:61dad3e5685bca0f7aca7e1d,SLV,AU,Victoria,Yarraville,,"Frances, Yarraville",,,,,named_premises_reference,
+SLV:6204e04b8015c9461fdfdc1a,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:629f27ae5917e7cd5cbf9c76,SLV,AU,Victoria,Mulgrave,,Not Identified,,,,,named_premises_reference,
+SLV:634466541c6f0efc091a9916,SLV,AU,Victoria,Abbotsford,,"Johnston, Abbotsford",,,,,named_premises_reference,
+SLV:636f97dfae7fc5330b3809ea,SLV,AU,Victoria,Footscray,,"Barkly, Footscray",,,,,named_premises_reference,
+SLV:63b6a28a9d6a01170346e8ca,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:6433e8f0aad4a21a06ea0952,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:648761c5ff5089abbb2aac17,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:965bd62c999310957b699d49,SLV,AU,Victoria,South Melbourne,,"29 Montague, South Melbourne",,,,,numbered_address,965bd62c999310957b699d49
+SLV:65672635cb9654989d38beaa,SLV,AU,Victoria,Oakleigh,,"Broadwood, Oakleigh",,,,,named_premises_reference,
+SLV:6594294e6c4612e224fe8c8e,SLV,AU,Victoria,Sandringham,,"Beach, Sandringham",,,,,named_premises_reference,
+SLV:6617e01d5fda4bd0c9ab4b9f,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:1b4a79c3474c9fe647d15035,SLV,AU,Victoria,South Melbourne,,"39 Coventry, South Melbourne",,,,,numbered_address,1b4a79c3474c9fe647d15035
+SLV:L:b4927d2620fd73c6b5ad55c1,SLV,AU,Victoria,South Melbourne,,"271 Moray, South Melbourne",,,,,numbered_address,b4927d2620fd73c6b5ad55c1
+SLV:67da221b24f9c208d001b80b,SLV,AU,Victoria,Footscray,,"Nicholson, Footscray",,,,,named_premises_reference,
+SLV:L:d89f593f9f813b157d5bf8f3,SLV,AU,Victoria,South Melbourne,,"127 Clarendon, South Melbourne",,,,,numbered_address,d89f593f9f813b157d5bf8f3
+SLV:L:8490e6043ad626620a0f240c,SLV,AU,Victoria,Port Melbourne,,"40 Beach, Port Melbourne",,,,,numbered_address,8490e6043ad626620a0f240c
+SLV:693948e1bf7e0b5bcb19e030,SLV,AU,Victoria,North Melbourne,,"Victoria, North Melbourne",,,,,named_premises_reference,
+SLV:L:cc997ef0d27ddccf62f1772e,SLV,AU,Victoria,Collingwood,,"77 Victoria, Collingwood",,,,,numbered_address,cc997ef0d27ddccf62f1772e
+SLV:69ac4136f8361007b9606909,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:6a17bb9227c71c52b5e734d5,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:7ecfac7477bb1ed0018633f1,SLV,AU,Victoria,St. Kilda,,"34 Robe, St. Kilda",,,,,numbered_address,7ecfac7477bb1ed0018633f1
+SLV:6a6fc319b78e2cccfbfbcbc8,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:a62cd31dd023563347c503a2,SLV,AU,Victoria,South Melbourne,,"14 Market, South Melbourne",,,,,numbered_address,a62cd31dd023563347c503a2
+SLV:6ad537321da1c04a21a91d77,SLV,AU,Victoria,Carlton,,Not Identified,,,,,named_premises_reference,
+SLV:6c0032443e83dbb51b653a03,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:805fd4fd1dad27c6b5257fa7,SLV,AU,Victoria,Fitzroy,,"224 Young, Fitzroy",,,,,numbered_address,805fd4fd1dad27c6b5257fa7
+SLV:L:0c259ba9b6924b1f1029b0c5,SLV,AU,Victoria,Windsor,,"29 Chapel, Windsor",,,,,numbered_address,0c259ba9b6924b1f1029b0c5
+SLV:6d76616b5581e2a432e48ed3,SLV,AU,Victoria,St. Kilda,,"Fitzroy, St. Kilda",,,,,named_premises_reference,
+SLV:6dc76bdcf44b0c568aecc0d5,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:6dfd65015cf088fb49d15f2e,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:6f899274f6a3dfa7128973f3,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:7040585a8e19ed5c36183cdd,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:1f161b9f66a9be37d6a50e14,SLV,AU,Victoria,South Melbourne,,"94 City Rd, South Melbourne",,,,,numbered_address,1f161b9f66a9be37d6a50e14
+SLV:L:62af76817fac9004db3c1602,SLV,AU,Victoria,Fitzroy,,"210 Napier, Fitzroy",,,,,numbered_address,62af76817fac9004db3c1602
+SLV:709905dc5fe7d94aac2babc9,SLV,AU,Victoria,Port Melbourne,,"Beach, Port Melbourne",,,,,named_premises_reference,
+SLV:70a12592c0f93300ad016188,SLV,AU,Victoria,Williamstown,,Not Identified,,,,,named_premises_reference,
+SLV:70d68c74345b2c49d6f63073,SLV,AU,Victoria,Brunswick,,Not Identified,,,,,named_premises_reference,
+SLV:70eaec05645a4c61462d52be,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:723377a38a0d960fff664cfb,SLV,AU,Victoria,Greensborough,,Not Identified,,,,,named_premises_reference,
+SLV:7240017260cbcf4b0aaa1962,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:725cd0a37b342195b72da3e6,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:727598095739f1dfdbc184c0,SLV,AU,Victoria,Mordialloc,,"Main, Mordialloc",,,,,named_premises_reference,
+SLV:L:93d0ee8779727a596c2b3325,SLV,AU,Victoria,Fitzroy,,"26 Webb, Fitzroy",,,,,numbered_address,93d0ee8779727a596c2b3325
+SLV:7349f86ab50c3b6fcd5784ef,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:83f1d36e7b4947e554866efc,SLV,AU,Victoria,South Melbourne,,"100 Clarendon, South Melbourne",,,,,numbered_address,83f1d36e7b4947e554866efc
+SLV:7388a7b398ad6f016ad5774d,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:744b2c5479176225809099e2,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:74e921d958f142f59aa8007a,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:74e953286bce06238154c6af,SLV,AU,Victoria,Footscray,,"Austin, Footscray",,,,,named_premises_reference,
+SLV:755b0256f06345d4f3dae984,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:757e7e3c682eeaad2c5f3ba3,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:8849ebaf2a175c272c39866a,SLV,AU,Victoria,Richmond,,"166 Church, Richmond",,,,,numbered_address,8849ebaf2a175c272c39866a
+SLV:76162f58e8f292df9cfaa9b9,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:765ae9e5b3c2c5861c2b1c5d,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:768963072129e48012bd32d1,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:76d003e31d95e1a206aedb80,SLV,AU,Victoria,Mitcham,,Not Identified,,,,,named_premises_reference,
+SLV:771b371049c317958c1dd3dc,SLV,AU,Victoria,Footscray,,"Barkly, Footscray",,,,,named_premises_reference,
+SLV:771f04ec11dfea02d428e670,SLV,AU,Victoria,Footscray,,"Swamp, Footscray",,,,,named_premises_reference,
+SLV:77f4ab3a4abb7b9c96b99ee2,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:9f7c63b9bd43a43aeeaadb49,SLV,AU,Victoria,Fitzroy,,"197 Brunswick, Fitzroy",,,,,numbered_address,9f7c63b9bd43a43aeeaadb49
+SLV:7a4366a727c01c6cfce9b306,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:7a7a9df746c5dcf90ee1a92c,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:7aed2d4eaf1eb5099632ab42,SLV,AU,Victoria,Essendon,,"Firebrace, Essendon",,,,,named_premises_reference,
+SLV:L:14345632c8e29c52dc40220e,SLV,AU,Victoria,Collingwood,,"186 Johnston, Collingwood",,,,,numbered_address,14345632c8e29c52dc40220e
+SLV:7b30001e93530f083257b553,SLV,AU,Victoria,Footscray,,"Albert, Footscray",,,,,named_premises_reference,
+SLV:7b5b263a5b0d0b35b2b68320,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:7b8cf463c7aa92e57fc4cf45,SLV,AU,Victoria,Newport,,Not Identified,,,,,named_premises_reference,
+SLV:7bd88d745054ce7981f0fc85,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:7c2ae945672476d03f9d89fc,SLV,AU,Victoria,Carlton,,Not Identified,,,,,named_premises_reference,
+SLV:7c541b23bc6c44fa065ad53f,SLV,AU,Victoria,Yarraville,,"Anderson, Yarraville",,,,,named_premises_reference,
+SLV:7c8ac670314bcd5e3f82a2db,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:50acff6c3b23979ddc795851,SLV,AU,Victoria,Collingwood,,"61 Victoria, Collingwood",,,,,numbered_address,50acff6c3b23979ddc795851
+SLV:7dd6c44f3ec1ecf504a62ff8,SLV,AU,Victoria,North Melbourne,,"Blackwood, North Melbourne",,,,,named_premises_reference,
+SLV:L:a75940f9f033516c04416534,SLV,AU,Victoria,Richmond,,"14 Elizabeth, Richmond",,,,,numbered_address,a75940f9f033516c04416534
+SLV:7e5ae59ddab5edbce68e7ade,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:7ecde68bf8616cebe7d62edc,SLV,AU,Victoria,Footscray,,"Maribyrnong, Footscray",,,,,named_premises_reference,
+SLV:7ed4be7e33b91ab1dffd5cd4,SLV,AU,Victoria,Bulla,,Not Identified,,,,,named_premises_reference,
+SLV:7f0093754a3aa87769f23c1e,SLV,AU,Victoria,Ascot Vale,,"Mt Alexander, Ascot Vale",,,,,named_premises_reference,
+SLV:7f034d760494acfb510e864a,SLV,AU,Victoria,Carlton,,Not Identified,,,,,named_premises_reference,
+SLV:7f181eb066937f23820fef29,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:7f442fc5856072da203f3db9,SLV,AU,Victoria,Tullamarine,,"Bulla, Tullamarine",,,,,named_premises_reference,
+SLV:7f57190d8287c2c8050cf37a,SLV,AU,Victoria,South Melbourne,,"Bank, South Melbourne",,,,,named_premises_reference,
+SLV:7fc4949dbf47dcccc0eab395,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:800b7261786a591df60db1a8,SLV,AU,Victoria,Box Hill,,Not Identified,,,,,named_premises_reference,
+SLV:802005dce59b775bcecf8253,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:80bf30d07ada239936b2473b,SLV,AU,Victoria,South Melbourne,,"Normanby, South Melbourne",,,,,named_premises_reference,
+SLV:L:53e0e29e14c589525292d716,SLV,AU,Victoria,St. Kilda,,"372 High, St. Kilda",,,,,numbered_address,53e0e29e14c589525292d716
+SLV:815a079975e1424a1a90f9f8,SLV,AU,Victoria,Carlton,,Not Identified,,,,,named_premises_reference,
+SLV:L:7bc79b662976e4316fad63ad,SLV,AU,Victoria,South Melbourne,,"107 Moray, South Melbourne",,,,,numbered_address,7bc79b662976e4316fad63ad
+SLV:82e8987ce1d0401cbf9955f9,SLV,AU,Victoria,Fitzroy,,"Rae, Fitzroy",,,,,named_premises_reference,
+SLV:82fa6cfe260d80afe699e910,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:91285124626f64832a94cb52,SLV,AU,Victoria,Fitzroy,,"53 Brunswick, Fitzroy",,,,,numbered_address,91285124626f64832a94cb52
+SLV:83408d3336d8a376874ebc8e,SLV,AU,Victoria,Preston,,"High, Preston",,,,,named_premises_reference,
+SLV:83559d77ba00b9bd4278571f,SLV,AU,Victoria,East Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:83b3613d9c57d3d77b8b3d32,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:84051b4b12f130abf3fdecc4,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:8487f93a695cce6810d1bd5f,SLV,AU,Victoria,Glen Waverley,,"High, Glen Waverley",,,,,named_premises_reference,
+SLV:84b33a5b07f818b411d492f9,SLV,AU,Victoria,Footscray,,"Hopkins, Footscray",,,,,named_premises_reference,
+SLV:L:f312ee7de0043eed57a89bed,SLV,AU,Victoria,South Yarra,,"426 Chapel, South Yarra",,,,,numbered_address,f312ee7de0043eed57a89bed
+SLV:8582fb97b718bf48bcae42ae,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:86e174a643ea1fd2ecc109ab,SLV,AU,Victoria,Caulfield,,"Dandenong, Caulfield",,,,,named_premises_reference,
+SLV:86ee31ed3986da53fe5e7204,SLV,AU,Victoria,North Melbourne,,"Melrose, North Melbourne",,,,,named_premises_reference,
+SLV:L:b4bedc125713ca9f9020c61f,SLV,AU,Victoria,Port Melbourne,,"52 Beach, Port Melbourne",,,,,numbered_address,b4bedc125713ca9f9020c61f
+SLV:8794dbf4d06e49a7999928f0,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:87b164415afd2551b28d049b,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:87b949e69f3823cda3a92de3,SLV,AU,Victoria,Heidelberg,,"Burgundy, Heidelberg",,,,,named_premises_reference,
+SLV:87c6f5e71dad35403da7a7d8,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:885125481e4d7e48b3618954,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:8888a25ee05505bb05b57352,SLV,AU,Victoria,Moonee Ponds,,"Mt.Alexander, Moonee Ponds",,,,,named_premises_reference,
+SLV:88bdac5890d96ff0f10af29c,SLV,AU,Victoria,Yarraville,,Not Identified,,,,,named_premises_reference,
+SLV:88f3b17795a8ec9f55242291,SLV,AU,Victoria,Rockbank,,Not Identified,,,,,named_premises_reference,
+SLV:88f7afc95d08218b3af5e59d,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:899de67f010eaa059760a977,SLV,AU,Victoria,Flemington,,"Racecourse, Flemington",,,,,named_premises_reference,
+SLV:89a375a38bb093d6989fc987,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:89a8fdde50904e43c221e433,SLV,AU,Victoria,North Melbourne,,"Dryburgh, North Melbourne",,,,,named_premises_reference,
+SLV:89ec5e9e245e4ec2f980f8f7,SLV,AU,Victoria,North Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:2459ecbc5dd9eec0e7efc6ec,SLV,AU,Victoria,Collingwood,,"121 Wellington, Collingwood",,,,,numbered_address,2459ecbc5dd9eec0e7efc6ec
+SLV:8ad8ff4ac5ea284f4c1f39e8,SLV,AU,Victoria,South Melbourne,,"Moray, South Melbourne",,,,,named_premises_reference,
+SLV:L:0bd6855e32694e3e5076bf45,SLV,AU,Victoria,Collingwood,,"9 Peel, Collingwood",,,,,numbered_address,0bd6855e32694e3e5076bf45
+SLV:L:8011801b2d7615180508f9cd,SLV,AU,Victoria,South Melbourne,,"106 Victoria, South Melbourne",,,,,numbered_address,8011801b2d7615180508f9cd
+SLV:8b5c8fc6e78d1240b8510511,SLV,AU,Victoria,Camberwell,,"Burke, Camberwell",,,,,named_premises_reference,
+SLV:L:629ebdf73f578729dbefd02c,SLV,AU,Victoria,Collingwood,,"59 Wellington, Collingwood",,,,,numbered_address,629ebdf73f578729dbefd02c
+SLV:8c1314a87091c87e1c419c08,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:b43e72caf206484e3a2642c9,SLV,AU,Victoria,South Melbourne,,"28 Cecil, South Melbourne",,,,,numbered_address,b43e72caf206484e3a2642c9
+SLV:L:a060fffc6b6adb94ab58a7d7,SLV,AU,Victoria,Fitzroy,,"64 Kerr, Fitzroy",,,,,numbered_address,a060fffc6b6adb94ab58a7d7
+SLV:8d318e30a489220d05fc5b19,SLV,AU,Victoria,Brunswick,,Not Identified,,,,,named_premises_reference,
+SLV:8d3a35b8e1fcf09e9a02ae48,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:8da2c71ff07e94c25b490f14,SLV,AU,Victoria,Mentone,,"Beach, Mentone",,,,,named_premises_reference,
+SLV:8dee13ee16d7b1d62bbaea5f,SLV,AU,Victoria,Bulla,,Not Identified,,,,,named_premises_reference,
+SLV:8df3dd3123f36c207224db4c,SLV,AU,Victoria,Ascot Vale,,"Mt Alexander, Ascot Vale",,,,,named_premises_reference,
+SLV:8e0a9c1d1d531cc0547572ba,SLV,AU,Victoria,North Melbourne,,"Erskine, North Melbourne",,,,,named_premises_reference,
+SLV:L:af7ee8d53d732d17bcc774f9,SLV,AU,Victoria,South Melbourne,,"125 City Rd, South Melbourne",,,,,numbered_address,af7ee8d53d732d17bcc774f9
+SLV:8e513128165c459058c87a3d,SLV,AU,Victoria,Flemington,,"Racecourse, Flemington",,,,,named_premises_reference,
+SLV:8e953319b5acc65278e50bc3,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:18935a15a50c48a11233da8d,SLV,AU,Victoria,South Melbourne,,"136 City Rd, South Melbourne",,,,,numbered_address,18935a15a50c48a11233da8d
+SLV:8eb311fe19cb94d275adfa8d,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:8f176c93009834e337dea81e,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:8f299d45becd04d79629c86e,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:909e7738644eced584d26cee,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:2464d57d3c9aadd00b235e04,SLV,AU,Victoria,South Melbourne,,"225 Cecil, South Melbourne",,,,,numbered_address,2464d57d3c9aadd00b235e04
+SLV:L:ee55b99f10837adca7495ee9,SLV,AU,Victoria,South Melbourne,,"272 Clarendon, South Melbourne",,,,,numbered_address,ee55b99f10837adca7495ee9
+SLV:91cd4e325b1da5a654ab6487,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:929249c73f05c98fe15924e8,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:9319b9a8c438be4f4f976477,SLV,AU,Victoria,South Yarra,,"Toorak, South Yarra",,,,,named_premises_reference,
+SLV:L:caca1e156517df46d9b95191,SLV,AU,Victoria,Fitzroy,,"82 Wesgarth, Fitzroy",,,,,numbered_address,caca1e156517df46d9b95191
+SLV:9339f65e4c28bc4b2d268aa9,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:e9051a82472307f150c1a1ce,SLV,AU,Victoria,Collingwood,,"65 Palmer, Collingwood",,,,,numbered_address,e9051a82472307f150c1a1ce
+SLV:L:bc813d27770a164ac1d78ef4,SLV,AU,Victoria,South Melbourne,,"132 Montague, South Melbourne",,,,,numbered_address,bc813d27770a164ac1d78ef4
+SLV:93dcb2dfbad6f0c56c8efdc1,SLV,AU,Victoria,Beaumaris,,"Beach, Beaumaris",,,,,named_premises_reference,
+SLV:94270ab524ac8147273f11a6,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:9436e89be69966cd5aba562f,SLV,AU,Victoria,Maribyrnong,,Not Identified,,,,,named_premises_reference,
+SLV:9446af2d5d32352e2751aa17,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:947c438bd5a031fbf99986ff,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:949fd789e5ff39cee50fb361,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:9538ef6dadd8cead5ee98830,SLV,AU,Victoria,Ascot Vale,,"Epsom, Ascot Vale",,,,,named_premises_reference,
+SLV:955dfdc3f610855a03a49179,SLV,AU,Victoria,North Melbourne,,"Queensberry, North Melbourne",,,,,named_premises_reference,
+SLV:95a125a3a669613ebf6d8fb3,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:95a3f866e2f75f77bcadb065,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:4b425ca0690ce3edecb30f7e,SLV,AU,Victoria,Fitzroy,,"78 Victoria, Fitzroy",,,,,numbered_address,4b425ca0690ce3edecb30f7e
+SLV:965fcbe8b8301f9fcc6f2781,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:5bb1983795a13186f0d7e9b9,SLV,AU,Victoria,South Melbourne,,"2 City Rd, South Melbourne",,,,,numbered_address,5bb1983795a13186f0d7e9b9
+SLV:96a80e815bf16d6ed6882245,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:96cbc91b82360010e0edd5ad,SLV,AU,Victoria,North Melbourne,,"Cobden, North Melbourne",,,,,named_premises_reference,
+SLV:L:c600bfe82cf6d3c645f95d23,SLV,AU,Victoria,South Melbourne,,"23 Park, South Melbourne",,,,,numbered_address,c600bfe82cf6d3c645f95d23
+SLV:L:e99214edfff85d9b363ecaf0,SLV,AU,Victoria,Richmond,,"296 Victoria, Richmond",,,,,numbered_address,e99214edfff85d9b363ecaf0
+SLV:L:4dbe885df25547f58e910416,SLV,AU,Victoria,South Melbourne,,"88 Market, South Melbourne",,,,,numbered_address,4dbe885df25547f58e910416
+SLV:L:3ce0218ecf100d9f73b1c53b,SLV,AU,Victoria,South Melbourne,,"26 Moray, South Melbourne",,,,,numbered_address,3ce0218ecf100d9f73b1c53b
+SLV:991216d59a4d9221dfdb9078,SLV,AU,Victoria,Blackburn,,Not Identified,,,,,named_premises_reference,
+SLV:L:88006ea16cca487cdb7222ea,SLV,AU,Victoria,South Melbourne,,"170 Cecil, South Melbourne",,,,,numbered_address,88006ea16cca487cdb7222ea
+SLV:993df4961e6ca6664497167d,SLV,AU,Victoria,Carlton,,Not Identified,,,,,named_premises_reference,
+SLV:99639600566c392b69a8a7d5,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:5a780c7d4a20764eda0842c5,SLV,AU,Victoria,South Melbourne,,"50 Thistlewaite, South Melbourne",,,,,numbered_address,5a780c7d4a20764eda0842c5
+SLV:L:8eeca4e154af92db1a3164a0,SLV,AU,Victoria,South Melbourne,,"24 Clarendon, South Melbourne",,,,,numbered_address,8eeca4e154af92db1a3164a0
+SLV:9a14a44b41b76b4d3404430a,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:9a94398fd523c3d145413ef8,SLV,AU,Victoria,Northcote,,"High, Northcote",,,,,named_premises_reference,
+SLV:9b51ea7c567a5b3bb3f13d3e,SLV,AU,Victoria,Footscray,,"Maribyrnong, Footscray",,,,,named_premises_reference,
+SLV:9bbbc39a940595d667886d37,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:9bcdc9d5d3d0879125514dd3,SLV,AU,Victoria,Diamond Creek,,Not Identified,,,,,named_premises_reference,
+SLV:9bd0905a7e78d24eaec6c4a6,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:9bd15b3319f396d361a9fb38,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:9c079b13f6436909aa5de4f7,SLV,AU,Victoria,North Melbourne,,"Courtney, North Melbourne",,,,,named_premises_reference,
+SLV:9c64f3a571434014fa20df7b,SLV,AU,Victoria,North Melbourne,,"Courtney, North Melbourne",,,,,named_premises_reference,
+SLV:L:9fcfd3a31db77e673b8658d5,SLV,AU,Victoria,South Melbourne,,"113 Park, South Melbourne",,,,,numbered_address,9fcfd3a31db77e673b8658d5
+SLV:L:3e20c174e881cf4c2bd22f26,SLV,AU,Victoria,South Yarra,,"66 Argo, South Yarra",,,,,numbered_address,3e20c174e881cf4c2bd22f26
+SLV:9f16ccc33c0d0d2763e8fc9a,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:a036ffd0f8db12355f1957e9,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:a103611470458f7b1b00ddfe,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:a128ecf65064f3d605b584af,SLV,AU,Victoria,Bulla,,Not Identified,,,,,named_premises_reference,
+SLV:a1426e06b721cfb238f9f57c,SLV,AU,Victoria,Footscray,,"Ballarat, Footscray",,,,,named_premises_reference,
+SLV:a16d61f641799cae93822cee,SLV,AU,Victoria,North Melbourne,,"Flemington, North Melbourne",,,,,named_premises_reference,
+SLV:L:3e28fd2b3c437c010a93699e,SLV,AU,Victoria,Fitzroy,,"428 Georges, Fitzroy",,,,,numbered_address,3e28fd2b3c437c010a93699e
+SLV:L:674cb61d84a04617181d3817,SLV,AU,Victoria,Abbotsford,,"325 Johnston, Abbotsford",,,,,numbered_address,674cb61d84a04617181d3817
+SLV:a1d2aa7bde6a82949ff8d45e,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:a1fab8701612a70793730201,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:a28f3f26df14ce42ea2908e5,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:627e419c97c015ec256d59a4,SLV,AU,Victoria,South Melbourne,,"55 Napier, South Melbourne",,,,,numbered_address,627e419c97c015ec256d59a4
+SLV:a40c2eb13e35b93efc164b7c,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:a44d0416ec9bb621724d320e,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:a463c08f6e298eba1891786a,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:a48c259506fe78a15bc22d90,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:5a58247261e7535ad3ca5aad,SLV,AU,Victoria,Malvern,,"56 High, Malvern",,,,,numbered_address,5a58247261e7535ad3ca5aad
+SLV:a4e381b439e702dfd2522412,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:a6247660f1eb8f807599c445,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:a66986bf134676aabc9db780,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:a74e13e32b318a791002176c,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:a7dca192478b5fc86d56324e,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:f7d1755d49382c644a12f4ea,SLV,AU,Victoria,South Melbourne,,"23 Coventry, South Melbourne",,,,,numbered_address,f7d1755d49382c644a12f4ea
+SLV:a93959203253d89be2e54a2c,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:2ec4f423ab907fab4cba1f83,SLV,AU,Victoria,South Melbourne,,"134 Eastern, South Melbourne",,,,,numbered_address,2ec4f423ab907fab4cba1f83
+SLV:aaaf4d832dd9a69c1ac4720d,SLV,AU,Victoria,Moonee Ponds,,"Mt.Alexander, Moonee Ponds",,,,,named_premises_reference,
+SLV:ac1b8d9dfc0b18437d5fd31e,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:ac303606d763e02e84b06d22,SLV,AU,Victoria,North Melbourne,,"Wreckyn, North Melbourne",,,,,named_premises_reference,
+SLV:L:e22820efdd8a05a67ee1e602,SLV,AU,Victoria,Windsor,,"39 Duke, Windsor",,,,,numbered_address,e22820efdd8a05a67ee1e602
+SLV:ad1eb0a075d2fcbc00cb230f,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:adb1f2e4766a0f91102ca8e5,SLV,AU,Victoria,Brunswick,,Not Identified,,,,,named_premises_reference,
+SLV:ae90d68338ad09e794d60b88,SLV,AU,Victoria,St. Kilda,,"Brighton, St. Kilda",,,,,named_premises_reference,
+SLV:L:de9f63794d8a60093dd1776d,SLV,AU,Victoria,South Melbourne,,"73 Cecil, South Melbourne",,,,,numbered_address,de9f63794d8a60093dd1776d
+SLV:af59011029758168e0e5d8f2,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:af5c6e2f67d0dd6f16973565,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:af7f4651f7a91e2bc6381747,SLV,AU,Victoria,Yarraville,,"Ballarat, Yarraville",,,,,named_premises_reference,
+SLV:L:90337fbed6f78d0bb63584b0,SLV,AU,Victoria,Richmond,,"518 Bridge, Richmond",,,,,numbered_address,90337fbed6f78d0bb63584b0
+SLV:b0761487e45d7ec4fcb81f2a,SLV,AU,Victoria,North Melbourne,,"Victoria, North Melbourne",,,,,named_premises_reference,
+SLV:b0e79f2231c298113eb3dd45,SLV,AU,Victoria,South Melbourne,,"Boundary, South Melbourne",,,,,named_premises_reference,
+SLV:b0f0da8c0275b1e7849ce03c,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:b0f7d96b33b6b16b2fbdd580,SLV,AU,Victoria,Essendon,,"Firebrace, Essendon",,,,,named_premises_reference,
+SLV:b10ac8425817f9859a1f95ae,SLV,AU,Victoria,Carlton,,Not Identified,,,,,named_premises_reference,
+SLV:b13537f2b77d1ebb8f95a240,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:b17f0d4f1819ab0da7d247a1,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:b1aa60707693bc166b04c388,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:b1bc35f0a05a7444a5603450,SLV,AU,Victoria,North Melbourne,,"Baillie, North Melbourne",,,,,named_premises_reference,
+SLV:b204ee47491dafe8d6a9b30b,SLV,AU,Victoria,South Melbourne,,"Beaconsfield, South Melbourne",,,,,named_premises_reference,
+SLV:b2efb8c0c6d952a3812686a5,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:b31aa58d47952982c03215a8,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:b33c56d4c40d4e60bc2eb258,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:b3b5359979919ed0702c8a76,SLV,AU,Victoria,North Melbourne,,"Queensberry, North Melbourne",,,,,named_premises_reference,
+SLV:L:c996c7fb5b46122cd0516e3f,SLV,AU,Victoria,South Melbourne,,"92 Montague, South Melbourne",,,,,numbered_address,c996c7fb5b46122cd0516e3f
+SLV:b4878dcbd4a5c7e652b677a4,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:b493278cb473ddb1364b22ed,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:b4d7c74c124b9715d60c3628,SLV,AU,Victoria,Maribyrnong,,Not Identified,,,,,named_premises_reference,
+SLV:b505bac35ffbd1b797497a77,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:b52f2d36fbbaace8df49738d,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:b573a4ff6cc0a5774bc72e2e,SLV,AU,Victoria,North Melbourne,,"Courtney, North Melbourne",,,,,named_premises_reference,
+SLV:b644386bd2ea4025f5f28e58,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:b6797cf7e3f110cf92c18367,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:b6f483ca483c8b95670784a5,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:b7b8b6f1568894dc35b7b8f7,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:ee83eaa01720b03bdb331685,SLV,AU,Victoria,Port Melbourne,,"57 Beach, Port Melbourne",,,,,numbered_address,ee83eaa01720b03bdb331685
+SLV:b8278090cb99bb252bc5e159,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:b8fad29efa278dab6c597220,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:b99794258b2f47944831d3f8,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:b9bc1a82559e3020778c6037,SLV,AU,Victoria,Northcote,,"High, Northcote",,,,,named_premises_reference,
+SLV:L:b0bfc967dbd532b25401462c,SLV,AU,Victoria,South Melbourne,,"252 Moray, South Melbourne",,,,,numbered_address,b0bfc967dbd532b25401462c
+SLV:ba4601256fceec802ea1a557,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:ba8f63576f2dd7f99e505b0d,SLV,AU,Victoria,Essendon,,"Mt.Alexander, Essendon",,,,,named_premises_reference,
+SLV:bb9ae98d3f48e9e618618728,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:bc2feff118628b5f2f581646,SLV,AU,Victoria,Northcote,,"George, Northcote",,,,,named_premises_reference,
+SLV:L:d99e63357471a3ad60bd45a5,SLV,AU,Victoria,South Melbourne,,"60 Clarendon, South Melbourne",,,,,numbered_address,d99e63357471a3ad60bd45a5
+SLV:bd299374494cb774fb136799,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:fd47fedc300e5d2afc60b852,SLV,AU,Victoria,Fitzroy,,"144 Napier, Fitzroy",,,,,numbered_address,fd47fedc300e5d2afc60b852
+SLV:L:1abe2f956404c1bb3d670da6,SLV,AU,Victoria,South Melbourne,,"70 Coventry, South Melbourne",,,,,numbered_address,1abe2f956404c1bb3d670da6
+SLV:be2f18a011b6e3f3d86dba18,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:be37cb164c3cb0c02d026f57,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:e41e9f645cd689c4cbed07e0,SLV,AU,Victoria,South Melbourne,,"74 Montague, South Melbourne",,,,,numbered_address,e41e9f645cd689c4cbed07e0
+SLV:be6503b0d8c52cfb0573d05e,SLV,AU,Victoria,Carlton,,Not Identified,,,,,named_premises_reference,
+SLV:bf344fea35a97252221f4148,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:9780df44c7fa88b637b420fc,SLV,AU,Victoria,Richmond,,"2 Bridge, Richmond",,,,,numbered_address,9780df44c7fa88b637b420fc
+SLV:c0849a7d7c030785c7db3661,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:606c64cf7a3371dd3726b201,SLV,AU,Victoria,South Melbourne,,"42 City Rd, South Melbourne",,,,,numbered_address,606c64cf7a3371dd3726b201
+SLV:c08f170831525da8d2a5ffb8,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:c0f17b2a71f77083b99969c0,SLV,AU,Victoria,Braybrook,,Not Identified,,,,,named_premises_reference,
+SLV:c11727a9efc2de329e37b02b,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:c187cd33d94073c66feb92c9,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:c374c527b04a104a36d136e9,SLV,AU,Victoria,Flemington,,"Macauley, Flemington",,,,,named_premises_reference,
+SLV:c3b38a8bf2bad9e760a85687,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:c423db9a17bfdfef4c9344af,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:c448c1a358fd2f0e7b3a8b3c,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:c46efccd18bc5000979215ec,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:c4b662fbadd87ed3fa4d1e9c,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:c4e91a54571df2dc48d55690,SLV,AU,Victoria,Hawthorn,,"Burwood, Hawthorn",,,,,named_premises_reference,
+SLV:L:34ff8da0202591f60d2809a2,SLV,AU,Victoria,Prahran,,"229 Chapel, Prahran",,,,,numbered_address,34ff8da0202591f60d2809a2
+SLV:c6b30ead4732afaa7626b11b,SLV,AU,Victoria,Carlton,,Not Identified,,,,,named_premises_reference,
+SLV:c6cfc67ee4b3854f718cbf3d,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:c6d246ac55462b5dd99a1f22,SLV,AU,Victoria,Carlton,,Not Identified,,,,,named_premises_reference,
+SLV:c6eed2268ad3b8e94f4f0b07,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:c73d714e3cd1612c42fde2af,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:c756d154d55bdd6aa7e6c826,SLV,AU,Victoria,Preston,,"Plenty, Preston",,,,,named_premises_reference,
+SLV:c771693b16efb0dcb2838d14,SLV,AU,Victoria,St. Kilda,,"Barkly, St. Kilda",,,,,named_premises_reference,
+SLV:c774c73b05109ac6e7d374a9,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:c808a3de59369b52845cf686,SLV,AU,Victoria,Hawthorn,,"Burwood, Hawthorn",,,,,named_premises_reference,
+SLV:L:3f960e7bad7202a0c10b15bf,SLV,AU,Victoria,Richmond,,"4 Charlotte, Richmond",,,,,numbered_address,3f960e7bad7202a0c10b15bf
+SLV:L:841d22748e888aa35c3717d2,SLV,AU,Victoria,South Melbourne,,"301 Moray, South Melbourne",,,,,numbered_address,841d22748e888aa35c3717d2
+SLV:c8710f2af1d4bdc56fc1c022,SLV,AU,Victoria,Fitzroy,,Not Identified,,,,,named_premises_reference,
+SLV:c8a85561ed7781630fa418b1,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:c8d5a4cf9801ac95e3b71952,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:c90deee86c4627d4ca6736dd,SLV,AU,Victoria,North Melbourne,,"Arden, North Melbourne",,,,,named_premises_reference,
+SLV:ca304ed7a11bfe15328d725e,SLV,AU,Victoria,Flemington,,Not Identified,,,,,named_premises_reference,
+SLV:ca43ad76aef6f2d926409032,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:bbf9f4377cf82cef33f99f94,SLV,AU,Victoria,South Melbourne,,"67 Coventry, South Melbourne",,,,,numbered_address,bbf9f4377cf82cef33f99f94
+SLV:cacc12ab22ff515a8e0ff740,SLV,AU,Victoria,Brunswick,,Not Identified,,,,,named_premises_reference,
+SLV:L:694124bd5256af917b7a67a4,SLV,AU,Victoria,South Melbourne,,"207 City Rd, South Melbourne",,,,,numbered_address,694124bd5256af917b7a67a4
+SLV:L:b43e081a581a3d9e5b14192f,SLV,AU,Victoria,Collingwood,,"143 Victoria, Collingwood",,,,,numbered_address,b43e081a581a3d9e5b14192f
+SLV:cb66f9f436b91c862f65ced4,SLV,AU,Victoria,Coburg,,Not Identified,,,,,named_premises_reference,
+SLV:cb6a95d5e377d863da8993a4,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:3701e175eda4fcca249db224,SLV,AU,Victoria,South Yarra,,"455 Chapel, South Yarra",,,,,numbered_address,3701e175eda4fcca249db224
+SLV:cc7635de815938c0623b597d,SLV,AU,Victoria,Footscray,,"Ballarat, Footscray",,,,,named_premises_reference,
+SLV:cc864375a4e75ebd39f7f8a5,SLV,AU,Victoria,Northcote,,"High, Northcote",,,,,named_premises_reference,
+SLV:ccc463dca9553cbd19ada73f,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:613ab25d07d7f12d47925165,SLV,AU,Victoria,Collingwood,,"113 Johnston, Collingwood",,,,,numbered_address,613ab25d07d7f12d47925165
+SLV:cd97a1d0db1390a4ed3d9e40,SLV,AU,Victoria,Carlton,,Not Identified,,,,,named_premises_reference,
+SLV:cda60b9251c5e5a2f601a7f0,SLV,AU,Victoria,Heidelberg,,"Buckland, Heidelberg",,,,,named_premises_reference,
+SLV:cdb045213d934e8cbeedce96,SLV,AU,Victoria,North Melbourne,,"Abbotsford, North Melbourne",,,,,named_premises_reference,
+SLV:L:37010e9fb4f732a792421405,SLV,AU,Victoria,Richmond,,"255 Bridge, Richmond",,,,,numbered_address,37010e9fb4f732a792421405
+SLV:ce3fdc47e9a5a76052cba7f4,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:cea6110e1492474c2f6f710e,SLV,AU,Victoria,North Melbourne,,"Queensberry, North Melbourne",,,,,named_premises_reference,
+SLV:ceb9066d88ffdacbe99f32c5,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:cebdcec3174ee6d267ef4fc0,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:e03e6724bee5f9528701c096,SLV,AU,Victoria,Collingwood,,"397 Hoddle, Collingwood",,,,,numbered_address,e03e6724bee5f9528701c096
+SLV:cf52272dc8750f020057532f,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:818d224353829a2f0a081e41,SLV,AU,Victoria,South Melbourne,,"316 Moray, South Melbourne",,,,,numbered_address,818d224353829a2f0a081e41
+SLV:L:cc0c5cf8d2006668e4bfa5cc,SLV,AU,Victoria,Port Melbourne,,"31 Dover, Port Melbourne",,,,,numbered_address,cc0c5cf8d2006668e4bfa5cc
+SLV:cf9e605cb49d42530e40cae4,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:cfbf777a9a667c2dbe7e5ab4,SLV,AU,Victoria,Footscray,,"Swamp, Footscray",,,,,named_premises_reference,
+SLV:cfcfae1b9561c23bd29c6224,SLV,AU,Victoria,North Melbourne,,"Flemington, North Melbourne",,,,,named_premises_reference,
+SLV:cfec0411d2bd63bc9cd513b6,SLV,AU,Victoria,Carlton,,Not Identified,,,,,named_premises_reference,
+SLV:d08ee7641578f900f4534ea5,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:d0a1d80b0c57fb4a8f29a5ea,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:d0c6ef720b5257fd995e56a2,SLV,AU,Victoria,Ascot Vale,,"Ascot Vale, Ascot Vale",,,,,named_premises_reference,
+SLV:d152fe6145f268c04aae50ae,SLV,AU,Victoria,North Melbourne,,"Queensberry, North Melbourne",,,,,named_premises_reference,
+SLV:d19d3422c787d60f0d3b6941,SLV,AU,Victoria,North Melbourne,,"Courtney, North Melbourne",,,,,named_premises_reference,
+SLV:d21b6c05d585dbb4d51ea115,SLV,AU,Victoria,North Melbourne,,"Queensberry, North Melbourne",,,,,named_premises_reference,
+SLV:d221522262b0560840e1ab03,SLV,AU,Victoria,Preston,,"High, Preston",,,,,named_premises_reference,
+SLV:d2631ef5ecf322bd71c7cf89,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:d272b649e93580f18be242f3,SLV,AU,Victoria,Collingwood,,"Casey, Collingwood",,,,,named_premises_reference,
+SLV:d39b1f6862737b88bfde8ddf,SLV,AU,Victoria,Flemington,,"Racecourse, Flemington",,,,,named_premises_reference,
+SLV:L:8af9273eae970163842518fa,SLV,AU,Victoria,South Melbourne,,"20 Grant, South Melbourne",,,,,numbered_address,8af9273eae970163842518fa
+SLV:L:a9c7fb08a247b75bfb774426,SLV,AU,Victoria,Windsor,,"152 Chapel, Windsor",,,,,numbered_address,a9c7fb08a247b75bfb774426
+SLV:d43d2302dbfff992bf97d5d3,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:46b1eb14c52bfb10c53bc733,SLV,AU,Victoria,Port Melbourne,,"47 Beach, Port Melbourne",,,,,numbered_address,46b1eb14c52bfb10c53bc733
+SLV:d489f2ff52106f8c872fcde7,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:d53c2c7bcd547f53ca88077f,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:d5cc1f4bb4a2cd54aae0e368,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:e2fbda3f45b18f330f30493f,SLV,AU,Victoria,Port Melbourne,,"53 Ingles, Port Melbourne",,,,,numbered_address,e2fbda3f45b18f330f30493f
+SLV:d6a9efb91ebf84785ae60aa5,SLV,AU,Victoria,North Melbourne,,"Arden, North Melbourne",,,,,named_premises_reference,
+SLV:d7b45b14349f9fd3904676ad,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:d75fe3f58953359d7b04b9a0,SLV,AU,Victoria,Collingwood,,"118 Smith, Collingwood",,,,,numbered_address,d75fe3f58953359d7b04b9a0
+SLV:L:e995d4f6cceca8e844977cde,SLV,AU,Victoria,Collingwood,,"144 Wellington, Collingwood",,,,,numbered_address,e995d4f6cceca8e844977cde
+SLV:L:d24abae9ad8a99c9d68c22ff,SLV,AU,Victoria,Richmond,,"270 Victoria, Richmond",,,,,numbered_address,d24abae9ad8a99c9d68c22ff
+SLV:L:ac1895e60ae86875478541f7,SLV,AU,Victoria,Port Melbourne,,"168 Graham, Port Melbourne",,,,,numbered_address,ac1895e60ae86875478541f7
+SLV:d9d2cc56d04b9fefde04a2c7,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:d9e972e1dac26df1ec2f9490,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:da0ca78a1445139717d285c0,SLV,AU,Victoria,Collingwood,,"Smith, Collingwood",,,,,named_premises_reference,
+SLV:da2c39f390cc12dcbfe1e441,SLV,AU,Victoria,Footscray,,"Whitehall, Footscray",,,,,named_premises_reference,
+SLV:dab671fa57bcf9e41cfeea30,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:dac4cc44912cde17b2f27a66,SLV,AU,Victoria,Box Hill,,Not Identified,,,,,named_premises_reference,
+SLV:L:8d7870a6090194a815e08d0b,SLV,AU,Victoria,Port Melbourne,,"74 Station, Port Melbourne",,,,,numbered_address,8d7870a6090194a815e08d0b
+SLV:db1df759de948ecf945852d5,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:db886f6ec53c04ce79886b12,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:dc1b3487265fd7aa7bb9db50,SLV,AU,Victoria,Alphington,,"H/berg, Alphington",,,,,named_premises_reference,
+SLV:dc22de5c9984998da75bac28,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:350f8cd28cf4e89e9b9b8ee5,SLV,AU,Victoria,Richmond,,"74 Swan, Richmond",,,,,numbered_address,350f8cd28cf4e89e9b9b8ee5
+SLV:dd155af756a60b6a2b8f2a05,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:dd7b76d767a0cc87ad1a2d5b,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:dd8bc314016330b5d0e883e9,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:def0a12002ff455db49f9ce1,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:df65058c7936ff96e5e594c9,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:dfb3b127bf5436668e25b1c1,SLV,AU,Victoria,North Melbourne,,"Flemington, North Melbourne",,,,,named_premises_reference,
+SLV:dfdddf69edf6071786d693ac,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:e05faf6885d8547b4a9130ba,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:e08af21c3f23ff6674673489,SLV,AU,Victoria,Preston,,"High, Preston",,,,,named_premises_reference,
+SLV:L:bcd080519e8eaf1d8ed6cd76,SLV,AU,Victoria,Port Melbourne,,"15 Bay, Port Melbourne",,,,,numbered_address,bcd080519e8eaf1d8ed6cd76
+SLV:e09936b3e23c59bd91fbd452,SLV,AU,Victoria,Alphington,,"H/berg, Alphington",,,,,named_premises_reference,
+SLV:e0bd12797e38527bd7cc48d4,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:d9ba0132ea437109be56b361,SLV,AU,Victoria,Collingwood,,"55 Johnston, Collingwood",,,,,numbered_address,d9ba0132ea437109be56b361
+SLV:e25776630b0df7864b070f64,SLV,AU,Victoria,Moonee Ponds,,"Mt.Alexander, Moonee Ponds",,,,,named_premises_reference,
+SLV:e2592ea1261ae6cadd3ee166,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:e280836bd2502a918cc256ba,SLV,AU,Victoria,Newport,,Not Identified,,,,,named_premises_reference,
+SLV:L:a8ba41767ddc41cd4e5e0c0c,SLV,AU,Victoria,South Melbourne,,"45 Clarendon, South Melbourne",,,,,numbered_address,a8ba41767ddc41cd4e5e0c0c
+SLV:e316f8cf3e5e53d890e7a4f3,SLV,AU,Victoria,Campbellfield,,Not Identified,,,,,named_premises_reference,
+SLV:e33c98a6a85e93d5be14dfcb,SLV,AU,Victoria,Footscray,,Not Identified,,,,,named_premises_reference,
+SLV:e3f00a8e9d0dfcbdc5555553,SLV,AU,Victoria,North Melbourne,,"Flemington, North Melbourne",,,,,named_premises_reference,
+SLV:e47d2e36978ce79aef8c62fe,SLV,AU,Victoria,Carlton,,Not Identified,,,,,named_premises_reference,
+SLV:e5078f7b1416bbb4cd65531c,SLV,AU,Victoria,North Melbourne,,"Abbotsford, North Melbourne",,,,,named_premises_reference,
+SLV:L:69dd9158162c452f57e30fca,SLV,AU,Victoria,Collingwood,,"51 Wellington, Collingwood",,,,,numbered_address,69dd9158162c452f57e30fca
+SLV:e636158adf373247ac79f183,SLV,AU,Victoria,Brunswick,,Not Identified,,,,,named_premises_reference,
+SLV:e6d2f3484a76be9bf4f19b6e,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:5c3c1d63e281e7a25a7c02fb,SLV,AU,Victoria,Collingwood,,"149 Johnston, Collingwood",,,,,numbered_address,5c3c1d63e281e7a25a7c02fb
+SLV:e7705d96b458e0e9d0267e88,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:e7741eda16d885e85c8b4140,SLV,AU,Victoria,North Melbourne,,"Boundary, North Melbourne",,,,,named_premises_reference,
+SLV:e7ec2a8fdf999f887cff4a1c,SLV,AU,Victoria,Brunswick,,Not Identified,,,,,named_premises_reference,
+SLV:e7fa6c024c7f4330d070afe2,SLV,AU,Victoria,Carlton,,Not Identified,,,,,named_premises_reference,
+SLV:L:73006f5772f834a33388ac0a,SLV,AU,Victoria,Port Melbourne,,"32 Prince, Port Melbourne",,,,,numbered_address,73006f5772f834a33388ac0a
+SLV:L:fe2bc3255d703f4722da0f19,SLV,AU,Victoria,South Melbourne,,"45 City Rd, South Melbourne",,,,,numbered_address,fe2bc3255d703f4722da0f19
+SLV:L:b63900ffb8ebd1cace061ac6,SLV,AU,Victoria,South Melbourne,,"291 Clarendon, South Melbourne",,,,,numbered_address,b63900ffb8ebd1cace061ac6
+SLV:eaa650c4826fa70e1388a30f,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:1e1b336a5c3d621b0ae4deb4,SLV,AU,Victoria,South Melbourne,,"357 St. Kilda, South Melbourne",,,,,numbered_address,1e1b336a5c3d621b0ae4deb4
+SLV:L:c645a0eccfd58bd8dda25c53,SLV,AU,Victoria,Collingwood,,"274 Wellington, Collingwood",,,,,numbered_address,c645a0eccfd58bd8dda25c53
+SLV:eac20914f9de0f0842335013,SLV,AU,Victoria,Hartwell,,"Camberwell, Hartwell",,,,,named_premises_reference,
+SLV:ead740ceb032fa5bcd04c755,SLV,AU,Victoria,Brunswick,,Not Identified,,,,,named_premises_reference,
+SLV:eaf6fde2a1aeb42546563d45,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:eb8c3ae27eb8a4034b876f25,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:ec06a00ed3c41bd17b827f4c,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:ec3457a85d779b74960cf4b0,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:d2645ea6d8c5138d855d7912,SLV,AU,Victoria,St. Kilda,,"28 Chapel, St. Kilda",,,,,numbered_address,d2645ea6d8c5138d855d7912
+SLV:L:4799a71ceda7ed450391351a,SLV,AU,Victoria,Richmond,,"127 Swan, Richmond",,,,,numbered_address,4799a71ceda7ed450391351a
+SLV:L:3e3003daa968637857d27eaa,SLV,AU,Victoria,Richmond,,"545 Church, Richmond",,,,,numbered_address,3e3003daa968637857d27eaa
+SLV:ed8c97fe04ecd4c1ca4d27fa,SLV,AU,Victoria,Carlton,,Not Identified,,,,,named_premises_reference,
+SLV:L:91af787625b4165665b877c4,SLV,AU,Victoria,South Melbourne,,"69 Coventry, South Melbourne",,,,,numbered_address,91af787625b4165665b877c4
+SLV:ee12680b25a3784b244741fd,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:ee14f805f5a6ab87396f5717,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:ee26bca0c09bfc7559759197,SLV,AU,Victoria,Cheltenham,,"Pt.Nepean, Cheltenham",,,,,named_premises_reference,
+SLV:ee2ca698400dcfce8b777335,SLV,AU,Victoria,St. Kilda,,"Barkly, St. Kilda",,,,,named_premises_reference,
+SLV:L:3b4025d751af15919446a857,SLV,AU,Victoria,South Melbourne,,"100 Bank, South Melbourne",,,,,numbered_address,3b4025d751af15919446a857
+SLV:ee7f0aa3a86616a15e8a6944,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:eeb9e28e66a038cf056e9326,SLV,AU,Victoria,Footscray,,"Barkly, Footscray",,,,,named_premises_reference,
+SLV:f05379f8b0d865c060d25e8e,SLV,AU,Victoria,North Melbourne,,"Victoria, North Melbourne",,,,,named_premises_reference,
+SLV:f05bb4da1a496d919c2e7118,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:21544a822bbbc6bef7dd62e0,SLV,AU,Victoria,St. Kilda,,"48 High, St. Kilda",,,,,numbered_address,21544a822bbbc6bef7dd62e0
+SLV:f0d2a88c5ac4a0dfc5a83699,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:f11c0852e28c6731e4059ac6,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:f12831bba1a3f4d3562a809b,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:f12a17f916408f2fac9ac138,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:f12e274d7a12c05220593492,SLV,AU,Victoria,Flemington,,Not Identified,,,,,named_premises_reference,
+SLV:f1a7266b8fcdffa480e40978,SLV,AU,Victoria,Ascot Vale,,"Maribyrnong, Ascot Vale",,,,,named_premises_reference,
+SLV:L:9cca65bee17dc4aa4e2b5cfd,SLV,AU,Victoria,South Melbourne,,"157 Moray, South Melbourne",,,,,numbered_address,9cca65bee17dc4aa4e2b5cfd
+SLV:f1b18b42ed505512f49c438e,SLV,AU,Victoria,Carlton,,Not Identified,,,,,named_premises_reference,
+SLV:L:9d2a58e05b37bece12bb4d81,SLV,AU,Victoria,Collingwood,,"22 Otter, Collingwood",,,,,numbered_address,9d2a58e05b37bece12bb4d81
+SLV:L:6dc4a844b7e771ad5fe75cd6,SLV,AU,Victoria,Abbotsford,,"46 Raphael, Abbotsford",,,,,numbered_address,6dc4a844b7e771ad5fe75cd6
+SLV:f38a7a1e6cc104bf856ce07c,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:523e64770265402096b746e3,SLV,AU,Victoria,South Melbourne,,"328 Moray, South Melbourne",,,,,numbered_address,523e64770265402096b746e3
+SLV:f40f072af56291347ff6c13d,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:f4fe3bcc599837fa2dfe503d,SLV,AU,Victoria,South Melbourne,,"Normanby, South Melbourne",,,,,named_premises_reference,
+SLV:f50472015b68ad2dcdb3b1aa,SLV,AU,Victoria,Tullamarine,,"Bulla, Tullamarine",,,,,named_premises_reference,
+SLV:L:19df1d38b74bdc42d21d1aa0,SLV,AU,Victoria,Fitzroy,,"122 Gertrude, Fitzroy",,,,,numbered_address,19df1d38b74bdc42d21d1aa0
+SLV:f610e7d0367dbf3c165ab651,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:L:35f004f5cade51350bc72c56,SLV,AU,Victoria,South Melbourne,,"259 Clarendon, South Melbourne",,,,,numbered_address,35f004f5cade51350bc72c56
+SLV:L:313825bdac307b568aee2ea7,SLV,AU,Victoria,South Melbourne,,"71 Cecil, South Melbourne",,,,,numbered_address,313825bdac307b568aee2ea7
+SLV:f6b75ac64337f957b13bc387,SLV,AU,Victoria,Ringwood,,Not Identified,,,,,named_premises_reference,
+SLV:L:e0cd8f584133317f977e610e,SLV,AU,Victoria,Richmond,,"70 Bridge, Richmond",,,,,numbered_address,e0cd8f584133317f977e610e
+SLV:f731eed594094992e7226492,SLV,AU,Victoria,Yarraville,,"Whitehall, Yarraville",,,,,named_premises_reference,
+SLV:f7c7faa0685ed84f7b453c08,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:f7e44d4f9f2a66c33f9cf954,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:f8150d4ca3bbc9d71c140b21,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:f8467bc6c26f6a2f21d9fbc5,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:f87cd3a743b44bc864d6d441,SLV,AU,Victoria,Williamstown,,Not Identified,,,,,named_premises_reference,
+SLV:f8aaf51097a85e08f93ef755,SLV,AU,Victoria,Moonee Ponds,,"Maribyrnong, Moonee Ponds",,,,,named_premises_reference,
+SLV:f8c55e9e942f8c776ae59339,SLV,AU,Victoria,South Melbourne,,"City Rd, South Melbourne",,,,,named_premises_reference,
+SLV:L:efc95c3b835886e451984262,SLV,AU,Victoria,Fitzroy,,"446 Brunswick, Fitzroy",,,,,numbered_address,efc95c3b835886e451984262
+SLV:L:257f26dea704e3629ca5ccf9,SLV,AU,Victoria,South Melbourne,,"252 Clarendon, South Melbourne",,,,,numbered_address,257f26dea704e3629ca5ccf9
+SLV:L:8076ca9da394804145513031,SLV,AU,Victoria,South Melbourne,,"29 York, South Melbourne",,,,,numbered_address,8076ca9da394804145513031
+SLV:fbbbb985a0f23a0d9fa2ba8f,SLV,AU,Victoria,Carlton,,Not Identified,,,,,named_premises_reference,
+SLV:fbd7ee6e4b49c54ce94135fc,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:fc8f22fa0a7cd2cca44acde3,SLV,AU,Victoria,North Melbourne,,"Abbotsford, North Melbourne",,,,,named_premises_reference,
+SLV:fca12e8fccc7913fa5b4c04f,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:fd5c27b1d2600b1639009cf8,SLV,AU,Victoria,Abbotsford,,"Yarra, Abbotsford",,,,,named_premises_reference,
+SLV:fd718af1094b4d08b54a7c11,SLV,AU,Victoria,North Melbourne,,"Flemington, North Melbourne",,,,,named_premises_reference,
+SLV:fd8539d510c0e4b97ee3c0f3,SLV,AU,Victoria,Abbotsford,,"Victoria, Abbotsford",,,,,named_premises_reference,
+SLV:L:a020676e53ed174637b8b8e3,SLV,AU,Victoria,Collingwood,,"374 Smith, Collingwood",,,,,numbered_address,a020676e53ed174637b8b8e3
+SLV:fdbea1b84a67d73e9d2a3c42,SLV,AU,Victoria,Brunswick,,Not Identified,,,,,named_premises_reference,
+SLV:fe13a2a73ed34d9b5a32aaba,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:fe2c2ee63c66bbbebc667d65,SLV,AU,Victoria,Melbourne,,Not Identified,,,,,named_premises_reference,
+SLV:ff1b6d48e61c203dd4969260,SLV,AU,Victoria,Carlton,,Not Identified,,,,,named_premises_reference,
+SLV:L:62149fd10e9d46fadb0876e0,SLV,AU,Victoria,Richmond,,"217 Swan, Richmond",,,,,numbered_address,62149fd10e9d46fadb0876e0
+SLV:ffc9dadf8084ad4d73a0c3fc,SLV,AU,Victoria,Doncaster,,Not Identified,,,,,named_premises_reference,
