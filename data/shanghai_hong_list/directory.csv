@@ -1,0 +1,543 @@
+listing_id,sheet_row,start_year_raw,end_year_raw,first_year_in_period,last_year_in_period,name_source,street,street_number,lane,lane_number,building,classification_cue,normalized_name_key
+SHHL:13,13,1914,1914,1914,1914,"""Ritz"" Café and Catering Company",Kiangse,67,,,,café,8f458106d562edd5c7cce609
+SHHL:59,59,1935,1941,1935,1941,ABC Pharmacy,Bubbling Well,751,,,,pharmacy,8c661bf05b90641147efe7cb
+SHHL:165,165,1940,1941,1940,1941,Agricultural and Industrial Bank of China,Honan,348,,,,bank,569dc36983d2cedf25049204
+SHHL:175,175,1941,1941,1941,1941,Ah Ling's Bar,Edward VII,59,,,,bar,d4e241ab72338960ed6cec69
+SHHL:336,336,1929,1932,1929,1932,American Book Shop,Nanking,"25, 78",,,,book shop,9301048643dcef0275cb15c2
+SHHL:345,345,1934,1941,1934,1941,American Dispensary,Nanking,"120, 226",,,,dispensary,2e4d5692ddca40e5f6ee774a
+SHHL:437,437,1919,1935,1919,1935,American-Oriental Banking Corporation,Nanking,"15, 29, 50",,,,banking corporation,b654c23c420bc460237dfc8e
+SHHL:438,438,1935,1941,1935,1941,American-Oriental Banking Corporation,Canton,51,,,,banking corporation,b654c23c420bc460237dfc8e
+SHHL:452,452,1934,1935,1934,1935,Amoy Commercial Bank,Szechuen,666,,,,bank,be719c81b8dff880bc9330a5
+SHHL:532,532,1887,1908,1908,1908,Anglo-Chinese Dispensary,,,,,,dispensary,0c62cc30eba944d38fe2faed
+SHHL:533,533,1909,1941,1909,1941,Anglo-Chinese Dispensary,Honan,C448,,,,dispensary,0c62cc30eba944d38fe2faed
+SHHL:556,556,1908,1909,1908,1909,Anglo-Japanese Bank,Szechuen,48,,,,bank,caac1ecdc493694c0f749b1a
+SHHL:685,685,1920,1924,1920,1924,Asia Banking Corporation,Kiukiang,14,,,,banking corporation,c5aab99fbe55bd8d204b496b
+SHHL:734,734,1929,1929,1929,1929,Asia Pharmacy,Bubbling Well,50,,,,pharmacy,8a9533c9c160c1493c23ff58
+SHHL:735,735,1927,1928,1927,1928,Asia Pharmacy,Foch,"745, 1037",,,,pharmacy,8a9533c9c160c1493c23ff58
+SHHL:760,760,1925,1925,1925,1925,Asiatic Commercial Bank,Honan,183,,,,bank,86997c5b08f9831fbf10d400
+SHHL:827,827,1912,1913,1912,1913,"Astor Bar, The",Broadway,15,,,,bar,bf0c4cb772ab26f56ca0330f
+SHHL:831,831,1880,1941,1941,1941,Astor House Hotel,Whangpoo,"11, 8, 7, 17",,,,hotel,c7a4963a76c7a1d0dd12a581
+SHHL:833,833,1940,1941,1940,1941,Astoria Confectionery and Café Restaurant,Broadway,33-37-41,,,,restaurant,4d02156cb56d2bf014b6d10a
+SHHL:834,834,1927,1939,1927,1939,Astoria Confectionery and Tea Rooms,Broadway,"1, 7, 13, 33-37, 41",,,,tea rooms,86786ae819c05c838b2f3517
+SHHL:988,988,1922,1926,1922,1926,Bake Rite Bakery,Nanking,36,,,,bakery,9c23f1ee8c6cf8852092c1a1
+SHHL:1034,1034,1923,1929,1923,1929,Bank of Agriculture and Commerce,Tientsin,65Q,,,,bank,cd606326b69dec10a0f6ae21
+SHHL:1035,1035,1930,1931,1930,1931,Bank of Agriculture and Commerce,N. Shanse,48,,,,bank,cd606326b69dec10a0f6ae21
+SHHL:1036,1036,1932,1932,1932,1932,Bank of Agriculture and Commerce,Kiangse,473,,,,bank,cd606326b69dec10a0f6ae21
+SHHL:1037,1037,1918,1922,1918,1922,Bank of Canton,Ningpo,2,,,,bank,ecccdf2931265762c9dd07ce
+SHHL:1038,1038,1919,1919,1919,1919,Bank of Canton,Kiukiang,"2A, 6",,,,bank,ecccdf2931265762c9dd07ce
+SHHL:1039,1039,1923,1941,1923,1941,Bank of Canton,Ningpo,"1&2, 8&9, 8, 52",,,,bank,ecccdf2931265762c9dd07ce
+SHHL:1040,1040,1913,1922,1913,1922,Bank of China,Hankow,3,,,,bank,9027ff2c679c57d04a6050e6
+SHHL:1041,1041,1923,1935,1923,1935,Bank of China,Bund,22,,,,bank,9027ff2c679c57d04a6050e6
+SHHL:1042,1042,1939,1941,1939,1941,Bank of China,Joffre,624,,,,bank,9027ff2c679c57d04a6050e6
+SHHL:1044,1044,1899,1901,1901,1901,"Bank of China and Japan, The",Kiukiang,7,,,,bank,933558f58e8b3d0442f95f90
+SHHL:1046,1046,1920,1923,1920,1923,Bank of Chosen,Nanking,7,,,,bank,d54a77f19e93f515d1a97db2
+SHHL:1047,1047,1924,1936,1924,1936,Bank of Chosen,Kiukiang,"3, 50",,,,bank,d54a77f19e93f515d1a97db2
+SHHL:1048,1048,1936,1941,1936,1941,Bank of Chosen,Szechuen,330,,,,bank,d54a77f19e93f515d1a97db2
+SHHL:1049,1049,1915,1919,1915,1919,Bank of Communications (Chinese),Szechuen,35,,,,bank,c2ed57dd907a030fb67062ac
+SHHL:1051,1051,1938,1941,1938,1941,Bank of Communications (Chinese),Joffre,889,,,,bank,c2ed57dd907a030fb67062ac
+SHHL:1052,1052,1922,1922,1922,1922,Bank of E. Asia,Bund,30,,,,bank,8a9d4a40ab3e4a696452e6a2
+SHHL:1053,1053,1923,1927,1923,1927,Bank of E. Asia,Kiukiang,1C,,,,bank,8a9d4a40ab3e4a696452e6a2
+SHHL:1054,1054,1928,1941,1928,1941,Bank of E. Asia,Szechuen,"72, 299",,,,bank,8a9d4a40ab3e4a696452e6a2
+SHHL:1055,1055,1922,1924,1922,1924,Bank of Kiangnan,Ningpo,35,,,,bank,392059e096d8a5d725a74666
+SHHL:1056,1056,1923,1924,1923,1924,Bank of Labour and Agriculture,Honan,364,,,,bank,20626973fbd8ef51c33cdef2
+SHHL:1057,1057,1933,1935,1933,1935,Bank of Shanghai Municipality,Tientsin,"508, 66",,,,bank,065e53373b92cc54a89d279d
+SHHL:1058,1058,1923,1928,1923,1928,Bank of South-Eastern China,,,,,,bank,009c7d2ecdfc742194cc42ce
+SHHL:1059,1059,1929,1932,1929,1932,Bank of South-Eastern China,Hankow,3,,,,bank,009c7d2ecdfc742194cc42ce
+SHHL:1060,1060,1925,1926,1925,1926,Bank of Taiwan,,,,,N. China Building,bank,9a4ad98d4d25280285987f27
+SHHL:1061,1061,1912,1913,1912,1913,Bank of Taiwan,Kiukiang,1,,,,bank,9a4ad98d4d25280285987f27
+SHHL:1062,1062,1914,1941,1914,1941,Bank of Taiwan,Bund,"16, 17",,,,bank,9a4ad98d4d25280285987f27
+SHHL:1063,1063,1915,1920,1915,1920,Bank of Territorial Development of China,Nanking,33,,,,bank,efd220283bb648416df54f36
+SHHL:1074,1074,1934,1935,1934,1935,Banzaikwan Hotel,Seward,119,,,,hotel,33a20431df47c3edfabca548
+SHHL:1075,1075,1936,1937,1936,1937,Banzaikwan Hotel,Minghong,181,,,,hotel,33a20431df47c3edfabca548
+SHHL:1327,1327,1909,1932,1909,1932,Bickerton's Private Hotel,Bubbling Well,"102-103, 73, 74, 76, 282",,,,hotel,3e8540a4277ae69c6aaa6a7e
+SHHL:1414,1414,1931,1931,1931,1931,Black Cat Café,Bubbling Well,254,,,,café,e0c274e3fdde0d90fc413cc1
+SHHL:1695,1695,1913,1914,1913,1914,"British and Belgian Industrial Bank of China, The",Kiangse,51A,,,,bank,99d8486c12d689e9040fcb2d
+SHHL:1761,1761,1937,1941,1937,1941,British Repair Garage,Tifent,25,,,,garage,be1ba56121fbb42ec9b7f82c
+SHHL:1796,1796,1937,1937,1937,1937,Broadway Mansions Garage,Gdn. Bridge,20,,,,garage,370dc66812468d73557a2346
+SHHL:1797,1797,1938,1939,1938,1939,Broadway Mansions Hotel,,,,,,hotel,6277c7f9fcbcc7087a92b1ed
+SHHL:1852,1852,1906,1911,1906,1911,Bubbling Well Dispensary,Nanking,352P,,,,dispensary,61c375ca8b92b8d23636cdf0
+SHHL:1853,1853,1927,1928,1927,1928,Bubbling Well Garage,Bubbling Well,151,,,,garage,0dd26f1c61eb18dc3653d052
+SHHL:1854,1854,1926,1928,1926,1928,Bubbling Well Pharmacy,Carter,1,,,,pharmacy,d383c6691c8f8b2c63a32a67
+SHHL:1855,1855,1929,1930,1929,1930,Bubbling Well Pharmacy,Bubbling Well,145,,,,pharmacy,d383c6691c8f8b2c63a32a67
+SHHL:1934,1934,1913,1914,1913,1914,Burlington Hotel,Bubbling Well,"173, 232, 1225",,,,hotel,f0c102dc4fb9193257e39d3a
+SHHL:1993,1993,1930,1938,1930,1938,C.U.A. Café,Bubbling Well,104,,,China United Building,café,67725088db78730851c6ee72
+SHHL:1996,1996,1935,1935,1935,1935,Café Bonheur,Chapoo,358-360,,,,café,aa7ea9b6d95c771ba41bf26b
+SHHL:1997,1997,1924,1924,1924,1924,Café Cecil,Kiangse,45B,,,,café,1b48d6437a187845cbaa7e59
+SHHL:1998,1998,1936,1936,1936,1936,Café Confectionery and Bakery De Luxe,Joffre,769,,,,café,ac0d772707b78056a5f6d2bf
+SHHL:1999,1999,1936,1936,1936,1936,Café Craft,Du Roi Albert,306,,,,café,d6012b6a4a4e602e01616f27
+SHHL:2000,2000,1923,1934,1923,1934,Café Federal,Broadway,"6, 17",,,,café,8689306e9f0d08f894ba9602
+SHHL:2001,2001,1935,1941,1935,1941,Café Federal,Bubbling Well,1199,,,,café,8689306e9f0d08f894ba9602
+SHHL:2002,2002,1922,1923,1922,1923,Café Paulista Company,Nanking,P448,,,,café,872a5d0133b0e3ac9353bd24
+SHHL:2029,2029,1928,1931,1928,1931,Calee Buffet and Restaurant,,,,,,restaurant,5eca80cf93a028bf8ad26a07
+SHHL:2030,2030,1932,1941,1932,1941,Calee Buffet and Restaurant,Kiangse,"341, 386",,,,restaurant,5eca80cf93a028bf8ad26a07
+SHHL:2036,2036,1901,1937,1901,1937,California Bakery,Broadway,100-106,,,,bakery,381894091e6612446de5c510
+SHHL:2042,2042,1922,1936,1922,1936,California Pharmacy,Joffre,247,,,,pharmacy,3f6aceae55efe8581337908b
+SHHL:2111,2111,1923,1924,1923,1924,Canton Garage,Jukong,37622,,,,garage,d48d45a6352679b79fa78f1f
+SHHL:2257,2257,1931,1941,1931,1941,Cathay Pharmacy,Bubbling Well,1131,,,,pharmacy,79e9be32f3d0fc020690ad9f
+SHHL:2309,2309,1929,1937,1929,1937,Central Bank of China,Bund,15,,,,bank,d37c5f9327ffc7b7006c477d
+SHHL:2310,2310,1938,1941,1938,1941,Central Bank of China,Du Roi Albert,439,,,,bank,d37c5f9327ffc7b7006c477d
+SHHL:2312,2312,1938,1941,1938,1941,Central Buffet and Bar,Ezra,3A,,,,bar,cd2e022f3cbd8b28d42cdcb0
+SHHL:2337,2337,1911,1912,1911,1912,Central Drug Store and Pharmacy,Honan,5,,,,drug store,1602e234d64e2fcbb128c617
+SHHL:2348,2348,1934,1941,1934,1941,Central Garage,Hongkong,"9, 117",,,,garage,3d07878880371a85fae41225
+SHHL:2349,2349,1918,1920,1918,1920,Central Garage Company,Jinkee,2A,,,,garage,90c3e0410af9dd8eb37cdeed
+SHHL:2350,2350,1921,1924,1921,1924,Central Garage Company,Hongkong,9,,,,garage,90c3e0410af9dd8eb37cdeed
+SHHL:2351,2351,1912,1916,1912,1916,Central Garage Company,Jinkee,"6, 2A",,,,garage,90c3e0410af9dd8eb37cdeed
+SHHL:2353,2353,1897,1906,1906,1906,Central Hotel,Bund,19,,,,hotel,1e4c55e83bd674f146045c6f
+SHHL:2354,2354,1897,1906,1906,1906,Central Hotel,Nanking,37655,,,,hotel,1e4c55e83bd674f146045c6f
+SHHL:2360,2360,1923,1924,1923,1924,Central Pharmacy,Broadway,"157A, 76, 10, 24, 1",,,,pharmacy,f5533333194ca3da4d53082b
+SHHL:2518,2518,1880,1941,1941,1941,"Chartered Bank of India, Austrialia and China, The",Bund,"21, 18",,,,bank,f7343996f4bb60d9d63c120a
+SHHL:2521,2521,1932,1937,1932,1937,"Chase Bank, The",Kiukiang,"6, 80",,,,bank,c97585e91afeb828c02f77c5
+SHHL:2522,2522,1938,1941,1938,1941,"Chase Bank, The",Nanking,99,,,,bank,c97585e91afeb828c02f77c5
+SHHL:2551,2551,1923,1937,1923,1937,Chekiang Industrial Bank,Hankow,159,,,,bank,0dc277f6ca351da8b029db0c
+SHHL:2552,2552,1938,1941,1938,1941,Chekiang Industrial Bank,Foochow,123,,,,bank,0dc277f6ca351da8b029db0c
+SHHL:2553,2553,1923,1924,1923,1924,Chekiang Silk Merchants Bank,Peking,104,,,,bank,1f8c44de60ae96ccb2545a53
+SHHL:2601,2601,1926,1926,1926,1926,Cheng Dah Bank,Kiangse,51B,,,,bank,a5c7a37335d2b7ca686e70de
+SHHL:2610,2610,1937,1941,1937,1941,Cheng Wei Dispensary,Kiukiang,662,,,,dispensary,625366e0df09127229f98d3a
+SHHL:2612,2612,1928,1930,1928,1930,Cheng Yuen Commercial and Savings Bank,Edward VII,41-43,,,,bank,32d95f255f4bce7c0e664da6
+SHHL:2728,2728,1923,1941,1923,1941,China and South Sea Bank,Hankow,"4, 7, 110",,,,bank,5a8b2f07d3ca17fa0ee417a0
+SHHL:2760,2760,1933,1939,1933,1939,China Banking Corporation,Szechuen,149,,,,banking corporation,e54b0f92dfd0705c642798b6
+SHHL:2761,2761,1932,1941,1932,1941,China Banking Corporation,,,,,,banking corporation,e54b0f92dfd0705c642798b6
+SHHL:2762,2762,1932,1939,1932,1939,China Baptist Book Store,Yuen Ming Yuen,"27, 309, 203",,,,book store,dabce6a967865354468758d1
+SHHL:2875,2875,1933,1941,1933,1941,China Development Bank,Szechuen,"4, 33",,,,bank,dbeab85ccea0da23ae2b9532
+SHHL:2941,2941,1891,1906,1906,1906,China Export-Import and Bank Company,Canton,5,,,,bank,27d22d86263944ad14e2db77
+SHHL:2942,2942,1930,1941,1930,1941,China Export-Import and Bank Company,Kiangse,"9-11, 136-138",,,,bank,27d22d86263944ad14e2db77
+SHHL:2976,2976,1920,1921,1920,1921,China Garage Company,Foochow,21,,,,garage,4e5bf1c324cc22d49e181afa
+SHHL:2977,2977,1922,1924,1922,1924,China Garage Company,,,,,,garage,4e5bf1c324cc22d49e181afa
+SHHL:2978,2978,1929,1931,1929,1931,China Garage Company,Bubbling Well,989,,,,garage,4e5bf1c324cc22d49e181afa
+SHHL:3307,3307,1930,1932,1930,1932,China State Bank,Ningpo,"20, 130",,,,bank,887d4bbf292d1cb888bb7e38
+SHHL:3308,3308,1933,1941,1933,1941,China State Bank,Peking,342,,,,bank,887d4bbf292d1cb888bb7e38
+SHHL:3546,3546,1922,1941,1922,1941,Chinese Industrial Bank,Nanking,"P60, 210, 328",,,,bank,fea0d8a42460ca4b5abca706
+SHHL:3554,3554,1923,1924,1923,1924,Chinese Merchants Bank,Ningpo,10,,,,bank,c2d3da14d4f842d891109900
+SHHL:3588,3588,1899,1909,1909,1909,"Chinese Scientific Book Depot, The",Hankow,472N,,,,book depot,566486971f6aa8f9444ac989
+SHHL:3606,3606,1922,1929,1922,1929,Chinese-American Bank of Commerce,Nanking,11A,,,,bank,dc55e3a66e0b369d20deb6b9
+SHHL:3679,3679,1919,1919,1919,1919,Ching Yick Bank,Szechuen,88,,,,bank,1330849a73c8db0f3e99a1db
+SHHL:3772,3772,1938,1938,1938,1938,Chu Hsin Chen Bank,Kiukiang,276,,,,bank,b3f605e1fd18c19bc8edcbeb
+SHHL:3822,3822,1918,1941,1918,1941,Chung Foo Union Bank,Ningpo,"441S, 25-27, 103",,,,bank,605c48ba9d4e65a540e0e78b
+SHHL:3834,3834,1923,1941,1923,1941,"Chung Hwa Commercial and Savings Bank, Company",Peking,"102, 290",,,,bank,f2bdad60b9e0eb292a577693
+SHHL:3851,3851,1933,1941,1933,1941,Chung Wai Bank,Edward VII,"97, 143",,,,bank,ac3f6bde18f7832a68c7f5b3
+SHHL:3854,3854,1935,1941,1935,1941,Chung Woo Commercial and Saving Bank,Nanking,"320, 402",,,,bank,54957e54b8176a3d979f8fb4
+SHHL:3888,3888,1926,1928,1926,1928,Ciro's Hotel,Haig,231,,,,hotel,1edf5e8fd63001c92718fcd1
+SHHL:3891,3891,1936,1938,1936,1938,City Bank of Greater Shanghai,Tientsin,66,,,,bank,5e03ed61542813b00e36007f
+SHHL:3892,3892,1922,1925,1922,1925,City Bank of Shanghai,Kiangse,51B,,,,bank,29eb5d9966910151d9d206f4
+SHHL:4080,4080,1903,1914,1903,1914,"Commercial Press, Book Depot",Honan,"431C, 453C-456",,,,book depot,e771de2523246c5ddfe3abb0
+SHHL:4081,4081,1911,1912,1911,1912,"Commercial Press, Book Depot",Foochow,119,,,,book depot,e771de2523246c5ddfe3abb0
+SHHL:4197,4197,1933,1935,1933,1935,Continental Bank Savings and Trust Departments,Nanking,225,,,Continental Emporium Building,bank,be1a2bb2bccf07167ee4e05f
+SHHL:4208,4208,1939,1941,1939,1941,Continental Dispensary Company,Kiukiang,551,,,,dispensary,11e37e9be893419fd3b94c6a
+SHHL:4399,4399,1930,1934,1930,1934,Crystal Hotel,Seward,"37-41, 95-101",,,,hotel,4c36da15968722aa4beeadc7
+SHHL:4502,4502,1929,1932,1929,1932,Dah Tah Garage,North Szechuen,138,,,,garage,0dd03451b79bea8268e64181
+SHHL:4698,4698,1932,1941,1932,1941,Del Monte Café,Haig,452,,,,café,90e954b369af7ac09e740df9
+SHHL:4767,4767,1890,1918,1918,1918,Deutsch-Asiatische Bank,Bund,"26, 14",,,,bank,00244ca92411b9261bc4625d
+SHHL:4822,4822,1938,1940,1938,1940,Discount Savings Bank,Joffre,465-467,,,Bearn Apts.,bank,080570272a9a6b70bdf6e7aa
+SHHL:4874,4874,1937,1937,1937,1937,Dollar Garage,Tsepoo,495-497,,,,garage,cadc0451aaa830135115035e
+SHHL:5155,5155,1918,1929,1918,1929,Eastern Garage,Soochow,4,,,,garage,870c96854bd14eabf60726f7
+SHHL:5165,5165,1937,1937,1937,1937,Eastern Pharmacy,Joffre,596,,,,pharmacy,2bea44c26ffa4715ea3e46e2
+SHHL:5229,5229,1923,1932,1923,1932,Eddie Café,Minghong,"68, 140",,,,café,4dad38ec7b695df908d980c4
+SHHL:5230,5230,1923,1932,1923,1932,"Eddie Café, C..Eddie Café",Broadway,"68, 140",,,,café,643932e96de2f2cda4134ae4
+SHHL:5330,5330,1933,1941,1933,1941,"Elete Butchery Company or Elete Butchery Company and German Restaurant or Elete Butchery Company, and E or B or C German Restaurant",Joffre,636-638,,,,restaurant,e2f772ca733e0560e9a74808
+SHHL:5383,5383,1939,1941,1939,1941,Embassy Café,Carter,7,,,,café,715d60b741fa74b999dad6f7
+SHHL:5398,5398,1941,1941,1941,1941,Empire Pharmacy,Way Zoong,161,,,,pharmacy,d9d7190d2eac0ca942000a47
+SHHL:5412,5412,1930,1931,1930,1931,Empreza Brasileira de Café,Chapsal,11,,,,café,243c60f99c4969ba9bd60ce1
+SHHL:5413,5413,1932,1936,1932,1936,Empreza Brasileira de Café,Joffre,"253, 433",,,,café,243c60f99c4969ba9bd60ce1
+SHHL:5439,5439,1926,1933,1926,1933,Engley's City Bar and Buffet,Edward Ezra,5,,,,bar,e13a25d2a374b7e8a02c425e
+SHHL:5579,5579,1920,1922,1920,1922,Exchange Bank of China,Kiangse,41,,,,bank,bc3d1bf15ca2836fc469052d
+SHHL:5580,5580,1923,1930,1923,1930,Exchange Bank of China,Foochow,"3, 5",,,,bank,bc3d1bf15ca2836fc469052d
+SHHL:5581,5581,1931,1935,1931,1935,Exchange Bank of China,Szechuen,"72, 299",,,,bank,bc3d1bf15ca2836fc469052d
+SHHL:5582,5582,1936,1936,1936,1936,Exchange Bank of China,Bund,16,,,,bank,bc3d1bf15ca2836fc469052d
+SHHL:5660,5660,1927,1929,1927,1929,"Far Eastern Bank (""Dalbank"")",Szechuen,29A,,,,bank,2f78bf48b9a1a7c02c077749
+SHHL:5661,5661,1932,1934,1932,1934,"Far Eastern Bank (""Dalbank"")",Foochow,3,,,,bank,2f78bf48b9a1a7c02c077749
+SHHL:5662,5662,1924,1924,1924,1924,"Far Eastern Bank of Harbin, Dalbank",Peking,9,,,,bank,86e294bdb876c82c4ef7cc5b
+SHHL:5663,5663,1925,1925,1925,1925,"Far Eastern Bank of Harbin, Dalbank",Whangpoo,1,,,,bank,86e294bdb876c82c4ef7cc5b
+SHHL:5664,5664,1926,1926,1926,1926,"Far Eastern Bank of Harbin, Dalbank",Szechuen,29A,,,,bank,86e294bdb876c82c4ef7cc5b
+SHHL:5674,5674,1916,1916,1916,1916,Far Eastern Dispensary,Nanking,83,,,,dispensary,a799b05138323a76c377f184
+SHHL:5685,5685,1926,1929,1926,1929,Far Eastern Garage Company,Pingliang,1503-1504,,,,garage,80f3bc4aba4010605c1a8c42
+SHHL:5686,5686,1930,1932,1930,1932,Far Eastern Garage Company,Yangtszepoo,1503-1504,,,,garage,80f3bc4aba4010605c1a8c42
+SHHL:5687,5687,1933,1934,1933,1934,Far Eastern Garage Company,Pingliang,1,,,,garage,80f3bc4aba4010605c1a8c42
+SHHL:5761,5761,1919,1922,1919,1922,Fei Lung Garage Company,Hupeh,153-154H,,,,garage,4383703d964f0fdfd9cb6626
+SHHL:5762,5762,1923,1923,1923,1923,Fei Lung Garage Company,Bubbling Well,1787-1789,,,,garage,4383703d964f0fdfd9cb6626
+SHHL:5763,5763,1924,1934,1924,1934,Fei Lung Garage Company,Edward VII,694-696,,,,garage,4383703d964f0fdfd9cb6626
+SHHL:5764,5764,1935,1935,1935,1935,Fei Lung Garage Company,Joffre,690-698,,,,garage,4383703d964f0fdfd9cb6626
+SHHL:5815,5815,1933,1934,1933,1934,Finance Banking Corporation,Hankow,4,,,,banking corporation,5c2c82c2555d89f76c062e05
+SHHL:5816,5816,1935,1941,1935,1941,Finance Banking Corporation,Edward VII,9,,,,banking corporation,5c2c82c2555d89f76c062e05
+SHHL:5879,5879,1938,1941,1938,1941,Fleet's Book Store,Joffre,798,,,,book store,5dffc3918aadd08ebc81e344
+SHHL:5897,5897,1933,1941,1933,1941,Foch Pharmacy,Joffre,901,,,,pharmacy,6380aa5189035a4cf4394c71
+SHHL:5949,5949,1933,1941,1933,1941,Foo Yuen Bank,Ningpo,70,,,,bank,89e2fd97940d71b4d60d0f35
+SHHL:5985,5985,1901,1905,1901,1905,"Foreign and China Great Dispensary, The",Honan,"388, 391",,,,dispensary,1bb15c07ed1e077e1e6617b1
+SHHL:5986,5986,1906,1908,1906,1908,"Foreign and China Great Dispensary, The",,581,,,,dispensary,1bb15c07ed1e077e1e6617b1
+SHHL:6059,6059,1935,1936,1935,1936,French Bakery,Joffre,873-877,,,,bakery,cb09a927a286b2bfc0994094
+SHHL:6060,6060,1937,1938,1937,1938,French Bakery,De Sieyes,475,,,,bakery,cb09a927a286b2bfc0994094
+SHHL:6061,6061,1938,1941,1938,1941,French Book Shop,Szechuen,357,,,,book shop,eed99a67bdb01e0362d0666c
+SHHL:6203,6203,1927,1927,1927,1927,Garage Anglo-Belge,Haig,358P,,,,garage,b98ff8a035629974b636f248
+SHHL:6204,6204,1929,1930,1929,1930,Garage Chenard and Walcker,Joffre,263,,,,garage,c3fac2d70ee84801e505fc82
+SHHL:6345,6345,1925,1934,1925,1934,"German Butchery, Bar and Restaurant",Broadway,73-75,,,,restaurant,4a2dd36dac01704c2f8ed63a
+SHHL:6364,6364,1932,1941,1932,1941,"German Pharmacy, The",Ytes,374,,,,pharmacy,1d9ede577920daedd14b7f19
+SHHL:6369,6369,1933,1941,1933,1941,Germania Restaurant,Bubbling Well,1269,,,,restaurant,1f23f600c10dba3dcbffc0bf
+SHHL:6460,6460,1918,1919,1918,1919,Globe Dispensary,Hankow,423,,,,dispensary,68a522f3208a7f648b924fb0
+SHHL:6462,6462,1908,1911,1908,1911,Globe Hotel,Nanking,366,,,,hotel,83d2b442ddd7fdb0a1db2345
+SHHL:6554,6554,1931,1932,1931,1932,Gordon Pharmacy,Bubbling Well,1270,,,,pharmacy,a54161cce6384058d0d56a39
+SHHL:6591,6591,1921,1941,1921,1941,Grand Garage Francais,Joffre,"310, 356, 424-426",,,,garage,891a2dec271e4fb075d62c3c
+SHHL:6592,6592,1914,1915,1914,1915,"Grand Garage, The",Paul Brunat,228,,,,garage,0bf3d8efeb9e8f7b024ffdb9
+SHHL:6593,6593,1908,1915,1908,1915,Grand Hotel,Bubbling Well,2--9,,,,hotel,8d01c3785d23a8620e43dad7
+SHHL:6594,6594,1918,1923,1918,1923,Grand Hotel Kalee,Kiangse,25A,,,,hotel,f7568a21168a1e60169a8619
+SHHL:6638,6638,1889,1906,1906,1906,Great China Dispensary,,,,,,dispensary,aadfd08fa1e439c7b562d35b
+SHHL:6639,6639,1908,1928,1908,1928,Great China Dispensary,Foochow,85-86,,,,dispensary,aadfd08fa1e439c7b562d35b
+SHHL:6640,6640,1929,1930,1929,1930,Great China Dispensary,,,,,,dispensary,aadfd08fa1e439c7b562d35b
+SHHL:6641,6641,1931,1941,1931,1941,Great China Dispensary,Foochow,"313, 350, 530",,,,dispensary,aadfd08fa1e439c7b562d35b
+SHHL:6657,6657,1925,1926,1925,1926,Great Eastern Bank,Chapoo,108-110,,,,bank,1360ed892b84a0c2d233f455
+SHHL:6658,6658,1927,1927,1927,1927,Great Eastern Bank,Yalu,35,,,,bank,1360ed892b84a0c2d233f455
+SHHL:6660,6660,1906,1926,1906,1926,Great Eastern Dispensary,Hankow,"107-109, 112, 114",,,,dispensary,e956ca838a6a6f2cce0a70d7
+SHHL:6661,6661,1927,1941,1927,1941,Great Eastern Dispensary,Great Western,1790,,,,dispensary,e956ca838a6a6f2cce0a70d7
+SHHL:6662,6662,1934,1941,1934,1941,Great Eastern Dispensary,Peking,861,,,,dispensary,e956ca838a6a6f2cce0a70d7
+SHHL:6675,6675,1911,1913,1911,1913,Great Northern Dispensary,Szechuen,2059,,,,dispensary,04e7315086acdfe402a10965
+SHHL:6676,6676,1923,1925,1923,1925,Great Northern Garage Company,Astor,14,,,,garage,519fe4516ead54580d162ca7
+SHHL:6689,6689,1918,1919,1918,1919,Great Union Dispensary,Chaotung,108D-109,,,,dispensary,2c7ecf45df49da543ab42094
+SHHL:6690,6690,1920,1921,1920,1921,Great Union Dispensary,,,,,,dispensary,2c7ecf45df49da543ab42094
+SHHL:6691,6691,1926,1927,1926,1927,Great Western Garage,Great Western,100,,,,garage,5be25b44e8ae2efccd1746cc
+SHHL:6849,6849,1897,1901,1901,1901,Hair Dressing Saloon,Broadway,1315A,,,,hair dressing,df3d859b028d746a4c4dffe0
+SHHL:6958,6958,1937,1941,1937,1941,Hankow Bank,Boone,310,,,,bank,0d424068c858698d77fde0d4
+SHHL:6959,6959,1938,1941,1938,1941,Hankow Bank,North Szechuen,1087,,,,bank,0d424068c858698d77fde0d4
+SHHL:6960,6960,1940,1940,1940,1940,Hankow Bank,E. Chunsan,28,,,,bank,0d424068c858698d77fde0d4
+SHHL:7140,7140,1927,1933,1927,1933,Hazel Lunch Restaurant Hazel Lunch and Ice Cream Shop,Szechuen,192,,,,restaurant,521649131cb108e644a83431
+SHHL:7329,7329,1927,1937,1927,1937,HimTai Exchange Bank,Szechuen,"226, 461",,,,bank,9211f935b249d1796d7f6e6d
+SHHL:7363,7363,1928,1932,1928,1932,Ho Hong Bank,Kiukiang,9,,,,bank,d7705b0a18ea6e1c8c419c49
+SHHL:7446,7446,1930,1932,1930,1932,Homeloaf Bakery,North Szechuen,"Y997, Y996",,,,bakery,587a87ef00ed2860da9ea07c
+SHHL:7447,7447,1934,1934,1934,1934,Homeloaf Bakery,North Szechuen,1074,,,,bakery,587a87ef00ed2860da9ea07c
+SHHL:7484,7484,1886,1941,1941,1941,Hongkong and Shanghai Banking Corporation,Bund,12,,,,banking corporation,5d773490b3e9f56ad60236f1
+SHHL:7485,7485,1911,1938,1911,1938,Hongkong and Shanghai Banking Corporation,Broadway,"9, 65",,,,banking corporation,5d773490b3e9f56ad60236f1
+SHHL:7486,7486,1921,1923,1921,1923,Hongkong and Shanghai Banking Corporation,Szechuen,56,,,,banking corporation,5d773490b3e9f56ad60236f1
+SHHL:7487,7487,1932,1932,1932,1932,Hongkong and Shanghai Banking Corporation,Szechuen,56,,,,banking corporation,5d773490b3e9f56ad60236f1
+SHHL:7488,7488,1933,1937,1933,1937,Hongkong and Shanghai Hotels,Whangpoo,17,,,Astor House Hotel Building,hotels,1ca6767ed9b7d8f6d54683eb
+SHHL:7489,7489,1925,1932,1925,1932,Hongkong and Shanghai Hotels,,,,,H&S Bank Building,hotels,1ca6767ed9b7d8f6d54683eb
+SHHL:7490,7490,1938,1941,1938,1941,Hongkong and Shanghai Hotels,Nanking,23,,,Palace Hotel Building,hotels,1ca6767ed9b7d8f6d54683eb
+SHHL:7501,7501,1911,1915,1911,1915,Hongkong-Shanghai Bakery,Boone,2232,,,,bakery,76f4b89cb44e3f10250c3940
+SHHL:7573,7573,1923,1925,1923,1925,Hotel Continental,Szechuen,9,,,,hotel,12a1d4c5085b2254a7770239
+SHHL:7574,7574,1880,1921,1921,1921,Hotel des Colonies Hotel de France,Montauban,"72, 36",,,,hotel,10bdb76aee295afcb104652b
+SHHL:7575,7575,1924,1934,1924,1934,Hotel des Colonies Hotel de France,Edward VII,111-3,,,,hotel,10bdb76aee295afcb104652b
+SHHL:7576,7576,1902,1906,1902,1906,"Hotel Metropole Company, The",Bubbling Well,2--9,,,,hotel,c1d9efb1296318f8112c387c
+SHHL:7577,7577,1940,1941,1940,1941,Hotel Pacific,Bubbling Well,104,,,,hotel,af82b31574098805c5a3ef58
+SHHL:7578,7578,1926,1936,1926,1936,Hotel Plaza,,,,,,hotel,c75d46a7c52c9908920b27c7
+SHHL:7579,7579,1933,1934,1933,1934,Hotel Victor and Italian Restaurant,Range,46,,,,hotel,54cedcbb41f0196027b3cfae
+SHHL:7615,7615,1911,1913,1911,1913,Hoyokan Hotel,Seward,5,,,,hotel,1a2e2277a9583f1d1c9e5478
+SHHL:7616,7616,1927,1927,1927,1927,Hoyokan Hotel,Haining,10,,,,hotel,1a2e2277a9583f1d1c9e5478
+SHHL:7675,7675,1918,1921,1918,1921,Hudford Garage,Montauban,"89, 91",,,,garage,32a735c0716d773e9236a51a
+SHHL:7741,7741,1938,1941,1938,1941,Hung Mow Exchange Bank,Szechuen,397,,,,bank,584666b2754550a16ba78ab4
+SHHL:7826,7826,1922,1922,1922,1922,Hwa Foong Bank,Nanking,P38,,,,bank,b8a42a16d6c1c3b96a58efe0
+SHHL:7842,7842,1934,1936,1934,1936,Hwa Yih Bank,Ningpo,9,,,,bank,eb7d6d67924982e4a78af553
+SHHL:7906,7906,1899,1912,1912,1912,Imperial Bank of China,Bund,6,,,,bank,cfef893a43a5eb33119a3b3f
+SHHL:7942,7942,1922,1926,1922,1926,Industrial and Commercial Bank,Kiangse,51,,,,bank,8ff46f5ad946c4febf25b841
+SHHL:7943,7943,1927,1930,1927,1930,Industrial and Commercial Bank,,,,,,bank,8ff46f5ad946c4febf25b841
+SHHL:7944,7944,1931,1931,1931,1931,Industrial and Commercial Bank,Szechuen,164,,,,bank,8ff46f5ad946c4febf25b841
+SHHL:7948,7948,1933,1935,1933,1935,Industrial Bank of China,Nanking,172,,,,bank,cc86dc3d2c76b925713ff84a
+SHHL:8001,8001,1918,1925,1918,1925,International Bakery,Chapoo,392,,,,bakery,c99eb5687e773ce1f75bef06
+SHHL:8002,8002,1903,1906,1903,1906,International Banking Corporation,,,,,,banking corporation,3850daa9034eef5361cf2772
+SHHL:8003,8003,1908,1926,1908,1926,International Banking Corporation,Kiukiang,1A,,,,banking corporation,3850daa9034eef5361cf2772
+SHHL:8009,8009,1931,1941,1931,1941,International Booksellers,Museum,"20, 131",,,,booksellers,a23dd29c89d525cec384887c
+SHHL:8028,8028,1912,1912,1912,1912,International Dispensary,,,,,,dispensary,9eb27d8e16faebe4454abba7
+SHHL:8029,8029,1909,1921,1909,1921,International Dispensary,Foochow,581-583,,,,dispensary,9eb27d8e16faebe4454abba7
+SHHL:8030,8030,1921,1921,1921,1921,International Dispensary,Honan,100-101,,,,dispensary,9eb27d8e16faebe4454abba7
+SHHL:8031,8031,1923,1932,1923,1932,International Dispensary,Foochow,581,,,,dispensary,9eb27d8e16faebe4454abba7
+SHHL:8032,8032,1922,1941,1922,1941,International Dispensary,,,,,,dispensary,9eb27d8e16faebe4454abba7
+SHHL:8033,8033,1922,1922,1922,1922,International Dispensary Company,Foochow,581-583,,,,dispensary,d494679e25250420d723f759
+SHHL:8182,8182,1925,1941,1925,1941,Italian Bank for China,Kiukiang,"16, 186",,,,bank,820ff817d9d39d8aee101440
+SHHL:8247,8247,1924,1924,1924,1924,Jack's Garage,Pingliang,1503-4,,,,garage,c5d2c47409042ff9ea81185d
+SHHL:8315,8315,1904,1904,1904,1904,"Japanese and Chinese Dispensary, The",Honan,14,,,,dispensary,ad4dde8112a9fc8c511faff0
+SHHL:8337,8337,1918,1920,1918,1920,Japanese Pharmacy,Boone,136K,,,,pharmacy,c80a711dac14f8a58ef989ff
+SHHL:8416,8416,1930,1934,1930,1934,Jimmy's Restaurant,Szechuen,"21, 212",,,,restaurant,1f115026db27b294366faab2
+SHHL:8433,8433,1925,1937,1925,1937,Johnson Garage,,,,,,garage,0768890fd0715f6a0a41f285
+SHHL:8434,8434,1928,1928,1928,1928,Johnson Garage,E. Yuhang,2288-2289,,,,garage,0768890fd0715f6a0a41f285
+SHHL:8435,8435,1930,1937,1930,1937,Johnson Garage,,,,,,garage,0768890fd0715f6a0a41f285
+SHHL:8436,8436,1931,1931,1931,1931,Johnson Garage,Woochang,974,,,,garage,0768890fd0715f6a0a41f285
+SHHL:8437,8437,1931,1931,1931,1931,Johnson Garage,Joffre,257,,,,garage,0768890fd0715f6a0a41f285
+SHHL:8438,8438,1932,1937,1932,1937,Johnson Garage,,,,,,garage,0768890fd0715f6a0a41f285
+SHHL:8439,8439,1932,1932,1932,1932,Johnson Garage,,,,,,garage,0768890fd0715f6a0a41f285
+SHHL:8440,8440,1932,1937,1932,1937,Johnson Garage,,,,,,garage,0768890fd0715f6a0a41f285
+SHHL:8441,8441,1933,1933,1933,1933,Johnson Garage,,,,,,garage,0768890fd0715f6a0a41f285
+SHHL:8442,8442,1933,1934,1933,1934,Johnson Garage,Woochang,974-6,,,,garage,0768890fd0715f6a0a41f285
+SHHL:8443,8443,1933,1934,1933,1934,Johnson Garage,Kiukiang,52,,,,garage,0768890fd0715f6a0a41f285
+SHHL:8444,8444,1933,1941,1933,1941,Johnson Garage,Peking,800,,,,garage,0768890fd0715f6a0a41f285
+SHHL:8531,8531,1919,1919,1919,1919,K.T.C. Garage,Foochow,21,,,,garage,1221c66fe928cc252d7f9c4d
+SHHL:8534,8534,1933,1935,1933,1935,Ka Wah Savings Bank,Peking,300,,,,bank,46221e381fb4abfc04d91595
+SHHL:8572,8572,1906,1926,1906,1926,Kalee Hotel,Kiangse,25A,,,,hotel,714b7c2f50157c3fb7f554fb
+SHHL:8625,8625,1926,1941,1926,1941,Kasamatsu Dispensary,Canton,"389, 539-540",,,,dispensary,56d1f33980bbf64eff0473af
+SHHL:8626,8626,1940,1941,1940,1941,Kasamatsu Dispensary,Quinsan,116,,,,dispensary,56d1f33980bbf64eff0473af
+SHHL:8773,8773,1931,1939,1931,1939,Kiangsu Bank,Kiangse,"51A, 371",,,,bank,d834f5afe0faf1342c074a73
+SHHL:8774,8774,1940,1941,1940,1941,Kiangsu Bank,Voyron,5,,,,bank,d834f5afe0faf1342c074a73
+SHHL:8779,8779,1937,1938,1937,1938,Kiangsu Farmers' Bank,Peking,300,,,,bank,2c84ed37698850a94245de28
+SHHL:8780,8780,1940,1941,1940,1941,Kiangsu Farmers' Bank,Joffre,"539, 1182",,,,bank,2c84ed37698850a94245de28
+SHHL:8787,8787,1932,1935,1932,1935,Kiangsu-Chekiang Commercial and Savings Bank,Szechuen,"48, 149",,,,bank,188c6648366ef90090e29458
+SHHL:8788,8788,1936,1937,1936,1937,Kiangsu-Chekiang Commercial and Savings Bank,Tientsin,2,,,,bank,188c6648366ef90090e29458
+SHHL:8823,8823,1923,1924,1923,1924,Kincheng Banking Corporation,Nanking,476P,,,,banking corporation,a801ab6154c84692e7494933
+SHHL:8824,8824,1936,1941,1936,1941,Kincheng Banking Corporation,Kiangse,"200, 212",,,,banking corporation,a801ab6154c84692e7494933
+SHHL:8896,8896,1927,1928,1927,1928,Kirkor Pharmacy,Joffre,377,,,,pharmacy,78ff423d1ee6168cddc193e0
+SHHL:8977,8977,1931,1941,1931,1941,Kofa Bubbling Well Pharmacy,Bubbling Well,774-776,,,,pharmacy,b3a7a621182f3f41ee6f9f31
+SHHL:8984,8984,1931,1941,1931,1941,Kohan Trust Bank,Kiangse,321,,,,bank,d03fdb1e2c82eefdacc2e40d
+SHHL:9177,9177,1932,1933,1932,1933,Kurozukin Restaurant,Nanking,130H,,,,restaurant,3a3dcc0f4a732b92eec7df4c
+SHHL:9178,9178,1934,1934,1934,1934,Kurozukin Restaurant,Nanking,135,,,,restaurant,3a3dcc0f4a732b92eec7df4c
+SHHL:9235,9235,1940,1941,1940,1941,Kyusyu Hotel,Boone,65,,,,hotel,efd33e52f85d28958f5de8f1
+SHHL:9237,9237,1935,1936,1935,1936,L.E.O. French Book Shop,Nanking,55A,,,,book shop,fdb5f45f03133c1c713ee8f4
+SHHL:9238,9238,1937,1937,1937,1937,L.E.O. French Book Shop,Szechuen,337,,,,book shop,fdb5f45f03133c1c713ee8f4
+SHHL:9250,9250,1928,1928,1928,1928,La Gaiety Café,Brenan,37A,,,,café,227cf037d5a2a20a75a95cd5
+SHHL:9274,9274,1928,1935,1928,1935,Ladow's Tavern,Ningpo,"4, 33, 41",,,,tavern,38f235aad31cff99d20fa427
+SHHL:9276,9276,1938,1941,1938,1941,Lafayette Cinema,Lafayette,323,,,,cinema,6c026d7fbccbe276350abe1b
+SHHL:9327,9327,1931,1932,1931,1932,Land Bank of China,NIngpo,"65S, 144",,,,bank,679a1b18c3e20cd1df4a2494
+SHHL:9328,9328,1933,1933,1933,1933,Land Bank of China,,,,,,bank,679a1b18c3e20cd1df4a2494
+SHHL:9329,9329,1934,1941,1934,1941,Land Bank of China,Peking,239,,,,bank,679a1b18c3e20cd1df4a2494
+SHHL:9350,9350,1919,1920,1919,1920,Lang Yik Bank,Szechuen,"88A, 242A",,,,bank,955e7d5bf4f9330e575d6891
+SHHL:9358,9358,1897,1903,1903,1903,Langerman's Normal Pharmacy,Honan,325C,,,,pharmacy,4f2c09f1bbf64f01d579dcde
+SHHL:9471,9471,1925,1927,1925,1927,Lee Lee Garage Company,Hongkong,9,,,Main Station,garage,cd6fc6c686d71e145c3eec8d
+SHHL:9472,9472,1921,1921,1921,1921,Lee Lee Garage Company,,,,,,garage,cd6fc6c686d71e145c3eec8d
+SHHL:9473,9473,1928,1934,1928,1934,Lee Lee Garage Company,Soochow,17,,,,garage,cd6fc6c686d71e145c3eec8d
+SHHL:9474,9474,1935,1936,1935,1936,Lee Lee Garage Company,Soochow,329,,,,garage,cd6fc6c686d71e145c3eec8d
+SHHL:9895,9895,1932,1935,1932,1935,Luebbert's American Pharmacy,Kiangse,278,,,,pharmacy,7dc93b77bf892c865b2b5c9a
+SHHL:9896,9896,1931,1941,1931,1941,Luebbert's American Pharmacy,Nanking,"81, 169",,,,pharmacy,7dc93b77bf892c865b2b5c9a
+SHHL:10072,10072,1932,1934,1932,1934,Maido's Café,Central,8,,,,café,875bad18b5c03beadd158f39
+SHHL:10109,10109,1932,1941,1932,1941,Majestic Café,Bubbling Well,254,,,,café,9745c7e406d497e0b7e123ba
+SHHL:10173,10173,1931,1934,1931,1934,Manufacturers Bank of China,Hankow,3,,,,bank,b8663083ebefee7db2756cbc
+SHHL:10174,10174,1935,1939,1935,1939,Manufacturers Bank of China,Tientsin,86,,,,bank,b8663083ebefee7db2756cbc
+SHHL:10175,10175,1939,1941,1939,1941,Manufacturers Bank of China,Joffre,512,,,,bank,b8663083ebefee7db2756cbc
+SHHL:10240,10240,1915,1916,1915,1916,Markt Garage,Montauban,89-91,,,,garage,a83184af45201bc94f1e4079
+SHHL:10316,10316,1930,1937,1930,1937,Mary Garden Restaurant,Foochow,"369, 372, 623",,,,restaurant,a9c650e79d1b93ca0d58f3d5
+SHHL:10369,10369,1923,1923,1923,1923,Maxim's Café,Edward VII,57-59,,,,café,1470f949faf287df1964d8fd
+SHHL:10381,10381,1923,1924,1923,1924,May Wah Garage Company,Tiendong,376,,,,garage,5af00d692c9a798cd5fcfdaa
+SHHL:10448,10448,1941,1941,1941,1941,Medhurst Pharmacy,Bubbling Well,940,,,,pharmacy,70322730fd284f32e63ac75c
+SHHL:10461,10461,1939,1939,1939,1939,Mei Feng Bank of Szechuen,Kiukiang,284,,,,bank,bb9e16aea42ede20f924668d
+SHHL:10462,10462,1938,1941,1938,1941,Mei Feng Bank of Szechuen,Honan,521,,,,bank,bb9e16aea42ede20f924668d
+SHHL:10505,10505,1891,1908,1908,1908,Mercantile and Family Hotel,Nanking,18,,,,hotel,af2d4728c6598602a27c2986
+SHHL:10507,10507,1915,1915,1915,1915,"Mercantile Bank of India, The",Peking,"3B, 14, 26-27",,,,bank,9a2ebe0b4c54d6e9fae72a2d
+SHHL:10508,10508,1916,1916,1916,1916,"Mercantile Bank of India, The",Nanking,7,,,,bank,9a2ebe0b4c54d6e9fae72a2d
+SHHL:10509,10509,1894,1941,1941,1941,"Mercantile Bank of India, The",Bund,4,,,,bank,9a2ebe0b4c54d6e9fae72a2d
+SHHL:10605,10605,1899,1902,1902,1902,Metropole Hotel,Bubbling Well,"1M, 2",,,,hotel,7040e47c3c64e440a401d5c3
+SHHL:10606,10606,1934,1941,1934,1941,Metropole Hotel,,,,,,hotel,7040e47c3c64e440a401d5c3
+SHHL:10607,10607,1927,1929,1927,1929,Metropolitan Bank,Fang Pang,26,,,,bank,3e443cba0f1c205ac2f4ea78
+SHHL:10620,10620,1935,1935,1935,1935,Metropolitan Pharmacy,Nanking,57,,,,pharmacy,934197d0db588ef9258a46b9
+SHHL:10731,10731,1939,1939,1939,1939,Minerva Bar and Restaurant,Yu Yuen,272-82,,,,restaurant,872db086519f587fa0d54ba7
+SHHL:10737,10737,1930,1930,1930,1930,Ming Chong Book Store,Joffre,469,,,,book store,d1066b700997a4a35b7e31be
+SHHL:10741,10741,1930,1935,1930,1935,Ming Hwa Commercial and Savings Bank,Peking,"112, 330",,,,bank,29cc21273fba28cdd93e2916
+SHHL:10754,10754,1925,1926,1925,1926,Ming Wha Bank,Peking,112,,,,bank,226e687d6186551bdfff6957
+SHHL:10796,10796,1918,1921,1918,1921,Mitsubishi Bank,Canton,9,,,,bank,283d549a294b6819145402d7
+SHHL:10797,10797,1922,1924,1922,1924,Mitsubishi Bank,Kiukiang,2,,,,bank,283d549a294b6819145402d7
+SHHL:10798,10798,1937,1941,1937,1941,Mitsubishi Bank,Kiukiang,36,,,,bank,283d549a294b6819145402d7
+SHHL:10806,10806,1921,1921,1921,1921,Mitsui Bank,Foochow,3,,,,bank,8e24ded73ebf19db1b01991a
+SHHL:10807,10807,1937,1938,1937,1938,Mitsui Bank,Canton,93,,,,bank,8e24ded73ebf19db1b01991a
+SHHL:10808,10808,1922,1941,1922,1941,Mitsui Bank,Kiukiang,"4, 50, 60",,,,bank,8e24ded73ebf19db1b01991a
+SHHL:10892,10892,1924,1924,1924,1924,Monopole Garage Company,Du Roi Albert,43,,,,garage,750beaeb603fc04d7ec6c6e5
+SHHL:10905,10905,1935,1938,1935,1938,Moon Garage Company,Edward VII,"60, 220",,,,garage,21b41ed0622753d27946a8c9
+SHHL:10939,10939,1926,1934,1926,1934,Morimura Garage Company,Fearon,S96A,,,,garage,519cf2431c709dec605f36fe
+SHHL:10940,10940,1932,1932,1932,1932,Morimura Garage Company,Connaught,577C,,,,garage,519cf2431c709dec605f36fe
+SHHL:10941,10941,1932,1932,1932,1932,Morimura Garage Company,Yangtszepoo,2097,,,,garage,519cf2431c709dec605f36fe
+SHHL:10942,10942,1935,1936,1935,1936,Morimura Garage Company,Darroch,100,,,,garage,519cf2431c709dec605f36fe
+SHHL:10943,10943,1934,1941,1934,1941,Morimura Garage Company,Haining,256,,,,garage,519cf2431c709dec605f36fe
+SHHL:10990,10990,1935,1939,1935,1939,Moscow Narodny Bank,Kiangse,170,,,,bank,12ae071777124347ffbd2a4f
+SHHL:10991,10991,1940,1941,1940,1941,Moscow Narodny Bank,Edward VII,9,,,,bank,12ae071777124347ffbd2a4f
+SHHL:11064,11064,1925,1928,1925,1928,Mumm Café,Chu Pao San,25,,,,café,01f15802fc20fa8c159148a5
+SHHL:11117,11117,1925,1925,1925,1925,Mutual Bank of China,Kiukiang,20,,,,bank,ceb69cce09f450b366c02e23
+SHHL:11190,11190,1938,1941,1938,1941,Nanking Barber Shop and Beauty Parlour,Bubbling Well,7840786,,,,barber,13a7f22c6bd729ebb91f1d10
+SHHL:11191,11191,1940,1941,1940,1941,Nanking Commercial and Savings Bank,Kiukiang,80,,,,bank,5018aca65fdb598d4bd9c1ce
+SHHL:11208,11208,1908,1909,1908,1909,Nanyang Dispensary (Company) (The),Nanking,475P,,,,dispensary,f3ef9f56df4a29beb23e32c4
+SHHL:11209,11209,1911,1929,1911,1929,Nanyang Dispensary (Company) (The),,62C,,,,dispensary,f3ef9f56df4a29beb23e32c4
+SHHL:11210,11210,1930,1930,1930,1930,Nanyang Dispensary (Company) (The),Peking,55-56,,,,dispensary,f3ef9f56df4a29beb23e32c4
+SHHL:11211,11211,1941,1941,1941,1941,Nanyang Dispensary (Company) (The),Tamsui,24,,,,dispensary,f3ef9f56df4a29beb23e32c4
+SHHL:11275,11275,1927,1941,1927,1941,National City Bank of New York,Kiukiang,"1A, 41",,,,bank,8d713d8eadba05c0687935b1
+SHHL:11276,11276,1940,1941,1940,1941,National City Bank of New York,Cardinal Mercier,121,,,,bank,8d713d8eadba05c0687935b1
+SHHL:11279,11279,1918,1941,1918,1941,National Commercial Bank,Peking,"14, 78, 230",,,,bank,6f23df980edcf1e587095d3a
+SHHL:11288,11288,1925,1938,1925,1938,"National Companymercial and Savings Bank, (of Hongkong)",Kiangse,"49, 348",,,,bank,1cc6db28a8c449ec5f82b7a3
+SHHL:11311,11311,1922,1929,1922,1929,National Industrial Bank of China,Tientsin,519,,,,bank,aa6f8e81e29e8b4065571433
+SHHL:11312,11312,1930,1931,1930,1931,National Industrial Bank of China,,,,,,bank,aa6f8e81e29e8b4065571433
+SHHL:11313,11313,1932,1941,1932,1941,National Industrial Bank of China,Peking,"38, 139",,,,bank,aa6f8e81e29e8b4065571433
+SHHL:11329,11329,1924,1941,1924,1941,National Pharmacy Company,Nanking,"369P, 643, 811",,,,pharmacy,086dfa8f252937f98afa9fd2
+SHHL:11407,11407,1927,1930,1927,1930,Neil's Scotch Bakery,Szechuen,84,,,,bakery,99bed2ccc344c46fa81930fe
+SHHL:11408,11408,1933,1935,1933,1935,Neil's Scotch Bakery,Yu yuen,1489,,,,bakery,99bed2ccc344c46fa81930fe
+SHHL:11409,11409,1936,1941,1936,1941,Neil's Scotch Bakery,Say Zoong,133,,,,bakery,99bed2ccc344c46fa81930fe
+SHHL:11410,11410,1936,1941,1936,1941,Neil's Scotch Bakery,Petain,"293, 325",,,,bakery,99bed2ccc344c46fa81930fe
+SHHL:11411,11411,1936,1941,1936,1941,Neil's Scotch Bakery,Yu yuen,375,,,,bakery,99bed2ccc344c46fa81930fe
+SHHL:11468,11468,1934,1938,1934,1938,New Asia Hotel,North Szechuen,,,,,hotel,a9a0bd61a0398c0bd3284e94
+SHHL:11487,11487,1940,1941,1940,1941,New Clipper Bar,Bubbling Well,1206,,,,bar,54d1b987d57674b07e96aa18
+SHHL:11496,11496,1934,1941,1934,1941,New Kiessling Café,Bubbling Well,1001,,,,café,c47e060c2acb06d3f7b22e13
+SHHL:11505,11505,1929,1930,1929,1930,New Mumm Café,Chu Pao San,25,,,C.F.C. Building,café,ff37162d322464d2fb72f13c
+SHHL:11506,11506,1926,1928,1926,1928,New Northern (Garage Company),Astor,14,,,,garage,467b5339d1609e0551e456fe
+SHHL:11511,11511,1940,1941,1940,1941,New Ritz Bar,Edward VII,31,,,,bar,9e5a3b43f33a2077623b6ee1
+SHHL:11512,11512,1938,1941,1938,1941,New Savoy Bar,Bubbling Well,1166,,,,bar,45a218ad9a55ee729baf7fe4
+SHHL:11617,11617,1936,1941,1936,1941,Ningpo Commercial and Savings Bank,Peking,240,,,,bank,c0a8ed37eb3dd29817f3e8c8
+SHHL:11618,11618,1909,1909,1909,1909,Ningpo Commercial Bank (The),,,,,,bank,d2371d322d75bda642260eaa
+SHHL:11619,11619,1911,1921,1911,1921,Ningpo Commercial Bank (The),Ningpo,8,,,,bank,d2371d322d75bda642260eaa
+SHHL:11620,11620,1922,1929,1922,1929,Ningpo Commercial Bank (The),,,,,,bank,d2371d322d75bda642260eaa
+SHHL:11621,11621,1930,1935,1930,1935,Ningpo Commercial Bank (The),Peking,"86, 240",,,,bank,d2371d322d75bda642260eaa
+SHHL:11685,11685,1926,1941,1926,1941,Nisshodo Dispensary,Woosung,"280, 150C, 165C-166",,,,dispensary,0efb4ede21d8baa2cf947115
+SHHL:11749,11749,1926,1933,1926,1933,North China Garage Company,Nanking,7,,,,garage,35b62dd2bbff3420fd3649a4
+SHHL:11750,11750,1934,1935,1934,1935,North China Garage Company,Nanking,108,,,,garage,35b62dd2bbff3420fd3649a4
+SHHL:12024,12024,1924,1926,1924,1926,"Oriental Commercial Bank, The",Kiangse,36,,,,bank,a55e83cd318c7d83dc0ee28e
+SHHL:12039,12039,1920,1921,1920,1921,Oriental Dispensary,Canton,214-215,,,,dispensary,bfc68a7ab341b3f534185804
+SHHL:12040,12040,1924,1932,1924,1932,Oriental Dispensary,,,,,,dispensary,bfc68a7ab341b3f534185804
+SHHL:12041,12041,1933,1941,1933,1941,Oriental Dispensary,Foochow,"119M, 356",,,,dispensary,bfc68a7ab341b3f534185804
+SHHL:12205,12205,1940,1941,1940,1941,Overseas Pharmacy,Foch,458,,,,pharmacy,828a198cce3f1fd05b01fcf9
+SHHL:12206,12206,1937,1937,1937,1937,Overseas Pharmacy,Yates,94,,,,pharmacy,828a198cce3f1fd05b01fcf9
+SHHL:12231,12231,1923,1924,1923,1924,P. and O. Banking Corporation,Szechuen,70,,,,banking corporation,5975248abb2b8f5f50cfa412
+SHHL:12232,12232,1925,1929,1925,1929,P. and O. Banking Corporation,Bund,"6, 28",,,,banking corporation,5975248abb2b8f5f50cfa412
+SHHL:12237,12237,1932,1937,1932,1937,Pacific Bank,Tientsin,"81Q, 178",,,,bank,212cfa7c734a40afaced472b
+SHHL:12238,12238,1935,1935,1935,1935,Pacific Banking Corporation,Szechuen,210,,,,banking corporation,39a5e8391e7faec96d24cf91
+SHHL:12294,12294,1908,1936,1908,1936,Palace Hotel,Bund,19,,,,hotel,7007c1cbd1e7342ce6ba1f9e
+SHHL:12295,12295,1908,1936,1908,1936,Palace Hotel,Nanking,2--4,,,,hotel,7007c1cbd1e7342ce6ba1f9e
+SHHL:12296,12296,1937,1941,1937,1941,Palace Hotel,Bund,19,,,,hotel,7007c1cbd1e7342ce6ba1f9e
+SHHL:12297,12297,1937,1941,1937,1941,Palace Hotel,Nanking,23,,,,hotel,7007c1cbd1e7342ce6ba1f9e
+SHHL:12298,12298,1916,1916,1916,1916,Palace Hotel Annexe,Bubbling Well,2--9,,,,hotel,30b09d4dcd73e30913e61e6e
+SHHL:12299,12299,1928,1928,1928,1928,Palace Hotel Annexe,Kiangse,25A,,,,hotel,30b09d4dcd73e30913e61e6e
+SHHL:12301,12301,1927,1927,1927,1927,Palais (Café) Bar (Company),Edward VII,8707-8709,,,,café,17ce70d265ade460fe27199e
+SHHL:12302,12302,1928,1941,1928,1941,Palais (Café) Bar (Company),Edward VII,57-59,,,,café,17ce70d265ade460fe27199e
+SHHL:12371,12371,1888,1916,1916,1916,Parisian Hair Dressing Saloon,Nanking,19,,,,hair dressing,79d85fbe4c6ef94d52bbac24
+SHHL:12378,12378,1932,1935,1932,1935,Park Brothers Pharmacy,Joffre,"352, 406",,,,pharmacy,5d7461d1e4034e55bc6a4cfc
+SHHL:12381,12381,1923,1932,1923,1932,Park Garage (Inc.),Szechuen,"198, 187",,,,garage,54f00be78825256e65e87b60
+SHHL:12382,12382,1933,1933,1933,1933,Park Garage (Inc.),Darroch,100,,,,garage,54f00be78825256e65e87b60
+SHHL:12383,12383,1935,1941,1935,1941,Park Hotel,Bubbling Well,170 164,,,,hotel,9b6ccdb6e931a3520a8ba8cb
+SHHL:12384,12384,1937,1941,1937,1941,Park Pharmacy,Bubbling Well,246,,,Grand Theatre Building,pharmacy,7cfbf0e5f349cde6744488ed
+SHHL:12400,12400,1923,1924,1923,1924,Park-Union Foreign Banking Corporation,,,,,Asia Banking Corporation,banking corporation,31070a947e8c19f2cfbe43d4
+SHHL:12401,12401,1920,1920,1920,1920,Park-Union Foreign Banking Corporation,Kiukiang,"1, 7",,,,banking corporation,31070a947e8c19f2cfbe43d4
+SHHL:12623,12623,1925,1929,1925,1929,Peugeot (-Adams) Garage,du Roi Albert,43,,,,garage,f0462bf683b0b33877526a30
+SHHL:12641,12641,1933,1933,1933,1933,Pharmacy Avenue Haig,Haig,263,,,,pharmacy,bd9f1b2b6ca060b21a20867e
+SHHL:12652,12652,1920,1922,1920,1922,Philippine National Bank,Bund,1,,,,bank,d54f8b492930095841605f0d
+SHHL:12741,12741,1933,1934,1933,1934,Pinto's (Finance) Bank,Range,46,,,,bank,7148d35249e902195e17cd91
+SHHL:12742,12742,1935,1936,1935,1936,Pinto's (Finance) Bank,Nanking,"81, 166",,,,bank,7148d35249e902195e17cd91
+SHHL:12825,12825,1935,1941,1935,1941,Poo Tung Commercial and Savings Bank,Edward VII,284,,,,bank,d8c71173e015bb0e0c04b126
+SHHL:12843,12843,1936,1941,1936,1941,Popular Bookstore,Szechuen,215,,,,bookstore,35687c39810a2470c45fa79e
+SHHL:12844,12844,1938,1938,1938,1938,Popular Bookstore,Bubbling Well,280,,,,bookstore,35687c39810a2470c45fa79e
+SHHL:12888,12888,1929,1941,1929,1941,Premier Hair-dressing Saloon,Szechuen,"172, 544, 555",,,,hair dressing,970bf3322b66858dcfece55f
+SHHL:12954,12954,1940,1940,1940,1940,Provincial Bank of Fukien,Quai de France,9,,,,bank,c02db7bd690661c71ebf59e1
+SHHL:13092,13092,1936,1941,1936,1941,Rapid Dry Cleaners,Edinburgh,102,,,,dry cleaners,3a466ada5e776eb08fa9c533
+SHHL:13161,13161,1932,1941,1932,1941,Regal Pharmacy,Bubbling Well,1180,,,,pharmacy,d578ecad66f3233a5de1d082
+SHHL:13234,13234,1938,1941,1938,1941,Renaissance Café,Joffre,795,,,,café,677bd3bc059d9d925d4498cc
+SHHL:13256,13256,1905,1906,1905,1906,Restaurant Auguste,Montauban,57-59,,,,restaurant,0fe6dea91102e8e34f36e487
+SHHL:13258,13258,1905,1906,1905,1906,Restaurant Francais,Montauban,57-59,,,,restaurant,1099a19e4714b7bc833ee9b6
+SHHL:13259,13259,1903,1905,1903,1905,Restaurant Milan,Szechuen,38-39,,,,restaurant,7ea1126971c01bb18e345028
+SHHL:13369,13369,1932,1935,1932,1935,Ritz Café,Chu Pao San,26,,,,café,92f83904d63e095b6cc92c71
+SHHL:13479,13479,1938,1941,1938,1941,Rose Marie Café,Bubbling Well,226-230,,,,café,ec961581701968ecbbecb420
+SHHL:13620,13620,1897,1928,1928,1928,Russo-Asiatic Bank,Bund,"15, 29",,,,bank,a38a26925c2d166bd28d6aa6
+SHHL:13621,13621,1929,1934,1929,1934,Russo-Asiatic Bank,Kiukiang,1C,,,,bank,a38a26925c2d166bd28d6aa6
+SHHL:13696,13696,1897,1904,1904,1904,Sai Sei Japanese Pharmacy,Seward,"1616J, 3251-2",,,,pharmacy,5c12c20e8adae57da2765180
+SHHL:13697,13697,1921,1932,1921,1932,Sai Sei Japanese Pharmacy,Boone,136K,,,,pharmacy,5c12c20e8adae57da2765180
+SHHL:13698,13698,1933,1934,1933,1934,Sai Sei Japanese Pharmacy,Seward,136,,,,pharmacy,5c12c20e8adae57da2765180
+SHHL:13699,13699,1935,1935,1935,1935,Sai Sei Japanese Pharmacy,Boone,120,,,,pharmacy,5c12c20e8adae57da2765180
+SHHL:13793,13793,1932,1937,1932,1937,"Sandau's Pharmacy, V.",Joffre,"861, 603C",,,,pharmacy,f14ea7a5f9bc62ba414ba710
+SHHL:13878,13878,1934,1938,1934,1938,Savings Society of Ningpo C. and S. Bank,Nanking,"470, 390",,,,bank,628c80fe33982920f6ad1c15
+SHHL:13879,13879,1911,1932,1911,1932,Savoy Hotel,Broadway,"21, 96, 210",,,,hotel,9fc9ec14f72feabebc9c8d04
+SHHL:13890,13890,1928,1928,1928,1928,Say Zoong Garage,Haig,358F,,,,garage,93e072f7ae870be33d456ae5
+SHHL:14053,14053,1918,1920,1918,1920,Scotch Bakery,Bubbling Well,143,,,,bakery,aa44cf4b0b25e0758d1dc2e6
+SHHL:14054,14054,1921,1925,1921,1925,Scotch Bakery,Nanking,8,,,,bakery,aa44cf4b0b25e0758d1dc2e6
+SHHL:14055,14055,1926,1926,1926,1926,Scotch Bakery,Bubbling Well,150,,,,bakery,aa44cf4b0b25e0758d1dc2e6
+SHHL:14224,14224,1906,1909,1906,1909,"Shanghai Automobile Garage, The",Paul Brunat,"23, 273",,,,garage,fd6e2caea656b92800f93a8a
+SHHL:14225,14225,1897,1904,1904,1904,"Shanghai Bakery, Bread and Biscuits Manufacturers",Broadway,"A3, 1180-1181",,,,bakery,691f4cfef890f74a44f38b84
+SHHL:14226,14226,1929,1929,1929,1929,Shanghai Bank,Boone,75,,,,bank,91dd0a3b2dcda67d4eaaeb68
+SHHL:14227,14227,1930,1933,1930,1933,Shanghai Bank,Yalu,35,,,,bank,91dd0a3b2dcda67d4eaaeb68
+SHHL:14228,14228,1934,1941,1934,1941,Shanghai Bank,Haining,190,,,,bank,91dd0a3b2dcda67d4eaaeb68
+SHHL:14278,14278,1928,1933,1928,1933,Shanghai Cinemas,Jinkee,35,,,,cinemas,f6ce0171801cf880fc25ee11
+SHHL:14279,14279,1935,1935,1935,1935,Shanghai Cinemas,Pokhoi,247,,,,cinemas,f6ce0171801cf880fc25ee11
+SHHL:14293,14293,1937,1941,1937,1941,Shanghai Coal Merchants' Bank,Peking,310,,,,bank,02503a28a44f35169bc8956e
+SHHL:14300,14300,1916,1941,1916,1941,Shanghai Commercial and Savings Bank,Ningpo,"9, 24, 50",,,,bank,7921d2347ce1df293f5dd31d
+SHHL:14312,14312,1922,1922,1922,1922,Shanghai Company-operative Bank,Nanking,20P,,,,bank,3b93f7fb699e2514d2c7c8e9
+SHHL:14360,14360,1893,1922,1922,1922,"Shanghai Dispensary, The",Foochow,"24, 524M, M586-593",,,,dispensary,27aa2a4ee55800bcad5de339
+SHHL:14361,14361,1923,1941,1923,1941,"Shanghai Dispensary, The",Nanking,"190P, 464, 546",,,,dispensary,27aa2a4ee55800bcad5de339
+SHHL:14404,14404,1922,1924,1922,1924,Shanghai European Sanitary Bakery,Broadway,774,,,,bakery,6f55c9b0667f6d70d9253eaa
+SHHL:14445,14445,1919,1919,1919,1919,Shanghai Garage Company,Soochow,4,,,,garage,3e619af0832257f408086a31
+SHHL:14446,14446,1919,1919,1919,1919,Shanghai Garage Company,Bubbling Well,125,,,,garage,3e619af0832257f408086a31
+SHHL:14447,14447,1920,1920,1920,1920,Shanghai Garage Company,Bubbling Well,125,,,,garage,3e619af0832257f408086a31
+SHHL:14575,14575,1930,1933,1930,1933,Shanghai Mercantile Bank,Ningpo,"31, 86",,,,bank,48c22aeda6c3e8a830843d6a
+SHHL:14576,14576,1934,1941,1934,1941,Shanghai Mercantile Bank,Tientsin,100,,,,bank,48c22aeda6c3e8a830843d6a
+SHHL:14724,14724,1940,1941,1940,1941,Shanghai Silk Industry Bank,Hankow,460,,,,bank,87f762f54769466dd0f435ec
+SHHL:14744,14744,1901,1905,1901,1905,Shanghai Steam laundry Company Limited,Hanbury,5,,,,laundry,76362dcee80325b1d7114ee3
+SHHL:14745,14745,1903,1904,1903,1904,Shanghai Steam laundry Company Limited,Bund,2,,,,laundry,76362dcee80325b1d7114ee3
+SHHL:14746,14746,1925,1937,1925,1937,Shanghai Steam laundry Company Limited,Thorburn,"8, 537",,,,laundry,76362dcee80325b1d7114ee3
+SHHL:14931,14931,1905,1906,1905,1906,Shen-chong Book Depot,Hankow,18,,,,book depot,83c3e9a640ad728829999c8e
+SHHL:14941,14941,1916,1918,1916,1918,Shepherd's Café,Kiangse,31-33,,,,café,cff2e676227501dab472b179
+SHHL:14942,14942,1919,1924,1919,1924,Shepherd's Hostel (Restaurant),Kiangse,30-33,,,,restaurant,8a55c7195d4a37d432a76c0f
+SHHL:14943,14943,1925,1926,1925,1926,Shepherd's Hostel (Restaurant),Szechuen,73,,,,restaurant,8a55c7195d4a37d432a76c0f
+SHHL:14944,14944,1928,1941,1928,1941,Shepherd's Hostel (Restaurant),Kiangse,"40, 309",,,,restaurant,8a55c7195d4a37d432a76c0f
+SHHL:15216,15216,1927,1927,1927,1927,Sincere Garage Company,,,,,,garage,f4fb9f4808bd2efc8d606519
+SHHL:15217,15217,1928,1932,1928,1932,Sincere Garage Company,Doumer,15C,,,,garage,f4fb9f4808bd2efc8d606519
+SHHL:15231,15231,1925,1925,1925,1925,Sine Pharmacy,Nanking,6,,,,pharmacy,c0bd25ca4469b218c49d25a2
+SHHL:15232,15232,1924,1938,1924,1938,Sine Pharmacy,Broadway,"14, 32",,,,pharmacy,c0bd25ca4469b218c49d25a2
+SHHL:15233,15233,1932,1941,1932,1941,Sine Pharmacy,Joffre,"746, 812",,,,pharmacy,c0bd25ca4469b218c49d25a2
+SHHL:15234,15234,1932,1933,1932,1933,Sine Pharmacy (1924-1938),Joffre,746,,,,pharmacy,b6d33f0a29a11dda6ca33e4c
+SHHL:15235,15235,1934,1941,1934,1941,Sine Pharmacy (1924-1938),Joffre,812,,,,pharmacy,b6d33f0a29a11dda6ca33e4c
+SHHL:15288,15288,1931,1941,1931,1941,Sin-Hua Trust and Savings Bank,Kiangse,361,,,,bank,a74ddbb787258b180b79df72
+SHHL:15289,15289,1940,1941,1940,1941,Sino Pharmacy,Avenue,689,,,,pharmacy,e644694413a15afbdced3fe3
+SHHL:15297,15297,1903,1906,1903,1906,Sino-Belgian Bank,Hankow,13,,,,bank,cb8797e8c40be68e19103dd0
+SHHL:15298,15298,1908,1913,1908,1913,Sino-Belgian Bank,Bund,20,,,,bank,cb8797e8c40be68e19103dd0
+SHHL:15315,15315,1922,1924,1922,1924,Sino-Italian Bank,Kiukiang,16,,,,bank,aec73782b42452631e3f159f
+SHHL:15316,15316,1915,1916,1915,1916,Sino-Japanese Dispensary,Foochow,137M-138,,,,dispensary,fff4c3ad679922deeb7e06f6
+SHHL:15319,15319,1924,1926,1924,1926,Sino-Scandinavian Bank (1924),Kiangse,62,,,,bank,f97304d8198bd095b3003062
+SHHL:15514,15514,1923,1923,1923,1923,Soochow Savings Bank,Nanking,75P,,,,bank,7357dc26ff1d3af75289e402
+SHHL:15629,15629,1926,1926,1926,1926,St. George's Garage Company,Bubbling Well,350,,,,garage,22d4adba216466aa5623b4fd
+SHHL:15630,15630,1908,1930,1908,1930,St. George's Hotel and Jimmy's Inn,Bubbling Well,"205, 217, 352",,,,hotel,fa7cd85338e9b01a88b3da74
+SHHL:15631,15631,1931,1933,1931,1933,St. George's Hotel and Jimmy's Inn,Haig,10,,,,hotel,fa7cd85338e9b01a88b3da74
+SHHL:15632,15632,1897,1906,1906,1906,"St. George's Hotel, and Dairy Farm and Matel Piggery",Bubbling Well,"91, 205",,,,hotel,fb8579a13729fd3538892313
+SHHL:15633,15633,1932,1941,1932,1941,St. George's Pharmacy,Bubbling Well,1599,,,,pharmacy,1c65c27103152248374b321d
+SHHL:15668,15668,1940,1941,1940,1941,Standard Dispensary,Fokien,22-24,,,,dispensary,f5ea443d9bf0d50de8dc20ed
+SHHL:15692,15692,1906,1906,1906,1906,Standard Pharmacy,Nanking,575P,,,,pharmacy,e34288691a8abda4d1d6e1d5
+SHHL:15723,15723,1928,1929,1928,1929,Star Cinema,Szechuen,134,,,,cinema,a34d71852a1f524dda4bee09
+SHHL:15724,15724,1937,1938,1937,1938,Star Cinemas,Park,301,,,,cinemas,79768141ef5d9b875b635294
+SHHL:15726,15726,1920,1931,1920,1931,Star Garage,Bubbling Well,"125, 702",,,,garage,3087ca6c32cf87ea09d06008
+SHHL:15734,15734,1939,1941,1939,1941,Star Pharmacy,Joffre,837,,,,pharmacy,a7854027b8fe3aabca6eeb6f
+SHHL:15832,15832,1929,1934,1929,1934,Strand Hotel,Szechuen,"109, 401",,,,hotel,2d8527d9dfb041295d717ae0
+SHHL:15918,15918,1919,1941,1919,1941,Sumitomo Bank,Kiukiang,"1, 5, 69",,,,bank,b5220d84bd03490567b584ec
+SHHL:15985,15985,1936,1941,1936,1941,Sun Ya Restaurants,Nanking,719,,,,restaurants,af3b52e5819fce05fcd6394a
+SHHL:16010,16010,1899,1909,1909,1909,"Sunlight Hotel, The",Bubbling Well,"82, 168, 162",,,,hotel,67832e20bcc62be96ecbb187
+SHHL:16082,16082,1880,1926,1926,1926,Sweetmeat Castle Restaurant,Nanking,"27, 36, 16",,,,restaurant,987cf7192417949b2b1b0280
+SHHL:16160,16160,1908,1912,1908,1912,Ta-Ching Gov. Bank,Hankow,"364, 3",,,,bank,76b09ea3c6e9680f679a4431
+SHHL:16205,16205,1921,1923,1921,1923,Tai Woo Dispensary,,,,,,dispensary,6a39391228e8f379df594712
+SHHL:16284,16284,1927,1929,1927,1929,Tao San Bank,Jinkee,16,,,,bank,90c74f04b64981449648016b
+SHHL:16336,16336,1924,1928,1924,1928,Taylor Garage,Edward VII,"837-845, 859-867",,,,garage,9fddf5d7cf2f76ba02602b54
+SHHL:16337,16337,1929,1941,1929,1941,Taylor Garage,Cardinal Mercier,96,,,,garage,9fddf5d7cf2f76ba02602b54
+SHHL:16343,16343,1939,1941,1939,1941,Tchakalian Brothers' French Bakery,De Sieyes,475,,,,bakery,e39f85161e16ce33d27e1018
+SHHL:16357,16357,1940,1941,1940,1941,Teddy Bakery,E. Jukong,186(1--2),,,,bakery,3531d3fc8b628b43989fa5aa
+SHHL:16496,16496,1934,1935,1934,1935,Thrift and Savings Bank,N. Honan,16,,,,bank,7e6045064bf951a8b7299135
+SHHL:16497,16497,1931,1933,1931,1933,Thriftcor Bank,Joffre,"605, 865",,,,bank,a45b4cef110ba0ff13f8aa19
+SHHL:16498,16498,1934,1935,1934,1935,Thriftcor Bank,Joffre,774,,,,bank,a45b4cef110ba0ff13f8aa19
+SHHL:16521,16521,1936,1937,1936,1937,Tien Hwa Dispensary,Seward,70,,,,dispensary,2e8757b48f7d46f3cec0110f
+SHHL:16522,16522,1938,1941,1938,1941,Tien Hwa Dispensary,Yu Yuen,239,,,,dispensary,2e8757b48f7d46f3cec0110f
+SHHL:16655,16655,1904,1904,1904,1904,Tokiwasha Japanese Hotel,Nanking,18,,,,hotel,24936218d0d225098af5c46a
+SHHL:16737,16737,1938,1938,1938,1938,Towa Yoko Hotel,Boone,65,,,,hotel,83348ac73151a84652be3fdd
+SHHL:16738,16738,1939,1941,1939,1941,Towa Yoko Hotel,North Szechuen,914,,,,hotel,83348ac73151a84652be3fdd
+SHHL:16908,16908,1923,1923,1923,1923,Tung Lai Bank,,Q507,,,,bank,57c6de00b8802a363f4b0cb6
+SHHL:16967,16967,1934,1935,1934,1935,Tunik's Pharmacy,Haig,263,,,,pharmacy,4bd7b50d0b86837e7e49c0c1
+SHHL:17011,17011,1931,1941,1931,1941,"Underwriters Saving Bank (for The Far East, Inc.)",Bund,17,,,,bank,38890d8c10cf745b5481065d
+SHHL:17012,17012,1929,1941,1929,1941,Unioin Book Store,Bubbling Well,"657BF, 1124",,,,book store,f9da27230b73837775c251b4
+SHHL:17020,17020,1923,1924,1923,1924,Union Bank of China,Bund,1,,,,bank,4a8443fa8c3ddc4fec1d1801
+SHHL:17021,17021,1925,1926,1925,1926,Union Bank of China,Edward VII,38,,,,bank,4a8443fa8c3ddc4fec1d1801
+SHHL:17042,17042,1930,1939,1930,1939,Union Commercial Bank,Ningpo,"2, 4",,,,bank,a1d00e3064e80b4c3acb3226
+SHHL:17043,17043,1940,1941,1940,1941,Union Commercial Bank,Honan,505,,,,bank,a1d00e3064e80b4c3acb3226
+SHHL:17052,17052,1931,1937,1931,1937,Union Dispensary,Szechuen,1313,,,,dispensary,92f38c78b32cbff9f8d4b509
+SHHL:17053,17053,1938,1941,1938,1941,Union Dispensary,Bubbling Well,782,,,,dispensary,92f38c78b32cbff9f8d4b509
+SHHL:17101,17101,1926,1928,1926,1928,Union Pharmacy,Szechuen,114,,,,pharmacy,ae4976a2eb3ca981efe018e4
+SHHL:17102,17102,1929,1941,1929,1941,Union Pharmacy,Joffre,"682, 760",,,,pharmacy,ae4976a2eb3ca981efe018e4
+SHHL:17263,17263,1927,1939,1927,1939,"Universal Cinema, The Universal Theatre, The",Ching Ying,"88, 253",,,,cinema,a16e4a8ce0291e589860da6c
+SHHL:17265,17265,1933,1941,1933,1941,Universal Dispensary Company,Foochow,"105M, 328",,,,dispensary,23292572546068673888d166
+SHHL:17432,17432,1926,1926,1926,1926,Venus Bakery,Fearon,34-35,,,,bakery,de8eca6a5ea904366e85e6a3
+SHHL:17433,17433,1936,1936,1936,1936,Venus Café,Jukong,116,,,,café,ec113c4ab8b425104666929d
+SHHL:17441,17441,1919,1920,1919,1920,Venus Pharmacy,Canton,107L,,,,pharmacy,6292fbdc33d98044c9ee3cd8
+SHHL:17465,17465,1928,1936,1928,1936,Victor Hotel and Italian Restaurant,Range,"46, 216",,,,hotel,6e1877b7bf6e91e54fb8cf32
+SHHL:17470,17470,1940,1941,1940,1941,Victoria Café and Bar,Nanking,192,,,,café,80a635c0f452b77dfde3f5e1
+SHHL:17471,17471,1940,1941,1940,1941,Victoria Café and Bar,Kiangse,305,,,,café,80a635c0f452b77dfde3f5e1
+SHHL:17479,17479,1912,1914,1912,1914,Vienna Bakery and Confectionery,Broadway,116A,,,,bakery,cb77087e06d0e8d62fea6908
+SHHL:17503,17503,1934,1941,1934,1941,Vita Pharmacy,Bubbling Well,783,,,,pharmacy,73c7a7425fe19e9ec71508aa
+SHHL:17602,17602,1923,1923,1923,1923,Wah Foo Companymmerical and Saving Bank,Ningpo,S420,,,,bank,9453f96a7f50f0c591e3f891
+SHHL:17612,17612,1928,1935,1928,1935,Wah On Garage Company,Tiendong,"27, 118",,,,garage,c0360e6a7c11221b71063c44
+SHHL:17710,17710,1925,1926,1925,1926,Warder Dispensary,Seward,"2A, 18",,,,dispensary,0288a24602fd67297348a8e7
+SHHL:17764,17764,1922,1932,1922,1932,Wayside Garage Company,Wayside,6,,,,garage,34beb7eec334f4e661e99471
+SHHL:17765,17765,1933,1934,1933,1934,Wayside Garage Company,Broadway,318C,,,,garage,34beb7eec334f4e661e99471
+SHHL:17766,17766,1929,1930,1929,1930,Wayside Pharmacy,,,,,,pharmacy,9c564e953fdfba4d3083887d
+SHHL:17767,17767,1931,1936,1931,1936,Wayside Pharmacy,Broadway,"398, 134",,,,pharmacy,9c564e953fdfba4d3083887d
+SHHL:17805,17805,1933,1941,1933,1941,"Weida Hotel, Apt.s And Ball-",Joffre,"993, 903",,,,hotel,068532186e063b162a34d534
+SHHL:17819,17819,1933,1937,1933,1937,Welcome Café,Yu Yuen,1457,,,,café,ab3ff1d25fdfd92a98626219
+SHHL:17821,17821,1939,1941,1939,1941,Welcome Pharmacy,Avenue,294-296,,,,pharmacy,36a1a8c3a3f532961e1fa168
+SHHL:17855,17855,1939,1941,1939,1941,Western Bookstore,De Say Zoong,260,,,,bookstore,d1167c08715a32e9283e6714
+SHHL:18006,18006,1938,1941,1938,1941,William's Bookstore,Haig,226,,,,bookstore,880ea8b0aa21120f273f6cda
+SHHL:18066,18066,1921,1926,1921,1926,Winikoff's Bakery and Confectionery,Broadway,1,,,,bakery,753f7b6fb2e4454884b8783a
+SHHL:18119,18119,1937,1941,1937,1941,Women's Commercial and Saving Bank,Nanking,480,,,,bank,7073128c6409bd966b3a1807
+SHHL:18120,18120,1937,1941,1937,1941,Women's Commercial and Savings Bank,Nanking,480,,,,bank,f627db0cf2084ca0645a86ef
+SHHL:18184,18184,1916,1921,1916,1921,World Dispensary,Honan,517,,,,dispensary,d1f6e98912ca5d10a35e776c
+SHHL:18242,18242,1919,1925,1919,1925,Y.P.S. Hotel,Thibet,2--3,,,,hotel,71163772699a62a1c03b94ad
+SHHL:18417,18417,1936,1941,1936,1941,Yeong Dah Bank,Ningpo,24,,,,bank,c76bf266768227cdae8661d1
+SHHL:18434,18434,1932,1941,1932,1941,Yien Yieh Commercial Bank,Peking,100-280,,,,bank,686c024a263c71f30eec2859
+SHHL:18465,18465,1897,1941,1941,1941,Yokohama Speice Bank,Bund,"21, 31, 24",,,,bank,f41918e5f976d39be921ee01
+SHHL:18487,18487,1926,1937,1926,1937,Young Brothers Banking Corporation,Kiukiang,"14, 276",,,,banking corporation,e1b4b65380b6c5e83b25310d
+SHHL:18686,18686,1918,1920,1918,1920,Yung Hung Banking Corporation,Ningpo,440S,,,,banking corporation,29df6bb37fa647590d50fd97
+SHHL:18687,18687,1922,1925,1922,1925,Yung Hung Banking Corporation,Tientsin,1A,,,,banking corporation,29df6bb37fa647590d50fd97
+SHHL:18796,18796,1931,1932,1931,1932,Zeitgeist Book Store,Soochow,130,,,,book store,870690a614623af0765535a0
+SHHL:18797,18797,1933,1933,1933,1933,Zeitgeist Book Store,Bubbling Well,425,,,,book store,870690a614623af0765535a0

@@ -1,0 +1,961 @@
+observation_id,establishment_id,location_id,observed_at,observation_type,status,category_code,name_at_observation,source_id,evidence
+SHHL:13:1914,SHHL:13,SHHL:13,1914,directory_boundary,single_year_listing,2,Ritz Café and Catering Company,13,Hong-List!13
+SHHL:59:1935,SHHL:59,SHHL:59,1935,directory_boundary,start_of_listing,9,ABC Pharmacy,59,Hong-List!59
+SHHL:59:1941,SHHL:59,SHHL:59,1941,directory_boundary,end_of_listing,9,ABC Pharmacy,59,Hong-List!59
+SHHL:165:1940,SHHL:165,SHHL:165,1940,directory_boundary,start_of_listing,11,Agricultural and Industrial Bank of China,165,Hong-List!165
+SHHL:165:1941,SHHL:165,SHHL:165,1941,directory_boundary,end_of_listing,11,Agricultural and Industrial Bank of China,165,Hong-List!165
+SHHL:175:1941,SHHL:175,SHHL:175,1941,directory_boundary,single_year_listing,16,Ah Ling's Bar,175,Hong-List!175
+SHHL:336:1929,SHHL:336,SHHL:336,1929,directory_boundary,start_of_listing,10,American Book Shop,336,Hong-List!336
+SHHL:336:1932,SHHL:336,SHHL:336,1932,directory_boundary,end_of_listing,10,American Book Shop,336,Hong-List!336
+SHHL:345:1934,SHHL:345,SHHL:345,1934,directory_boundary,start_of_listing,9,American Dispensary,345,Hong-List!345
+SHHL:345:1941,SHHL:345,SHHL:345,1941,directory_boundary,end_of_listing,9,American Dispensary,345,Hong-List!345
+SHHL:437:1919,SHHL:437,SHHL:437,1919,directory_boundary,start_of_listing,11,American-Oriental Banking Corporation,437,Hong-List!437
+SHHL:437:1935,SHHL:437,SHHL:437,1935,directory_boundary,end_of_listing,11,American-Oriental Banking Corporation,437,Hong-List!437
+SHHL:438:1935,SHHL:438,SHHL:438,1935,directory_boundary,start_of_listing,11,American-Oriental Banking Corporation,438,Hong-List!438
+SHHL:438:1941,SHHL:438,SHHL:438,1941,directory_boundary,end_of_listing,11,American-Oriental Banking Corporation,438,Hong-List!438
+SHHL:452:1934,SHHL:452,SHHL:452,1934,directory_boundary,start_of_listing,11,Amoy Commercial Bank,452,Hong-List!452
+SHHL:452:1935,SHHL:452,SHHL:452,1935,directory_boundary,end_of_listing,11,Amoy Commercial Bank,452,Hong-List!452
+SHHL:532:1908,SHHL:532,SHHL:532,1908,directory_boundary,end_of_listing,9,Anglo-Chinese Dispensary,532,Hong-List!532
+SHHL:533:1909,SHHL:533,SHHL:533,1909,directory_boundary,start_of_listing,9,Anglo-Chinese Dispensary,533,Hong-List!533
+SHHL:533:1941,SHHL:533,SHHL:533,1941,directory_boundary,end_of_listing,9,Anglo-Chinese Dispensary,533,Hong-List!533
+SHHL:556:1908,SHHL:556,SHHL:556,1908,directory_boundary,start_of_listing,11,Anglo-Japanese Bank,556,Hong-List!556
+SHHL:556:1909,SHHL:556,SHHL:556,1909,directory_boundary,end_of_listing,11,Anglo-Japanese Bank,556,Hong-List!556
+SHHL:685:1920,SHHL:685,SHHL:685,1920,directory_boundary,start_of_listing,11,Asia Banking Corporation,685,Hong-List!685
+SHHL:685:1924,SHHL:685,SHHL:685,1924,directory_boundary,end_of_listing,11,Asia Banking Corporation,685,Hong-List!685
+SHHL:734:1929,SHHL:734,SHHL:734,1929,directory_boundary,single_year_listing,9,Asia Pharmacy,734,Hong-List!734
+SHHL:735:1927,SHHL:735,SHHL:735,1927,directory_boundary,start_of_listing,9,Asia Pharmacy,735,Hong-List!735
+SHHL:735:1928,SHHL:735,SHHL:735,1928,directory_boundary,end_of_listing,9,Asia Pharmacy,735,Hong-List!735
+SHHL:760:1925,SHHL:760,SHHL:760,1925,directory_boundary,single_year_listing,11,Asiatic Commercial Bank,760,Hong-List!760
+SHHL:827:1912,SHHL:827,SHHL:827,1912,directory_boundary,start_of_listing,16,Astor Bar,827,Hong-List!827
+SHHL:827:1913,SHHL:827,SHHL:827,1913,directory_boundary,end_of_listing,16,Astor Bar,827,Hong-List!827
+SHHL:831:1941,SHHL:831,SHHL:831,1941,directory_boundary,end_of_listing,14,Astor House Hotel,831,Hong-List!831
+SHHL:833:1940,SHHL:833,SHHL:833,1940,directory_boundary,start_of_listing,1,Astoria Confectionery and Café Restaurant,833,Hong-List!833
+SHHL:833:1941,SHHL:833,SHHL:833,1941,directory_boundary,end_of_listing,1,Astoria Confectionery and Café Restaurant,833,Hong-List!833
+SHHL:834:1927,SHHL:834,SHHL:834,1927,directory_boundary,start_of_listing,2,Astoria Confectionery and Tea Rooms,834,Hong-List!834
+SHHL:834:1939,SHHL:834,SHHL:834,1939,directory_boundary,end_of_listing,2,Astoria Confectionery and Tea Rooms,834,Hong-List!834
+SHHL:988:1922,SHHL:988,SHHL:988,1922,directory_boundary,start_of_listing,5,Bake Rite Bakery,988,Hong-List!988
+SHHL:988:1926,SHHL:988,SHHL:988,1926,directory_boundary,end_of_listing,5,Bake Rite Bakery,988,Hong-List!988
+SHHL:1034:1923,SHHL:1034,SHHL:1034,1923,directory_boundary,start_of_listing,11,Bank of Agriculture and Commerce,1034,Hong-List!1034
+SHHL:1034:1929,SHHL:1034,SHHL:1034,1929,directory_boundary,end_of_listing,11,Bank of Agriculture and Commerce,1034,Hong-List!1034
+SHHL:1035:1930,SHHL:1035,SHHL:1035,1930,directory_boundary,start_of_listing,11,Bank of Agriculture and Commerce,1035,Hong-List!1035
+SHHL:1035:1931,SHHL:1035,SHHL:1035,1931,directory_boundary,end_of_listing,11,Bank of Agriculture and Commerce,1035,Hong-List!1035
+SHHL:1036:1932,SHHL:1036,SHHL:1036,1932,directory_boundary,single_year_listing,11,Bank of Agriculture and Commerce,1036,Hong-List!1036
+SHHL:1037:1918,SHHL:1037,SHHL:1037,1918,directory_boundary,start_of_listing,11,Bank of Canton,1037,Hong-List!1037
+SHHL:1037:1922,SHHL:1037,SHHL:1037,1922,directory_boundary,end_of_listing,11,Bank of Canton,1037,Hong-List!1037
+SHHL:1038:1919,SHHL:1038,SHHL:1038,1919,directory_boundary,single_year_listing,11,Bank of Canton,1038,Hong-List!1038
+SHHL:1039:1923,SHHL:1039,SHHL:1039,1923,directory_boundary,start_of_listing,11,Bank of Canton,1039,Hong-List!1039
+SHHL:1039:1941,SHHL:1039,SHHL:1039,1941,directory_boundary,end_of_listing,11,Bank of Canton,1039,Hong-List!1039
+SHHL:1040:1913,SHHL:1040,SHHL:1040,1913,directory_boundary,start_of_listing,11,Bank of China,1040,Hong-List!1040
+SHHL:1040:1922,SHHL:1040,SHHL:1040,1922,directory_boundary,end_of_listing,11,Bank of China,1040,Hong-List!1040
+SHHL:1041:1923,SHHL:1041,SHHL:1041,1923,directory_boundary,start_of_listing,11,Bank of China,1041,Hong-List!1041
+SHHL:1041:1935,SHHL:1041,SHHL:1041,1935,directory_boundary,end_of_listing,11,Bank of China,1041,Hong-List!1041
+SHHL:1042:1939,SHHL:1042,SHHL:1042,1939,directory_boundary,start_of_listing,11,Bank of China,1042,Hong-List!1042
+SHHL:1042:1941,SHHL:1042,SHHL:1042,1941,directory_boundary,end_of_listing,11,Bank of China,1042,Hong-List!1042
+SHHL:1044:1901,SHHL:1044,SHHL:1044,1901,directory_boundary,end_of_listing,11,Bank of China and Japan,1044,Hong-List!1044
+SHHL:1046:1920,SHHL:1046,SHHL:1046,1920,directory_boundary,start_of_listing,11,Bank of Chosen,1046,Hong-List!1046
+SHHL:1046:1923,SHHL:1046,SHHL:1046,1923,directory_boundary,end_of_listing,11,Bank of Chosen,1046,Hong-List!1046
+SHHL:1047:1924,SHHL:1047,SHHL:1047,1924,directory_boundary,start_of_listing,11,Bank of Chosen,1047,Hong-List!1047
+SHHL:1047:1936,SHHL:1047,SHHL:1047,1936,directory_boundary,end_of_listing,11,Bank of Chosen,1047,Hong-List!1047
+SHHL:1048:1936,SHHL:1048,SHHL:1048,1936,directory_boundary,start_of_listing,11,Bank of Chosen,1048,Hong-List!1048
+SHHL:1048:1941,SHHL:1048,SHHL:1048,1941,directory_boundary,end_of_listing,11,Bank of Chosen,1048,Hong-List!1048
+SHHL:1049:1915,SHHL:1049,SHHL:1049,1915,directory_boundary,start_of_listing,11,Bank of Communications (Chinese),1049,Hong-List!1049
+SHHL:1049:1919,SHHL:1049,SHHL:1049,1919,directory_boundary,end_of_listing,11,Bank of Communications (Chinese),1049,Hong-List!1049
+SHHL:1051:1938,SHHL:1051,SHHL:1051,1938,directory_boundary,start_of_listing,11,Bank of Communications (Chinese),1051,Hong-List!1051
+SHHL:1051:1941,SHHL:1051,SHHL:1051,1941,directory_boundary,end_of_listing,11,Bank of Communications (Chinese),1051,Hong-List!1051
+SHHL:1052:1922,SHHL:1052,SHHL:1052,1922,directory_boundary,single_year_listing,11,Bank of E. Asia,1052,Hong-List!1052
+SHHL:1053:1923,SHHL:1053,SHHL:1053,1923,directory_boundary,start_of_listing,11,Bank of E. Asia,1053,Hong-List!1053
+SHHL:1053:1927,SHHL:1053,SHHL:1053,1927,directory_boundary,end_of_listing,11,Bank of E. Asia,1053,Hong-List!1053
+SHHL:1054:1928,SHHL:1054,SHHL:1054,1928,directory_boundary,start_of_listing,11,Bank of E. Asia,1054,Hong-List!1054
+SHHL:1054:1941,SHHL:1054,SHHL:1054,1941,directory_boundary,end_of_listing,11,Bank of E. Asia,1054,Hong-List!1054
+SHHL:1055:1922,SHHL:1055,SHHL:1055,1922,directory_boundary,start_of_listing,11,Bank of Kiangnan,1055,Hong-List!1055
+SHHL:1055:1924,SHHL:1055,SHHL:1055,1924,directory_boundary,end_of_listing,11,Bank of Kiangnan,1055,Hong-List!1055
+SHHL:1056:1923,SHHL:1056,SHHL:1056,1923,directory_boundary,start_of_listing,11,Bank of Labour and Agriculture,1056,Hong-List!1056
+SHHL:1056:1924,SHHL:1056,SHHL:1056,1924,directory_boundary,end_of_listing,11,Bank of Labour and Agriculture,1056,Hong-List!1056
+SHHL:1057:1933,SHHL:1057,SHHL:1057,1933,directory_boundary,start_of_listing,11,Bank of Shanghai Municipality,1057,Hong-List!1057
+SHHL:1057:1935,SHHL:1057,SHHL:1057,1935,directory_boundary,end_of_listing,11,Bank of Shanghai Municipality,1057,Hong-List!1057
+SHHL:1058:1923,SHHL:1058,SHHL:1058,1923,directory_boundary,start_of_listing,11,Bank of South-Eastern China,1058,Hong-List!1058
+SHHL:1058:1928,SHHL:1058,SHHL:1058,1928,directory_boundary,end_of_listing,11,Bank of South-Eastern China,1058,Hong-List!1058
+SHHL:1059:1929,SHHL:1059,SHHL:1059,1929,directory_boundary,start_of_listing,11,Bank of South-Eastern China,1059,Hong-List!1059
+SHHL:1059:1932,SHHL:1059,SHHL:1059,1932,directory_boundary,end_of_listing,11,Bank of South-Eastern China,1059,Hong-List!1059
+SHHL:1060:1925,SHHL:1060,SHHL:1060,1925,directory_boundary,start_of_listing,11,Bank of Taiwan,1060,Hong-List!1060
+SHHL:1060:1926,SHHL:1060,SHHL:1060,1926,directory_boundary,end_of_listing,11,Bank of Taiwan,1060,Hong-List!1060
+SHHL:1061:1912,SHHL:1061,SHHL:1061,1912,directory_boundary,start_of_listing,11,Bank of Taiwan,1061,Hong-List!1061
+SHHL:1061:1913,SHHL:1061,SHHL:1061,1913,directory_boundary,end_of_listing,11,Bank of Taiwan,1061,Hong-List!1061
+SHHL:1062:1914,SHHL:1062,SHHL:1062,1914,directory_boundary,start_of_listing,11,Bank of Taiwan,1062,Hong-List!1062
+SHHL:1062:1941,SHHL:1062,SHHL:1062,1941,directory_boundary,end_of_listing,11,Bank of Taiwan,1062,Hong-List!1062
+SHHL:1063:1915,SHHL:1063,SHHL:1063,1915,directory_boundary,start_of_listing,11,Bank of Territorial Development of China,1063,Hong-List!1063
+SHHL:1063:1920,SHHL:1063,SHHL:1063,1920,directory_boundary,end_of_listing,11,Bank of Territorial Development of China,1063,Hong-List!1063
+SHHL:1074:1934,SHHL:1074,SHHL:1074,1934,directory_boundary,start_of_listing,14,Banzaikwan Hotel,1074,Hong-List!1074
+SHHL:1074:1935,SHHL:1074,SHHL:1074,1935,directory_boundary,end_of_listing,14,Banzaikwan Hotel,1074,Hong-List!1074
+SHHL:1075:1936,SHHL:1075,SHHL:1075,1936,directory_boundary,start_of_listing,14,Banzaikwan Hotel,1075,Hong-List!1075
+SHHL:1075:1937,SHHL:1075,SHHL:1075,1937,directory_boundary,end_of_listing,14,Banzaikwan Hotel,1075,Hong-List!1075
+SHHL:1327:1909,SHHL:1327,SHHL:1327,1909,directory_boundary,start_of_listing,14,Bickerton's Private Hotel,1327,Hong-List!1327
+SHHL:1327:1932,SHHL:1327,SHHL:1327,1932,directory_boundary,end_of_listing,14,Bickerton's Private Hotel,1327,Hong-List!1327
+SHHL:1414:1931,SHHL:1414,SHHL:1414,1931,directory_boundary,single_year_listing,2,Black Cat Café,1414,Hong-List!1414
+SHHL:1695:1913,SHHL:1695,SHHL:1695,1913,directory_boundary,start_of_listing,11,British and Belgian Industrial Bank of China,1695,Hong-List!1695
+SHHL:1695:1914,SHHL:1695,SHHL:1695,1914,directory_boundary,end_of_listing,11,British and Belgian Industrial Bank of China,1695,Hong-List!1695
+SHHL:1761:1937,SHHL:1761,SHHL:1761,1937,directory_boundary,start_of_listing,15,British Repair Garage,1761,Hong-List!1761
+SHHL:1761:1941,SHHL:1761,SHHL:1761,1941,directory_boundary,end_of_listing,15,British Repair Garage,1761,Hong-List!1761
+SHHL:1796:1937,SHHL:1796,SHHL:1796,1937,directory_boundary,single_year_listing,15,Broadway Mansions Garage,1796,Hong-List!1796
+SHHL:1797:1938,SHHL:1797,SHHL:1797,1938,directory_boundary,start_of_listing,14,Broadway Mansions Hotel,1797,Hong-List!1797
+SHHL:1797:1939,SHHL:1797,SHHL:1797,1939,directory_boundary,end_of_listing,14,Broadway Mansions Hotel,1797,Hong-List!1797
+SHHL:1852:1906,SHHL:1852,SHHL:1852,1906,directory_boundary,start_of_listing,9,Bubbling Well Dispensary,1852,Hong-List!1852
+SHHL:1852:1911,SHHL:1852,SHHL:1852,1911,directory_boundary,end_of_listing,9,Bubbling Well Dispensary,1852,Hong-List!1852
+SHHL:1853:1927,SHHL:1853,SHHL:1853,1927,directory_boundary,start_of_listing,15,Bubbling Well Garage,1853,Hong-List!1853
+SHHL:1853:1928,SHHL:1853,SHHL:1853,1928,directory_boundary,end_of_listing,15,Bubbling Well Garage,1853,Hong-List!1853
+SHHL:1854:1926,SHHL:1854,SHHL:1854,1926,directory_boundary,start_of_listing,9,Bubbling Well Pharmacy,1854,Hong-List!1854
+SHHL:1854:1928,SHHL:1854,SHHL:1854,1928,directory_boundary,end_of_listing,9,Bubbling Well Pharmacy,1854,Hong-List!1854
+SHHL:1855:1929,SHHL:1855,SHHL:1855,1929,directory_boundary,start_of_listing,9,Bubbling Well Pharmacy,1855,Hong-List!1855
+SHHL:1855:1930,SHHL:1855,SHHL:1855,1930,directory_boundary,end_of_listing,9,Bubbling Well Pharmacy,1855,Hong-List!1855
+SHHL:1934:1913,SHHL:1934,SHHL:1934,1913,directory_boundary,start_of_listing,14,Burlington Hotel,1934,Hong-List!1934
+SHHL:1934:1914,SHHL:1934,SHHL:1934,1914,directory_boundary,end_of_listing,14,Burlington Hotel,1934,Hong-List!1934
+SHHL:1993:1930,SHHL:1993,SHHL:1993,1930,directory_boundary,start_of_listing,2,C.U.A. Café,1993,Hong-List!1993
+SHHL:1993:1938,SHHL:1993,SHHL:1993,1938,directory_boundary,end_of_listing,2,C.U.A. Café,1993,Hong-List!1993
+SHHL:1996:1935,SHHL:1996,SHHL:1996,1935,directory_boundary,single_year_listing,2,Café Bonheur,1996,Hong-List!1996
+SHHL:1997:1924,SHHL:1997,SHHL:1997,1924,directory_boundary,single_year_listing,2,Café Cecil,1997,Hong-List!1997
+SHHL:1998:1936,SHHL:1998,SHHL:1998,1936,directory_boundary,single_year_listing,2,Café Confectionery and Bakery De Luxe,1998,Hong-List!1998
+SHHL:1999:1936,SHHL:1999,SHHL:1999,1936,directory_boundary,single_year_listing,2,Café Craft,1999,Hong-List!1999
+SHHL:2000:1923,SHHL:2000,SHHL:2000,1923,directory_boundary,start_of_listing,2,Café Federal,2000,Hong-List!2000
+SHHL:2000:1934,SHHL:2000,SHHL:2000,1934,directory_boundary,end_of_listing,2,Café Federal,2000,Hong-List!2000
+SHHL:2001:1935,SHHL:2001,SHHL:2001,1935,directory_boundary,start_of_listing,2,Café Federal,2001,Hong-List!2001
+SHHL:2001:1941,SHHL:2001,SHHL:2001,1941,directory_boundary,end_of_listing,2,Café Federal,2001,Hong-List!2001
+SHHL:2002:1922,SHHL:2002,SHHL:2002,1922,directory_boundary,start_of_listing,2,Café Paulista Company,2002,Hong-List!2002
+SHHL:2002:1923,SHHL:2002,SHHL:2002,1923,directory_boundary,end_of_listing,2,Café Paulista Company,2002,Hong-List!2002
+SHHL:2029:1928,SHHL:2029,SHHL:2029,1928,directory_boundary,start_of_listing,1,Calee Buffet and Restaurant,2029,Hong-List!2029
+SHHL:2029:1931,SHHL:2029,SHHL:2029,1931,directory_boundary,end_of_listing,1,Calee Buffet and Restaurant,2029,Hong-List!2029
+SHHL:2030:1932,SHHL:2030,SHHL:2030,1932,directory_boundary,start_of_listing,1,Calee Buffet and Restaurant,2030,Hong-List!2030
+SHHL:2030:1941,SHHL:2030,SHHL:2030,1941,directory_boundary,end_of_listing,1,Calee Buffet and Restaurant,2030,Hong-List!2030
+SHHL:2036:1901,SHHL:2036,SHHL:2036,1901,directory_boundary,start_of_listing,5,California Bakery,2036,Hong-List!2036
+SHHL:2036:1937,SHHL:2036,SHHL:2036,1937,directory_boundary,end_of_listing,5,California Bakery,2036,Hong-List!2036
+SHHL:2042:1922,SHHL:2042,SHHL:2042,1922,directory_boundary,start_of_listing,9,California Pharmacy,2042,Hong-List!2042
+SHHL:2042:1936,SHHL:2042,SHHL:2042,1936,directory_boundary,end_of_listing,9,California Pharmacy,2042,Hong-List!2042
+SHHL:2111:1923,SHHL:2111,SHHL:2111,1923,directory_boundary,start_of_listing,15,Canton Garage,2111,Hong-List!2111
+SHHL:2111:1924,SHHL:2111,SHHL:2111,1924,directory_boundary,end_of_listing,15,Canton Garage,2111,Hong-List!2111
+SHHL:2257:1931,SHHL:2257,SHHL:2257,1931,directory_boundary,start_of_listing,9,Cathay Pharmacy,2257,Hong-List!2257
+SHHL:2257:1941,SHHL:2257,SHHL:2257,1941,directory_boundary,end_of_listing,9,Cathay Pharmacy,2257,Hong-List!2257
+SHHL:2309:1929,SHHL:2309,SHHL:2309,1929,directory_boundary,start_of_listing,11,Central Bank of China,2309,Hong-List!2309
+SHHL:2309:1937,SHHL:2309,SHHL:2309,1937,directory_boundary,end_of_listing,11,Central Bank of China,2309,Hong-List!2309
+SHHL:2310:1938,SHHL:2310,SHHL:2310,1938,directory_boundary,start_of_listing,11,Central Bank of China,2310,Hong-List!2310
+SHHL:2310:1941,SHHL:2310,SHHL:2310,1941,directory_boundary,end_of_listing,11,Central Bank of China,2310,Hong-List!2310
+SHHL:2312:1938,SHHL:2312,SHHL:2312,1938,directory_boundary,start_of_listing,16,Central Buffet and Bar,2312,Hong-List!2312
+SHHL:2312:1941,SHHL:2312,SHHL:2312,1941,directory_boundary,end_of_listing,16,Central Buffet and Bar,2312,Hong-List!2312
+SHHL:2337:1911,SHHL:2337,SHHL:2337,1911,directory_boundary,start_of_listing,9,Central Drug Store and Pharmacy,2337,Hong-List!2337
+SHHL:2337:1912,SHHL:2337,SHHL:2337,1912,directory_boundary,end_of_listing,9,Central Drug Store and Pharmacy,2337,Hong-List!2337
+SHHL:2348:1934,SHHL:2348,SHHL:2348,1934,directory_boundary,start_of_listing,15,Central Garage,2348,Hong-List!2348
+SHHL:2348:1941,SHHL:2348,SHHL:2348,1941,directory_boundary,end_of_listing,15,Central Garage,2348,Hong-List!2348
+SHHL:2349:1918,SHHL:2349,SHHL:2349,1918,directory_boundary,start_of_listing,15,Central Garage Company,2349,Hong-List!2349
+SHHL:2349:1920,SHHL:2349,SHHL:2349,1920,directory_boundary,end_of_listing,15,Central Garage Company,2349,Hong-List!2349
+SHHL:2350:1921,SHHL:2350,SHHL:2350,1921,directory_boundary,start_of_listing,15,Central Garage Company,2350,Hong-List!2350
+SHHL:2350:1924,SHHL:2350,SHHL:2350,1924,directory_boundary,end_of_listing,15,Central Garage Company,2350,Hong-List!2350
+SHHL:2351:1912,SHHL:2351,SHHL:2351,1912,directory_boundary,start_of_listing,15,Central Garage Company,2351,Hong-List!2351
+SHHL:2351:1916,SHHL:2351,SHHL:2351,1916,directory_boundary,end_of_listing,15,Central Garage Company,2351,Hong-List!2351
+SHHL:2353:1906,SHHL:2353,SHHL:2353,1906,directory_boundary,end_of_listing,14,Central Hotel,2353,Hong-List!2353
+SHHL:2354:1906,SHHL:2354,SHHL:2354,1906,directory_boundary,end_of_listing,14,Central Hotel,2354,Hong-List!2354
+SHHL:2360:1923,SHHL:2360,SHHL:2360,1923,directory_boundary,start_of_listing,9,Central Pharmacy,2360,Hong-List!2360
+SHHL:2360:1924,SHHL:2360,SHHL:2360,1924,directory_boundary,end_of_listing,9,Central Pharmacy,2360,Hong-List!2360
+SHHL:2518:1941,SHHL:2518,SHHL:2518,1941,directory_boundary,end_of_listing,11,"Chartered Bank of India, Austrialia and China",2518,Hong-List!2518
+SHHL:2521:1932,SHHL:2521,SHHL:2521,1932,directory_boundary,start_of_listing,11,Chase Bank,2521,Hong-List!2521
+SHHL:2521:1937,SHHL:2521,SHHL:2521,1937,directory_boundary,end_of_listing,11,Chase Bank,2521,Hong-List!2521
+SHHL:2522:1938,SHHL:2522,SHHL:2522,1938,directory_boundary,start_of_listing,11,Chase Bank,2522,Hong-List!2522
+SHHL:2522:1941,SHHL:2522,SHHL:2522,1941,directory_boundary,end_of_listing,11,Chase Bank,2522,Hong-List!2522
+SHHL:2551:1923,SHHL:2551,SHHL:2551,1923,directory_boundary,start_of_listing,11,Chekiang Industrial Bank,2551,Hong-List!2551
+SHHL:2551:1937,SHHL:2551,SHHL:2551,1937,directory_boundary,end_of_listing,11,Chekiang Industrial Bank,2551,Hong-List!2551
+SHHL:2552:1938,SHHL:2552,SHHL:2552,1938,directory_boundary,start_of_listing,11,Chekiang Industrial Bank,2552,Hong-List!2552
+SHHL:2552:1941,SHHL:2552,SHHL:2552,1941,directory_boundary,end_of_listing,11,Chekiang Industrial Bank,2552,Hong-List!2552
+SHHL:2553:1923,SHHL:2553,SHHL:2553,1923,directory_boundary,start_of_listing,11,Chekiang Silk Merchants Bank,2553,Hong-List!2553
+SHHL:2553:1924,SHHL:2553,SHHL:2553,1924,directory_boundary,end_of_listing,11,Chekiang Silk Merchants Bank,2553,Hong-List!2553
+SHHL:2601:1926,SHHL:2601,SHHL:2601,1926,directory_boundary,single_year_listing,11,Cheng Dah Bank,2601,Hong-List!2601
+SHHL:2610:1937,SHHL:2610,SHHL:2610,1937,directory_boundary,start_of_listing,9,Cheng Wei Dispensary,2610,Hong-List!2610
+SHHL:2610:1941,SHHL:2610,SHHL:2610,1941,directory_boundary,end_of_listing,9,Cheng Wei Dispensary,2610,Hong-List!2610
+SHHL:2612:1928,SHHL:2612,SHHL:2612,1928,directory_boundary,start_of_listing,11,Cheng Yuen Commercial and Savings Bank,2612,Hong-List!2612
+SHHL:2612:1930,SHHL:2612,SHHL:2612,1930,directory_boundary,end_of_listing,11,Cheng Yuen Commercial and Savings Bank,2612,Hong-List!2612
+SHHL:2728:1923,SHHL:2728,SHHL:2728,1923,directory_boundary,start_of_listing,11,China and South Sea Bank,2728,Hong-List!2728
+SHHL:2728:1941,SHHL:2728,SHHL:2728,1941,directory_boundary,end_of_listing,11,China and South Sea Bank,2728,Hong-List!2728
+SHHL:2760:1933,SHHL:2760,SHHL:2760,1933,directory_boundary,start_of_listing,11,China Banking Corporation,2760,Hong-List!2760
+SHHL:2760:1939,SHHL:2760,SHHL:2760,1939,directory_boundary,end_of_listing,11,China Banking Corporation,2760,Hong-List!2760
+SHHL:2761:1932,SHHL:2761,SHHL:2761,1932,directory_boundary,start_of_listing,11,China Banking Corporation,2761,Hong-List!2761
+SHHL:2761:1941,SHHL:2761,SHHL:2761,1941,directory_boundary,end_of_listing,11,China Banking Corporation,2761,Hong-List!2761
+SHHL:2762:1932,SHHL:2762,SHHL:2762,1932,directory_boundary,start_of_listing,10,China Baptist Book Store,2762,Hong-List!2762
+SHHL:2762:1939,SHHL:2762,SHHL:2762,1939,directory_boundary,end_of_listing,10,China Baptist Book Store,2762,Hong-List!2762
+SHHL:2875:1933,SHHL:2875,SHHL:2875,1933,directory_boundary,start_of_listing,11,China Development Bank,2875,Hong-List!2875
+SHHL:2875:1941,SHHL:2875,SHHL:2875,1941,directory_boundary,end_of_listing,11,China Development Bank,2875,Hong-List!2875
+SHHL:2941:1906,SHHL:2941,SHHL:2941,1906,directory_boundary,end_of_listing,11,China Export-Import and Bank Company,2941,Hong-List!2941
+SHHL:2942:1930,SHHL:2942,SHHL:2942,1930,directory_boundary,start_of_listing,11,China Export-Import and Bank Company,2942,Hong-List!2942
+SHHL:2942:1941,SHHL:2942,SHHL:2942,1941,directory_boundary,end_of_listing,11,China Export-Import and Bank Company,2942,Hong-List!2942
+SHHL:2976:1920,SHHL:2976,SHHL:2976,1920,directory_boundary,start_of_listing,15,China Garage Company,2976,Hong-List!2976
+SHHL:2976:1921,SHHL:2976,SHHL:2976,1921,directory_boundary,end_of_listing,15,China Garage Company,2976,Hong-List!2976
+SHHL:2977:1922,SHHL:2977,SHHL:2977,1922,directory_boundary,start_of_listing,15,China Garage Company,2977,Hong-List!2977
+SHHL:2977:1924,SHHL:2977,SHHL:2977,1924,directory_boundary,end_of_listing,15,China Garage Company,2977,Hong-List!2977
+SHHL:2978:1929,SHHL:2978,SHHL:2978,1929,directory_boundary,start_of_listing,15,China Garage Company,2978,Hong-List!2978
+SHHL:2978:1931,SHHL:2978,SHHL:2978,1931,directory_boundary,end_of_listing,15,China Garage Company,2978,Hong-List!2978
+SHHL:3307:1930,SHHL:3307,SHHL:3307,1930,directory_boundary,start_of_listing,11,China State Bank,3307,Hong-List!3307
+SHHL:3307:1932,SHHL:3307,SHHL:3307,1932,directory_boundary,end_of_listing,11,China State Bank,3307,Hong-List!3307
+SHHL:3308:1933,SHHL:3308,SHHL:3308,1933,directory_boundary,start_of_listing,11,China State Bank,3308,Hong-List!3308
+SHHL:3308:1941,SHHL:3308,SHHL:3308,1941,directory_boundary,end_of_listing,11,China State Bank,3308,Hong-List!3308
+SHHL:3546:1922,SHHL:3546,SHHL:3546,1922,directory_boundary,start_of_listing,11,Chinese Industrial Bank,3546,Hong-List!3546
+SHHL:3546:1941,SHHL:3546,SHHL:3546,1941,directory_boundary,end_of_listing,11,Chinese Industrial Bank,3546,Hong-List!3546
+SHHL:3554:1923,SHHL:3554,SHHL:3554,1923,directory_boundary,start_of_listing,11,Chinese Merchants Bank,3554,Hong-List!3554
+SHHL:3554:1924,SHHL:3554,SHHL:3554,1924,directory_boundary,end_of_listing,11,Chinese Merchants Bank,3554,Hong-List!3554
+SHHL:3588:1909,SHHL:3588,SHHL:3588,1909,directory_boundary,end_of_listing,10,Chinese Scientific Book Depot,3588,Hong-List!3588
+SHHL:3606:1922,SHHL:3606,SHHL:3606,1922,directory_boundary,start_of_listing,11,Chinese-American Bank of Commerce,3606,Hong-List!3606
+SHHL:3606:1929,SHHL:3606,SHHL:3606,1929,directory_boundary,end_of_listing,11,Chinese-American Bank of Commerce,3606,Hong-List!3606
+SHHL:3679:1919,SHHL:3679,SHHL:3679,1919,directory_boundary,single_year_listing,11,Ching Yick Bank,3679,Hong-List!3679
+SHHL:3772:1938,SHHL:3772,SHHL:3772,1938,directory_boundary,single_year_listing,11,Chu Hsin Chen Bank,3772,Hong-List!3772
+SHHL:3822:1918,SHHL:3822,SHHL:3822,1918,directory_boundary,start_of_listing,11,Chung Foo Union Bank,3822,Hong-List!3822
+SHHL:3822:1941,SHHL:3822,SHHL:3822,1941,directory_boundary,end_of_listing,11,Chung Foo Union Bank,3822,Hong-List!3822
+SHHL:3834:1923,SHHL:3834,SHHL:3834,1923,directory_boundary,start_of_listing,11,"Chung Hwa Commercial and Savings Bank, Company",3834,Hong-List!3834
+SHHL:3834:1941,SHHL:3834,SHHL:3834,1941,directory_boundary,end_of_listing,11,"Chung Hwa Commercial and Savings Bank, Company",3834,Hong-List!3834
+SHHL:3851:1933,SHHL:3851,SHHL:3851,1933,directory_boundary,start_of_listing,11,Chung Wai Bank,3851,Hong-List!3851
+SHHL:3851:1941,SHHL:3851,SHHL:3851,1941,directory_boundary,end_of_listing,11,Chung Wai Bank,3851,Hong-List!3851
+SHHL:3854:1935,SHHL:3854,SHHL:3854,1935,directory_boundary,start_of_listing,11,Chung Woo Commercial and Saving Bank,3854,Hong-List!3854
+SHHL:3854:1941,SHHL:3854,SHHL:3854,1941,directory_boundary,end_of_listing,11,Chung Woo Commercial and Saving Bank,3854,Hong-List!3854
+SHHL:3888:1926,SHHL:3888,SHHL:3888,1926,directory_boundary,start_of_listing,14,Ciro's Hotel,3888,Hong-List!3888
+SHHL:3888:1928,SHHL:3888,SHHL:3888,1928,directory_boundary,end_of_listing,14,Ciro's Hotel,3888,Hong-List!3888
+SHHL:3891:1936,SHHL:3891,SHHL:3891,1936,directory_boundary,start_of_listing,11,City Bank of Greater Shanghai,3891,Hong-List!3891
+SHHL:3891:1938,SHHL:3891,SHHL:3891,1938,directory_boundary,end_of_listing,11,City Bank of Greater Shanghai,3891,Hong-List!3891
+SHHL:3892:1922,SHHL:3892,SHHL:3892,1922,directory_boundary,start_of_listing,11,City Bank of Shanghai,3892,Hong-List!3892
+SHHL:3892:1925,SHHL:3892,SHHL:3892,1925,directory_boundary,end_of_listing,11,City Bank of Shanghai,3892,Hong-List!3892
+SHHL:4080:1903,SHHL:4080,SHHL:4080,1903,directory_boundary,start_of_listing,10,"Commercial Press, Book Depot",4080,Hong-List!4080
+SHHL:4080:1914,SHHL:4080,SHHL:4080,1914,directory_boundary,end_of_listing,10,"Commercial Press, Book Depot",4080,Hong-List!4080
+SHHL:4081:1911,SHHL:4081,SHHL:4081,1911,directory_boundary,start_of_listing,10,"Commercial Press, Book Depot",4081,Hong-List!4081
+SHHL:4081:1912,SHHL:4081,SHHL:4081,1912,directory_boundary,end_of_listing,10,"Commercial Press, Book Depot",4081,Hong-List!4081
+SHHL:4197:1933,SHHL:4197,SHHL:4197,1933,directory_boundary,start_of_listing,11,Continental Bank Savings and Trust Departments,4197,Hong-List!4197
+SHHL:4197:1935,SHHL:4197,SHHL:4197,1935,directory_boundary,end_of_listing,11,Continental Bank Savings and Trust Departments,4197,Hong-List!4197
+SHHL:4208:1939,SHHL:4208,SHHL:4208,1939,directory_boundary,start_of_listing,9,Continental Dispensary Company,4208,Hong-List!4208
+SHHL:4208:1941,SHHL:4208,SHHL:4208,1941,directory_boundary,end_of_listing,9,Continental Dispensary Company,4208,Hong-List!4208
+SHHL:4399:1930,SHHL:4399,SHHL:4399,1930,directory_boundary,start_of_listing,14,Crystal Hotel,4399,Hong-List!4399
+SHHL:4399:1934,SHHL:4399,SHHL:4399,1934,directory_boundary,end_of_listing,14,Crystal Hotel,4399,Hong-List!4399
+SHHL:4502:1929,SHHL:4502,SHHL:4502,1929,directory_boundary,start_of_listing,15,Dah Tah Garage,4502,Hong-List!4502
+SHHL:4502:1932,SHHL:4502,SHHL:4502,1932,directory_boundary,end_of_listing,15,Dah Tah Garage,4502,Hong-List!4502
+SHHL:4698:1932,SHHL:4698,SHHL:4698,1932,directory_boundary,start_of_listing,2,Del Monte Café,4698,Hong-List!4698
+SHHL:4698:1941,SHHL:4698,SHHL:4698,1941,directory_boundary,end_of_listing,2,Del Monte Café,4698,Hong-List!4698
+SHHL:4767:1918,SHHL:4767,SHHL:4767,1918,directory_boundary,end_of_listing,11,Deutsch-Asiatische Bank,4767,Hong-List!4767
+SHHL:4822:1938,SHHL:4822,SHHL:4822,1938,directory_boundary,start_of_listing,11,Discount Savings Bank,4822,Hong-List!4822
+SHHL:4822:1940,SHHL:4822,SHHL:4822,1940,directory_boundary,end_of_listing,11,Discount Savings Bank,4822,Hong-List!4822
+SHHL:4874:1937,SHHL:4874,SHHL:4874,1937,directory_boundary,single_year_listing,15,Dollar Garage,4874,Hong-List!4874
+SHHL:5155:1918,SHHL:5155,SHHL:5155,1918,directory_boundary,start_of_listing,15,Eastern Garage,5155,Hong-List!5155
+SHHL:5155:1929,SHHL:5155,SHHL:5155,1929,directory_boundary,end_of_listing,15,Eastern Garage,5155,Hong-List!5155
+SHHL:5165:1937,SHHL:5165,SHHL:5165,1937,directory_boundary,single_year_listing,9,Eastern Pharmacy,5165,Hong-List!5165
+SHHL:5229:1923,SHHL:5229,SHHL:5229,1923,directory_boundary,start_of_listing,2,Eddie Café,5229,Hong-List!5229
+SHHL:5229:1932,SHHL:5229,SHHL:5229,1932,directory_boundary,end_of_listing,2,Eddie Café,5229,Hong-List!5229
+SHHL:5230:1923,SHHL:5230,SHHL:5230,1923,directory_boundary,start_of_listing,2,"Eddie Café, C..Eddie Café",5230,Hong-List!5230
+SHHL:5230:1932,SHHL:5230,SHHL:5230,1932,directory_boundary,end_of_listing,2,"Eddie Café, C..Eddie Café",5230,Hong-List!5230
+SHHL:5330:1933,SHHL:5330,SHHL:5330,1933,directory_boundary,start_of_listing,1,"Elete Butchery Company or Elete Butchery Company and German Restaurant or Elete Butchery Company, and E or B or C German Restaurant",5330,Hong-List!5330
+SHHL:5330:1941,SHHL:5330,SHHL:5330,1941,directory_boundary,end_of_listing,1,"Elete Butchery Company or Elete Butchery Company and German Restaurant or Elete Butchery Company, and E or B or C German Restaurant",5330,Hong-List!5330
+SHHL:5383:1939,SHHL:5383,SHHL:5383,1939,directory_boundary,start_of_listing,2,Embassy Café,5383,Hong-List!5383
+SHHL:5383:1941,SHHL:5383,SHHL:5383,1941,directory_boundary,end_of_listing,2,Embassy Café,5383,Hong-List!5383
+SHHL:5398:1941,SHHL:5398,SHHL:5398,1941,directory_boundary,single_year_listing,9,Empire Pharmacy,5398,Hong-List!5398
+SHHL:5412:1930,SHHL:5412,SHHL:5412,1930,directory_boundary,start_of_listing,2,Empreza Brasileira de Café,5412,Hong-List!5412
+SHHL:5412:1931,SHHL:5412,SHHL:5412,1931,directory_boundary,end_of_listing,2,Empreza Brasileira de Café,5412,Hong-List!5412
+SHHL:5413:1932,SHHL:5413,SHHL:5413,1932,directory_boundary,start_of_listing,2,Empreza Brasileira de Café,5413,Hong-List!5413
+SHHL:5413:1936,SHHL:5413,SHHL:5413,1936,directory_boundary,end_of_listing,2,Empreza Brasileira de Café,5413,Hong-List!5413
+SHHL:5439:1926,SHHL:5439,SHHL:5439,1926,directory_boundary,start_of_listing,16,Engley's City Bar and Buffet,5439,Hong-List!5439
+SHHL:5439:1933,SHHL:5439,SHHL:5439,1933,directory_boundary,end_of_listing,16,Engley's City Bar and Buffet,5439,Hong-List!5439
+SHHL:5579:1920,SHHL:5579,SHHL:5579,1920,directory_boundary,start_of_listing,11,Exchange Bank of China,5579,Hong-List!5579
+SHHL:5579:1922,SHHL:5579,SHHL:5579,1922,directory_boundary,end_of_listing,11,Exchange Bank of China,5579,Hong-List!5579
+SHHL:5580:1923,SHHL:5580,SHHL:5580,1923,directory_boundary,start_of_listing,11,Exchange Bank of China,5580,Hong-List!5580
+SHHL:5580:1930,SHHL:5580,SHHL:5580,1930,directory_boundary,end_of_listing,11,Exchange Bank of China,5580,Hong-List!5580
+SHHL:5581:1931,SHHL:5581,SHHL:5581,1931,directory_boundary,start_of_listing,11,Exchange Bank of China,5581,Hong-List!5581
+SHHL:5581:1935,SHHL:5581,SHHL:5581,1935,directory_boundary,end_of_listing,11,Exchange Bank of China,5581,Hong-List!5581
+SHHL:5582:1936,SHHL:5582,SHHL:5582,1936,directory_boundary,single_year_listing,11,Exchange Bank of China,5582,Hong-List!5582
+SHHL:5660:1927,SHHL:5660,SHHL:5660,1927,directory_boundary,start_of_listing,11,Far Eastern Bank (Dalbank),5660,Hong-List!5660
+SHHL:5660:1929,SHHL:5660,SHHL:5660,1929,directory_boundary,end_of_listing,11,Far Eastern Bank (Dalbank),5660,Hong-List!5660
+SHHL:5661:1932,SHHL:5661,SHHL:5661,1932,directory_boundary,start_of_listing,11,Far Eastern Bank (Dalbank),5661,Hong-List!5661
+SHHL:5661:1934,SHHL:5661,SHHL:5661,1934,directory_boundary,end_of_listing,11,Far Eastern Bank (Dalbank),5661,Hong-List!5661
+SHHL:5662:1924,SHHL:5662,SHHL:5662,1924,directory_boundary,single_year_listing,11,"Far Eastern Bank of Harbin, Dalbank",5662,Hong-List!5662
+SHHL:5663:1925,SHHL:5663,SHHL:5663,1925,directory_boundary,single_year_listing,11,"Far Eastern Bank of Harbin, Dalbank",5663,Hong-List!5663
+SHHL:5664:1926,SHHL:5664,SHHL:5664,1926,directory_boundary,single_year_listing,11,"Far Eastern Bank of Harbin, Dalbank",5664,Hong-List!5664
+SHHL:5674:1916,SHHL:5674,SHHL:5674,1916,directory_boundary,single_year_listing,9,Far Eastern Dispensary,5674,Hong-List!5674
+SHHL:5685:1926,SHHL:5685,SHHL:5685,1926,directory_boundary,start_of_listing,15,Far Eastern Garage Company,5685,Hong-List!5685
+SHHL:5685:1929,SHHL:5685,SHHL:5685,1929,directory_boundary,end_of_listing,15,Far Eastern Garage Company,5685,Hong-List!5685
+SHHL:5686:1930,SHHL:5686,SHHL:5686,1930,directory_boundary,start_of_listing,15,Far Eastern Garage Company,5686,Hong-List!5686
+SHHL:5686:1932,SHHL:5686,SHHL:5686,1932,directory_boundary,end_of_listing,15,Far Eastern Garage Company,5686,Hong-List!5686
+SHHL:5687:1933,SHHL:5687,SHHL:5687,1933,directory_boundary,start_of_listing,15,Far Eastern Garage Company,5687,Hong-List!5687
+SHHL:5687:1934,SHHL:5687,SHHL:5687,1934,directory_boundary,end_of_listing,15,Far Eastern Garage Company,5687,Hong-List!5687
+SHHL:5761:1919,SHHL:5761,SHHL:5761,1919,directory_boundary,start_of_listing,15,Fei Lung Garage Company,5761,Hong-List!5761
+SHHL:5761:1922,SHHL:5761,SHHL:5761,1922,directory_boundary,end_of_listing,15,Fei Lung Garage Company,5761,Hong-List!5761
+SHHL:5762:1923,SHHL:5762,SHHL:5762,1923,directory_boundary,single_year_listing,15,Fei Lung Garage Company,5762,Hong-List!5762
+SHHL:5763:1924,SHHL:5763,SHHL:5763,1924,directory_boundary,start_of_listing,15,Fei Lung Garage Company,5763,Hong-List!5763
+SHHL:5763:1934,SHHL:5763,SHHL:5763,1934,directory_boundary,end_of_listing,15,Fei Lung Garage Company,5763,Hong-List!5763
+SHHL:5764:1935,SHHL:5764,SHHL:5764,1935,directory_boundary,single_year_listing,15,Fei Lung Garage Company,5764,Hong-List!5764
+SHHL:5815:1933,SHHL:5815,SHHL:5815,1933,directory_boundary,start_of_listing,11,Finance Banking Corporation,5815,Hong-List!5815
+SHHL:5815:1934,SHHL:5815,SHHL:5815,1934,directory_boundary,end_of_listing,11,Finance Banking Corporation,5815,Hong-List!5815
+SHHL:5816:1935,SHHL:5816,SHHL:5816,1935,directory_boundary,start_of_listing,11,Finance Banking Corporation,5816,Hong-List!5816
+SHHL:5816:1941,SHHL:5816,SHHL:5816,1941,directory_boundary,end_of_listing,11,Finance Banking Corporation,5816,Hong-List!5816
+SHHL:5879:1938,SHHL:5879,SHHL:5879,1938,directory_boundary,start_of_listing,10,Fleet's Book Store,5879,Hong-List!5879
+SHHL:5879:1941,SHHL:5879,SHHL:5879,1941,directory_boundary,end_of_listing,10,Fleet's Book Store,5879,Hong-List!5879
+SHHL:5897:1933,SHHL:5897,SHHL:5897,1933,directory_boundary,start_of_listing,9,Foch Pharmacy,5897,Hong-List!5897
+SHHL:5897:1941,SHHL:5897,SHHL:5897,1941,directory_boundary,end_of_listing,9,Foch Pharmacy,5897,Hong-List!5897
+SHHL:5949:1933,SHHL:5949,SHHL:5949,1933,directory_boundary,start_of_listing,11,Foo Yuen Bank,5949,Hong-List!5949
+SHHL:5949:1941,SHHL:5949,SHHL:5949,1941,directory_boundary,end_of_listing,11,Foo Yuen Bank,5949,Hong-List!5949
+SHHL:5985:1901,SHHL:5985,SHHL:5985,1901,directory_boundary,start_of_listing,9,Foreign and China Great Dispensary,5985,Hong-List!5985
+SHHL:5985:1905,SHHL:5985,SHHL:5985,1905,directory_boundary,end_of_listing,9,Foreign and China Great Dispensary,5985,Hong-List!5985
+SHHL:5986:1906,SHHL:5986,SHHL:5986,1906,directory_boundary,start_of_listing,9,Foreign and China Great Dispensary,5986,Hong-List!5986
+SHHL:5986:1908,SHHL:5986,SHHL:5986,1908,directory_boundary,end_of_listing,9,Foreign and China Great Dispensary,5986,Hong-List!5986
+SHHL:6059:1935,SHHL:6059,SHHL:6059,1935,directory_boundary,start_of_listing,5,French Bakery,6059,Hong-List!6059
+SHHL:6059:1936,SHHL:6059,SHHL:6059,1936,directory_boundary,end_of_listing,5,French Bakery,6059,Hong-List!6059
+SHHL:6060:1937,SHHL:6060,SHHL:6060,1937,directory_boundary,start_of_listing,5,French Bakery,6060,Hong-List!6060
+SHHL:6060:1938,SHHL:6060,SHHL:6060,1938,directory_boundary,end_of_listing,5,French Bakery,6060,Hong-List!6060
+SHHL:6061:1938,SHHL:6061,SHHL:6061,1938,directory_boundary,start_of_listing,10,French Book Shop,6061,Hong-List!6061
+SHHL:6061:1941,SHHL:6061,SHHL:6061,1941,directory_boundary,end_of_listing,10,French Book Shop,6061,Hong-List!6061
+SHHL:6203:1927,SHHL:6203,SHHL:6203,1927,directory_boundary,single_year_listing,15,Garage Anglo-Belge,6203,Hong-List!6203
+SHHL:6204:1929,SHHL:6204,SHHL:6204,1929,directory_boundary,start_of_listing,15,Garage Chenard and Walcker,6204,Hong-List!6204
+SHHL:6204:1930,SHHL:6204,SHHL:6204,1930,directory_boundary,end_of_listing,15,Garage Chenard and Walcker,6204,Hong-List!6204
+SHHL:6345:1925,SHHL:6345,SHHL:6345,1925,directory_boundary,start_of_listing,1,"German Butchery, Bar and Restaurant",6345,Hong-List!6345
+SHHL:6345:1934,SHHL:6345,SHHL:6345,1934,directory_boundary,end_of_listing,1,"German Butchery, Bar and Restaurant",6345,Hong-List!6345
+SHHL:6364:1932,SHHL:6364,SHHL:6364,1932,directory_boundary,start_of_listing,9,German Pharmacy,6364,Hong-List!6364
+SHHL:6364:1941,SHHL:6364,SHHL:6364,1941,directory_boundary,end_of_listing,9,German Pharmacy,6364,Hong-List!6364
+SHHL:6369:1933,SHHL:6369,SHHL:6369,1933,directory_boundary,start_of_listing,1,Germania Restaurant,6369,Hong-List!6369
+SHHL:6369:1941,SHHL:6369,SHHL:6369,1941,directory_boundary,end_of_listing,1,Germania Restaurant,6369,Hong-List!6369
+SHHL:6460:1918,SHHL:6460,SHHL:6460,1918,directory_boundary,start_of_listing,9,Globe Dispensary,6460,Hong-List!6460
+SHHL:6460:1919,SHHL:6460,SHHL:6460,1919,directory_boundary,end_of_listing,9,Globe Dispensary,6460,Hong-List!6460
+SHHL:6462:1908,SHHL:6462,SHHL:6462,1908,directory_boundary,start_of_listing,14,Globe Hotel,6462,Hong-List!6462
+SHHL:6462:1911,SHHL:6462,SHHL:6462,1911,directory_boundary,end_of_listing,14,Globe Hotel,6462,Hong-List!6462
+SHHL:6554:1931,SHHL:6554,SHHL:6554,1931,directory_boundary,start_of_listing,9,Gordon Pharmacy,6554,Hong-List!6554
+SHHL:6554:1932,SHHL:6554,SHHL:6554,1932,directory_boundary,end_of_listing,9,Gordon Pharmacy,6554,Hong-List!6554
+SHHL:6591:1921,SHHL:6591,SHHL:6591,1921,directory_boundary,start_of_listing,15,Grand Garage Francais,6591,Hong-List!6591
+SHHL:6591:1941,SHHL:6591,SHHL:6591,1941,directory_boundary,end_of_listing,15,Grand Garage Francais,6591,Hong-List!6591
+SHHL:6592:1914,SHHL:6592,SHHL:6592,1914,directory_boundary,start_of_listing,15,Grand Garage,6592,Hong-List!6592
+SHHL:6592:1915,SHHL:6592,SHHL:6592,1915,directory_boundary,end_of_listing,15,Grand Garage,6592,Hong-List!6592
+SHHL:6593:1908,SHHL:6593,SHHL:6593,1908,directory_boundary,start_of_listing,14,Grand Hotel,6593,Hong-List!6593
+SHHL:6593:1915,SHHL:6593,SHHL:6593,1915,directory_boundary,end_of_listing,14,Grand Hotel,6593,Hong-List!6593
+SHHL:6594:1918,SHHL:6594,SHHL:6594,1918,directory_boundary,start_of_listing,14,Grand Hotel Kalee,6594,Hong-List!6594
+SHHL:6594:1923,SHHL:6594,SHHL:6594,1923,directory_boundary,end_of_listing,14,Grand Hotel Kalee,6594,Hong-List!6594
+SHHL:6638:1906,SHHL:6638,SHHL:6638,1906,directory_boundary,end_of_listing,9,Great China Dispensary,6638,Hong-List!6638
+SHHL:6639:1908,SHHL:6639,SHHL:6639,1908,directory_boundary,start_of_listing,9,Great China Dispensary,6639,Hong-List!6639
+SHHL:6639:1928,SHHL:6639,SHHL:6639,1928,directory_boundary,end_of_listing,9,Great China Dispensary,6639,Hong-List!6639
+SHHL:6640:1929,SHHL:6640,SHHL:6640,1929,directory_boundary,start_of_listing,9,Great China Dispensary,6640,Hong-List!6640
+SHHL:6640:1930,SHHL:6640,SHHL:6640,1930,directory_boundary,end_of_listing,9,Great China Dispensary,6640,Hong-List!6640
+SHHL:6641:1931,SHHL:6641,SHHL:6641,1931,directory_boundary,start_of_listing,9,Great China Dispensary,6641,Hong-List!6641
+SHHL:6641:1941,SHHL:6641,SHHL:6641,1941,directory_boundary,end_of_listing,9,Great China Dispensary,6641,Hong-List!6641
+SHHL:6657:1925,SHHL:6657,SHHL:6657,1925,directory_boundary,start_of_listing,11,Great Eastern Bank,6657,Hong-List!6657
+SHHL:6657:1926,SHHL:6657,SHHL:6657,1926,directory_boundary,end_of_listing,11,Great Eastern Bank,6657,Hong-List!6657
+SHHL:6658:1927,SHHL:6658,SHHL:6658,1927,directory_boundary,single_year_listing,11,Great Eastern Bank,6658,Hong-List!6658
+SHHL:6660:1906,SHHL:6660,SHHL:6660,1906,directory_boundary,start_of_listing,9,Great Eastern Dispensary,6660,Hong-List!6660
+SHHL:6660:1926,SHHL:6660,SHHL:6660,1926,directory_boundary,end_of_listing,9,Great Eastern Dispensary,6660,Hong-List!6660
+SHHL:6661:1927,SHHL:6661,SHHL:6661,1927,directory_boundary,start_of_listing,9,Great Eastern Dispensary,6661,Hong-List!6661
+SHHL:6661:1941,SHHL:6661,SHHL:6661,1941,directory_boundary,end_of_listing,9,Great Eastern Dispensary,6661,Hong-List!6661
+SHHL:6662:1934,SHHL:6662,SHHL:6662,1934,directory_boundary,start_of_listing,9,Great Eastern Dispensary,6662,Hong-List!6662
+SHHL:6662:1941,SHHL:6662,SHHL:6662,1941,directory_boundary,end_of_listing,9,Great Eastern Dispensary,6662,Hong-List!6662
+SHHL:6675:1911,SHHL:6675,SHHL:6675,1911,directory_boundary,start_of_listing,9,Great Northern Dispensary,6675,Hong-List!6675
+SHHL:6675:1913,SHHL:6675,SHHL:6675,1913,directory_boundary,end_of_listing,9,Great Northern Dispensary,6675,Hong-List!6675
+SHHL:6676:1923,SHHL:6676,SHHL:6676,1923,directory_boundary,start_of_listing,15,Great Northern Garage Company,6676,Hong-List!6676
+SHHL:6676:1925,SHHL:6676,SHHL:6676,1925,directory_boundary,end_of_listing,15,Great Northern Garage Company,6676,Hong-List!6676
+SHHL:6689:1918,SHHL:6689,SHHL:6689,1918,directory_boundary,start_of_listing,9,Great Union Dispensary,6689,Hong-List!6689
+SHHL:6689:1919,SHHL:6689,SHHL:6689,1919,directory_boundary,end_of_listing,9,Great Union Dispensary,6689,Hong-List!6689
+SHHL:6690:1920,SHHL:6690,SHHL:6690,1920,directory_boundary,start_of_listing,9,Great Union Dispensary,6690,Hong-List!6690
+SHHL:6690:1921,SHHL:6690,SHHL:6690,1921,directory_boundary,end_of_listing,9,Great Union Dispensary,6690,Hong-List!6690
+SHHL:6691:1926,SHHL:6691,SHHL:6691,1926,directory_boundary,start_of_listing,15,Great Western Garage,6691,Hong-List!6691
+SHHL:6691:1927,SHHL:6691,SHHL:6691,1927,directory_boundary,end_of_listing,15,Great Western Garage,6691,Hong-List!6691
+SHHL:6849:1901,SHHL:6849,SHHL:6849,1901,directory_boundary,end_of_listing,12,Hair Dressing Saloon,6849,Hong-List!6849
+SHHL:6958:1937,SHHL:6958,SHHL:6958,1937,directory_boundary,start_of_listing,11,Hankow Bank,6958,Hong-List!6958
+SHHL:6958:1941,SHHL:6958,SHHL:6958,1941,directory_boundary,end_of_listing,11,Hankow Bank,6958,Hong-List!6958
+SHHL:6959:1938,SHHL:6959,SHHL:6959,1938,directory_boundary,start_of_listing,11,Hankow Bank,6959,Hong-List!6959
+SHHL:6959:1941,SHHL:6959,SHHL:6959,1941,directory_boundary,end_of_listing,11,Hankow Bank,6959,Hong-List!6959
+SHHL:6960:1940,SHHL:6960,SHHL:6960,1940,directory_boundary,single_year_listing,11,Hankow Bank,6960,Hong-List!6960
+SHHL:7140:1927,SHHL:7140,SHHL:7140,1927,directory_boundary,start_of_listing,1,Hazel Lunch Restaurant Hazel Lunch and Ice Cream Shop,7140,Hong-List!7140
+SHHL:7140:1933,SHHL:7140,SHHL:7140,1933,directory_boundary,end_of_listing,1,Hazel Lunch Restaurant Hazel Lunch and Ice Cream Shop,7140,Hong-List!7140
+SHHL:7329:1927,SHHL:7329,SHHL:7329,1927,directory_boundary,start_of_listing,11,HimTai Exchange Bank,7329,Hong-List!7329
+SHHL:7329:1937,SHHL:7329,SHHL:7329,1937,directory_boundary,end_of_listing,11,HimTai Exchange Bank,7329,Hong-List!7329
+SHHL:7363:1928,SHHL:7363,SHHL:7363,1928,directory_boundary,start_of_listing,11,Ho Hong Bank,7363,Hong-List!7363
+SHHL:7363:1932,SHHL:7363,SHHL:7363,1932,directory_boundary,end_of_listing,11,Ho Hong Bank,7363,Hong-List!7363
+SHHL:7446:1930,SHHL:7446,SHHL:7446,1930,directory_boundary,start_of_listing,5,Homeloaf Bakery,7446,Hong-List!7446
+SHHL:7446:1932,SHHL:7446,SHHL:7446,1932,directory_boundary,end_of_listing,5,Homeloaf Bakery,7446,Hong-List!7446
+SHHL:7447:1934,SHHL:7447,SHHL:7447,1934,directory_boundary,single_year_listing,5,Homeloaf Bakery,7447,Hong-List!7447
+SHHL:7484:1941,SHHL:7484,SHHL:7484,1941,directory_boundary,end_of_listing,11,Hongkong and Shanghai Banking Corporation,7484,Hong-List!7484
+SHHL:7485:1911,SHHL:7485,SHHL:7485,1911,directory_boundary,start_of_listing,11,Hongkong and Shanghai Banking Corporation,7485,Hong-List!7485
+SHHL:7485:1938,SHHL:7485,SHHL:7485,1938,directory_boundary,end_of_listing,11,Hongkong and Shanghai Banking Corporation,7485,Hong-List!7485
+SHHL:7486:1921,SHHL:7486,SHHL:7486,1921,directory_boundary,start_of_listing,11,Hongkong and Shanghai Banking Corporation,7486,Hong-List!7486
+SHHL:7486:1923,SHHL:7486,SHHL:7486,1923,directory_boundary,end_of_listing,11,Hongkong and Shanghai Banking Corporation,7486,Hong-List!7486
+SHHL:7487:1932,SHHL:7487,SHHL:7487,1932,directory_boundary,single_year_listing,11,Hongkong and Shanghai Banking Corporation,7487,Hong-List!7487
+SHHL:7488:1933,SHHL:7488,SHHL:7488,1933,directory_boundary,start_of_listing,14,Hongkong and Shanghai Hotels,7488,Hong-List!7488
+SHHL:7488:1937,SHHL:7488,SHHL:7488,1937,directory_boundary,end_of_listing,14,Hongkong and Shanghai Hotels,7488,Hong-List!7488
+SHHL:7489:1925,SHHL:7489,SHHL:7489,1925,directory_boundary,start_of_listing,14,Hongkong and Shanghai Hotels,7489,Hong-List!7489
+SHHL:7489:1932,SHHL:7489,SHHL:7489,1932,directory_boundary,end_of_listing,14,Hongkong and Shanghai Hotels,7489,Hong-List!7489
+SHHL:7490:1938,SHHL:7490,SHHL:7490,1938,directory_boundary,start_of_listing,14,Hongkong and Shanghai Hotels,7490,Hong-List!7490
+SHHL:7490:1941,SHHL:7490,SHHL:7490,1941,directory_boundary,end_of_listing,14,Hongkong and Shanghai Hotels,7490,Hong-List!7490
+SHHL:7501:1911,SHHL:7501,SHHL:7501,1911,directory_boundary,start_of_listing,5,Hongkong-Shanghai Bakery,7501,Hong-List!7501
+SHHL:7501:1915,SHHL:7501,SHHL:7501,1915,directory_boundary,end_of_listing,5,Hongkong-Shanghai Bakery,7501,Hong-List!7501
+SHHL:7573:1923,SHHL:7573,SHHL:7573,1923,directory_boundary,start_of_listing,14,Hotel Continental,7573,Hong-List!7573
+SHHL:7573:1925,SHHL:7573,SHHL:7573,1925,directory_boundary,end_of_listing,14,Hotel Continental,7573,Hong-List!7573
+SHHL:7574:1921,SHHL:7574,SHHL:7574,1921,directory_boundary,end_of_listing,14,Hotel des Colonies Hotel de France,7574,Hong-List!7574
+SHHL:7575:1924,SHHL:7575,SHHL:7575,1924,directory_boundary,start_of_listing,14,Hotel des Colonies Hotel de France,7575,Hong-List!7575
+SHHL:7575:1934,SHHL:7575,SHHL:7575,1934,directory_boundary,end_of_listing,14,Hotel des Colonies Hotel de France,7575,Hong-List!7575
+SHHL:7576:1902,SHHL:7576,SHHL:7576,1902,directory_boundary,start_of_listing,14,Hotel Metropole Company,7576,Hong-List!7576
+SHHL:7576:1906,SHHL:7576,SHHL:7576,1906,directory_boundary,end_of_listing,14,Hotel Metropole Company,7576,Hong-List!7576
+SHHL:7577:1940,SHHL:7577,SHHL:7577,1940,directory_boundary,start_of_listing,14,Hotel Pacific,7577,Hong-List!7577
+SHHL:7577:1941,SHHL:7577,SHHL:7577,1941,directory_boundary,end_of_listing,14,Hotel Pacific,7577,Hong-List!7577
+SHHL:7578:1926,SHHL:7578,SHHL:7578,1926,directory_boundary,start_of_listing,14,Hotel Plaza,7578,Hong-List!7578
+SHHL:7578:1936,SHHL:7578,SHHL:7578,1936,directory_boundary,end_of_listing,14,Hotel Plaza,7578,Hong-List!7578
+SHHL:7579:1933,SHHL:7579,SHHL:7579,1933,directory_boundary,start_of_listing,14,Hotel Victor and Italian Restaurant,7579,Hong-List!7579
+SHHL:7579:1934,SHHL:7579,SHHL:7579,1934,directory_boundary,end_of_listing,14,Hotel Victor and Italian Restaurant,7579,Hong-List!7579
+SHHL:7615:1911,SHHL:7615,SHHL:7615,1911,directory_boundary,start_of_listing,14,Hoyokan Hotel,7615,Hong-List!7615
+SHHL:7615:1913,SHHL:7615,SHHL:7615,1913,directory_boundary,end_of_listing,14,Hoyokan Hotel,7615,Hong-List!7615
+SHHL:7616:1927,SHHL:7616,SHHL:7616,1927,directory_boundary,single_year_listing,14,Hoyokan Hotel,7616,Hong-List!7616
+SHHL:7675:1918,SHHL:7675,SHHL:7675,1918,directory_boundary,start_of_listing,15,Hudford Garage,7675,Hong-List!7675
+SHHL:7675:1921,SHHL:7675,SHHL:7675,1921,directory_boundary,end_of_listing,15,Hudford Garage,7675,Hong-List!7675
+SHHL:7741:1938,SHHL:7741,SHHL:7741,1938,directory_boundary,start_of_listing,11,Hung Mow Exchange Bank,7741,Hong-List!7741
+SHHL:7741:1941,SHHL:7741,SHHL:7741,1941,directory_boundary,end_of_listing,11,Hung Mow Exchange Bank,7741,Hong-List!7741
+SHHL:7826:1922,SHHL:7826,SHHL:7826,1922,directory_boundary,single_year_listing,11,Hwa Foong Bank,7826,Hong-List!7826
+SHHL:7842:1934,SHHL:7842,SHHL:7842,1934,directory_boundary,start_of_listing,11,Hwa Yih Bank,7842,Hong-List!7842
+SHHL:7842:1936,SHHL:7842,SHHL:7842,1936,directory_boundary,end_of_listing,11,Hwa Yih Bank,7842,Hong-List!7842
+SHHL:7906:1912,SHHL:7906,SHHL:7906,1912,directory_boundary,end_of_listing,11,Imperial Bank of China,7906,Hong-List!7906
+SHHL:7942:1922,SHHL:7942,SHHL:7942,1922,directory_boundary,start_of_listing,11,Industrial and Commercial Bank,7942,Hong-List!7942
+SHHL:7942:1926,SHHL:7942,SHHL:7942,1926,directory_boundary,end_of_listing,11,Industrial and Commercial Bank,7942,Hong-List!7942
+SHHL:7943:1927,SHHL:7943,SHHL:7943,1927,directory_boundary,start_of_listing,11,Industrial and Commercial Bank,7943,Hong-List!7943
+SHHL:7943:1930,SHHL:7943,SHHL:7943,1930,directory_boundary,end_of_listing,11,Industrial and Commercial Bank,7943,Hong-List!7943
+SHHL:7944:1931,SHHL:7944,SHHL:7944,1931,directory_boundary,single_year_listing,11,Industrial and Commercial Bank,7944,Hong-List!7944
+SHHL:7948:1933,SHHL:7948,SHHL:7948,1933,directory_boundary,start_of_listing,11,Industrial Bank of China,7948,Hong-List!7948
+SHHL:7948:1935,SHHL:7948,SHHL:7948,1935,directory_boundary,end_of_listing,11,Industrial Bank of China,7948,Hong-List!7948
+SHHL:8001:1918,SHHL:8001,SHHL:8001,1918,directory_boundary,start_of_listing,5,International Bakery,8001,Hong-List!8001
+SHHL:8001:1925,SHHL:8001,SHHL:8001,1925,directory_boundary,end_of_listing,5,International Bakery,8001,Hong-List!8001
+SHHL:8002:1903,SHHL:8002,SHHL:8002,1903,directory_boundary,start_of_listing,11,International Banking Corporation,8002,Hong-List!8002
+SHHL:8002:1906,SHHL:8002,SHHL:8002,1906,directory_boundary,end_of_listing,11,International Banking Corporation,8002,Hong-List!8002
+SHHL:8003:1908,SHHL:8003,SHHL:8003,1908,directory_boundary,start_of_listing,11,International Banking Corporation,8003,Hong-List!8003
+SHHL:8003:1926,SHHL:8003,SHHL:8003,1926,directory_boundary,end_of_listing,11,International Banking Corporation,8003,Hong-List!8003
+SHHL:8009:1931,SHHL:8009,SHHL:8009,1931,directory_boundary,start_of_listing,10,International Booksellers,8009,Hong-List!8009
+SHHL:8009:1941,SHHL:8009,SHHL:8009,1941,directory_boundary,end_of_listing,10,International Booksellers,8009,Hong-List!8009
+SHHL:8028:1912,SHHL:8028,SHHL:8028,1912,directory_boundary,single_year_listing,9,International Dispensary,8028,Hong-List!8028
+SHHL:8029:1909,SHHL:8029,SHHL:8029,1909,directory_boundary,start_of_listing,9,International Dispensary,8029,Hong-List!8029
+SHHL:8029:1921,SHHL:8029,SHHL:8029,1921,directory_boundary,end_of_listing,9,International Dispensary,8029,Hong-List!8029
+SHHL:8030:1921,SHHL:8030,SHHL:8030,1921,directory_boundary,single_year_listing,9,International Dispensary,8030,Hong-List!8030
+SHHL:8031:1923,SHHL:8031,SHHL:8031,1923,directory_boundary,start_of_listing,9,International Dispensary,8031,Hong-List!8031
+SHHL:8031:1932,SHHL:8031,SHHL:8031,1932,directory_boundary,end_of_listing,9,International Dispensary,8031,Hong-List!8031
+SHHL:8032:1922,SHHL:8032,SHHL:8032,1922,directory_boundary,start_of_listing,9,International Dispensary,8032,Hong-List!8032
+SHHL:8032:1941,SHHL:8032,SHHL:8032,1941,directory_boundary,end_of_listing,9,International Dispensary,8032,Hong-List!8032
+SHHL:8033:1922,SHHL:8033,SHHL:8033,1922,directory_boundary,single_year_listing,9,International Dispensary Company,8033,Hong-List!8033
+SHHL:8182:1925,SHHL:8182,SHHL:8182,1925,directory_boundary,start_of_listing,11,Italian Bank for China,8182,Hong-List!8182
+SHHL:8182:1941,SHHL:8182,SHHL:8182,1941,directory_boundary,end_of_listing,11,Italian Bank for China,8182,Hong-List!8182
+SHHL:8247:1924,SHHL:8247,SHHL:8247,1924,directory_boundary,single_year_listing,15,Jack's Garage,8247,Hong-List!8247
+SHHL:8315:1904,SHHL:8315,SHHL:8315,1904,directory_boundary,single_year_listing,9,Japanese and Chinese Dispensary,8315,Hong-List!8315
+SHHL:8337:1918,SHHL:8337,SHHL:8337,1918,directory_boundary,start_of_listing,9,Japanese Pharmacy,8337,Hong-List!8337
+SHHL:8337:1920,SHHL:8337,SHHL:8337,1920,directory_boundary,end_of_listing,9,Japanese Pharmacy,8337,Hong-List!8337
+SHHL:8416:1930,SHHL:8416,SHHL:8416,1930,directory_boundary,start_of_listing,1,Jimmy's Restaurant,8416,Hong-List!8416
+SHHL:8416:1934,SHHL:8416,SHHL:8416,1934,directory_boundary,end_of_listing,1,Jimmy's Restaurant,8416,Hong-List!8416
+SHHL:8433:1925,SHHL:8433,SHHL:8433,1925,directory_boundary,start_of_listing,15,Johnson Garage,8433,Hong-List!8433
+SHHL:8433:1937,SHHL:8433,SHHL:8433,1937,directory_boundary,end_of_listing,15,Johnson Garage,8433,Hong-List!8433
+SHHL:8434:1928,SHHL:8434,SHHL:8434,1928,directory_boundary,single_year_listing,15,Johnson Garage,8434,Hong-List!8434
+SHHL:8435:1930,SHHL:8435,SHHL:8435,1930,directory_boundary,start_of_listing,15,Johnson Garage,8435,Hong-List!8435
+SHHL:8435:1937,SHHL:8435,SHHL:8435,1937,directory_boundary,end_of_listing,15,Johnson Garage,8435,Hong-List!8435
+SHHL:8436:1931,SHHL:8436,SHHL:8436,1931,directory_boundary,single_year_listing,15,Johnson Garage,8436,Hong-List!8436
+SHHL:8437:1931,SHHL:8437,SHHL:8437,1931,directory_boundary,single_year_listing,15,Johnson Garage,8437,Hong-List!8437
+SHHL:8438:1932,SHHL:8438,SHHL:8438,1932,directory_boundary,start_of_listing,15,Johnson Garage,8438,Hong-List!8438
+SHHL:8438:1937,SHHL:8438,SHHL:8438,1937,directory_boundary,end_of_listing,15,Johnson Garage,8438,Hong-List!8438
+SHHL:8439:1932,SHHL:8439,SHHL:8439,1932,directory_boundary,single_year_listing,15,Johnson Garage,8439,Hong-List!8439
+SHHL:8440:1932,SHHL:8440,SHHL:8440,1932,directory_boundary,start_of_listing,15,Johnson Garage,8440,Hong-List!8440
+SHHL:8440:1937,SHHL:8440,SHHL:8440,1937,directory_boundary,end_of_listing,15,Johnson Garage,8440,Hong-List!8440
+SHHL:8441:1933,SHHL:8441,SHHL:8441,1933,directory_boundary,single_year_listing,15,Johnson Garage,8441,Hong-List!8441
+SHHL:8442:1933,SHHL:8442,SHHL:8442,1933,directory_boundary,start_of_listing,15,Johnson Garage,8442,Hong-List!8442
+SHHL:8442:1934,SHHL:8442,SHHL:8442,1934,directory_boundary,end_of_listing,15,Johnson Garage,8442,Hong-List!8442
+SHHL:8443:1933,SHHL:8443,SHHL:8443,1933,directory_boundary,start_of_listing,15,Johnson Garage,8443,Hong-List!8443
+SHHL:8443:1934,SHHL:8443,SHHL:8443,1934,directory_boundary,end_of_listing,15,Johnson Garage,8443,Hong-List!8443
+SHHL:8444:1933,SHHL:8444,SHHL:8444,1933,directory_boundary,start_of_listing,15,Johnson Garage,8444,Hong-List!8444
+SHHL:8444:1941,SHHL:8444,SHHL:8444,1941,directory_boundary,end_of_listing,15,Johnson Garage,8444,Hong-List!8444
+SHHL:8531:1919,SHHL:8531,SHHL:8531,1919,directory_boundary,single_year_listing,15,K.T.C. Garage,8531,Hong-List!8531
+SHHL:8534:1933,SHHL:8534,SHHL:8534,1933,directory_boundary,start_of_listing,11,Ka Wah Savings Bank,8534,Hong-List!8534
+SHHL:8534:1935,SHHL:8534,SHHL:8534,1935,directory_boundary,end_of_listing,11,Ka Wah Savings Bank,8534,Hong-List!8534
+SHHL:8572:1906,SHHL:8572,SHHL:8572,1906,directory_boundary,start_of_listing,14,Kalee Hotel,8572,Hong-List!8572
+SHHL:8572:1926,SHHL:8572,SHHL:8572,1926,directory_boundary,end_of_listing,14,Kalee Hotel,8572,Hong-List!8572
+SHHL:8625:1926,SHHL:8625,SHHL:8625,1926,directory_boundary,start_of_listing,9,Kasamatsu Dispensary,8625,Hong-List!8625
+SHHL:8625:1941,SHHL:8625,SHHL:8625,1941,directory_boundary,end_of_listing,9,Kasamatsu Dispensary,8625,Hong-List!8625
+SHHL:8626:1940,SHHL:8626,SHHL:8626,1940,directory_boundary,start_of_listing,9,Kasamatsu Dispensary,8626,Hong-List!8626
+SHHL:8626:1941,SHHL:8626,SHHL:8626,1941,directory_boundary,end_of_listing,9,Kasamatsu Dispensary,8626,Hong-List!8626
+SHHL:8773:1931,SHHL:8773,SHHL:8773,1931,directory_boundary,start_of_listing,11,Kiangsu Bank,8773,Hong-List!8773
+SHHL:8773:1939,SHHL:8773,SHHL:8773,1939,directory_boundary,end_of_listing,11,Kiangsu Bank,8773,Hong-List!8773
+SHHL:8774:1940,SHHL:8774,SHHL:8774,1940,directory_boundary,start_of_listing,11,Kiangsu Bank,8774,Hong-List!8774
+SHHL:8774:1941,SHHL:8774,SHHL:8774,1941,directory_boundary,end_of_listing,11,Kiangsu Bank,8774,Hong-List!8774
+SHHL:8779:1937,SHHL:8779,SHHL:8779,1937,directory_boundary,start_of_listing,11,Kiangsu Farmers' Bank,8779,Hong-List!8779
+SHHL:8779:1938,SHHL:8779,SHHL:8779,1938,directory_boundary,end_of_listing,11,Kiangsu Farmers' Bank,8779,Hong-List!8779
+SHHL:8780:1940,SHHL:8780,SHHL:8780,1940,directory_boundary,start_of_listing,11,Kiangsu Farmers' Bank,8780,Hong-List!8780
+SHHL:8780:1941,SHHL:8780,SHHL:8780,1941,directory_boundary,end_of_listing,11,Kiangsu Farmers' Bank,8780,Hong-List!8780
+SHHL:8787:1932,SHHL:8787,SHHL:8787,1932,directory_boundary,start_of_listing,11,Kiangsu-Chekiang Commercial and Savings Bank,8787,Hong-List!8787
+SHHL:8787:1935,SHHL:8787,SHHL:8787,1935,directory_boundary,end_of_listing,11,Kiangsu-Chekiang Commercial and Savings Bank,8787,Hong-List!8787
+SHHL:8788:1936,SHHL:8788,SHHL:8788,1936,directory_boundary,start_of_listing,11,Kiangsu-Chekiang Commercial and Savings Bank,8788,Hong-List!8788
+SHHL:8788:1937,SHHL:8788,SHHL:8788,1937,directory_boundary,end_of_listing,11,Kiangsu-Chekiang Commercial and Savings Bank,8788,Hong-List!8788
+SHHL:8823:1923,SHHL:8823,SHHL:8823,1923,directory_boundary,start_of_listing,11,Kincheng Banking Corporation,8823,Hong-List!8823
+SHHL:8823:1924,SHHL:8823,SHHL:8823,1924,directory_boundary,end_of_listing,11,Kincheng Banking Corporation,8823,Hong-List!8823
+SHHL:8824:1936,SHHL:8824,SHHL:8824,1936,directory_boundary,start_of_listing,11,Kincheng Banking Corporation,8824,Hong-List!8824
+SHHL:8824:1941,SHHL:8824,SHHL:8824,1941,directory_boundary,end_of_listing,11,Kincheng Banking Corporation,8824,Hong-List!8824
+SHHL:8896:1927,SHHL:8896,SHHL:8896,1927,directory_boundary,start_of_listing,9,Kirkor Pharmacy,8896,Hong-List!8896
+SHHL:8896:1928,SHHL:8896,SHHL:8896,1928,directory_boundary,end_of_listing,9,Kirkor Pharmacy,8896,Hong-List!8896
+SHHL:8977:1931,SHHL:8977,SHHL:8977,1931,directory_boundary,start_of_listing,9,Kofa Bubbling Well Pharmacy,8977,Hong-List!8977
+SHHL:8977:1941,SHHL:8977,SHHL:8977,1941,directory_boundary,end_of_listing,9,Kofa Bubbling Well Pharmacy,8977,Hong-List!8977
+SHHL:8984:1931,SHHL:8984,SHHL:8984,1931,directory_boundary,start_of_listing,11,Kohan Trust Bank,8984,Hong-List!8984
+SHHL:8984:1941,SHHL:8984,SHHL:8984,1941,directory_boundary,end_of_listing,11,Kohan Trust Bank,8984,Hong-List!8984
+SHHL:9177:1932,SHHL:9177,SHHL:9177,1932,directory_boundary,start_of_listing,1,Kurozukin Restaurant,9177,Hong-List!9177
+SHHL:9177:1933,SHHL:9177,SHHL:9177,1933,directory_boundary,end_of_listing,1,Kurozukin Restaurant,9177,Hong-List!9177
+SHHL:9178:1934,SHHL:9178,SHHL:9178,1934,directory_boundary,single_year_listing,1,Kurozukin Restaurant,9178,Hong-List!9178
+SHHL:9235:1940,SHHL:9235,SHHL:9235,1940,directory_boundary,start_of_listing,14,Kyusyu Hotel,9235,Hong-List!9235
+SHHL:9235:1941,SHHL:9235,SHHL:9235,1941,directory_boundary,end_of_listing,14,Kyusyu Hotel,9235,Hong-List!9235
+SHHL:9237:1935,SHHL:9237,SHHL:9237,1935,directory_boundary,start_of_listing,10,L.E.O. French Book Shop,9237,Hong-List!9237
+SHHL:9237:1936,SHHL:9237,SHHL:9237,1936,directory_boundary,end_of_listing,10,L.E.O. French Book Shop,9237,Hong-List!9237
+SHHL:9238:1937,SHHL:9238,SHHL:9238,1937,directory_boundary,single_year_listing,10,L.E.O. French Book Shop,9238,Hong-List!9238
+SHHL:9250:1928,SHHL:9250,SHHL:9250,1928,directory_boundary,single_year_listing,2,La Gaiety Café,9250,Hong-List!9250
+SHHL:9274:1928,SHHL:9274,SHHL:9274,1928,directory_boundary,start_of_listing,16,Ladow's Tavern,9274,Hong-List!9274
+SHHL:9274:1935,SHHL:9274,SHHL:9274,1935,directory_boundary,end_of_listing,16,Ladow's Tavern,9274,Hong-List!9274
+SHHL:9276:1938,SHHL:9276,SHHL:9276,1938,directory_boundary,start_of_listing,17,Lafayette Cinema,9276,Hong-List!9276
+SHHL:9276:1941,SHHL:9276,SHHL:9276,1941,directory_boundary,end_of_listing,17,Lafayette Cinema,9276,Hong-List!9276
+SHHL:9327:1931,SHHL:9327,SHHL:9327,1931,directory_boundary,start_of_listing,11,Land Bank of China,9327,Hong-List!9327
+SHHL:9327:1932,SHHL:9327,SHHL:9327,1932,directory_boundary,end_of_listing,11,Land Bank of China,9327,Hong-List!9327
+SHHL:9328:1933,SHHL:9328,SHHL:9328,1933,directory_boundary,single_year_listing,11,Land Bank of China,9328,Hong-List!9328
+SHHL:9329:1934,SHHL:9329,SHHL:9329,1934,directory_boundary,start_of_listing,11,Land Bank of China,9329,Hong-List!9329
+SHHL:9329:1941,SHHL:9329,SHHL:9329,1941,directory_boundary,end_of_listing,11,Land Bank of China,9329,Hong-List!9329
+SHHL:9350:1919,SHHL:9350,SHHL:9350,1919,directory_boundary,start_of_listing,11,Lang Yik Bank,9350,Hong-List!9350
+SHHL:9350:1920,SHHL:9350,SHHL:9350,1920,directory_boundary,end_of_listing,11,Lang Yik Bank,9350,Hong-List!9350
+SHHL:9358:1903,SHHL:9358,SHHL:9358,1903,directory_boundary,end_of_listing,9,Langerman's Normal Pharmacy,9358,Hong-List!9358
+SHHL:9471:1925,SHHL:9471,SHHL:9471,1925,directory_boundary,start_of_listing,15,Lee Lee Garage Company,9471,Hong-List!9471
+SHHL:9471:1927,SHHL:9471,SHHL:9471,1927,directory_boundary,end_of_listing,15,Lee Lee Garage Company,9471,Hong-List!9471
+SHHL:9472:1921,SHHL:9472,SHHL:9472,1921,directory_boundary,single_year_listing,15,Lee Lee Garage Company,9472,Hong-List!9472
+SHHL:9473:1928,SHHL:9473,SHHL:9473,1928,directory_boundary,start_of_listing,15,Lee Lee Garage Company,9473,Hong-List!9473
+SHHL:9473:1934,SHHL:9473,SHHL:9473,1934,directory_boundary,end_of_listing,15,Lee Lee Garage Company,9473,Hong-List!9473
+SHHL:9474:1935,SHHL:9474,SHHL:9474,1935,directory_boundary,start_of_listing,15,Lee Lee Garage Company,9474,Hong-List!9474
+SHHL:9474:1936,SHHL:9474,SHHL:9474,1936,directory_boundary,end_of_listing,15,Lee Lee Garage Company,9474,Hong-List!9474
+SHHL:9895:1932,SHHL:9895,SHHL:9895,1932,directory_boundary,start_of_listing,9,Luebbert's American Pharmacy,9895,Hong-List!9895
+SHHL:9895:1935,SHHL:9895,SHHL:9895,1935,directory_boundary,end_of_listing,9,Luebbert's American Pharmacy,9895,Hong-List!9895
+SHHL:9896:1931,SHHL:9896,SHHL:9896,1931,directory_boundary,start_of_listing,9,Luebbert's American Pharmacy,9896,Hong-List!9896
+SHHL:9896:1941,SHHL:9896,SHHL:9896,1941,directory_boundary,end_of_listing,9,Luebbert's American Pharmacy,9896,Hong-List!9896
+SHHL:10072:1932,SHHL:10072,SHHL:10072,1932,directory_boundary,start_of_listing,2,Maido's Café,10072,Hong-List!10072
+SHHL:10072:1934,SHHL:10072,SHHL:10072,1934,directory_boundary,end_of_listing,2,Maido's Café,10072,Hong-List!10072
+SHHL:10109:1932,SHHL:10109,SHHL:10109,1932,directory_boundary,start_of_listing,2,Majestic Café,10109,Hong-List!10109
+SHHL:10109:1941,SHHL:10109,SHHL:10109,1941,directory_boundary,end_of_listing,2,Majestic Café,10109,Hong-List!10109
+SHHL:10173:1931,SHHL:10173,SHHL:10173,1931,directory_boundary,start_of_listing,11,Manufacturers Bank of China,10173,Hong-List!10173
+SHHL:10173:1934,SHHL:10173,SHHL:10173,1934,directory_boundary,end_of_listing,11,Manufacturers Bank of China,10173,Hong-List!10173
+SHHL:10174:1935,SHHL:10174,SHHL:10174,1935,directory_boundary,start_of_listing,11,Manufacturers Bank of China,10174,Hong-List!10174
+SHHL:10174:1939,SHHL:10174,SHHL:10174,1939,directory_boundary,end_of_listing,11,Manufacturers Bank of China,10174,Hong-List!10174
+SHHL:10175:1939,SHHL:10175,SHHL:10175,1939,directory_boundary,start_of_listing,11,Manufacturers Bank of China,10175,Hong-List!10175
+SHHL:10175:1941,SHHL:10175,SHHL:10175,1941,directory_boundary,end_of_listing,11,Manufacturers Bank of China,10175,Hong-List!10175
+SHHL:10240:1915,SHHL:10240,SHHL:10240,1915,directory_boundary,start_of_listing,15,Markt Garage,10240,Hong-List!10240
+SHHL:10240:1916,SHHL:10240,SHHL:10240,1916,directory_boundary,end_of_listing,15,Markt Garage,10240,Hong-List!10240
+SHHL:10316:1930,SHHL:10316,SHHL:10316,1930,directory_boundary,start_of_listing,1,Mary Garden Restaurant,10316,Hong-List!10316
+SHHL:10316:1937,SHHL:10316,SHHL:10316,1937,directory_boundary,end_of_listing,1,Mary Garden Restaurant,10316,Hong-List!10316
+SHHL:10369:1923,SHHL:10369,SHHL:10369,1923,directory_boundary,single_year_listing,2,Maxim's Café,10369,Hong-List!10369
+SHHL:10381:1923,SHHL:10381,SHHL:10381,1923,directory_boundary,start_of_listing,15,May Wah Garage Company,10381,Hong-List!10381
+SHHL:10381:1924,SHHL:10381,SHHL:10381,1924,directory_boundary,end_of_listing,15,May Wah Garage Company,10381,Hong-List!10381
+SHHL:10448:1941,SHHL:10448,SHHL:10448,1941,directory_boundary,single_year_listing,9,Medhurst Pharmacy,10448,Hong-List!10448
+SHHL:10461:1939,SHHL:10461,SHHL:10461,1939,directory_boundary,single_year_listing,11,Mei Feng Bank of Szechuen,10461,Hong-List!10461
+SHHL:10462:1938,SHHL:10462,SHHL:10462,1938,directory_boundary,start_of_listing,11,Mei Feng Bank of Szechuen,10462,Hong-List!10462
+SHHL:10462:1941,SHHL:10462,SHHL:10462,1941,directory_boundary,end_of_listing,11,Mei Feng Bank of Szechuen,10462,Hong-List!10462
+SHHL:10505:1908,SHHL:10505,SHHL:10505,1908,directory_boundary,end_of_listing,14,Mercantile and Family Hotel,10505,Hong-List!10505
+SHHL:10507:1915,SHHL:10507,SHHL:10507,1915,directory_boundary,single_year_listing,11,Mercantile Bank of India,10507,Hong-List!10507
+SHHL:10508:1916,SHHL:10508,SHHL:10508,1916,directory_boundary,single_year_listing,11,Mercantile Bank of India,10508,Hong-List!10508
+SHHL:10509:1941,SHHL:10509,SHHL:10509,1941,directory_boundary,end_of_listing,11,Mercantile Bank of India,10509,Hong-List!10509
+SHHL:10605:1902,SHHL:10605,SHHL:10605,1902,directory_boundary,end_of_listing,14,Metropole Hotel,10605,Hong-List!10605
+SHHL:10606:1934,SHHL:10606,SHHL:10606,1934,directory_boundary,start_of_listing,14,Metropole Hotel,10606,Hong-List!10606
+SHHL:10606:1941,SHHL:10606,SHHL:10606,1941,directory_boundary,end_of_listing,14,Metropole Hotel,10606,Hong-List!10606
+SHHL:10607:1927,SHHL:10607,SHHL:10607,1927,directory_boundary,start_of_listing,11,Metropolitan Bank,10607,Hong-List!10607
+SHHL:10607:1929,SHHL:10607,SHHL:10607,1929,directory_boundary,end_of_listing,11,Metropolitan Bank,10607,Hong-List!10607
+SHHL:10620:1935,SHHL:10620,SHHL:10620,1935,directory_boundary,single_year_listing,9,Metropolitan Pharmacy,10620,Hong-List!10620
+SHHL:10731:1939,SHHL:10731,SHHL:10731,1939,directory_boundary,single_year_listing,1,Minerva Bar and Restaurant,10731,Hong-List!10731
+SHHL:10737:1930,SHHL:10737,SHHL:10737,1930,directory_boundary,single_year_listing,10,Ming Chong Book Store,10737,Hong-List!10737
+SHHL:10741:1930,SHHL:10741,SHHL:10741,1930,directory_boundary,start_of_listing,11,Ming Hwa Commercial and Savings Bank,10741,Hong-List!10741
+SHHL:10741:1935,SHHL:10741,SHHL:10741,1935,directory_boundary,end_of_listing,11,Ming Hwa Commercial and Savings Bank,10741,Hong-List!10741
+SHHL:10754:1925,SHHL:10754,SHHL:10754,1925,directory_boundary,start_of_listing,11,Ming Wha Bank,10754,Hong-List!10754
+SHHL:10754:1926,SHHL:10754,SHHL:10754,1926,directory_boundary,end_of_listing,11,Ming Wha Bank,10754,Hong-List!10754
+SHHL:10796:1918,SHHL:10796,SHHL:10796,1918,directory_boundary,start_of_listing,11,Mitsubishi Bank,10796,Hong-List!10796
+SHHL:10796:1921,SHHL:10796,SHHL:10796,1921,directory_boundary,end_of_listing,11,Mitsubishi Bank,10796,Hong-List!10796
+SHHL:10797:1922,SHHL:10797,SHHL:10797,1922,directory_boundary,start_of_listing,11,Mitsubishi Bank,10797,Hong-List!10797
+SHHL:10797:1924,SHHL:10797,SHHL:10797,1924,directory_boundary,end_of_listing,11,Mitsubishi Bank,10797,Hong-List!10797
+SHHL:10798:1937,SHHL:10798,SHHL:10798,1937,directory_boundary,start_of_listing,11,Mitsubishi Bank,10798,Hong-List!10798
+SHHL:10798:1941,SHHL:10798,SHHL:10798,1941,directory_boundary,end_of_listing,11,Mitsubishi Bank,10798,Hong-List!10798
+SHHL:10806:1921,SHHL:10806,SHHL:10806,1921,directory_boundary,single_year_listing,11,Mitsui Bank,10806,Hong-List!10806
+SHHL:10807:1937,SHHL:10807,SHHL:10807,1937,directory_boundary,start_of_listing,11,Mitsui Bank,10807,Hong-List!10807
+SHHL:10807:1938,SHHL:10807,SHHL:10807,1938,directory_boundary,end_of_listing,11,Mitsui Bank,10807,Hong-List!10807
+SHHL:10808:1922,SHHL:10808,SHHL:10808,1922,directory_boundary,start_of_listing,11,Mitsui Bank,10808,Hong-List!10808
+SHHL:10808:1941,SHHL:10808,SHHL:10808,1941,directory_boundary,end_of_listing,11,Mitsui Bank,10808,Hong-List!10808
+SHHL:10892:1924,SHHL:10892,SHHL:10892,1924,directory_boundary,single_year_listing,15,Monopole Garage Company,10892,Hong-List!10892
+SHHL:10905:1935,SHHL:10905,SHHL:10905,1935,directory_boundary,start_of_listing,15,Moon Garage Company,10905,Hong-List!10905
+SHHL:10905:1938,SHHL:10905,SHHL:10905,1938,directory_boundary,end_of_listing,15,Moon Garage Company,10905,Hong-List!10905
+SHHL:10939:1926,SHHL:10939,SHHL:10939,1926,directory_boundary,start_of_listing,15,Morimura Garage Company,10939,Hong-List!10939
+SHHL:10939:1934,SHHL:10939,SHHL:10939,1934,directory_boundary,end_of_listing,15,Morimura Garage Company,10939,Hong-List!10939
+SHHL:10940:1932,SHHL:10940,SHHL:10940,1932,directory_boundary,single_year_listing,15,Morimura Garage Company,10940,Hong-List!10940
+SHHL:10941:1932,SHHL:10941,SHHL:10941,1932,directory_boundary,single_year_listing,15,Morimura Garage Company,10941,Hong-List!10941
+SHHL:10942:1935,SHHL:10942,SHHL:10942,1935,directory_boundary,start_of_listing,15,Morimura Garage Company,10942,Hong-List!10942
+SHHL:10942:1936,SHHL:10942,SHHL:10942,1936,directory_boundary,end_of_listing,15,Morimura Garage Company,10942,Hong-List!10942
+SHHL:10943:1934,SHHL:10943,SHHL:10943,1934,directory_boundary,start_of_listing,15,Morimura Garage Company,10943,Hong-List!10943
+SHHL:10943:1941,SHHL:10943,SHHL:10943,1941,directory_boundary,end_of_listing,15,Morimura Garage Company,10943,Hong-List!10943
+SHHL:10990:1935,SHHL:10990,SHHL:10990,1935,directory_boundary,start_of_listing,11,Moscow Narodny Bank,10990,Hong-List!10990
+SHHL:10990:1939,SHHL:10990,SHHL:10990,1939,directory_boundary,end_of_listing,11,Moscow Narodny Bank,10990,Hong-List!10990
+SHHL:10991:1940,SHHL:10991,SHHL:10991,1940,directory_boundary,start_of_listing,11,Moscow Narodny Bank,10991,Hong-List!10991
+SHHL:10991:1941,SHHL:10991,SHHL:10991,1941,directory_boundary,end_of_listing,11,Moscow Narodny Bank,10991,Hong-List!10991
+SHHL:11064:1925,SHHL:11064,SHHL:11064,1925,directory_boundary,start_of_listing,2,Mumm Café,11064,Hong-List!11064
+SHHL:11064:1928,SHHL:11064,SHHL:11064,1928,directory_boundary,end_of_listing,2,Mumm Café,11064,Hong-List!11064
+SHHL:11117:1925,SHHL:11117,SHHL:11117,1925,directory_boundary,single_year_listing,11,Mutual Bank of China,11117,Hong-List!11117
+SHHL:11190:1938,SHHL:11190,SHHL:11190,1938,directory_boundary,start_of_listing,12,Nanking Barber Shop and Beauty Parlour,11190,Hong-List!11190
+SHHL:11190:1941,SHHL:11190,SHHL:11190,1941,directory_boundary,end_of_listing,12,Nanking Barber Shop and Beauty Parlour,11190,Hong-List!11190
+SHHL:11191:1940,SHHL:11191,SHHL:11191,1940,directory_boundary,start_of_listing,11,Nanking Commercial and Savings Bank,11191,Hong-List!11191
+SHHL:11191:1941,SHHL:11191,SHHL:11191,1941,directory_boundary,end_of_listing,11,Nanking Commercial and Savings Bank,11191,Hong-List!11191
+SHHL:11208:1908,SHHL:11208,SHHL:11208,1908,directory_boundary,start_of_listing,9,Nanyang Dispensary (Company) (The),11208,Hong-List!11208
+SHHL:11208:1909,SHHL:11208,SHHL:11208,1909,directory_boundary,end_of_listing,9,Nanyang Dispensary (Company) (The),11208,Hong-List!11208
+SHHL:11209:1911,SHHL:11209,SHHL:11209,1911,directory_boundary,start_of_listing,9,Nanyang Dispensary (Company) (The),11209,Hong-List!11209
+SHHL:11209:1929,SHHL:11209,SHHL:11209,1929,directory_boundary,end_of_listing,9,Nanyang Dispensary (Company) (The),11209,Hong-List!11209
+SHHL:11210:1930,SHHL:11210,SHHL:11210,1930,directory_boundary,single_year_listing,9,Nanyang Dispensary (Company) (The),11210,Hong-List!11210
+SHHL:11211:1941,SHHL:11211,SHHL:11211,1941,directory_boundary,single_year_listing,9,Nanyang Dispensary (Company) (The),11211,Hong-List!11211
+SHHL:11275:1927,SHHL:11275,SHHL:11275,1927,directory_boundary,start_of_listing,11,National City Bank of New York,11275,Hong-List!11275
+SHHL:11275:1941,SHHL:11275,SHHL:11275,1941,directory_boundary,end_of_listing,11,National City Bank of New York,11275,Hong-List!11275
+SHHL:11276:1940,SHHL:11276,SHHL:11276,1940,directory_boundary,start_of_listing,11,National City Bank of New York,11276,Hong-List!11276
+SHHL:11276:1941,SHHL:11276,SHHL:11276,1941,directory_boundary,end_of_listing,11,National City Bank of New York,11276,Hong-List!11276
+SHHL:11279:1918,SHHL:11279,SHHL:11279,1918,directory_boundary,start_of_listing,11,National Commercial Bank,11279,Hong-List!11279
+SHHL:11279:1941,SHHL:11279,SHHL:11279,1941,directory_boundary,end_of_listing,11,National Commercial Bank,11279,Hong-List!11279
+SHHL:11288:1925,SHHL:11288,SHHL:11288,1925,directory_boundary,start_of_listing,11,"National Commercial and Savings Bank, (of Hongkong)",11288,Hong-List!11288
+SHHL:11288:1938,SHHL:11288,SHHL:11288,1938,directory_boundary,end_of_listing,11,"National Commercial and Savings Bank, (of Hongkong)",11288,Hong-List!11288
+SHHL:11311:1922,SHHL:11311,SHHL:11311,1922,directory_boundary,start_of_listing,11,National Industrial Bank of China,11311,Hong-List!11311
+SHHL:11311:1929,SHHL:11311,SHHL:11311,1929,directory_boundary,end_of_listing,11,National Industrial Bank of China,11311,Hong-List!11311
+SHHL:11312:1930,SHHL:11312,SHHL:11312,1930,directory_boundary,start_of_listing,11,National Industrial Bank of China,11312,Hong-List!11312
+SHHL:11312:1931,SHHL:11312,SHHL:11312,1931,directory_boundary,end_of_listing,11,National Industrial Bank of China,11312,Hong-List!11312
+SHHL:11313:1932,SHHL:11313,SHHL:11313,1932,directory_boundary,start_of_listing,11,National Industrial Bank of China,11313,Hong-List!11313
+SHHL:11313:1941,SHHL:11313,SHHL:11313,1941,directory_boundary,end_of_listing,11,National Industrial Bank of China,11313,Hong-List!11313
+SHHL:11329:1924,SHHL:11329,SHHL:11329,1924,directory_boundary,start_of_listing,9,National Pharmacy Company,11329,Hong-List!11329
+SHHL:11329:1941,SHHL:11329,SHHL:11329,1941,directory_boundary,end_of_listing,9,National Pharmacy Company,11329,Hong-List!11329
+SHHL:11407:1927,SHHL:11407,SHHL:11407,1927,directory_boundary,start_of_listing,5,Neil's Scotch Bakery,11407,Hong-List!11407
+SHHL:11407:1930,SHHL:11407,SHHL:11407,1930,directory_boundary,end_of_listing,5,Neil's Scotch Bakery,11407,Hong-List!11407
+SHHL:11408:1933,SHHL:11408,SHHL:11408,1933,directory_boundary,start_of_listing,5,Neil's Scotch Bakery,11408,Hong-List!11408
+SHHL:11408:1935,SHHL:11408,SHHL:11408,1935,directory_boundary,end_of_listing,5,Neil's Scotch Bakery,11408,Hong-List!11408
+SHHL:11409:1936,SHHL:11409,SHHL:11409,1936,directory_boundary,start_of_listing,5,Neil's Scotch Bakery,11409,Hong-List!11409
+SHHL:11409:1941,SHHL:11409,SHHL:11409,1941,directory_boundary,end_of_listing,5,Neil's Scotch Bakery,11409,Hong-List!11409
+SHHL:11410:1936,SHHL:11410,SHHL:11410,1936,directory_boundary,start_of_listing,5,Neil's Scotch Bakery,11410,Hong-List!11410
+SHHL:11410:1941,SHHL:11410,SHHL:11410,1941,directory_boundary,end_of_listing,5,Neil's Scotch Bakery,11410,Hong-List!11410
+SHHL:11411:1936,SHHL:11411,SHHL:11411,1936,directory_boundary,start_of_listing,5,Neil's Scotch Bakery,11411,Hong-List!11411
+SHHL:11411:1941,SHHL:11411,SHHL:11411,1941,directory_boundary,end_of_listing,5,Neil's Scotch Bakery,11411,Hong-List!11411
+SHHL:11468:1934,SHHL:11468,SHHL:11468,1934,directory_boundary,start_of_listing,14,New Asia Hotel,11468,Hong-List!11468
+SHHL:11468:1938,SHHL:11468,SHHL:11468,1938,directory_boundary,end_of_listing,14,New Asia Hotel,11468,Hong-List!11468
+SHHL:11487:1940,SHHL:11487,SHHL:11487,1940,directory_boundary,start_of_listing,16,New Clipper Bar,11487,Hong-List!11487
+SHHL:11487:1941,SHHL:11487,SHHL:11487,1941,directory_boundary,end_of_listing,16,New Clipper Bar,11487,Hong-List!11487
+SHHL:11496:1934,SHHL:11496,SHHL:11496,1934,directory_boundary,start_of_listing,2,New Kiessling Café,11496,Hong-List!11496
+SHHL:11496:1941,SHHL:11496,SHHL:11496,1941,directory_boundary,end_of_listing,2,New Kiessling Café,11496,Hong-List!11496
+SHHL:11505:1929,SHHL:11505,SHHL:11505,1929,directory_boundary,start_of_listing,2,New Mumm Café,11505,Hong-List!11505
+SHHL:11505:1930,SHHL:11505,SHHL:11505,1930,directory_boundary,end_of_listing,2,New Mumm Café,11505,Hong-List!11505
+SHHL:11506:1926,SHHL:11506,SHHL:11506,1926,directory_boundary,start_of_listing,15,New Northern (Garage Company),11506,Hong-List!11506
+SHHL:11506:1928,SHHL:11506,SHHL:11506,1928,directory_boundary,end_of_listing,15,New Northern (Garage Company),11506,Hong-List!11506
+SHHL:11511:1940,SHHL:11511,SHHL:11511,1940,directory_boundary,start_of_listing,16,New Ritz Bar,11511,Hong-List!11511
+SHHL:11511:1941,SHHL:11511,SHHL:11511,1941,directory_boundary,end_of_listing,16,New Ritz Bar,11511,Hong-List!11511
+SHHL:11512:1938,SHHL:11512,SHHL:11512,1938,directory_boundary,start_of_listing,16,New Savoy Bar,11512,Hong-List!11512
+SHHL:11512:1941,SHHL:11512,SHHL:11512,1941,directory_boundary,end_of_listing,16,New Savoy Bar,11512,Hong-List!11512
+SHHL:11617:1936,SHHL:11617,SHHL:11617,1936,directory_boundary,start_of_listing,11,Ningpo Commercial and Savings Bank,11617,Hong-List!11617
+SHHL:11617:1941,SHHL:11617,SHHL:11617,1941,directory_boundary,end_of_listing,11,Ningpo Commercial and Savings Bank,11617,Hong-List!11617
+SHHL:11618:1909,SHHL:11618,SHHL:11618,1909,directory_boundary,single_year_listing,11,Ningpo Commercial Bank (The),11618,Hong-List!11618
+SHHL:11619:1911,SHHL:11619,SHHL:11619,1911,directory_boundary,start_of_listing,11,Ningpo Commercial Bank (The),11619,Hong-List!11619
+SHHL:11619:1921,SHHL:11619,SHHL:11619,1921,directory_boundary,end_of_listing,11,Ningpo Commercial Bank (The),11619,Hong-List!11619
+SHHL:11620:1922,SHHL:11620,SHHL:11620,1922,directory_boundary,start_of_listing,11,Ningpo Commercial Bank (The),11620,Hong-List!11620
+SHHL:11620:1929,SHHL:11620,SHHL:11620,1929,directory_boundary,end_of_listing,11,Ningpo Commercial Bank (The),11620,Hong-List!11620
+SHHL:11621:1930,SHHL:11621,SHHL:11621,1930,directory_boundary,start_of_listing,11,Ningpo Commercial Bank (The),11621,Hong-List!11621
+SHHL:11621:1935,SHHL:11621,SHHL:11621,1935,directory_boundary,end_of_listing,11,Ningpo Commercial Bank (The),11621,Hong-List!11621
+SHHL:11685:1926,SHHL:11685,SHHL:11685,1926,directory_boundary,start_of_listing,9,Nisshodo Dispensary,11685,Hong-List!11685
+SHHL:11685:1941,SHHL:11685,SHHL:11685,1941,directory_boundary,end_of_listing,9,Nisshodo Dispensary,11685,Hong-List!11685
+SHHL:11749:1926,SHHL:11749,SHHL:11749,1926,directory_boundary,start_of_listing,15,North China Garage Company,11749,Hong-List!11749
+SHHL:11749:1933,SHHL:11749,SHHL:11749,1933,directory_boundary,end_of_listing,15,North China Garage Company,11749,Hong-List!11749
+SHHL:11750:1934,SHHL:11750,SHHL:11750,1934,directory_boundary,start_of_listing,15,North China Garage Company,11750,Hong-List!11750
+SHHL:11750:1935,SHHL:11750,SHHL:11750,1935,directory_boundary,end_of_listing,15,North China Garage Company,11750,Hong-List!11750
+SHHL:12024:1924,SHHL:12024,SHHL:12024,1924,directory_boundary,start_of_listing,11,Oriental Commercial Bank,12024,Hong-List!12024
+SHHL:12024:1926,SHHL:12024,SHHL:12024,1926,directory_boundary,end_of_listing,11,Oriental Commercial Bank,12024,Hong-List!12024
+SHHL:12039:1920,SHHL:12039,SHHL:12039,1920,directory_boundary,start_of_listing,9,Oriental Dispensary,12039,Hong-List!12039
+SHHL:12039:1921,SHHL:12039,SHHL:12039,1921,directory_boundary,end_of_listing,9,Oriental Dispensary,12039,Hong-List!12039
+SHHL:12040:1924,SHHL:12040,SHHL:12040,1924,directory_boundary,start_of_listing,9,Oriental Dispensary,12040,Hong-List!12040
+SHHL:12040:1932,SHHL:12040,SHHL:12040,1932,directory_boundary,end_of_listing,9,Oriental Dispensary,12040,Hong-List!12040
+SHHL:12041:1933,SHHL:12041,SHHL:12041,1933,directory_boundary,start_of_listing,9,Oriental Dispensary,12041,Hong-List!12041
+SHHL:12041:1941,SHHL:12041,SHHL:12041,1941,directory_boundary,end_of_listing,9,Oriental Dispensary,12041,Hong-List!12041
+SHHL:12205:1940,SHHL:12205,SHHL:12205,1940,directory_boundary,start_of_listing,9,Overseas Pharmacy,12205,Hong-List!12205
+SHHL:12205:1941,SHHL:12205,SHHL:12205,1941,directory_boundary,end_of_listing,9,Overseas Pharmacy,12205,Hong-List!12205
+SHHL:12206:1937,SHHL:12206,SHHL:12206,1937,directory_boundary,single_year_listing,9,Overseas Pharmacy,12206,Hong-List!12206
+SHHL:12231:1923,SHHL:12231,SHHL:12231,1923,directory_boundary,start_of_listing,11,P. and O. Banking Corporation,12231,Hong-List!12231
+SHHL:12231:1924,SHHL:12231,SHHL:12231,1924,directory_boundary,end_of_listing,11,P. and O. Banking Corporation,12231,Hong-List!12231
+SHHL:12232:1925,SHHL:12232,SHHL:12232,1925,directory_boundary,start_of_listing,11,P. and O. Banking Corporation,12232,Hong-List!12232
+SHHL:12232:1929,SHHL:12232,SHHL:12232,1929,directory_boundary,end_of_listing,11,P. and O. Banking Corporation,12232,Hong-List!12232
+SHHL:12237:1932,SHHL:12237,SHHL:12237,1932,directory_boundary,start_of_listing,11,Pacific Bank,12237,Hong-List!12237
+SHHL:12237:1937,SHHL:12237,SHHL:12237,1937,directory_boundary,end_of_listing,11,Pacific Bank,12237,Hong-List!12237
+SHHL:12238:1935,SHHL:12238,SHHL:12238,1935,directory_boundary,single_year_listing,11,Pacific Banking Corporation,12238,Hong-List!12238
+SHHL:12294:1908,SHHL:12294,SHHL:12294,1908,directory_boundary,start_of_listing,14,Palace Hotel,12294,Hong-List!12294
+SHHL:12294:1936,SHHL:12294,SHHL:12294,1936,directory_boundary,end_of_listing,14,Palace Hotel,12294,Hong-List!12294
+SHHL:12295:1908,SHHL:12295,SHHL:12295,1908,directory_boundary,start_of_listing,14,Palace Hotel,12295,Hong-List!12295
+SHHL:12295:1936,SHHL:12295,SHHL:12295,1936,directory_boundary,end_of_listing,14,Palace Hotel,12295,Hong-List!12295
+SHHL:12296:1937,SHHL:12296,SHHL:12296,1937,directory_boundary,start_of_listing,14,Palace Hotel,12296,Hong-List!12296
+SHHL:12296:1941,SHHL:12296,SHHL:12296,1941,directory_boundary,end_of_listing,14,Palace Hotel,12296,Hong-List!12296
+SHHL:12297:1937,SHHL:12297,SHHL:12297,1937,directory_boundary,start_of_listing,14,Palace Hotel,12297,Hong-List!12297
+SHHL:12297:1941,SHHL:12297,SHHL:12297,1941,directory_boundary,end_of_listing,14,Palace Hotel,12297,Hong-List!12297
+SHHL:12298:1916,SHHL:12298,SHHL:12298,1916,directory_boundary,single_year_listing,14,Palace Hotel Annexe,12298,Hong-List!12298
+SHHL:12299:1928,SHHL:12299,SHHL:12299,1928,directory_boundary,single_year_listing,14,Palace Hotel Annexe,12299,Hong-List!12299
+SHHL:12301:1927,SHHL:12301,SHHL:12301,1927,directory_boundary,single_year_listing,2,Palais (Café) Bar (Company),12301,Hong-List!12301
+SHHL:12302:1928,SHHL:12302,SHHL:12302,1928,directory_boundary,start_of_listing,2,Palais (Café) Bar (Company),12302,Hong-List!12302
+SHHL:12302:1941,SHHL:12302,SHHL:12302,1941,directory_boundary,end_of_listing,2,Palais (Café) Bar (Company),12302,Hong-List!12302
+SHHL:12371:1916,SHHL:12371,SHHL:12371,1916,directory_boundary,end_of_listing,12,Parisian Hair Dressing Saloon,12371,Hong-List!12371
+SHHL:12378:1932,SHHL:12378,SHHL:12378,1932,directory_boundary,start_of_listing,9,Park Brothers Pharmacy,12378,Hong-List!12378
+SHHL:12378:1935,SHHL:12378,SHHL:12378,1935,directory_boundary,end_of_listing,9,Park Brothers Pharmacy,12378,Hong-List!12378
+SHHL:12381:1923,SHHL:12381,SHHL:12381,1923,directory_boundary,start_of_listing,15,Park Garage (),12381,Hong-List!12381
+SHHL:12381:1932,SHHL:12381,SHHL:12381,1932,directory_boundary,end_of_listing,15,Park Garage (),12381,Hong-List!12381
+SHHL:12382:1933,SHHL:12382,SHHL:12382,1933,directory_boundary,single_year_listing,15,Park Garage (),12382,Hong-List!12382
+SHHL:12383:1935,SHHL:12383,SHHL:12383,1935,directory_boundary,start_of_listing,14,Park Hotel,12383,Hong-List!12383
+SHHL:12383:1941,SHHL:12383,SHHL:12383,1941,directory_boundary,end_of_listing,14,Park Hotel,12383,Hong-List!12383
+SHHL:12384:1937,SHHL:12384,SHHL:12384,1937,directory_boundary,start_of_listing,9,Park Pharmacy,12384,Hong-List!12384
+SHHL:12384:1941,SHHL:12384,SHHL:12384,1941,directory_boundary,end_of_listing,9,Park Pharmacy,12384,Hong-List!12384
+SHHL:12400:1923,SHHL:12400,SHHL:12400,1923,directory_boundary,start_of_listing,11,Park-Union Foreign Banking Corporation,12400,Hong-List!12400
+SHHL:12400:1924,SHHL:12400,SHHL:12400,1924,directory_boundary,end_of_listing,11,Park-Union Foreign Banking Corporation,12400,Hong-List!12400
+SHHL:12401:1920,SHHL:12401,SHHL:12401,1920,directory_boundary,single_year_listing,11,Park-Union Foreign Banking Corporation,12401,Hong-List!12401
+SHHL:12623:1925,SHHL:12623,SHHL:12623,1925,directory_boundary,start_of_listing,15,Peugeot (-Adams) Garage,12623,Hong-List!12623
+SHHL:12623:1929,SHHL:12623,SHHL:12623,1929,directory_boundary,end_of_listing,15,Peugeot (-Adams) Garage,12623,Hong-List!12623
+SHHL:12641:1933,SHHL:12641,SHHL:12641,1933,directory_boundary,single_year_listing,9,Pharmacy Avenue Haig,12641,Hong-List!12641
+SHHL:12652:1920,SHHL:12652,SHHL:12652,1920,directory_boundary,start_of_listing,11,Philippine National Bank,12652,Hong-List!12652
+SHHL:12652:1922,SHHL:12652,SHHL:12652,1922,directory_boundary,end_of_listing,11,Philippine National Bank,12652,Hong-List!12652
+SHHL:12741:1933,SHHL:12741,SHHL:12741,1933,directory_boundary,start_of_listing,11,Pinto's (Finance) Bank,12741,Hong-List!12741
+SHHL:12741:1934,SHHL:12741,SHHL:12741,1934,directory_boundary,end_of_listing,11,Pinto's (Finance) Bank,12741,Hong-List!12741
+SHHL:12742:1935,SHHL:12742,SHHL:12742,1935,directory_boundary,start_of_listing,11,Pinto's (Finance) Bank,12742,Hong-List!12742
+SHHL:12742:1936,SHHL:12742,SHHL:12742,1936,directory_boundary,end_of_listing,11,Pinto's (Finance) Bank,12742,Hong-List!12742
+SHHL:12825:1935,SHHL:12825,SHHL:12825,1935,directory_boundary,start_of_listing,11,Poo Tung Commercial and Savings Bank,12825,Hong-List!12825
+SHHL:12825:1941,SHHL:12825,SHHL:12825,1941,directory_boundary,end_of_listing,11,Poo Tung Commercial and Savings Bank,12825,Hong-List!12825
+SHHL:12843:1936,SHHL:12843,SHHL:12843,1936,directory_boundary,start_of_listing,10,Popular Bookstore,12843,Hong-List!12843
+SHHL:12843:1941,SHHL:12843,SHHL:12843,1941,directory_boundary,end_of_listing,10,Popular Bookstore,12843,Hong-List!12843
+SHHL:12844:1938,SHHL:12844,SHHL:12844,1938,directory_boundary,single_year_listing,10,Popular Bookstore,12844,Hong-List!12844
+SHHL:12888:1929,SHHL:12888,SHHL:12888,1929,directory_boundary,start_of_listing,12,Premier Hair-dressing Saloon,12888,Hong-List!12888
+SHHL:12888:1941,SHHL:12888,SHHL:12888,1941,directory_boundary,end_of_listing,12,Premier Hair-dressing Saloon,12888,Hong-List!12888
+SHHL:12954:1940,SHHL:12954,SHHL:12954,1940,directory_boundary,single_year_listing,11,Provincial Bank of Fukien,12954,Hong-List!12954
+SHHL:13092:1936,SHHL:13092,SHHL:13092,1936,directory_boundary,start_of_listing,13,Rapid Dry Cleaners,13092,Hong-List!13092
+SHHL:13092:1941,SHHL:13092,SHHL:13092,1941,directory_boundary,end_of_listing,13,Rapid Dry Cleaners,13092,Hong-List!13092
+SHHL:13161:1932,SHHL:13161,SHHL:13161,1932,directory_boundary,start_of_listing,9,Regal Pharmacy,13161,Hong-List!13161
+SHHL:13161:1941,SHHL:13161,SHHL:13161,1941,directory_boundary,end_of_listing,9,Regal Pharmacy,13161,Hong-List!13161
+SHHL:13234:1938,SHHL:13234,SHHL:13234,1938,directory_boundary,start_of_listing,2,Renaissance Café,13234,Hong-List!13234
+SHHL:13234:1941,SHHL:13234,SHHL:13234,1941,directory_boundary,end_of_listing,2,Renaissance Café,13234,Hong-List!13234
+SHHL:13256:1905,SHHL:13256,SHHL:13256,1905,directory_boundary,start_of_listing,1,Restaurant Auguste,13256,Hong-List!13256
+SHHL:13256:1906,SHHL:13256,SHHL:13256,1906,directory_boundary,end_of_listing,1,Restaurant Auguste,13256,Hong-List!13256
+SHHL:13258:1905,SHHL:13258,SHHL:13258,1905,directory_boundary,start_of_listing,1,Restaurant Francais,13258,Hong-List!13258
+SHHL:13258:1906,SHHL:13258,SHHL:13258,1906,directory_boundary,end_of_listing,1,Restaurant Francais,13258,Hong-List!13258
+SHHL:13259:1903,SHHL:13259,SHHL:13259,1903,directory_boundary,start_of_listing,1,Restaurant Milan,13259,Hong-List!13259
+SHHL:13259:1905,SHHL:13259,SHHL:13259,1905,directory_boundary,end_of_listing,1,Restaurant Milan,13259,Hong-List!13259
+SHHL:13369:1932,SHHL:13369,SHHL:13369,1932,directory_boundary,start_of_listing,2,Ritz Café,13369,Hong-List!13369
+SHHL:13369:1935,SHHL:13369,SHHL:13369,1935,directory_boundary,end_of_listing,2,Ritz Café,13369,Hong-List!13369
+SHHL:13479:1938,SHHL:13479,SHHL:13479,1938,directory_boundary,start_of_listing,2,Rose Marie Café,13479,Hong-List!13479
+SHHL:13479:1941,SHHL:13479,SHHL:13479,1941,directory_boundary,end_of_listing,2,Rose Marie Café,13479,Hong-List!13479
+SHHL:13620:1928,SHHL:13620,SHHL:13620,1928,directory_boundary,end_of_listing,11,Russo-Asiatic Bank,13620,Hong-List!13620
+SHHL:13621:1929,SHHL:13621,SHHL:13621,1929,directory_boundary,start_of_listing,11,Russo-Asiatic Bank,13621,Hong-List!13621
+SHHL:13621:1934,SHHL:13621,SHHL:13621,1934,directory_boundary,end_of_listing,11,Russo-Asiatic Bank,13621,Hong-List!13621
+SHHL:13696:1904,SHHL:13696,SHHL:13696,1904,directory_boundary,end_of_listing,9,Sai Sei Japanese Pharmacy,13696,Hong-List!13696
+SHHL:13697:1921,SHHL:13697,SHHL:13697,1921,directory_boundary,start_of_listing,9,Sai Sei Japanese Pharmacy,13697,Hong-List!13697
+SHHL:13697:1932,SHHL:13697,SHHL:13697,1932,directory_boundary,end_of_listing,9,Sai Sei Japanese Pharmacy,13697,Hong-List!13697
+SHHL:13698:1933,SHHL:13698,SHHL:13698,1933,directory_boundary,start_of_listing,9,Sai Sei Japanese Pharmacy,13698,Hong-List!13698
+SHHL:13698:1934,SHHL:13698,SHHL:13698,1934,directory_boundary,end_of_listing,9,Sai Sei Japanese Pharmacy,13698,Hong-List!13698
+SHHL:13699:1935,SHHL:13699,SHHL:13699,1935,directory_boundary,single_year_listing,9,Sai Sei Japanese Pharmacy,13699,Hong-List!13699
+SHHL:13793:1932,SHHL:13793,SHHL:13793,1932,directory_boundary,start_of_listing,9,"Sandau's Pharmacy, V.",13793,Hong-List!13793
+SHHL:13793:1937,SHHL:13793,SHHL:13793,1937,directory_boundary,end_of_listing,9,"Sandau's Pharmacy, V.",13793,Hong-List!13793
+SHHL:13878:1934,SHHL:13878,SHHL:13878,1934,directory_boundary,start_of_listing,11,Savings Society of Ningpo C. and S. Bank,13878,Hong-List!13878
+SHHL:13878:1938,SHHL:13878,SHHL:13878,1938,directory_boundary,end_of_listing,11,Savings Society of Ningpo C. and S. Bank,13878,Hong-List!13878
+SHHL:13879:1911,SHHL:13879,SHHL:13879,1911,directory_boundary,start_of_listing,14,Savoy Hotel,13879,Hong-List!13879
+SHHL:13879:1932,SHHL:13879,SHHL:13879,1932,directory_boundary,end_of_listing,14,Savoy Hotel,13879,Hong-List!13879
+SHHL:13890:1928,SHHL:13890,SHHL:13890,1928,directory_boundary,single_year_listing,15,Say Zoong Garage,13890,Hong-List!13890
+SHHL:14053:1918,SHHL:14053,SHHL:14053,1918,directory_boundary,start_of_listing,5,Scotch Bakery,14053,Hong-List!14053
+SHHL:14053:1920,SHHL:14053,SHHL:14053,1920,directory_boundary,end_of_listing,5,Scotch Bakery,14053,Hong-List!14053
+SHHL:14054:1921,SHHL:14054,SHHL:14054,1921,directory_boundary,start_of_listing,5,Scotch Bakery,14054,Hong-List!14054
+SHHL:14054:1925,SHHL:14054,SHHL:14054,1925,directory_boundary,end_of_listing,5,Scotch Bakery,14054,Hong-List!14054
+SHHL:14055:1926,SHHL:14055,SHHL:14055,1926,directory_boundary,single_year_listing,5,Scotch Bakery,14055,Hong-List!14055
+SHHL:14224:1906,SHHL:14224,SHHL:14224,1906,directory_boundary,start_of_listing,15,Shanghai Automobile Garage,14224,Hong-List!14224
+SHHL:14224:1909,SHHL:14224,SHHL:14224,1909,directory_boundary,end_of_listing,15,Shanghai Automobile Garage,14224,Hong-List!14224
+SHHL:14225:1904,SHHL:14225,SHHL:14225,1904,directory_boundary,end_of_listing,5,"Shanghai Bakery, Bread and Biscuits Manufacturers",14225,Hong-List!14225
+SHHL:14226:1929,SHHL:14226,SHHL:14226,1929,directory_boundary,single_year_listing,11,Shanghai Bank,14226,Hong-List!14226
+SHHL:14227:1930,SHHL:14227,SHHL:14227,1930,directory_boundary,start_of_listing,11,Shanghai Bank,14227,Hong-List!14227
+SHHL:14227:1933,SHHL:14227,SHHL:14227,1933,directory_boundary,end_of_listing,11,Shanghai Bank,14227,Hong-List!14227
+SHHL:14228:1934,SHHL:14228,SHHL:14228,1934,directory_boundary,start_of_listing,11,Shanghai Bank,14228,Hong-List!14228
+SHHL:14228:1941,SHHL:14228,SHHL:14228,1941,directory_boundary,end_of_listing,11,Shanghai Bank,14228,Hong-List!14228
+SHHL:14278:1928,SHHL:14278,SHHL:14278,1928,directory_boundary,start_of_listing,17,Shanghai Cinemas,14278,Hong-List!14278
+SHHL:14278:1933,SHHL:14278,SHHL:14278,1933,directory_boundary,end_of_listing,17,Shanghai Cinemas,14278,Hong-List!14278
+SHHL:14279:1935,SHHL:14279,SHHL:14279,1935,directory_boundary,single_year_listing,17,Shanghai Cinemas,14279,Hong-List!14279
+SHHL:14293:1937,SHHL:14293,SHHL:14293,1937,directory_boundary,start_of_listing,11,Shanghai Coal Merchants' Bank,14293,Hong-List!14293
+SHHL:14293:1941,SHHL:14293,SHHL:14293,1941,directory_boundary,end_of_listing,11,Shanghai Coal Merchants' Bank,14293,Hong-List!14293
+SHHL:14300:1916,SHHL:14300,SHHL:14300,1916,directory_boundary,start_of_listing,11,Shanghai Commercial and Savings Bank,14300,Hong-List!14300
+SHHL:14300:1941,SHHL:14300,SHHL:14300,1941,directory_boundary,end_of_listing,11,Shanghai Commercial and Savings Bank,14300,Hong-List!14300
+SHHL:14312:1922,SHHL:14312,SHHL:14312,1922,directory_boundary,single_year_listing,11,Shanghai Co-operative Bank,14312,Hong-List!14312
+SHHL:14360:1922,SHHL:14360,SHHL:14360,1922,directory_boundary,end_of_listing,9,Shanghai Dispensary,14360,Hong-List!14360
+SHHL:14361:1923,SHHL:14361,SHHL:14361,1923,directory_boundary,start_of_listing,9,Shanghai Dispensary,14361,Hong-List!14361
+SHHL:14361:1941,SHHL:14361,SHHL:14361,1941,directory_boundary,end_of_listing,9,Shanghai Dispensary,14361,Hong-List!14361
+SHHL:14404:1922,SHHL:14404,SHHL:14404,1922,directory_boundary,start_of_listing,5,Shanghai European Sanitary Bakery,14404,Hong-List!14404
+SHHL:14404:1924,SHHL:14404,SHHL:14404,1924,directory_boundary,end_of_listing,5,Shanghai European Sanitary Bakery,14404,Hong-List!14404
+SHHL:14445:1919,SHHL:14445,SHHL:14445,1919,directory_boundary,single_year_listing,15,Shanghai Garage Company,14445,Hong-List!14445
+SHHL:14446:1919,SHHL:14446,SHHL:14446,1919,directory_boundary,single_year_listing,15,Shanghai Garage Company,14446,Hong-List!14446
+SHHL:14447:1920,SHHL:14447,SHHL:14447,1920,directory_boundary,single_year_listing,15,Shanghai Garage Company,14447,Hong-List!14447
+SHHL:14575:1930,SHHL:14575,SHHL:14575,1930,directory_boundary,start_of_listing,11,Shanghai Mercantile Bank,14575,Hong-List!14575
+SHHL:14575:1933,SHHL:14575,SHHL:14575,1933,directory_boundary,end_of_listing,11,Shanghai Mercantile Bank,14575,Hong-List!14575
+SHHL:14576:1934,SHHL:14576,SHHL:14576,1934,directory_boundary,start_of_listing,11,Shanghai Mercantile Bank,14576,Hong-List!14576
+SHHL:14576:1941,SHHL:14576,SHHL:14576,1941,directory_boundary,end_of_listing,11,Shanghai Mercantile Bank,14576,Hong-List!14576
+SHHL:14724:1940,SHHL:14724,SHHL:14724,1940,directory_boundary,start_of_listing,11,Shanghai Silk Industry Bank,14724,Hong-List!14724
+SHHL:14724:1941,SHHL:14724,SHHL:14724,1941,directory_boundary,end_of_listing,11,Shanghai Silk Industry Bank,14724,Hong-List!14724
+SHHL:14744:1901,SHHL:14744,SHHL:14744,1901,directory_boundary,start_of_listing,13,Shanghai Steam laundry Company Limited,14744,Hong-List!14744
+SHHL:14744:1905,SHHL:14744,SHHL:14744,1905,directory_boundary,end_of_listing,13,Shanghai Steam laundry Company Limited,14744,Hong-List!14744
+SHHL:14745:1903,SHHL:14745,SHHL:14745,1903,directory_boundary,start_of_listing,13,Shanghai Steam laundry Company Limited,14745,Hong-List!14745
+SHHL:14745:1904,SHHL:14745,SHHL:14745,1904,directory_boundary,end_of_listing,13,Shanghai Steam laundry Company Limited,14745,Hong-List!14745
+SHHL:14746:1925,SHHL:14746,SHHL:14746,1925,directory_boundary,start_of_listing,13,Shanghai Steam laundry Company Limited,14746,Hong-List!14746
+SHHL:14746:1937,SHHL:14746,SHHL:14746,1937,directory_boundary,end_of_listing,13,Shanghai Steam laundry Company Limited,14746,Hong-List!14746
+SHHL:14931:1905,SHHL:14931,SHHL:14931,1905,directory_boundary,start_of_listing,10,Shen-chong Book Depot,14931,Hong-List!14931
+SHHL:14931:1906,SHHL:14931,SHHL:14931,1906,directory_boundary,end_of_listing,10,Shen-chong Book Depot,14931,Hong-List!14931
+SHHL:14941:1916,SHHL:14941,SHHL:14941,1916,directory_boundary,start_of_listing,2,Shepherd's Café,14941,Hong-List!14941
+SHHL:14941:1918,SHHL:14941,SHHL:14941,1918,directory_boundary,end_of_listing,2,Shepherd's Café,14941,Hong-List!14941
+SHHL:14942:1919,SHHL:14942,SHHL:14942,1919,directory_boundary,start_of_listing,1,Shepherd's Hostel (Restaurant),14942,Hong-List!14942
+SHHL:14942:1924,SHHL:14942,SHHL:14942,1924,directory_boundary,end_of_listing,1,Shepherd's Hostel (Restaurant),14942,Hong-List!14942
+SHHL:14943:1925,SHHL:14943,SHHL:14943,1925,directory_boundary,start_of_listing,1,Shepherd's Hostel (Restaurant),14943,Hong-List!14943
+SHHL:14943:1926,SHHL:14943,SHHL:14943,1926,directory_boundary,end_of_listing,1,Shepherd's Hostel (Restaurant),14943,Hong-List!14943
+SHHL:14944:1928,SHHL:14944,SHHL:14944,1928,directory_boundary,start_of_listing,1,Shepherd's Hostel (Restaurant),14944,Hong-List!14944
+SHHL:14944:1941,SHHL:14944,SHHL:14944,1941,directory_boundary,end_of_listing,1,Shepherd's Hostel (Restaurant),14944,Hong-List!14944
+SHHL:15216:1927,SHHL:15216,SHHL:15216,1927,directory_boundary,single_year_listing,15,Sincere Garage Company,15216,Hong-List!15216
+SHHL:15217:1928,SHHL:15217,SHHL:15217,1928,directory_boundary,start_of_listing,15,Sincere Garage Company,15217,Hong-List!15217
+SHHL:15217:1932,SHHL:15217,SHHL:15217,1932,directory_boundary,end_of_listing,15,Sincere Garage Company,15217,Hong-List!15217
+SHHL:15231:1925,SHHL:15231,SHHL:15231,1925,directory_boundary,single_year_listing,9,Sine Pharmacy,15231,Hong-List!15231
+SHHL:15232:1924,SHHL:15232,SHHL:15232,1924,directory_boundary,start_of_listing,9,Sine Pharmacy,15232,Hong-List!15232
+SHHL:15232:1938,SHHL:15232,SHHL:15232,1938,directory_boundary,end_of_listing,9,Sine Pharmacy,15232,Hong-List!15232
+SHHL:15233:1932,SHHL:15233,SHHL:15233,1932,directory_boundary,start_of_listing,9,Sine Pharmacy,15233,Hong-List!15233
+SHHL:15233:1941,SHHL:15233,SHHL:15233,1941,directory_boundary,end_of_listing,9,Sine Pharmacy,15233,Hong-List!15233
+SHHL:15234:1932,SHHL:15234,SHHL:15234,1932,directory_boundary,start_of_listing,9,Sine Pharmacy (1924-1938),15234,Hong-List!15234
+SHHL:15234:1933,SHHL:15234,SHHL:15234,1933,directory_boundary,end_of_listing,9,Sine Pharmacy (1924-1938),15234,Hong-List!15234
+SHHL:15235:1934,SHHL:15235,SHHL:15235,1934,directory_boundary,start_of_listing,9,Sine Pharmacy (1924-1938),15235,Hong-List!15235
+SHHL:15235:1941,SHHL:15235,SHHL:15235,1941,directory_boundary,end_of_listing,9,Sine Pharmacy (1924-1938),15235,Hong-List!15235
+SHHL:15288:1931,SHHL:15288,SHHL:15288,1931,directory_boundary,start_of_listing,11,Sin-Hua Trust and Savings Bank,15288,Hong-List!15288
+SHHL:15288:1941,SHHL:15288,SHHL:15288,1941,directory_boundary,end_of_listing,11,Sin-Hua Trust and Savings Bank,15288,Hong-List!15288
+SHHL:15289:1940,SHHL:15289,SHHL:15289,1940,directory_boundary,start_of_listing,9,Sino Pharmacy,15289,Hong-List!15289
+SHHL:15289:1941,SHHL:15289,SHHL:15289,1941,directory_boundary,end_of_listing,9,Sino Pharmacy,15289,Hong-List!15289
+SHHL:15297:1903,SHHL:15297,SHHL:15297,1903,directory_boundary,start_of_listing,11,Sino-Belgian Bank,15297,Hong-List!15297
+SHHL:15297:1906,SHHL:15297,SHHL:15297,1906,directory_boundary,end_of_listing,11,Sino-Belgian Bank,15297,Hong-List!15297
+SHHL:15298:1908,SHHL:15298,SHHL:15298,1908,directory_boundary,start_of_listing,11,Sino-Belgian Bank,15298,Hong-List!15298
+SHHL:15298:1913,SHHL:15298,SHHL:15298,1913,directory_boundary,end_of_listing,11,Sino-Belgian Bank,15298,Hong-List!15298
+SHHL:15315:1922,SHHL:15315,SHHL:15315,1922,directory_boundary,start_of_listing,11,Sino-Italian Bank,15315,Hong-List!15315
+SHHL:15315:1924,SHHL:15315,SHHL:15315,1924,directory_boundary,end_of_listing,11,Sino-Italian Bank,15315,Hong-List!15315
+SHHL:15316:1915,SHHL:15316,SHHL:15316,1915,directory_boundary,start_of_listing,9,Sino-Japanese Dispensary,15316,Hong-List!15316
+SHHL:15316:1916,SHHL:15316,SHHL:15316,1916,directory_boundary,end_of_listing,9,Sino-Japanese Dispensary,15316,Hong-List!15316
+SHHL:15319:1924,SHHL:15319,SHHL:15319,1924,directory_boundary,start_of_listing,11,Sino-Scandinavian Bank (1924),15319,Hong-List!15319
+SHHL:15319:1926,SHHL:15319,SHHL:15319,1926,directory_boundary,end_of_listing,11,Sino-Scandinavian Bank (1924),15319,Hong-List!15319
+SHHL:15514:1923,SHHL:15514,SHHL:15514,1923,directory_boundary,single_year_listing,11,Soochow Savings Bank,15514,Hong-List!15514
+SHHL:15629:1926,SHHL:15629,SHHL:15629,1926,directory_boundary,single_year_listing,15,St. George's Garage Company,15629,Hong-List!15629
+SHHL:15630:1908,SHHL:15630,SHHL:15630,1908,directory_boundary,start_of_listing,14,St. George's Hotel and Jimmy's Inn,15630,Hong-List!15630
+SHHL:15630:1930,SHHL:15630,SHHL:15630,1930,directory_boundary,end_of_listing,14,St. George's Hotel and Jimmy's Inn,15630,Hong-List!15630
+SHHL:15631:1931,SHHL:15631,SHHL:15631,1931,directory_boundary,start_of_listing,14,St. George's Hotel and Jimmy's Inn,15631,Hong-List!15631
+SHHL:15631:1933,SHHL:15631,SHHL:15631,1933,directory_boundary,end_of_listing,14,St. George's Hotel and Jimmy's Inn,15631,Hong-List!15631
+SHHL:15632:1906,SHHL:15632,SHHL:15632,1906,directory_boundary,end_of_listing,14,"St. George's Hotel, and Dairy Farm and Matel Piggery",15632,Hong-List!15632
+SHHL:15633:1932,SHHL:15633,SHHL:15633,1932,directory_boundary,start_of_listing,9,St. George's Pharmacy,15633,Hong-List!15633
+SHHL:15633:1941,SHHL:15633,SHHL:15633,1941,directory_boundary,end_of_listing,9,St. George's Pharmacy,15633,Hong-List!15633
+SHHL:15668:1940,SHHL:15668,SHHL:15668,1940,directory_boundary,start_of_listing,9,Standard Dispensary,15668,Hong-List!15668
+SHHL:15668:1941,SHHL:15668,SHHL:15668,1941,directory_boundary,end_of_listing,9,Standard Dispensary,15668,Hong-List!15668
+SHHL:15692:1906,SHHL:15692,SHHL:15692,1906,directory_boundary,single_year_listing,9,Standard Pharmacy,15692,Hong-List!15692
+SHHL:15723:1928,SHHL:15723,SHHL:15723,1928,directory_boundary,start_of_listing,17,Star Cinema,15723,Hong-List!15723
+SHHL:15723:1929,SHHL:15723,SHHL:15723,1929,directory_boundary,end_of_listing,17,Star Cinema,15723,Hong-List!15723
+SHHL:15724:1937,SHHL:15724,SHHL:15724,1937,directory_boundary,start_of_listing,17,Star Cinemas,15724,Hong-List!15724
+SHHL:15724:1938,SHHL:15724,SHHL:15724,1938,directory_boundary,end_of_listing,17,Star Cinemas,15724,Hong-List!15724
+SHHL:15726:1920,SHHL:15726,SHHL:15726,1920,directory_boundary,start_of_listing,15,Star Garage,15726,Hong-List!15726
+SHHL:15726:1931,SHHL:15726,SHHL:15726,1931,directory_boundary,end_of_listing,15,Star Garage,15726,Hong-List!15726
+SHHL:15734:1939,SHHL:15734,SHHL:15734,1939,directory_boundary,start_of_listing,9,Star Pharmacy,15734,Hong-List!15734
+SHHL:15734:1941,SHHL:15734,SHHL:15734,1941,directory_boundary,end_of_listing,9,Star Pharmacy,15734,Hong-List!15734
+SHHL:15832:1929,SHHL:15832,SHHL:15832,1929,directory_boundary,start_of_listing,14,Strand Hotel,15832,Hong-List!15832
+SHHL:15832:1934,SHHL:15832,SHHL:15832,1934,directory_boundary,end_of_listing,14,Strand Hotel,15832,Hong-List!15832
+SHHL:15918:1919,SHHL:15918,SHHL:15918,1919,directory_boundary,start_of_listing,11,Sumitomo Bank,15918,Hong-List!15918
+SHHL:15918:1941,SHHL:15918,SHHL:15918,1941,directory_boundary,end_of_listing,11,Sumitomo Bank,15918,Hong-List!15918
+SHHL:15985:1936,SHHL:15985,SHHL:15985,1936,directory_boundary,start_of_listing,1,Sun Ya Restaurants,15985,Hong-List!15985
+SHHL:15985:1941,SHHL:15985,SHHL:15985,1941,directory_boundary,end_of_listing,1,Sun Ya Restaurants,15985,Hong-List!15985
+SHHL:16010:1909,SHHL:16010,SHHL:16010,1909,directory_boundary,end_of_listing,14,Sunlight Hotel,16010,Hong-List!16010
+SHHL:16082:1926,SHHL:16082,SHHL:16082,1926,directory_boundary,end_of_listing,1,Sweetmeat Castle Restaurant,16082,Hong-List!16082
+SHHL:16160:1908,SHHL:16160,SHHL:16160,1908,directory_boundary,start_of_listing,11,Ta-Ching Gov. Bank,16160,Hong-List!16160
+SHHL:16160:1912,SHHL:16160,SHHL:16160,1912,directory_boundary,end_of_listing,11,Ta-Ching Gov. Bank,16160,Hong-List!16160
+SHHL:16205:1921,SHHL:16205,SHHL:16205,1921,directory_boundary,start_of_listing,9,Tai Woo Dispensary,16205,Hong-List!16205
+SHHL:16205:1923,SHHL:16205,SHHL:16205,1923,directory_boundary,end_of_listing,9,Tai Woo Dispensary,16205,Hong-List!16205
+SHHL:16284:1927,SHHL:16284,SHHL:16284,1927,directory_boundary,start_of_listing,11,Tao San Bank,16284,Hong-List!16284
+SHHL:16284:1929,SHHL:16284,SHHL:16284,1929,directory_boundary,end_of_listing,11,Tao San Bank,16284,Hong-List!16284
+SHHL:16336:1924,SHHL:16336,SHHL:16336,1924,directory_boundary,start_of_listing,15,Taylor Garage,16336,Hong-List!16336
+SHHL:16336:1928,SHHL:16336,SHHL:16336,1928,directory_boundary,end_of_listing,15,Taylor Garage,16336,Hong-List!16336
+SHHL:16337:1929,SHHL:16337,SHHL:16337,1929,directory_boundary,start_of_listing,15,Taylor Garage,16337,Hong-List!16337
+SHHL:16337:1941,SHHL:16337,SHHL:16337,1941,directory_boundary,end_of_listing,15,Taylor Garage,16337,Hong-List!16337
+SHHL:16343:1939,SHHL:16343,SHHL:16343,1939,directory_boundary,start_of_listing,5,Tchakalian Brothers' French Bakery,16343,Hong-List!16343
+SHHL:16343:1941,SHHL:16343,SHHL:16343,1941,directory_boundary,end_of_listing,5,Tchakalian Brothers' French Bakery,16343,Hong-List!16343
+SHHL:16357:1940,SHHL:16357,SHHL:16357,1940,directory_boundary,start_of_listing,5,Teddy Bakery,16357,Hong-List!16357
+SHHL:16357:1941,SHHL:16357,SHHL:16357,1941,directory_boundary,end_of_listing,5,Teddy Bakery,16357,Hong-List!16357
+SHHL:16496:1934,SHHL:16496,SHHL:16496,1934,directory_boundary,start_of_listing,11,Thrift and Savings Bank,16496,Hong-List!16496
+SHHL:16496:1935,SHHL:16496,SHHL:16496,1935,directory_boundary,end_of_listing,11,Thrift and Savings Bank,16496,Hong-List!16496
+SHHL:16497:1931,SHHL:16497,SHHL:16497,1931,directory_boundary,start_of_listing,11,Thriftcor Bank,16497,Hong-List!16497
+SHHL:16497:1933,SHHL:16497,SHHL:16497,1933,directory_boundary,end_of_listing,11,Thriftcor Bank,16497,Hong-List!16497
+SHHL:16498:1934,SHHL:16498,SHHL:16498,1934,directory_boundary,start_of_listing,11,Thriftcor Bank,16498,Hong-List!16498
+SHHL:16498:1935,SHHL:16498,SHHL:16498,1935,directory_boundary,end_of_listing,11,Thriftcor Bank,16498,Hong-List!16498
+SHHL:16521:1936,SHHL:16521,SHHL:16521,1936,directory_boundary,start_of_listing,9,Tien Hwa Dispensary,16521,Hong-List!16521
+SHHL:16521:1937,SHHL:16521,SHHL:16521,1937,directory_boundary,end_of_listing,9,Tien Hwa Dispensary,16521,Hong-List!16521
+SHHL:16522:1938,SHHL:16522,SHHL:16522,1938,directory_boundary,start_of_listing,9,Tien Hwa Dispensary,16522,Hong-List!16522
+SHHL:16522:1941,SHHL:16522,SHHL:16522,1941,directory_boundary,end_of_listing,9,Tien Hwa Dispensary,16522,Hong-List!16522
+SHHL:16655:1904,SHHL:16655,SHHL:16655,1904,directory_boundary,single_year_listing,14,Tokiwasha Japanese Hotel,16655,Hong-List!16655
+SHHL:16737:1938,SHHL:16737,SHHL:16737,1938,directory_boundary,single_year_listing,14,Towa Yoko Hotel,16737,Hong-List!16737
+SHHL:16738:1939,SHHL:16738,SHHL:16738,1939,directory_boundary,start_of_listing,14,Towa Yoko Hotel,16738,Hong-List!16738
+SHHL:16738:1941,SHHL:16738,SHHL:16738,1941,directory_boundary,end_of_listing,14,Towa Yoko Hotel,16738,Hong-List!16738
+SHHL:16908:1923,SHHL:16908,SHHL:16908,1923,directory_boundary,single_year_listing,11,Tung Lai Bank,16908,Hong-List!16908
+SHHL:16967:1934,SHHL:16967,SHHL:16967,1934,directory_boundary,start_of_listing,9,Tunik's Pharmacy,16967,Hong-List!16967
+SHHL:16967:1935,SHHL:16967,SHHL:16967,1935,directory_boundary,end_of_listing,9,Tunik's Pharmacy,16967,Hong-List!16967
+SHHL:17011:1931,SHHL:17011,SHHL:17011,1931,directory_boundary,start_of_listing,11,"Underwriters Saving Bank (for The Far East, )",17011,Hong-List!17011
+SHHL:17011:1941,SHHL:17011,SHHL:17011,1941,directory_boundary,end_of_listing,11,"Underwriters Saving Bank (for The Far East, )",17011,Hong-List!17011
+SHHL:17012:1929,SHHL:17012,SHHL:17012,1929,directory_boundary,start_of_listing,10,Unioin Book Store,17012,Hong-List!17012
+SHHL:17012:1941,SHHL:17012,SHHL:17012,1941,directory_boundary,end_of_listing,10,Unioin Book Store,17012,Hong-List!17012
+SHHL:17020:1923,SHHL:17020,SHHL:17020,1923,directory_boundary,start_of_listing,11,Union Bank of China,17020,Hong-List!17020
+SHHL:17020:1924,SHHL:17020,SHHL:17020,1924,directory_boundary,end_of_listing,11,Union Bank of China,17020,Hong-List!17020
+SHHL:17021:1925,SHHL:17021,SHHL:17021,1925,directory_boundary,start_of_listing,11,Union Bank of China,17021,Hong-List!17021
+SHHL:17021:1926,SHHL:17021,SHHL:17021,1926,directory_boundary,end_of_listing,11,Union Bank of China,17021,Hong-List!17021
+SHHL:17042:1930,SHHL:17042,SHHL:17042,1930,directory_boundary,start_of_listing,11,Union Commercial Bank,17042,Hong-List!17042
+SHHL:17042:1939,SHHL:17042,SHHL:17042,1939,directory_boundary,end_of_listing,11,Union Commercial Bank,17042,Hong-List!17042
+SHHL:17043:1940,SHHL:17043,SHHL:17043,1940,directory_boundary,start_of_listing,11,Union Commercial Bank,17043,Hong-List!17043
+SHHL:17043:1941,SHHL:17043,SHHL:17043,1941,directory_boundary,end_of_listing,11,Union Commercial Bank,17043,Hong-List!17043
+SHHL:17052:1931,SHHL:17052,SHHL:17052,1931,directory_boundary,start_of_listing,9,Union Dispensary,17052,Hong-List!17052
+SHHL:17052:1937,SHHL:17052,SHHL:17052,1937,directory_boundary,end_of_listing,9,Union Dispensary,17052,Hong-List!17052
+SHHL:17053:1938,SHHL:17053,SHHL:17053,1938,directory_boundary,start_of_listing,9,Union Dispensary,17053,Hong-List!17053
+SHHL:17053:1941,SHHL:17053,SHHL:17053,1941,directory_boundary,end_of_listing,9,Union Dispensary,17053,Hong-List!17053
+SHHL:17101:1926,SHHL:17101,SHHL:17101,1926,directory_boundary,start_of_listing,9,Union Pharmacy,17101,Hong-List!17101
+SHHL:17101:1928,SHHL:17101,SHHL:17101,1928,directory_boundary,end_of_listing,9,Union Pharmacy,17101,Hong-List!17101
+SHHL:17102:1929,SHHL:17102,SHHL:17102,1929,directory_boundary,start_of_listing,9,Union Pharmacy,17102,Hong-List!17102
+SHHL:17102:1941,SHHL:17102,SHHL:17102,1941,directory_boundary,end_of_listing,9,Union Pharmacy,17102,Hong-List!17102
+SHHL:17263:1927,SHHL:17263,SHHL:17263,1927,directory_boundary,start_of_listing,17,Universal Cinema Universal Theatre,17263,Hong-List!17263
+SHHL:17263:1939,SHHL:17263,SHHL:17263,1939,directory_boundary,end_of_listing,17,Universal Cinema Universal Theatre,17263,Hong-List!17263
+SHHL:17265:1933,SHHL:17265,SHHL:17265,1933,directory_boundary,start_of_listing,9,Universal Dispensary Company,17265,Hong-List!17265
+SHHL:17265:1941,SHHL:17265,SHHL:17265,1941,directory_boundary,end_of_listing,9,Universal Dispensary Company,17265,Hong-List!17265
+SHHL:17432:1926,SHHL:17432,SHHL:17432,1926,directory_boundary,single_year_listing,5,Venus Bakery,17432,Hong-List!17432
+SHHL:17433:1936,SHHL:17433,SHHL:17433,1936,directory_boundary,single_year_listing,2,Venus Café,17433,Hong-List!17433
+SHHL:17441:1919,SHHL:17441,SHHL:17441,1919,directory_boundary,start_of_listing,9,Venus Pharmacy,17441,Hong-List!17441
+SHHL:17441:1920,SHHL:17441,SHHL:17441,1920,directory_boundary,end_of_listing,9,Venus Pharmacy,17441,Hong-List!17441
+SHHL:17465:1928,SHHL:17465,SHHL:17465,1928,directory_boundary,start_of_listing,14,Victor Hotel and Italian Restaurant,17465,Hong-List!17465
+SHHL:17465:1936,SHHL:17465,SHHL:17465,1936,directory_boundary,end_of_listing,14,Victor Hotel and Italian Restaurant,17465,Hong-List!17465
+SHHL:17470:1940,SHHL:17470,SHHL:17470,1940,directory_boundary,start_of_listing,2,Victoria Café and Bar,17470,Hong-List!17470
+SHHL:17470:1941,SHHL:17470,SHHL:17470,1941,directory_boundary,end_of_listing,2,Victoria Café and Bar,17470,Hong-List!17470
+SHHL:17471:1940,SHHL:17471,SHHL:17471,1940,directory_boundary,start_of_listing,2,Victoria Café and Bar,17471,Hong-List!17471
+SHHL:17471:1941,SHHL:17471,SHHL:17471,1941,directory_boundary,end_of_listing,2,Victoria Café and Bar,17471,Hong-List!17471
+SHHL:17479:1912,SHHL:17479,SHHL:17479,1912,directory_boundary,start_of_listing,5,Vienna Bakery and Confectionery,17479,Hong-List!17479
+SHHL:17479:1914,SHHL:17479,SHHL:17479,1914,directory_boundary,end_of_listing,5,Vienna Bakery and Confectionery,17479,Hong-List!17479
+SHHL:17503:1934,SHHL:17503,SHHL:17503,1934,directory_boundary,start_of_listing,9,Vita Pharmacy,17503,Hong-List!17503
+SHHL:17503:1941,SHHL:17503,SHHL:17503,1941,directory_boundary,end_of_listing,9,Vita Pharmacy,17503,Hong-List!17503
+SHHL:17602:1923,SHHL:17602,SHHL:17602,1923,directory_boundary,single_year_listing,11,Wah Foo Commerical and Saving Bank,17602,Hong-List!17602
+SHHL:17612:1928,SHHL:17612,SHHL:17612,1928,directory_boundary,start_of_listing,15,Wah On Garage Company,17612,Hong-List!17612
+SHHL:17612:1935,SHHL:17612,SHHL:17612,1935,directory_boundary,end_of_listing,15,Wah On Garage Company,17612,Hong-List!17612
+SHHL:17710:1925,SHHL:17710,SHHL:17710,1925,directory_boundary,start_of_listing,9,Warder Dispensary,17710,Hong-List!17710
+SHHL:17710:1926,SHHL:17710,SHHL:17710,1926,directory_boundary,end_of_listing,9,Warder Dispensary,17710,Hong-List!17710
+SHHL:17764:1922,SHHL:17764,SHHL:17764,1922,directory_boundary,start_of_listing,15,Wayside Garage Company,17764,Hong-List!17764
+SHHL:17764:1932,SHHL:17764,SHHL:17764,1932,directory_boundary,end_of_listing,15,Wayside Garage Company,17764,Hong-List!17764
+SHHL:17765:1933,SHHL:17765,SHHL:17765,1933,directory_boundary,start_of_listing,15,Wayside Garage Company,17765,Hong-List!17765
+SHHL:17765:1934,SHHL:17765,SHHL:17765,1934,directory_boundary,end_of_listing,15,Wayside Garage Company,17765,Hong-List!17765
+SHHL:17766:1929,SHHL:17766,SHHL:17766,1929,directory_boundary,start_of_listing,9,Wayside Pharmacy,17766,Hong-List!17766
+SHHL:17766:1930,SHHL:17766,SHHL:17766,1930,directory_boundary,end_of_listing,9,Wayside Pharmacy,17766,Hong-List!17766
+SHHL:17767:1931,SHHL:17767,SHHL:17767,1931,directory_boundary,start_of_listing,9,Wayside Pharmacy,17767,Hong-List!17767
+SHHL:17767:1936,SHHL:17767,SHHL:17767,1936,directory_boundary,end_of_listing,9,Wayside Pharmacy,17767,Hong-List!17767
+SHHL:17805:1933,SHHL:17805,SHHL:17805,1933,directory_boundary,start_of_listing,14,"Weida Hotel, Apt.s And Ball-",17805,Hong-List!17805
+SHHL:17805:1941,SHHL:17805,SHHL:17805,1941,directory_boundary,end_of_listing,14,"Weida Hotel, Apt.s And Ball-",17805,Hong-List!17805
+SHHL:17819:1933,SHHL:17819,SHHL:17819,1933,directory_boundary,start_of_listing,2,Welcome Café,17819,Hong-List!17819
+SHHL:17819:1937,SHHL:17819,SHHL:17819,1937,directory_boundary,end_of_listing,2,Welcome Café,17819,Hong-List!17819
+SHHL:17821:1939,SHHL:17821,SHHL:17821,1939,directory_boundary,start_of_listing,9,Welcome Pharmacy,17821,Hong-List!17821
+SHHL:17821:1941,SHHL:17821,SHHL:17821,1941,directory_boundary,end_of_listing,9,Welcome Pharmacy,17821,Hong-List!17821
+SHHL:17855:1939,SHHL:17855,SHHL:17855,1939,directory_boundary,start_of_listing,10,Western Bookstore,17855,Hong-List!17855
+SHHL:17855:1941,SHHL:17855,SHHL:17855,1941,directory_boundary,end_of_listing,10,Western Bookstore,17855,Hong-List!17855
+SHHL:18006:1938,SHHL:18006,SHHL:18006,1938,directory_boundary,start_of_listing,10,William's Bookstore,18006,Hong-List!18006
+SHHL:18006:1941,SHHL:18006,SHHL:18006,1941,directory_boundary,end_of_listing,10,William's Bookstore,18006,Hong-List!18006
+SHHL:18066:1921,SHHL:18066,SHHL:18066,1921,directory_boundary,start_of_listing,5,Winikoff's Bakery and Confectionery,18066,Hong-List!18066
+SHHL:18066:1926,SHHL:18066,SHHL:18066,1926,directory_boundary,end_of_listing,5,Winikoff's Bakery and Confectionery,18066,Hong-List!18066
+SHHL:18119:1937,SHHL:18119,SHHL:18119,1937,directory_boundary,start_of_listing,11,Women's Commercial and Saving Bank,18119,Hong-List!18119
+SHHL:18119:1941,SHHL:18119,SHHL:18119,1941,directory_boundary,end_of_listing,11,Women's Commercial and Saving Bank,18119,Hong-List!18119
+SHHL:18120:1937,SHHL:18120,SHHL:18120,1937,directory_boundary,start_of_listing,11,Women's Commercial and Savings Bank,18120,Hong-List!18120
+SHHL:18120:1941,SHHL:18120,SHHL:18120,1941,directory_boundary,end_of_listing,11,Women's Commercial and Savings Bank,18120,Hong-List!18120
+SHHL:18184:1916,SHHL:18184,SHHL:18184,1916,directory_boundary,start_of_listing,9,World Dispensary,18184,Hong-List!18184
+SHHL:18184:1921,SHHL:18184,SHHL:18184,1921,directory_boundary,end_of_listing,9,World Dispensary,18184,Hong-List!18184
+SHHL:18242:1919,SHHL:18242,SHHL:18242,1919,directory_boundary,start_of_listing,14,Y.P.S. Hotel,18242,Hong-List!18242
+SHHL:18242:1925,SHHL:18242,SHHL:18242,1925,directory_boundary,end_of_listing,14,Y.P.S. Hotel,18242,Hong-List!18242
+SHHL:18417:1936,SHHL:18417,SHHL:18417,1936,directory_boundary,start_of_listing,11,Yeong Dah Bank,18417,Hong-List!18417
+SHHL:18417:1941,SHHL:18417,SHHL:18417,1941,directory_boundary,end_of_listing,11,Yeong Dah Bank,18417,Hong-List!18417
+SHHL:18434:1932,SHHL:18434,SHHL:18434,1932,directory_boundary,start_of_listing,11,Yien Yieh Commercial Bank,18434,Hong-List!18434
+SHHL:18434:1941,SHHL:18434,SHHL:18434,1941,directory_boundary,end_of_listing,11,Yien Yieh Commercial Bank,18434,Hong-List!18434
+SHHL:18465:1941,SHHL:18465,SHHL:18465,1941,directory_boundary,end_of_listing,11,Yokohama Speice Bank,18465,Hong-List!18465
+SHHL:18487:1926,SHHL:18487,SHHL:18487,1926,directory_boundary,start_of_listing,11,Young Brothers Banking Corporation,18487,Hong-List!18487
+SHHL:18487:1937,SHHL:18487,SHHL:18487,1937,directory_boundary,end_of_listing,11,Young Brothers Banking Corporation,18487,Hong-List!18487
+SHHL:18686:1918,SHHL:18686,SHHL:18686,1918,directory_boundary,start_of_listing,11,Yung Hung Banking Corporation,18686,Hong-List!18686
+SHHL:18686:1920,SHHL:18686,SHHL:18686,1920,directory_boundary,end_of_listing,11,Yung Hung Banking Corporation,18686,Hong-List!18686
+SHHL:18687:1922,SHHL:18687,SHHL:18687,1922,directory_boundary,start_of_listing,11,Yung Hung Banking Corporation,18687,Hong-List!18687
+SHHL:18687:1925,SHHL:18687,SHHL:18687,1925,directory_boundary,end_of_listing,11,Yung Hung Banking Corporation,18687,Hong-List!18687
+SHHL:18796:1931,SHHL:18796,SHHL:18796,1931,directory_boundary,start_of_listing,10,Zeitgeist Book Store,18796,Hong-List!18796
+SHHL:18796:1932,SHHL:18796,SHHL:18796,1932,directory_boundary,end_of_listing,10,Zeitgeist Book Store,18796,Hong-List!18796
+SHHL:18797:1933,SHHL:18797,SHHL:18797,1933,directory_boundary,single_year_listing,10,Zeitgeist Book Store,18797,Hong-List!18797
