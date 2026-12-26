@@ -1,0 +1,796 @@
+location_id,source,country_code,region,locality,postcode,address,unit,latitude,longitude,geometry_basis,identity_basis,address_key
+NYCDCA:L:78dcad5b20ddf641b742fbb5,NYCDCA,US,NY,STATEN ISLAND,10314,962 RICHMOND AVE,,40.6237897,-74.1490899,published_point,address_and_recorded_unit_candidate,78dcad5b20ddf641b742fbb5
+NYCDCA:L:3740cc478156845f542c3113,NYCDCA,US,NY,NEW YORK,10022,1105 2ND AVE,,40.7601285,-73.9647007,published_point,address_and_recorded_unit_candidate,3740cc478156845f542c3113
+NYCDCA:L:89f6c11d933774516bb0bf2c,NYCDCA,US,NY,BROOKLYN,11229,1909 KINGS HWY,,40.610354,-73.954461,published_point,address_and_recorded_unit_candidate,89f6c11d933774516bb0bf2c
+NYCDCA:L:e0e78f0bf6fbe7ea5ae960e6,NYCDCA,US,NY,BRONX,10458,612 E 183RD ST,,40.8529013,-73.888684,published_point,address_and_recorded_unit_candidate,e0e78f0bf6fbe7ea5ae960e6
+NYCDCA:L:aea16476f662e422744dbdb3,NYCDCA,US,NY,STATEN ISLAND,10302,41 GROVE AVENUE,,40.6382476,-74.1349007,published_point,address_and_recorded_unit_candidate,aea16476f662e422744dbdb3
+NYCDCA:L:9c5b51bdc6fe880a707fdb65,NYCDCA,US,NY,BRONX,10456,355 E 167TH ST,,40.8309611,-73.912104,published_point,address_and_recorded_unit_candidate,9c5b51bdc6fe880a707fdb65
+NYCDCA:L:5df6d5abfedf40f5b2179b1c,NYCDCA,US,NY,NEW YORK,10005,70 PINE ST,,40.706315,-74.007895,published_point,address_and_recorded_unit_candidate,5df6d5abfedf40f5b2179b1c
+NYCDCA:L:4b2d4b1aa1e94570d33726ae,NYCDCA,US,NY,NEW YORK,10001,44 W 29TH ST,,40.746223,-73.989054,published_point,address_and_recorded_unit_candidate,4b2d4b1aa1e94570d33726ae
+NYCDCA:L:3a9a414b316c9610008e30b8,NYCDCA,US,NY,NEW YORK,10002,163 ORCHARD ST,,40.7210426,-73.9887479,published_point,address_and_recorded_unit_candidate,3a9a414b316c9610008e30b8
+NYCDCA:L:2df4a2d34a95fbe87e60e161,NYCDCA,US,NY,NEW YORK,10002,136 LUDLOW ST,,40.7203619,-73.9881997,published_point,address_and_recorded_unit_candidate,2df4a2d34a95fbe87e60e161
+NYCDCA:L:85a1588eb9f137b4ecbff4fc,NYCDCA,US,NY,NEW YORK,10001,446 10TH AVE,,40.7551028,-73.9987547,published_point,address_and_recorded_unit_candidate,85a1588eb9f137b4ecbff4fc
+NYCDCA:L:dd6a1104af0a2c17c402c824,NYCDCA,US,NY,NEW YORK,10001,116 W 28TH ST,,40.7463495,-73.9912735,published_point,address_and_recorded_unit_candidate,dd6a1104af0a2c17c402c824
+NYCDCA:L:7140cca6c02ba2aa1c59256a,NYCDCA,US,NY,LONG ISLAND CITY,11101,4506 PEARSON ST,,40.745755,-73.94465,published_point,address_and_recorded_unit_candidate,7140cca6c02ba2aa1c59256a
+NYCDCA:L:d90c76a0db45ba9c567fede1,NYCDCA,US,NY,NEW YORK,10019,237 W 54TH ST,,40.764264,-73.982997,published_point,address_and_recorded_unit_candidate,d90c76a0db45ba9c567fede1
+NYCDCA:L:2f2de80f2b8025669225942f,NYCDCA,US,NY,NEW YORK,10036,324 W 44TH ST,,40.758912,-73.9897631,published_point,address_and_recorded_unit_candidate,2f2de80f2b8025669225942f
+NYCDCA:L:5af11dc1d7c4d6f3289cd070,NYCDCA,US,NY,NEW YORK,10065,807 5TH AVE,,40.7659356,-73.9717841,published_point,address_and_recorded_unit_candidate,5af11dc1d7c4d6f3289cd070
+NYCDCA:L:77a7f9f1003c3b0438ec5805,NYCDCA,US,NY,NEW YORK,10023,44 W 63RD ST,,40.771493,-73.982414,published_point,address_and_recorded_unit_candidate,77a7f9f1003c3b0438ec5805
+NYCDCA:L:a83093aae0a4df22e03f1895,NYCDCA,US,NY,NEW YORK,10022,150 E 50TH ST,,40.75623,-73.971752,published_point,address_and_recorded_unit_candidate,a83093aae0a4df22e03f1895
+NYCDCA:L:31c6cd704801d6e7f70c5e28,NYCDCA,US,NY,JAMAICA,11432,16636 JAMAICA AVE,,40.705911,-73.793707,published_point,address_and_recorded_unit_candidate,31c6cd704801d6e7f70c5e28
+NYCDCA:L:a71309059cc9796bfe31a5c8,NYCDCA,US,NY,NEW YORK,10013,88 WALKER ST,,40.718096,-74.001331,published_point,address_and_recorded_unit_candidate,a71309059cc9796bfe31a5c8
+NYCDCA:L:a591a99483a9f940ffc84e52,NYCDCA,US,NY,BROOKLYN,11205,29 RYERSON ST,,40.696876,-73.965629,published_point,address_and_recorded_unit_candidate,a591a99483a9f940ffc84e52
+NYCDCA:L:e7dd07396d7b3399522c3aa1,NYCDCA,US,NY,NEW YORK,10036,765 8TH AVE,,40.76029,-73.987572,published_point,address_and_recorded_unit_candidate,e7dd07396d7b3399522c3aa1
+NYCDCA:L:81965733c0dd3f3de648353c,NYCDCA,US,NY,BROOKLYN,11212,524 ROCKAWAY AVE,,40.6673781,-73.9101603,published_point,address_and_recorded_unit_candidate,81965733c0dd3f3de648353c
+NYCDCA:L:696aa5e7cf03f12f72abd573,NYCDCA,US,NY,NEW YORK,10018,63 W 38TH ST,,40.751773,-73.984628,published_point,address_and_recorded_unit_candidate,696aa5e7cf03f12f72abd573
+NYCDCA:L:2672e19408a72a97113ee01f,NYCDCA,US,NY,LONG ISLAND CITY,11101,4034 CRESCENT ST,,40.7529976,-73.9384069,published_point,address_and_recorded_unit_candidate,2672e19408a72a97113ee01f
+NYCDCA:L:9c388740395d0cb229b510c9,NYCDCA,US,NY,NEW YORK,10012,30 KENMARE ST,,40.720687,-73.995173,published_point,address_and_recorded_unit_candidate,9c388740395d0cb229b510c9
+NYCDCA:L:2c66f40868fa9e39c53cb91e,NYCDCA,US,NY,NEW YORK,10022,866 3RD AVE,,40.757435,-73.9696,published_point,address_and_recorded_unit_candidate,2c66f40868fa9e39c53cb91e
+NYCDCA:L:fad74edf15ef35250e4279b9,NYCDCA,US,NY,LONG ISLAND CITY,11101,808 QUEENS PLZ S,,40.754131,-73.949068,published_point,address_and_recorded_unit_candidate,fad74edf15ef35250e4279b9
+NYCDCA:L:bf5ae6416e7177aa4954341b,NYCDCA,US,NY,Long Island City,11001,3823 28th Street,,,,,address_and_recorded_unit_candidate,bf5ae6416e7177aa4954341b
+NYCDCA:L:0d4bcb14b665ab82d07aa910,NYCDCA,US,NY,NEW YORK,10022,127 E 55TH ST,,40.759815,-73.970502,published_point,address_and_recorded_unit_candidate,0d4bcb14b665ab82d07aa910
+NYCDCA:L:76f9a69eb7de0187a43054bf,NYCDCA,US,NY,BROOKLYN,11232,457 39TH ST,,40.6518693,-74.0048904,published_point,address_and_recorded_unit_candidate,76f9a69eb7de0187a43054bf
+NYCDCA:L:d60cdeb3db607fcae87d4a6a,NYCDCA,US,NY,BRONX,10466,3801 BOSTON RD,,40.881324,-73.838609,published_point,address_and_recorded_unit_candidate,d60cdeb3db607fcae87d4a6a
+NYCDCA:L:c54b9ecf9f13f9a39bd5b6da,NYCDCA,US,NY,NEW YORK,10011,101-105 WAVERLY PL,,,,,address_and_recorded_unit_candidate,c54b9ecf9f13f9a39bd5b6da
+NYCDCA:L:e4a54beaf0d0a88cc2fdc218,NYCDCA,US,NY,NEW YORK,10016,365 PARK AVE S,,40.742218,-73.984872,published_point,address_and_recorded_unit_candidate,e4a54beaf0d0a88cc2fdc218
+NYCDCA:L:adeed7330d5b674b28078161,NYCDCA,US,NY,NEW YORK,10019,50 CENTRAL PARK S,,40.765163,-73.975051,published_point,address_and_recorded_unit_candidate,adeed7330d5b674b28078161
+NYCDCA:L:70391abed935a759a9226997,NYCDCA,US,NY,NEW YORK,10019,180 CENTRAL PARK S,,40.766725,-73.978737,published_point,address_and_recorded_unit_candidate,70391abed935a759a9226997
+NYCDCA:L:76c6364030d4cacc326d65ca,NYCDCA,US,NY,BRONX,10467,3070 WEBSTER AVE,,40.8703908,-73.8781547,published_point,address_and_recorded_unit_candidate,76c6364030d4cacc326d65ca
+NYCDCA:L:25ecd39f665952978597e637,NYCDCA,US,NY,JAMAICA,11432,8934 162ND ST,,,,,address_and_recorded_unit_candidate,25ecd39f665952978597e637
+NYCDCA:L:8cad776199161773c0425730,NYCDCA,US,NY,NEW YORK,10019,940 8TH AVE,,40.765782,-73.983546,published_point,address_and_recorded_unit_candidate,8cad776199161773c0425730
+NYCDCA:L:961a449070a6c728e26794c1,NYCDCA,US,NY,BROOKLYN,11226,2239 CHURCH AVE,,40.650438,-73.95789,published_point,address_and_recorded_unit_candidate,961a449070a6c728e26794c1
+NYCDCA:L:9954f60e45169015481e485a,NYCDCA,US,NY,BROOKLYN,11206,19 BOGART ST,,40.703932,-73.9329268,published_point,address_and_recorded_unit_candidate,9954f60e45169015481e485a
+NYCDCA:L:d4b0a973cf3c2ede08f4e425,NYCDCA,US,NY,ELMHURST,11373,7602 QUEENS BLVD,,40.738612,-73.8871717,published_point,address_and_recorded_unit_candidate,d4b0a973cf3c2ede08f4e425
+NYCDCA:L:0279636056b38cbd79a66541,NYCDCA,US,NY,BROOKLYN,11221,1461 BROADWAY,,40.687768,-73.919014,published_point,address_and_recorded_unit_candidate,0279636056b38cbd79a66541
+NYCDCA:L:049cb28135109a1f9b3da39a,NYCDCA,US,NY,NEW YORK,10016,3 E 40TH ST,,40.752058,-73.981466,published_point,address_and_recorded_unit_candidate,049cb28135109a1f9b3da39a
+NYCDCA:L:a8510b793588b09ffac630b2,NYCDCA,US,NY,NEW YORK,10017,212 E 42ND ST,,40.750456,-73.973732,published_point,address_and_recorded_unit_candidate,a8510b793588b09ffac630b2
+NYCDCA:L:fa06251090b3e028741a063e,NYCDCA,US,NY,NEW YORK,10019,230 CENTRAL PARK S,,40.767236,-73.97996,published_point,address_and_recorded_unit_candidate,fa06251090b3e028741a063e
+NYCDCA:L:b675978f41846004c6431fd5,NYCDCA,US,NY,NEW YORK,10010,9 W 26TH ST,,40.7439092,-73.9892601,published_point,address_and_recorded_unit_candidate,b675978f41846004c6431fd5
+NYCDCA:L:ea58271d9df795a5572f332d,NYCDCA,US,NY,NEW YORK,10012,338 BOWERY,,40.726022,-73.99194,published_point,address_and_recorded_unit_candidate,ea58271d9df795a5572f332d
+NYCDCA:L:e8a4c74f9a483158f12bd666,NYCDCA,US,NY,FLUSHING,11354,13772 NORTHERN BLVD,,40.763814,-73.82862,published_point,address_and_recorded_unit_candidate,e8a4c74f9a483158f12bd666
+NYCDCA:L:48f4886b8680ea7235fc39a7,NYCDCA,US,NY,BROOKLYN,11215,531 3RD AVE,,40.668959,-73.993093,published_point,address_and_recorded_unit_candidate,48f4886b8680ea7235fc39a7
+NYCDCA:L:8172177b56dce7bd15e53c69,NYCDCA,US,NY,NEW YORK,10023,1 CENTRAL PARK W,,40.768529,-73.981588,published_point,address_and_recorded_unit_candidate,8172177b56dce7bd15e53c69
+NYCDCA:L:80a61a48cd6b3e584cae5fc5,NYCDCA,US,NY,NEW YORK,10022,130 E 57TH ST,,40.761069,-73.969487,published_point,address_and_recorded_unit_candidate,80a61a48cd6b3e584cae5fc5
+NYCDCA:L:258dcb6c4c27f1038d3e2265,NYCDCA,US,NY,NEW YORK,10022,111 E 56TH ST,,40.760677,-73.97061,published_point,address_and_recorded_unit_candidate,258dcb6c4c27f1038d3e2265
+NYCDCA:L:cde07a370ebad51217faeb97,NYCDCA,US,NY,NEW YORK,10038,6 PLATT ST,,40.707652,-74.006575,published_point,address_and_recorded_unit_candidate,cde07a370ebad51217faeb97
+NYCDCA:L:1be948ecd336bbdeb4ba785f,NYCDCA,US,NY,BROOKLYN,11208,2330 LINDEN BLVD,,40.6642654,-73.877385,published_point,address_and_recorded_unit_candidate,1be948ecd336bbdeb4ba785f
+NYCDCA:L:2005455420faf18e4a9ddb01,NYCDCA,US,NY,BROOKLYN,11203,599 UTICA AVE,,40.6590264,-73.9311519,published_point,address_and_recorded_unit_candidate,2005455420faf18e4a9ddb01
+NYCDCA:L:a49f82f4ecedb6a0cd937331,NYCDCA,US,NY,NEW YORK,10002,79 ELDRIDGE ST,,40.7170438,-73.9925472,published_point,address_and_recorded_unit_candidate,a49f82f4ecedb6a0cd937331
+NYCDCA:L:562974efd9ac30cd558be5ab,NYCDCA,US,NY,BROOKLYN,11223,2586 STILLWELL AVE,,40.584657,-73.982985,published_point,address_and_recorded_unit_candidate,562974efd9ac30cd558be5ab
+NYCDCA:L:b3abe5a57911d6b0a2b24fda,NYCDCA,US,NY,BROOKLYN,11234,1766 E 49TH ST,,40.617727,-73.927769,published_point,address_and_recorded_unit_candidate,b3abe5a57911d6b0a2b24fda
+NYCDCA:L:56bdc92acbfa906675be2ec5,NYCDCA,US,NY,NEW YORK,10022,687 LEXINGTON AVE,,40.7605635,-73.9693859,published_point,address_and_recorded_unit_candidate,56bdc92acbfa906675be2ec5
+NYCDCA:L:4a5177152b0826deb4b36945,NYCDCA,US,NY,NEW YORK,10022,455 MADISON AVE,,40.758114,-73.975393,published_point,address_and_recorded_unit_candidate,4a5177152b0826deb4b36945
+NYCDCA:L:794720054cc70454e395cff8,NYCDCA,US,NY,BRONX,10452,926 SEDGWICK AVE,,40.8320859,-73.9316702,published_point,address_and_recorded_unit_candidate,794720054cc70454e395cff8
+NYCDCA:L:d820e1c1ab7ceb5e6efd03f7,NYCDCA,US,NY,BROOKLYN,11232,826 4TH AVE,,40.6583718,-74.0002054,published_point,address_and_recorded_unit_candidate,d820e1c1ab7ceb5e6efd03f7
+NYCDCA:L:a04549fb4f783f9278e773d0,NYCDCA,US,NY,NEW YORK,10036,6 TIMES SQ,,40.755149,-73.986591,published_point,address_and_recorded_unit_candidate,a04549fb4f783f9278e773d0
+NYCDCA:L:e9b813683b2b72143b0ce118,NYCDCA,US,NY,BROOKLYN,11237,980 WYCKOFF AVE,,40.696043,-73.904882,published_point,address_and_recorded_unit_candidate,e9b813683b2b72143b0ce118
+NYCDCA:L:b450c247ba062788dda77e83,NYCDCA,US,NY,NEW YORK,10018,260 W 40TH ST,,40.755438,-73.989536,published_point,address_and_recorded_unit_candidate,b450c247ba062788dda77e83
+NYCDCA:L:3f1af941ea9786c66eed9649,NYCDCA,US,NY,NEW YORK,10019,200 W 56TH ST,,40.764928,-73.980752,published_point,address_and_recorded_unit_candidate,3f1af941ea9786c66eed9649
+NYCDCA:L:85fd9b0cc7054b95210e15a4,NYCDCA,US,NY,NEW YORK,10002,215 CHRYSTIE ST,,40.722786,-73.991464,published_point,address_and_recorded_unit_candidate,85fd9b0cc7054b95210e15a4
+NYCDCA:L:91f48a40ad8389640656e598,NYCDCA,US,NY,NEW YORK,10018,273 W 38TH ST,,40.754315,-73.99067,published_point,address_and_recorded_unit_candidate,91f48a40ad8389640656e598
+NYCDCA:L:30ed7cfbf74b9ac77cf627f5,NYCDCA,US,NY,BRONX,10459,1122 SOUTHERN BLVD,,40.827088,-73.891896,published_point,address_and_recorded_unit_candidate,30ed7cfbf74b9ac77cf627f5
+NYCDCA:L:46df470fad154b41d3d5855c,NYCDCA,US,NY,NEW YORK,10013,231 HUDSON ST,,40.724282,-74.00784,published_point,address_and_recorded_unit_candidate,46df470fad154b41d3d5855c
+NYCDCA:L:b85145fa860dbfcab10f75d7,NYCDCA,US,NY,LONG ISLAND CITY,11101,3136 QUEENS BLVD,,40.7456667,-73.9340433,published_point,address_and_recorded_unit_candidate,b85145fa860dbfcab10f75d7
+NYCDCA:L:56ed3fa5138a975219607556,NYCDCA,US,NY,NEW YORK,10036,123 W 44TH ST,,40.756491,-73.983977,published_point,address_and_recorded_unit_candidate,56ed3fa5138a975219607556
+NYCDCA:L:4b04f53753558292e5edff95,NYCDCA,US,NY,NEW YORK,10036,700 8TH AVE,,40.758663,-73.988738,published_point,address_and_recorded_unit_candidate,4b04f53753558292e5edff95
+NYCDCA:L:cb1c6a0305a99235c520bc3e,NYCDCA,US,NY,FLUSHING,11354,13178 40TH RD,,40.756716,-73.83472,published_point,address_and_recorded_unit_candidate,cb1c6a0305a99235c520bc3e
+NYCDCA:L:b11570c2a6fe55d8fcc4155d,NYCDCA,US,NY,NEW YORK,10010,23 LEXINGTON AVE,FRNT 1,40.7396982,-73.9845913,published_point,address_and_recorded_unit_candidate,b11570c2a6fe55d8fcc4155d
+NYCDCA:L:cbab0b5dbd8be3d6b6360069,NYCDCA,US,NY,NEW YORK,10036,305 W 46TH ST,,40.760013,-73.988427,published_point,address_and_recorded_unit_candidate,cbab0b5dbd8be3d6b6360069
+NYCDCA:L:2b51c3cc9260cb8a0a2c2f5a,NYCDCA,US,NY,NEW YORK,10007,55 CHURCH ST,,40.711453,-74.010504,published_point,address_and_recorded_unit_candidate,2b51c3cc9260cb8a0a2c2f5a
+NYCDCA:L:c3efec9ae9ded43b5af84019,NYCDCA,US,NY,BRONX,10467,3530 WEBSTER AVE,,40.879617,-73.871177,published_point,address_and_recorded_unit_candidate,c3efec9ae9ded43b5af84019
+NYCDCA:L:6dda163a7a6696d74596dc2d,NYCDCA,US,NY,BROOKLYN,11216,1324 ATLANTIC AVE,,40.6783888,-73.9482786,published_point,address_and_recorded_unit_candidate,6dda163a7a6696d74596dc2d
+NYCDCA:L:fe82bede12ebfa9b3770dcfb,NYCDCA,US,NY,NEW YORK,10010,18 W 25TH ST,,40.7433329,-73.9898845,published_point,address_and_recorded_unit_candidate,fe82bede12ebfa9b3770dcfb
+NYCDCA:L:937e6e1e04a341e40acc51f3,NYCDCA,US,NY,NEW YORK,10022,57 E 57TH ST,,40.7620573,-73.9717929,published_point,address_and_recorded_unit_candidate,937e6e1e04a341e40acc51f3
+NYCDCA:L:513a6722dc9f01fe4b2931c9,NYCDCA,US,NY,BROOKLYN,11207,314 PENNSYLVANIA AVE,,40.669877,-73.895363,published_point,address_and_recorded_unit_candidate,513a6722dc9f01fe4b2931c9
+NYCDCA:L:2e8cb00b72670afe4d7b471e,NYCDCA,US,NY,NEW YORK,10019,65 W 54TH ST,,40.761872,-73.97733,published_point,address_and_recorded_unit_candidate,2e8cb00b72670afe4d7b471e
+NYCDCA:L:06856815551bf1ca29f5d864,NYCDCA,US,NY,NEW YORK,10019,33 W 55TH ST,,40.76219,-73.976132,published_point,address_and_recorded_unit_candidate,06856815551bf1ca29f5d864
+NYCDCA:L:31554c35cefd21ffdfaafd2c,NYCDCA,US,NY,NEW YORK,10036,132 W 47TH ST,,40.758461,-73.982869,published_point,address_and_recorded_unit_candidate,31554c35cefd21ffdfaafd2c
+NYCDCA:L:65fe0db86d12f0d8cfb6772d,NYCDCA,US,NY,NEW YORK,10018,320 W 36TH ST,,40.7538236,-73.9933624,published_point,address_and_recorded_unit_candidate,65fe0db86d12f0d8cfb6772d
+NYCDCA:L:f71e0533081e45dbd18970e2,NYCDCA,US,NY,NEW YORK,10019,1605 BROADWAY,,40.760537,-73.984644,published_point,address_and_recorded_unit_candidate,f71e0533081e45dbd18970e2
+NYCDCA:L:34e8eedd9e53429e89936088,NYCDCA,US,NY,NEW YORK,10019,851 8TH AVE,,40.763059,-73.985557,published_point,address_and_recorded_unit_candidate,34e8eedd9e53429e89936088
+NYCDCA:L:db0b32f29522756932f14d70,NYCDCA,US,NY,FLUSHING,11354,3106 LINDEN PL,,40.769054,-73.832444,published_point,address_and_recorded_unit_candidate,db0b32f29522756932f14d70
+NYCDCA:L:5a27d3aa5ea5bfd34d1ebb55,NYCDCA,US,NY,NEW YORK,10013,456 GREENWICH ST,,40.723571,-74.009521,published_point,address_and_recorded_unit_candidate,5a27d3aa5ea5bfd34d1ebb55
+NYCDCA:L:bb12ac742e94648f5eb94580,NYCDCA,US,NY,BRONX,10475,1000 BAYCHESTER AVE,,40.8799006,-73.8318063,published_point,address_and_recorded_unit_candidate,bb12ac742e94648f5eb94580
+NYCDCA:L:e0d35f9ae2401caef659dda1,NYCDCA,US,NY,NEW YORK,10036,32 W 48TH ST,,40.757978,-73.979783,published_point,address_and_recorded_unit_candidate,e0d35f9ae2401caef659dda1
+NYCDCA:L:87d1aa51028df8d3852cca09,NYCDCA,US,NY,NEW YORK,10019,201 W 55TH ST,,40.764307,-73.98116,published_point,address_and_recorded_unit_candidate,87d1aa51028df8d3852cca09
+NYCDCA:L:51e29ab05ff80ac624a575a4,NYCDCA,US,NY,NEW YORK,10017,16 E 46TH ST,,40.755669,-73.978184,published_point,address_and_recorded_unit_candidate,51e29ab05ff80ac624a575a4
+NYCDCA:L:a2cda9cd7f60ccfed7d9076b,NYCDCA,US,NY,FAR ROCKAWAY,11691,1074 BEACH 22ND ST,,40.60397,-73.754739,published_point,address_and_recorded_unit_candidate,a2cda9cd7f60ccfed7d9076b
+NYCDCA:L:c2543e7657cb316825f39305,NYCDCA,US,NY,JAMAICA,11434,14425 153RD LN,,40.666104,-73.784955,published_point,address_and_recorded_unit_candidate,c2543e7657cb316825f39305
+NYCDCA:L:2ad37b33ede7ef4e8fdc66ef,NYCDCA,US,NY,NEW YORK,10016,420 PARK AVE S,,40.743805,-73.983739,published_point,address_and_recorded_unit_candidate,2ad37b33ede7ef4e8fdc66ef
+NYCDCA:L:5d2b5e81c833ce19d4b35a35,NYCDCA,US,NY,NEW YORK,10013,130 DUANE ST,BLDG 130,40.716114,-74.00737,published_point,address_and_recorded_unit_candidate,5d2b5e81c833ce19d4b35a35
+NYCDCA:L:2849e2ad99019745cc415281,NYCDCA,US,NY,JAMAICA,11435,9718 SUTPHIN BLVD,,40.697033,-73.80561,published_point,address_and_recorded_unit_candidate,2849e2ad99019745cc415281
+NYCDCA:L:ac64147de009d5e8331a718e,NYCDCA,US,NY,NEW YORK,10004,32 PEARL ST,,40.7032345,-74.0124212,published_point,address_and_recorded_unit_candidate,ac64147de009d5e8331a718e
+NYCDCA:L:945f1621f647c688d701aee9,NYCDCA,US,NY,NEW YORK,10018,69 W 38TH ST,,40.75183,-73.9847689,published_point,address_and_recorded_unit_candidate,945f1621f647c688d701aee9
+NYCDCA:L:2635d115f83fef2fac66bd58,NYCDCA,US,NY,BRONX,10470,4600 WHITE PLAINS RD,,40.902256,-73.85136,published_point,address_and_recorded_unit_candidate,2635d115f83fef2fac66bd58
+NYCDCA:L:1fbb65bd2ef5504290334aad,NYCDCA,US,NY,NEW YORK,10036,300 W 44TH ST,,40.758706,-73.989276,published_point,address_and_recorded_unit_candidate,1fbb65bd2ef5504290334aad
+NYCDCA:L:00fadef8c1738a761e363b88,NYCDCA,US,NY,NEW YORK,10001,121 W 28TH ST,,40.746396,-73.991342,published_point,address_and_recorded_unit_candidate,00fadef8c1738a761e363b88
+NYCDCA:L:1349508342c35ab24a22b566,NYCDCA,US,NY,NEW YORK,10019,538 W 58TH ST,,40.7706294,-73.9900826,published_point,address_and_recorded_unit_candidate,1349508342c35ab24a22b566
+NYCDCA:L:12aafde22f4d9f5ebe242270,NYCDCA,US,NY,NEW YORK,10019,230 W 54TH ST,,40.764154,-73.982784,published_point,address_and_recorded_unit_candidate,12aafde22f4d9f5ebe242270
+NYCDCA:L:39e2b65ff46f32ffa9b691d9,NYCDCA,US,NY,BROOKLYN,11217,46 NEVINS ST,,40.687427,-73.981762,published_point,address_and_recorded_unit_candidate,39e2b65ff46f32ffa9b691d9
+NYCDCA:L:2151a682fc08b6d0fb29258f,NYCDCA,US,NY,NEW YORK,10010,67 LEXINGTON AVE,,40.741043,-73.983617,published_point,address_and_recorded_unit_candidate,2151a682fc08b6d0fb29258f
+NYCDCA:L:128c91a36707897770579476,NYCDCA,US,NY,NEW YORK,10018,585 8TH AVE,,40.755097,-73.991363,published_point,address_and_recorded_unit_candidate,128c91a36707897770579476
+NYCDCA:L:fca7ae608001fe984bfb90c0,NYCDCA,US,NY,NEW YORK,10001,127 W 28TH ST,,40.746449,-73.991465,published_point,address_and_recorded_unit_candidate,fca7ae608001fe984bfb90c0
+NYCDCA:L:319d100495762954d2ca78fa,NYCDCA,US,NY,BRONX,10469,3362 BOSTON RD,,40.874774,-73.851696,published_point,address_and_recorded_unit_candidate,319d100495762954d2ca78fa
+NYCDCA:L:d2d40001ca9d94435fc896b3,NYCDCA,US,NY,NEW YORK,10036,130 W 46TH ST,,40.757814,-73.98328,published_point,address_and_recorded_unit_candidate,d2d40001ca9d94435fc896b3
+NYCDCA:L:73cf16e677b873bbf48135ba,NYCDCA,US,NY,NEW YORK,10013,106 BOWERY,,40.717873,-73.99513,published_point,address_and_recorded_unit_candidate,73cf16e677b873bbf48135ba
+NYCDCA:L:f55435f4fcc6f5578a159045,NYCDCA,US,NY,Jamaica,11434,16318 115th Avenue,,,,,address_and_recorded_unit_candidate,f55435f4fcc6f5578a159045
+NYCDCA:L:9b29922db0862a92781c6dc7,NYCDCA,US,NY,NEW YORK,10065,5 E 66TH ST,,40.768491,-73.969429,published_point,address_and_recorded_unit_candidate,9b29922db0862a92781c6dc7
+NYCDCA:L:593b86f8d884987fdb755cd6,NYCDCA,US,NY,BRONX,10458,510 E 185TH ST,BLDG A,40.8559778,-73.891296,published_point,address_and_recorded_unit_candidate,593b86f8d884987fdb755cd6
+NYCDCA:L:41d1f3b78e589e45b9d12c22,NYCDCA,US,NY,NEW YORK,10019,119 W 56TH ST,,40.764019,-73.978535,published_point,address_and_recorded_unit_candidate,41d1f3b78e589e45b9d12c22
+NYCDCA:L:6e18098b9c62e765a6cb3f39,NYCDCA,US,NY,NEW YORK,10011,46 W 17TH ST,,40.738547,-73.993746,published_point,address_and_recorded_unit_candidate,6e18098b9c62e765a6cb3f39
+NYCDCA:L:6b3c2d32101ac80aea27dfad,NYCDCA,US,NY,NEW YORK,10004,9 S WILLIAM ST,,40.7047031,-74.0103981,published_point,address_and_recorded_unit_candidate,6b3c2d32101ac80aea27dfad
+NYCDCA:L:665cbf7b635e0e98d4bef792,NYCDCA,US,NY,NEW YORK,10023,31 W 71ST ST,,40.776186,-73.977983,published_point,address_and_recorded_unit_candidate,665cbf7b635e0e98d4bef792
+NYCDCA:L:e1112c402c14bdb460bf9ecf,NYCDCA,US,NY,BRONX,10451,500 EXTERIOR ST,,40.8185949,-73.9304087,published_point,address_and_recorded_unit_candidate,e1112c402c14bdb460bf9ecf
+NYCDCA:L:8472738d169806f9a406c666,NYCDCA,US,NY,JAMAICA,11435,13909 ARCHER AVE,,40.6995008,-73.8109799,published_point,address_and_recorded_unit_candidate,8472738d169806f9a406c666
+NYCDCA:L:5adc814cb0da4588e435c0df,NYCDCA,US,NY,NEW YORK,10019,242 W 49TH ST,,40.7611376,-73.9853444,published_point,address_and_recorded_unit_candidate,5adc814cb0da4588e435c0df
+NYCDCA:L:bdcf6994b2ee15da8565ccf7,NYCDCA,US,NY,NEW YORK,10002,101 BOWERY,,40.717607,-73.995245,published_point,address_and_recorded_unit_candidate,bdcf6994b2ee15da8565ccf7
+NYCDCA:L:94b94808d00e0bd8f3ec6881,NYCDCA,US,NY,NEW YORK,10001,63 W 35TH ST,,40.750025,-73.986253,published_point,address_and_recorded_unit_candidate,94b94808d00e0bd8f3ec6881
+NYCDCA:L:c98805edef8d7db79497c0af,NYCDCA,US,NY,New York,10018,340 W 40th St,FL 4,40.7564639,-73.9919688,published_point,address_and_recorded_unit_candidate,c98805edef8d7db79497c0af
+NYCDCA:L:7419fd01a83b4df821ce676a,NYCDCA,US,NY,BROOKLYN,11206,179 MOORE ST,,40.704165,-73.937446,published_point,address_and_recorded_unit_candidate,7419fd01a83b4df821ce676a
+NYCDCA:L:9f3ade31d494cdb337d00f84,NYCDCA,US,NY,STATEN ISLAND,10314,310 WILD AVE,,40.586631,-74.1917,published_point,address_and_recorded_unit_candidate,9f3ade31d494cdb337d00f84
+NYCDCA:L:728a3a770401bd27c9ba46c9,NYCDCA,US,NY,BRONX,10469,2990 BOSTON RD,,40.869401,-73.857584,published_point,address_and_recorded_unit_candidate,728a3a770401bd27c9ba46c9
+NYCDCA:L:a30c2b6599ff00af9fb0ba72,NYCDCA,US,NY,NEW YORK,10011,204 W 23RD ST,,40.744305,-73.996157,published_point,address_and_recorded_unit_candidate,a30c2b6599ff00af9fb0ba72
+NYCDCA:L:4b20d972ccb26d1a2af5dd55,NYCDCA,US,NY,LONG ISLAND CITY,11101,1202 37TH AVE,,40.759413,-73.939863,published_point,address_and_recorded_unit_candidate,4b20d972ccb26d1a2af5dd55
+NYCDCA:L:46a1a8b11b768d099c3a5d0e,NYCDCA,US,NY,NEW YORK,10036,224 W 47TH ST,,40.759697,-73.985818,published_point,address_and_recorded_unit_candidate,46a1a8b11b768d099c3a5d0e
+NYCDCA:L:61344378cb964ae1cf6be7e1,NYCDCA,US,NY,BROOKLYN,11211,235 MEEKER AVE,,40.7163857,-73.95063,published_point,address_and_recorded_unit_candidate,61344378cb964ae1cf6be7e1
+NYCDCA:L:8ff0dde800b0a1b5360af3d4,NYCDCA,US,NY,BROOKLYN,11216,1199 ATLANTIC AVE,,40.678533,-73.950961,published_point,address_and_recorded_unit_candidate,8ff0dde800b0a1b5360af3d4
+NYCDCA:L:04e1200f79ed3af7a4a9440a,NYCDCA,US,NY,WOODSIDE,11377,6509 QUEENS BLVD,,40.7409818,-73.9002744,published_point,address_and_recorded_unit_candidate,04e1200f79ed3af7a4a9440a
+NYCDCA:L:2d0f8c241fa60de9e0b158d7,NYCDCA,US,NY,NEW YORK,10065,540 PARK AVE,,40.764299,-73.968799,published_point,address_and_recorded_unit_candidate,2d0f8c241fa60de9e0b158d7
+NYCDCA:L:437d2a8971064b1369a8aa98,NYCDCA,US,NY,BROOKLYN,11219,1108 60TH ST,,40.631221,-74.0025,published_point,address_and_recorded_unit_candidate,437d2a8971064b1369a8aa98
+NYCDCA:L:deb9cf201fe0bdb0c1d5c07b,NYCDCA,US,NY,BRONX,10467,3466 WEBSTER AVE,,40.878187,-73.871696,published_point,address_and_recorded_unit_candidate,deb9cf201fe0bdb0c1d5c07b
+NYCDCA:L:0f086ea3485edeb3e186795b,NYCDCA,US,NY,REGO PARK,11374,6805 WOODHAVEN BLVD,,40.7153401,-73.8604522,published_point,address_and_recorded_unit_candidate,0f086ea3485edeb3e186795b
+NYCDCA:L:0c398609fc04cbc608129792,NYCDCA,US,NY,NEW YORK,10002,125 CANAL ST,FRNT 2,40.7159213,-73.9951518,published_point,address_and_recorded_unit_candidate,0c398609fc04cbc608129792
+NYCDCA:L:b1f4e83bab2a1e1562765795,NYCDCA,US,NY,NEW YORK,10018,351 W 38TH ST,,40.7553249,-73.9930663,published_point,address_and_recorded_unit_candidate,b1f4e83bab2a1e1562765795
+NYCDCA:L:1ee7ad80d3e8eb15235884c5,NYCDCA,US,NY,COLLEGE POINT,11356,1563 127TH ST,,40.784404,-73.841241,published_point,address_and_recorded_unit_candidate,1ee7ad80d3e8eb15235884c5
+NYCDCA:L:eb8e49c94f519c68a54e7514,NYCDCA,US,NY,FLUSHING,11354,13533 38TH AVE,,40.760412,-73.83191,published_point,address_and_recorded_unit_candidate,eb8e49c94f519c68a54e7514
+NYCDCA:L:315504480277df4fee935bd1,NYCDCA,US,NY,JAMAICA,11435,9726 147TH PL,,40.697375,-73.80487,published_point,address_and_recorded_unit_candidate,315504480277df4fee935bd1
+NYCDCA:L:7328a73729f4c294a15ab346,NYCDCA,US,NY,FLUSHING,11354,3118 LINDEN PL,,40.768916,-73.83239,published_point,address_and_recorded_unit_candidate,7328a73729f4c294a15ab346
+NYCDCA:L:9ff2d84ca09e6668e2bb0c2a,NYCDCA,US,NY,NEW YORK,10001,305 W 29TH ST,,40.749273,-73.99625,published_point,address_and_recorded_unit_candidate,9ff2d84ca09e6668e2bb0c2a
+NYCDCA:L:eb98b6c973f2f9495f42afa9,NYCDCA,US,NY,NEW YORK,10022,781 5TH AVE,,40.764454,-73.972871,published_point,address_and_recorded_unit_candidate,eb98b6c973f2f9495f42afa9
+NYCDCA:L:e1a8d3f09183f9022619a002,NYCDCA,US,NY,BROOKLYN,11220,4410 3RD AVE,,40.650922,-74.011233,published_point,address_and_recorded_unit_candidate,e1a8d3f09183f9022619a002
+NYCDCA:L:4500a8799d8eaf65c66d38ed,NYCDCA,US,NY,BROOKLYN,11216,35 HERKIMER PL,,40.679027,-73.950802,published_point,address_and_recorded_unit_candidate,4500a8799d8eaf65c66d38ed
+NYCDCA:L:0fdaabcdfb9bde98b1121f59,NYCDCA,US,NY,NEW YORK,10018,25 W 38TH ST,,40.7514017,-73.9837548,published_point,address_and_recorded_unit_candidate,0fdaabcdfb9bde98b1121f59
+NYCDCA:L:0fc0eac205e56ca43f5fcf3d,NYCDCA,US,NY,JAMAICA,11435,14903 ARCHER AVE,,40.7012174,-73.8050784,published_point,address_and_recorded_unit_candidate,0fc0eac205e56ca43f5fcf3d
+NYCDCA:L:6df31b88b8a028bfc5352ddc,NYCDCA,US,NY,NEW YORK,10013,159 GRAND ST,,40.7198904,-73.998759,published_point,address_and_recorded_unit_candidate,6df31b88b8a028bfc5352ddc
+NYCDCA:L:e716b194f67a961343d7751a,NYCDCA,US,NY,NEW YORK,10006,133 GREENWICH ST,,40.7094678,-74.012931,published_point,address_and_recorded_unit_candidate,e716b194f67a961343d7751a
+NYCDCA:L:a927da321437431e1762a47b,NYCDCA,US,NY,BROOKLYN,11212,95 CHESTER ST,,40.6691028,-73.9115386,published_point,address_and_recorded_unit_candidate,a927da321437431e1762a47b
+NYCDCA:L:73420e3ae575d49a4e20258a,NYCDCA,US,NY,NEW YORK,10001,42 W 35TH ST,,40.749799,-73.985766,published_point,address_and_recorded_unit_candidate,73420e3ae575d49a4e20258a
+NYCDCA:L:f32f582a7196ed18912373d0,NYCDCA,US,NY,NEW YORK,10075,25 E 77TH ST,,40.7752847,-73.9637358,published_point,address_and_recorded_unit_candidate,f32f582a7196ed18912373d0
+NYCDCA:L:301093ea20547f3f876c570c,NYCDCA,US,NY,NEW YORK,10019,136 W 55TH ST,,40.76358,-73.979474,published_point,address_and_recorded_unit_candidate,301093ea20547f3f876c570c
+NYCDCA:L:bc4deda21a51dab502781c9e,NYCDCA,US,NY,STATEN ISLAND,10305,481 HYLAN BLVD,,40.608109,-74.076326,published_point,address_and_recorded_unit_candidate,bc4deda21a51dab502781c9e
+NYCDCA:L:86b319e033d55be6582d9e03,NYCDCA,US,NY,LONG ISLAND CITY,11101,3830 CRESCENT ST,,40.75542,-73.9361632,published_point,address_and_recorded_unit_candidate,86b319e033d55be6582d9e03
+NYCDCA:L:9ac753abc58843c28b820bd4,NYCDCA,US,NY,NEW YORK,10018,21 W 37TH ST,,40.750746,-73.984112,published_point,address_and_recorded_unit_candidate,9ac753abc58843c28b820bd4
+NYCDCA:L:00e0fcf729ce69d73f5d1abd,NYCDCA,US,NY,NEW YORK,10019,42 W 58TH ST,,40.764361,-73.975189,published_point,address_and_recorded_unit_candidate,00e0fcf729ce69d73f5d1abd
+NYCDCA:L:2ba103f29e85922822f2ef7e,NYCDCA,US,NY,NEW YORK,10001,438 W 33RD ST,,40.7532583,-73.9980834,published_point,address_and_recorded_unit_candidate,2ba103f29e85922822f2ef7e
+NYCDCA:L:595fd27e041e7d3d0032c43e,NYCDCA,US,NY,BROOKLYN,11212,1691 E NEW YORK AVE,,40.6745548,-73.9056515,published_point,address_and_recorded_unit_candidate,595fd27e041e7d3d0032c43e
+NYCDCA:L:a6fc80722d476a51c0682700,NYCDCA,US,NY,BRONX,10472,1164 WHEELER AVE,,40.8274901,-73.8798593,published_point,address_and_recorded_unit_candidate,a6fc80722d476a51c0682700
+NYCDCA:L:6faa04983aab805d88571b3b,NYCDCA,US,NY,BROOKLYN,11207,2718 FULTON ST,,40.677468,-73.8942332,published_point,address_and_recorded_unit_candidate,6faa04983aab805d88571b3b
+NYCDCA:L:3694f9fc479be0336dd74766,NYCDCA,US,NY,NEW YORK,10036,55 W 44TH ST,,40.755516,-73.98166,published_point,address_and_recorded_unit_candidate,3694f9fc479be0336dd74766
+NYCDCA:L:06f532341b5fc3136415f3a8,NYCDCA,US,NY,BROOKLYN,11235,2646 E 18TH ST,,40.587115,-73.9512836,published_point,address_and_recorded_unit_candidate,06f532341b5fc3136415f3a8
+NYCDCA:L:ebb02a91490a759ce6a8cf08,NYCDCA,US,NY,NEW YORK,10019,1717 BROADWAY,,40.764291,-73.982824,published_point,address_and_recorded_unit_candidate,ebb02a91490a759ce6a8cf08
+NYCDCA:L:3a004f89d9542a546f99cbda,NYCDCA,US,NY,NEW YORK,10010,23 LEXINGTON AVE,,40.739699,-73.984591,published_point,address_and_recorded_unit_candidate,3a004f89d9542a546f99cbda
+NYCDCA:L:e883da1d89b6b5b23c8478b3,NYCDCA,US,NY,BROOKLYN,11232,353 38TH ST,,40.6533707,-74.0058888,published_point,address_and_recorded_unit_candidate,e883da1d89b6b5b23c8478b3
+NYCDCA:L:3e609ff70e64a3582fa13ce2,NYCDCA,US,NY,BROOKLYN,11220,247 49TH ST,,40.6490248,-74.0152869,published_point,address_and_recorded_unit_candidate,3e609ff70e64a3582fa13ce2
+NYCDCA:L:d888a8cc45ffc2e04a67335a,NYCDCA,US,NY,BROOKLYN,11216,1420 ATLANTIC AVE,,40.678209,-73.9451782,published_point,address_and_recorded_unit_candidate,d888a8cc45ffc2e04a67335a
+NYCDCA:L:2419504dd73ac34b54b9260b,NYCDCA,US,NY,BROOKLYN,11208,714 CONDUIT BLVD,,40.6748146,-73.863623,published_point,address_and_recorded_unit_candidate,2419504dd73ac34b54b9260b
+NYCDCA:L:51fa7b5f59d0c9409f34263b,NYCDCA,US,NY,NEW YORK,10019,1414 AVENUE OF THE AMERICAS,,40.764787,-73.976846,published_point,address_and_recorded_unit_candidate,51fa7b5f59d0c9409f34263b
+NYCDCA:L:66ac41cad85e9c72704f1155,NYCDCA,US,NY,NEW YORK,10001,38 W 31ST ST,STE 3,40.747252,-73.987661,published_point,address_and_recorded_unit_candidate,66ac41cad85e9c72704f1155
+NYCDCA:L:12951c9806f579336bece71f,NYCDCA,US,NY,NEW YORK,10002,3 FREEMAN ALY,,40.721872,-73.992511,published_point,address_and_recorded_unit_candidate,12951c9806f579336bece71f
+NYCDCA:L:7fe5024ea25ba5fc8a94439c,NYCDCA,US,NY,LONG ISLAND CITY,11101,4047 22ND ST,,40.7541105,-73.9407953,published_point,address_and_recorded_unit_candidate,7fe5024ea25ba5fc8a94439c
+NYCDCA:L:48ef80a20a9cc7c0914442c4,NYCDCA,US,NY,BRONX,10457,752 E TREMONT AVE,,40.844523,-73.889345,published_point,address_and_recorded_unit_candidate,48ef80a20a9cc7c0914442c4
+NYCDCA:L:8f6eac0280104b32bdb91ca0,NYCDCA,US,NY,NEW YORK,10001,20 W 29TH ST,,40.74579,-73.988029,published_point,address_and_recorded_unit_candidate,8f6eac0280104b32bdb91ca0
+NYCDCA:L:7f19cb01ebe53993a16b8fb9,NYCDCA,US,NY,NEW YORK,10013,27 GRAND ST,,40.7228272,-74.0047261,published_point,address_and_recorded_unit_candidate,7f19cb01ebe53993a16b8fb9
+NYCDCA:L:f3cf3d258ebb909e45e77ee2,NYCDCA,US,NY,NEW YORK,10025,2528 BROADWAY,,40.793661,-73.972498,published_point,address_and_recorded_unit_candidate,f3cf3d258ebb909e45e77ee2
+NYCDCA:L:eb165b3da622b2cf9436c35b,NYCDCA,US,NY,BROOKLYN,11201,228 DUFFIELD ST,,40.691306,-73.984393,published_point,address_and_recorded_unit_candidate,eb165b3da622b2cf9436c35b
+NYCDCA:L:41f43ebd41da96de5d5f2eb2,NYCDCA,US,NY,BROOKLYN,11208,3192 ATLANTIC AVE,,40.679952,-73.877619,published_point,address_and_recorded_unit_candidate,41f43ebd41da96de5d5f2eb2
+NYCDCA:L:074711a67534f56baadec235,NYCDCA,US,NY,NEW YORK,10036,145 W 44TH ST,,40.756667,-73.984396,published_point,address_and_recorded_unit_candidate,074711a67534f56baadec235
+NYCDCA:L:ce59c658bc8f3e5e1f591866,NYCDCA,US,NY,FLUSHING,11354,13312 37TH AVE,,40.760413,-73.834292,published_point,address_and_recorded_unit_candidate,ce59c658bc8f3e5e1f591866
+NYCDCA:L:6e7bc0adfd6f2c6a42680ce6,NYCDCA,US,NY,NEW YORK,10003,16 E 16TH ST,,40.737122,-73.99218,published_point,address_and_recorded_unit_candidate,6e7bc0adfd6f2c6a42680ce6
+NYCDCA:L:84d5767ebc027305607b719c,NYCDCA,US,NY,FLUSHING,11354,3638 MAIN ST,,40.762287,-73.831573,published_point,address_and_recorded_unit_candidate,84d5767ebc027305607b719c
+NYCDCA:L:9ef52fef96f844550be8e770,NYCDCA,US,NY,EAST ELMHURST,11369,10015 DITMARS BLVD,,40.770121,-73.870446,published_point,address_and_recorded_unit_candidate,9ef52fef96f844550be8e770
+NYCDCA:L:168ba289156c722ae8128244,NYCDCA,US,NY,NEW YORK,10002,100 ORCHARD ST,,40.718559,-73.99,published_point,address_and_recorded_unit_candidate,168ba289156c722ae8128244
+NYCDCA:L:50462788e9efc37054b9d320,NYCDCA,US,NY,NEW YORK,10039,75 MACOMBS PL,,40.827086,-73.936936,published_point,address_and_recorded_unit_candidate,50462788e9efc37054b9d320
+NYCDCA:L:fbe021defe15df2c7dab1610,NYCDCA,US,NY,BROOKLYN,11207,860 PENNSYLVANIA AVE,,40.656754,-73.8892636,published_point,address_and_recorded_unit_candidate,fbe021defe15df2c7dab1610
+NYCDCA:L:3ba2f7fd83b6a066586c1acd,NYCDCA,US,NY,BROOKLYN,11226,1024 FLATBUSH AVE,,40.646148,-73.958094,published_point,address_and_recorded_unit_candidate,3ba2f7fd83b6a066586c1acd
+NYCDCA:L:cc1603d3eed316f48c9adf5c,NYCDCA,US,NY,NEW YORK,10027,233 W 125TH ST,,40.809462,-73.949463,published_point,address_and_recorded_unit_candidate,cc1603d3eed316f48c9adf5c
+NYCDCA:L:a6603f249cb0c829eceb9022,NYCDCA,US,NY,QUEENS VILLAGE,11428,22016 JAMAICA AVE,,40.719098,-73.734052,published_point,address_and_recorded_unit_candidate,a6603f249cb0c829eceb9022
+NYCDCA:L:d4943deded5a17871ae2ad6a,NYCDCA,US,NY,BRONX,10472,1162 WHEELER AVE,,40.827455,-73.879852,published_point,address_and_recorded_unit_candidate,d4943deded5a17871ae2ad6a
+NYCDCA:L:ab4f027cb32687e6a270bd0d,NYCDCA,US,NY,LONG ISLAND CITY,11101,2909 QUEENS PLZ N,,40.749781,-73.937482,published_point,address_and_recorded_unit_candidate,ab4f027cb32687e6a270bd0d
+NYCDCA:L:8d5e06a96c06fc078275d465,NYCDCA,US,NY,NEW YORK,10013,77 WALKER ST,,40.718351,-74.001944,published_point,address_and_recorded_unit_candidate,8d5e06a96c06fc078275d465
+NYCDCA:L:180d0510209fe305cd99e7aa,NYCDCA,US,NY,BROOKLYN,11217,300 SCHERMERHORN ST,,40.687583,-73.98249,published_point,address_and_recorded_unit_candidate,180d0510209fe305cd99e7aa
+NYCDCA:L:6d8378323191b93646bd1cbf,NYCDCA,US,NY,NEW YORK,10016,35 E 32ND ST,,40.7463267,-73.9835143,published_point,address_and_recorded_unit_candidate,6d8378323191b93646bd1cbf
+NYCDCA:L:6236785d15d7f800ac99ceb3,NYCDCA,US,NY,NEW YORK,10021,20 E 76TH ST,,40.7745492,-73.9640034,published_point,address_and_recorded_unit_candidate,6236785d15d7f800ac99ceb3
+NYCDCA:L:cc0cde0d3f71516f2f9d2061,NYCDCA,US,NY,NEW YORK,10002,79 DIVISION ST,,40.714299,-73.993723,published_point,address_and_recorded_unit_candidate,cc0cde0d3f71516f2f9d2061
+NYCDCA:L:f9b5c4cb44850a2b3605b4e4,NYCDCA,US,NY,NEW YORK,10019,120 W 57TH ST,,40.764688,-73.978095,published_point,address_and_recorded_unit_candidate,f9b5c4cb44850a2b3605b4e4
+NYCDCA:L:d070d3c913bcf6968c354b8a,NYCDCA,US,NY,NEW YORK,10036,343 W 44TH ST,,40.7590795,-73.9901168,published_point,address_and_recorded_unit_candidate,d070d3c913bcf6968c354b8a
+NYCDCA:L:7b58bba829abc1273a619c2d,NYCDCA,US,NY,NEW YORK,10021,35 E 76TH ST,,40.774267,-73.963285,published_point,address_and_recorded_unit_candidate,7b58bba829abc1273a619c2d
+NYCDCA:L:33fbe9f6d14a6ad093c8a68a,NYCDCA,US,NY,NEW YORK,10013,120 LAFAYETTE ST,,40.718549,-74.000437,published_point,address_and_recorded_unit_candidate,33fbe9f6d14a6ad093c8a68a
+NYCDCA:L:510e69543b2c3f8f1c55ab4a,NYCDCA,US,NY,BROOKLYN,11217,291 LIVINGSTON ST,,40.688209,-73.98205,published_point,address_and_recorded_unit_candidate,510e69543b2c3f8f1c55ab4a
+NYCDCA:L:f1b61c49116982b0db381163,NYCDCA,US,NY,NEW YORK,10001,160 W 25TH ST,,40.744871,-73.993515,published_point,address_and_recorded_unit_candidate,f1b61c49116982b0db381163
+NYCDCA:L:27a7614168f47353b9cd4612,NYCDCA,US,NY,NEW YORK,10017,141 E 44TH ST,,40.752454,-73.9744029,published_point,address_and_recorded_unit_candidate,27a7614168f47353b9cd4612
+NYCDCA:L:b4028ad462c6264c16678222,NYCDCA,US,NY,NEW YORK,10001,235 W 35TH ST,,40.752136,-73.991244,published_point,address_and_recorded_unit_candidate,b4028ad462c6264c16678222
+NYCDCA:L:cd03e95a6027665a24da4c9d,NYCDCA,US,NY,NEW YORK,10001,321 W 35TH ST,FRNT 1,40.7533186,-73.9940518,published_point,address_and_recorded_unit_candidate,cd03e95a6027665a24da4c9d
+NYCDCA:L:9a1b24200651dc6794404dbe,NYCDCA,US,NY,NEW YORK,10038,49 ANN ST,,40.710306,-74.006828,published_point,address_and_recorded_unit_candidate,9a1b24200651dc6794404dbe
+NYCDCA:L:95477a2d0b442dce463a19fe,NYCDCA,US,NY,JAMAICA,11432,16440 HILLSIDE AVE,,40.7091644,-73.7976573,published_point,address_and_recorded_unit_candidate,95477a2d0b442dce463a19fe
+NYCDCA:L:5f1e5838e1e0f929461f5ef8,NYCDCA,US,NY,BROOKLYN,11201,216 DUFFIELD ST,,40.691599,-73.9843788,published_point,address_and_recorded_unit_candidate,5f1e5838e1e0f929461f5ef8
+NYCDCA:L:78f30f2b3a3fd96f3c3e2348,NYCDCA,US,NY,NEW YORK,10018,40 W 40TH ST,,40.7530596,-73.9838916,published_point,address_and_recorded_unit_candidate,78f30f2b3a3fd96f3c3e2348
+NYCDCA:L:b8805e1b780607cfb0ab2399,NYCDCA,US,NY,NEW YORK,10004,10 SOUTH STREET,,40.7014285,-74.0115517,published_point,address_and_recorded_unit_candidate,b8805e1b780607cfb0ab2399
+NYCDCA:L:35e42f343d7bf9a808a8a227,NYCDCA,US,NY,NEW YORK,10022,152 E 55TH ST,,40.759364,-73.969484,published_point,address_and_recorded_unit_candidate,35e42f343d7bf9a808a8a227
+NYCDCA:L:0f895bc90ea05d5f9d8c3302,NYCDCA,US,NY,BROOKLYN,11206,1090 MYRTLE AVE,,40.696771,-73.937006,published_point,address_and_recorded_unit_candidate,0f895bc90ea05d5f9d8c3302
+NYCDCA:L:5206c5cd80b31e233351ac7e,NYCDCA,US,NY,NEW YORK,10001,112 W 25TH ST,,40.744461,-73.992544,published_point,address_and_recorded_unit_candidate,5206c5cd80b31e233351ac7e
+NYCDCA:L:57719ead33d5b38382fadd36,NYCDCA,US,NY,SOUTH OZONE PARK,11420,11000 ROCKAWAY BLVD,,40.677672,-73.828758,published_point,address_and_recorded_unit_candidate,57719ead33d5b38382fadd36
+NYCDCA:L:f56e9625f89e08af25a91f6b,NYCDCA,US,NY,OZONE PARK,11417,13727 CROSSBAY BLVD,,40.6713545,-73.8429812,published_point,address_and_recorded_unit_candidate,f56e9625f89e08af25a91f6b
+NYCDCA:L:dffe124a35736058eaab1fdf,NYCDCA,US,NY,JAMAICA,11430,13215 150TH AVE,,40.665221,-73.807289,published_point,address_and_recorded_unit_candidate,dffe124a35736058eaab1fdf
+NYCDCA:L:f3f19ed38f785ff57b9a6c03,NYCDCA,US,NY,NEW YORK,10018,449 W 36TH ST,,40.7556078,-73.9975744,published_point,address_and_recorded_unit_candidate,f3f19ed38f785ff57b9a6c03
+NYCDCA:L:9d75d83a097beb93c95c0a50,NYCDCA,US,NY,BROOKLYN,11232,687 3RD AVE,,40.663848,-73.997762,published_point,address_and_recorded_unit_candidate,9d75d83a097beb93c95c0a50
+NYCDCA:L:14eff589ce8eccccf7d95fa2,NYCDCA,US,NY,MASPETH,11378,5940 55TH RD,,40.7266793,-73.9073492,published_point,address_and_recorded_unit_candidate,14eff589ce8eccccf7d95fa2
+NYCDCA:L:7a5c581076f56fd4d4a30c0e,NYCDCA,US,NY,EAST ELMHURST,11370,8220 ASTORIA BLVD,,40.76487,-73.886293,published_point,address_and_recorded_unit_candidate,7a5c581076f56fd4d4a30c0e
+NYCDCA:L:3ff893ba494c1e608e794bd1,NYCDCA,US,NY,ELMHURST,11373,7601 QUEENS BLVD,,40.738814,-73.888135,published_point,address_and_recorded_unit_candidate,3ff893ba494c1e608e794bd1
+NYCDCA:L:74cb51a7e0b1967363351501,NYCDCA,US,NY,BRONX,10475,2221 NEW ENGLAND THRU,,40.882406,-73.829464,published_point,address_and_recorded_unit_candidate,74cb51a7e0b1967363351501
+NYCDCA:L:3be42e36e308d13ac8a58e30,NYCDCA,US,NY,NEW YORK,10019,233 W 49TH ST,,40.7611019,-73.985218,published_point,address_and_recorded_unit_candidate,3be42e36e308d13ac8a58e30
+NYCDCA:L:da156f9e0b552e5530a82198,NYCDCA,US,NY,NEW YORK,10016,32 E 32ND ST,,40.746335,-73.983579,published_point,address_and_recorded_unit_candidate,da156f9e0b552e5530a82198
+NYCDCA:L:6c4304db9debd2acf1d41d4e,NYCDCA,US,NY,NEW YORK,10004,11 STONE ST,,40.704039,-74.012317,published_point,address_and_recorded_unit_candidate,6c4304db9debd2acf1d41d4e
+NYCDCA:L:c5d1ef347d8c5049cd2798ad,NYCDCA,US,NY,BROOKLYN,11215,370 4TH AVE,,40.6730199,-73.9865101,published_point,address_and_recorded_unit_candidate,c5d1ef347d8c5049cd2798ad
+NYCDCA:L:57ff81ba9e4429028cda54c3,NYCDCA,US,NY,NEW YORK,10065,122 E 66TH ST,,40.766793,-73.965444,published_point,address_and_recorded_unit_candidate,57ff81ba9e4429028cda54c3
+NYCDCA:L:f6f48d7b99776d57ab11cb81,NYCDCA,US,NY,BROOKLYN,11232,437 39TH ST,,40.6520587,-74.005204,published_point,address_and_recorded_unit_candidate,f6f48d7b99776d57ab11cb81
+NYCDCA:L:9df9f3364bdb488baef7875b,NYCDCA,US,NY,BROOKLYN,11207,2473 ATLANTIC AVE,,40.675882,-73.903335,published_point,address_and_recorded_unit_candidate,9df9f3364bdb488baef7875b
+NYCDCA:L:4aab5bd32b9d39766d2e1d83,NYCDCA,US,NY,JAMAICA,11434,15375 ROCKAWAY BLVD,,40.668837,-73.78189,published_point,address_and_recorded_unit_candidate,4aab5bd32b9d39766d2e1d83
+NYCDCA:L:ace3bae0d33b174a83f2fe58,NYCDCA,US,NY,NEW YORK,10002,5 ALLEN ST,,40.7147712,-73.9926556,published_point,address_and_recorded_unit_candidate,ace3bae0d33b174a83f2fe58
+NYCDCA:L:c50cad6321e25a798c9f7e0a,NYCDCA,US,NY,BROOKLYN,11249,96 WYTHE AVE,,40.7214885,-73.958332,published_point,address_and_recorded_unit_candidate,c50cad6321e25a798c9f7e0a
+NYCDCA:L:70d076c0c39b908b89ab95a5,NYCDCA,US,NY,BROOKLYN,11234,5244 KINGS HWY,,40.637041,-73.926346,published_point,address_and_recorded_unit_candidate,70d076c0c39b908b89ab95a5
+NYCDCA:L:6ffab63b9b0dbcea47ec5620,NYCDCA,US,NY,NEW YORK,10003,25 COOPER SQ,,40.727751,-73.9912002,published_point,address_and_recorded_unit_candidate,6ffab63b9b0dbcea47ec5620
+NYCDCA:L:6d5b8b838df82799eebb2a39,NYCDCA,US,NY,NEW YORK,10024,2178 BROADWAY,,40.782362,-73.98084,published_point,address_and_recorded_unit_candidate,6d5b8b838df82799eebb2a39
+NYCDCA:L:b05b3ad86a2c503b40924b12,NYCDCA,US,NY,BRONX,10455,414 E 152ND ST,,40.818111,-73.916373,published_point,address_and_recorded_unit_candidate,b05b3ad86a2c503b40924b12
+NYCDCA:L:4b2c30f2da06b2cb8980cba3,NYCDCA,US,NY,JAMAICA,11435,9701 WALTHAM ST,,40.6967677,-73.8064654,published_point,address_and_recorded_unit_candidate,4b2c30f2da06b2cb8980cba3
+NYCDCA:L:78174c0e2a4fa9f8f9537bd7,NYCDCA,US,NY,NEW YORK,10001,370 8TH AVE,,40.748765,-73.995947,published_point,address_and_recorded_unit_candidate,78174c0e2a4fa9f8f9537bd7
+NYCDCA:L:19e1f0a8c6c26a2ad1d107d2,NYCDCA,US,NY,NEW YORK,10013,52 MULBERRY ST,,40.715334,-73.999567,published_point,address_and_recorded_unit_candidate,19e1f0a8c6c26a2ad1d107d2
+NYCDCA:L:f2c3b8a5d44e528f3675e992,NYCDCA,US,NY,BROOKLYN,11218,1120 36TH ST,,40.6442383,-73.9878312,published_point,address_and_recorded_unit_candidate,f2c3b8a5d44e528f3675e992
+NYCDCA:L:1050c469bad51914a419c540,NYCDCA,US,NY,NEW YORK,10019,20 W 53RD ST,,40.7609715,-73.9771719,published_point,address_and_recorded_unit_candidate,1050c469bad51914a419c540
+NYCDCA:L:f91a490e60a4c6904166cacb,NYCDCA,US,NY,NEW YORK,10019,730 5TH AVE,STE 501,40.7626342,-73.9742221,published_point,address_and_recorded_unit_candidate,f91a490e60a4c6904166cacb
+NYCDCA:L:d37e0aa6df1a2e05ff2ec23f,NYCDCA,US,NY,NEW YORK,10036,147 W 43RD ST,FRNT 2,40.7560213,-73.9848077,published_point,address_and_recorded_unit_candidate,d37e0aa6df1a2e05ff2ec23f
+NYCDCA:L:ee04121e7cf95f1a7e644388,NYCDCA,US,NY,NEW YORK,10019,218 W 50TH ST,,40.7616123,-73.9845212,published_point,address_and_recorded_unit_candidate,ee04121e7cf95f1a7e644388
+NYCDCA:L:aa2c3a7c35793375b2a9ed61,NYCDCA,US,NY,NEW YORK,10038,151 MAIDEN LN,,40.7057135,-74.0053993,published_point,address_and_recorded_unit_candidate,aa2c3a7c35793375b2a9ed61
+NYCDCA:L:60850ffd5ff0ec3484a5b7cb,NYCDCA,US,NY,LONG ISLAND CITY,11101,3716 QUEENS BLVD,,40.7442027,-73.9277329,published_point,address_and_recorded_unit_candidate,60850ffd5ff0ec3484a5b7cb
+NYCDCA:L:fed173e7c1d54eb7d4652fe2,NYCDCA,US,NY,NEW YORK,10016,131 MADISON AVE,,40.745764,-73.984402,published_point,address_and_recorded_unit_candidate,fed173e7c1d54eb7d4652fe2
+NYCDCA:L:6e184215829b4482d65d1473,NYCDCA,US,NY,BROOKLYN,11207,51 SHEFFIELD AVE,,40.676313,-73.897999,published_point,address_and_recorded_unit_candidate,6e184215829b4482d65d1473
+NYCDCA:L:79badd0d1927fbbefc37f7ea,NYCDCA,US,NY,NEW YORK,10282,102 N END AVE,,40.714812,-74.016153,published_point,address_and_recorded_unit_candidate,79badd0d1927fbbefc37f7ea
+NYCDCA:L:2319d0145a372412bbbb121e,NYCDCA,US,NY,BRONX,10458,427 E 188TH ST,,40.8591951,-73.8917933,published_point,address_and_recorded_unit_candidate,2319d0145a372412bbbb121e
+NYCDCA:L:b30645079c7addc98b876d42,NYCDCA,US,NY,NEW YORK,10027,2296 FREDERICK DOUGLASS BLVD,,40.809099,-73.951938,published_point,address_and_recorded_unit_candidate,b30645079c7addc98b876d42
+NYCDCA:L:085b930131f60795d09e24bd,NYCDCA,US,NY,BRONX,10460,1922 BOSTON RD,,40.839805,-73.881239,published_point,address_and_recorded_unit_candidate,085b930131f60795d09e24bd
+NYCDCA:L:629d180836d7118f469d977d,NYCDCA,US,NY,BRONX,10457,4477 3RD AVE,,40.853075,-73.891894,published_point,address_and_recorded_unit_candidate,629d180836d7118f469d977d
+NYCDCA:L:54f78fc0719321e85fec10fb,NYCDCA,US,NY,BROOKLYN,11217,61 BOND ST,,40.687932,-73.984138,published_point,address_and_recorded_unit_candidate,54f78fc0719321e85fec10fb
+NYCDCA:L:d4d0b6b743a47746ef352705,NYCDCA,US,NY,NEW YORK,10036,159 W 48TH ST,,40.759329,-73.982937,published_point,address_and_recorded_unit_candidate,d4d0b6b743a47746ef352705
+NYCDCA:L:4baf119daa550560fb16cefb,NYCDCA,US,NY,BROOKLYN,11235,3218 EMMONS AVE,,40.584207,-73.932187,published_point,address_and_recorded_unit_candidate,4baf119daa550560fb16cefb
+NYCDCA:L:7e847afe8b1c4299cb8769e9,NYCDCA,US,NY,BRONX,10457,4325 PARK AVE,,40.850519,-73.897732,published_point,address_and_recorded_unit_candidate,7e847afe8b1c4299cb8769e9
+NYCDCA:L:b387e739ebf2a812576ca380,NYCDCA,US,NY,NEW YORK,10036,206 W 41ST ST,,40.755597,-73.987999,published_point,address_and_recorded_unit_candidate,b387e739ebf2a812576ca380
+NYCDCA:L:3aa2effbee1b0ffb387c337a,NYCDCA,US,NY,NEW YORK,10036,414 W 46TH ST,,40.761276,-73.991459,published_point,address_and_recorded_unit_candidate,3aa2effbee1b0ffb387c337a
+NYCDCA:L:733adc693135b210356bf43a,NYCDCA,US,NY,BRONX,10458,4563 3RD AVE,,40.854827,-73.890419,published_point,address_and_recorded_unit_candidate,733adc693135b210356bf43a
+NYCDCA:L:ad2a8b34c966a381b2654858,NYCDCA,US,NY,BROOKLYN,11205,56 FRANKLIN AVE,,40.697599,-73.958654,published_point,address_and_recorded_unit_candidate,ad2a8b34c966a381b2654858
+NYCDCA:L:d54fe57306a20f9440ea80b4,NYCDCA,US,NY,NEW YORK,10019,318 W 51ST ST,,40.7632484,-73.9864666,published_point,address_and_recorded_unit_candidate,d54fe57306a20f9440ea80b4
+NYCDCA:L:a894e12d57d6ca18685f9051,NYCDCA,US,NY,BROOKLYN,11231,17 SEABRING ST,,40.680163,-74.005834,published_point,address_and_recorded_unit_candidate,a894e12d57d6ca18685f9051
+NYCDCA:L:4ba1f9a8d0a2c537f270080f,NYCDCA,US,NY,LONG ISLAND CITY,11101,4404 21ST ST,,40.749338,-73.946787,published_point,address_and_recorded_unit_candidate,4ba1f9a8d0a2c537f270080f
+NYCDCA:L:1f588af9e1e1b0d911a2b9d2,NYCDCA,US,NY,NEW YORK,10010,5 MADISON AVE,,40.741184,-73.987759,published_point,address_and_recorded_unit_candidate,1f588af9e1e1b0d911a2b9d2
+NYCDCA:L:b58e2e5f81a813b2db84523c,NYCDCA,US,NY,JAMAICA,11423,18302 JAMAICA AVE,,40.708924,-73.777116,published_point,address_and_recorded_unit_candidate,b58e2e5f81a813b2db84523c
+NYCDCA:L:52c66192085be4ea2ffe7250,NYCDCA,US,NY,BRONX,10455,681 ELTON AVE,,40.818813,-73.914714,published_point,address_and_recorded_unit_candidate,52c66192085be4ea2ffe7250
+NYCDCA:L:95f8b82df4f1161d4fff8a6a,NYCDCA,US,NY,NEW YORK,10036,49 W 44TH ST,,40.755458,-73.981523,published_point,address_and_recorded_unit_candidate,95f8b82df4f1161d4fff8a6a
+NYCDCA:L:320e1eadabb54d4b8ef44db5,NYCDCA,US,NY,LONG ISLAND CITY,11101,3710 11TH ST,,40.7594628,-73.9410107,published_point,address_and_recorded_unit_candidate,320e1eadabb54d4b8ef44db5
+NYCDCA:L:6e936e73b2507ffb1f5fc377,NYCDCA,US,NY,NEW YORK,10036,157 W 47TH ST,,40.758678,-73.983342,published_point,address_and_recorded_unit_candidate,6e936e73b2507ffb1f5fc377
+NYCDCA:L:c0d0569875a34bbc22e06cd7,NYCDCA,US,NY,FLUSHING,11354,13336 37TH AVE,,40.760612,-73.833642,published_point,address_and_recorded_unit_candidate,c0d0569875a34bbc22e06cd7
+NYCDCA:L:b61c0cb2e0db26d81fa65fbf,NYCDCA,US,NY,JAMAICA,11436,13525 142ND ST,,40.6679287,-73.7971083,published_point,address_and_recorded_unit_candidate,b61c0cb2e0db26d81fa65fbf
+NYCDCA:L:b85d9442de4505005a660055,NYCDCA,US,NY,NEW YORK,10036,714 7TH AVE,,40.759581,-73.984366,published_point,address_and_recorded_unit_candidate,b85d9442de4505005a660055
+NYCDCA:L:4608d2b38890c92f74f2bb1e,NYCDCA,US,NY,BROOKLYN,11206,22 SUMNER PL,,40.7008593,-73.9406082,published_point,address_and_recorded_unit_candidate,4608d2b38890c92f74f2bb1e
+NYCDCA:L:1b4fb9b03accf3bc452d4f7c,NYCDCA,US,NY,NEW YORK,10001,1227 BROADWAY,,40.746635,-73.988491,published_point,address_and_recorded_unit_candidate,1b4fb9b03accf3bc452d4f7c
+NYCDCA:L:7e3f0f83e75b5ac95245050a,NYCDCA,US,NY,NEW YORK,10018,400 5TH AVE,,40.750038,-73.983409,published_point,address_and_recorded_unit_candidate,7e3f0f83e75b5ac95245050a
+NYCDCA:L:41aa778a54b076450e6fd100,NYCDCA,US,NY,FLUSHING,11354,3450 LINDEN PL,,40.7653759,-73.8309692,published_point,address_and_recorded_unit_candidate,41aa778a54b076450e6fd100
+NYCDCA:L:a290c7c745ae844123cd7210,NYCDCA,US,NY,COLLEGE POINT,11356,2007 127TH ST,,40.781456,-73.841414,published_point,address_and_recorded_unit_candidate,a290c7c745ae844123cd7210
+NYCDCA:L:a6a26197b4daad54f1af7f9d,NYCDCA,US,NY,BROOKLYN,11210,2249 NOSTRAND AVE,,40.629776,-73.947372,published_point,address_and_recorded_unit_candidate,a6a26197b4daad54f1af7f9d
+NYCDCA:L:2174c19fe4b1e8f203a678ed,NYCDCA,US,NY,LONG ISLAND CITY,11101,2707 43RD AVE,,40.7482425,-73.9413527,published_point,address_and_recorded_unit_candidate,2174c19fe4b1e8f203a678ed
+NYCDCA:L:338224144c67e13a977f63d1,NYCDCA,US,NY,JAMAICA,11435,13901 ARCHER AVE,,40.699378,-73.8114166,published_point,address_and_recorded_unit_candidate,338224144c67e13a977f63d1
+NYCDCA:L:38d148a8a5cf3a67d0d751a6,NYCDCA,US,NY,JAMAICA,11435,8707 VAN WYCK EXPY,,40.705665,-73.8174762,published_point,address_and_recorded_unit_candidate,38d148a8a5cf3a67d0d751a6
+NYCDCA:L:07376d465ca5ec8288e2673a,NYCDCA,US,NY,BRONX,10469,1119 E GUN HILL RD,,40.873658,-73.854725,published_point,address_and_recorded_unit_candidate,07376d465ca5ec8288e2673a
+NYCDCA:L:9ddb981cf8356e746356b89b,NYCDCA,US,NY,BROOKLYN,11217,611 DEGRAW ST,,40.679064,-73.983156,published_point,address_and_recorded_unit_candidate,9ddb981cf8356e746356b89b
+NYCDCA:L:9dbbc80c0df3345d9de3e27a,NYCDCA,US,NY,NEW YORK,10017,205 E 45TH ST,,40.752531,-73.972642,published_point,address_and_recorded_unit_candidate,9dbbc80c0df3345d9de3e27a
+NYCDCA:L:37c668679ee13ac0a8fba217,NYCDCA,US,NY,JAMAICA,11435,13805 JAMAICA AVE,,40.7025046,-73.815018,published_point,address_and_recorded_unit_candidate,37c668679ee13ac0a8fba217
+NYCDCA:L:d0f5983a77777cd75e943a0b,NYCDCA,US,NY,NEW YORK,10036,234 W 48TH ST,,40.760454,-73.985655,published_point,address_and_recorded_unit_candidate,d0f5983a77777cd75e943a0b
+NYCDCA:L:13394dd6db04e70b7065cac0,NYCDCA,US,NY,BRONX,10453,1665 JEROME AVE,,40.8459758,-73.9135986,published_point,address_and_recorded_unit_candidate,13394dd6db04e70b7065cac0
+NYCDCA:L:5df795e4f264791ac09bd2c4,NYCDCA,US,NY,BROOKLYN,11206,171 BUSHWICK AVE,,40.709785,-73.940178,published_point,address_and_recorded_unit_candidate,5df795e4f264791ac09bd2c4
+NYCDCA:L:a39f9bc9b8794acc8731ed8b,NYCDCA,US,NY,BROOKLYN,11205,143 PARK AVE,,40.696264,-73.973844,published_point,address_and_recorded_unit_candidate,a39f9bc9b8794acc8731ed8b
+NYCDCA:L:fa73511ba881a9191739bad4,NYCDCA,US,NY,JAMAICA,11435,13906 QUEENS BLVD,,40.705966,-73.816462,published_point,address_and_recorded_unit_candidate,fa73511ba881a9191739bad4
+NYCDCA:L:32b3efeaed66f9a0950d9f26,NYCDCA,US,NY,NEW YORK,10019,226 W 52ND ST,,40.762897,-73.983683,published_point,address_and_recorded_unit_candidate,32b3efeaed66f9a0950d9f26
+NYCDCA:L:6e02fdb37bc573519d2d6f6a,NYCDCA,US,NY,BROOKLYN,11249,111 N 12TH ST,,40.7220287,-73.957033,published_point,address_and_recorded_unit_candidate,6e02fdb37bc573519d2d6f6a
+NYCDCA:L:63c584638b1a1aa88c1dbc6a,NYCDCA,US,NY,WOODSIDE,11377,6515 QUEENS BLVD,,40.740968,-73.900148,published_point,address_and_recorded_unit_candidate,63c584638b1a1aa88c1dbc6a
+NYCDCA:L:f37c90719a671c5f6cacb519,NYCDCA,US,NY,BRONX,10451,857 CONCOURSE VLG W,,40.8258984,-73.9215522,published_point,address_and_recorded_unit_candidate,f37c90719a671c5f6cacb519
+NYCDCA:L:c453d9ae53d9b02a6bc0ae22,NYCDCA,US,NY,NEW YORK,10018,1033 AVENUE OF THE AMERICAS,,40.752703,-73.985671,published_point,address_and_recorded_unit_candidate,c453d9ae53d9b02a6bc0ae22
+NYCDCA:L:0a10f937ac4ba9e7af63236f,NYCDCA,US,NY,WHITESTONE,11357,1830 WHITESTONE EXPY,,40.7838997,-73.8251229,published_point,address_and_recorded_unit_candidate,0a10f937ac4ba9e7af63236f
+NYCDCA:L:e70528cf16374966fa35775a,NYCDCA,US,NY,NEW YORK,10019,6 COLUMBUS CIR,,40.7675874,-73.9831083,published_point,address_and_recorded_unit_candidate,e70528cf16374966fa35775a
+NYCDCA:L:74a83c348ff7127c385948ee,NYCDCA,US,NY,BRONX,10452,1263 EDWARD L GRANT HWY,,40.83746,-73.922283,published_point,address_and_recorded_unit_candidate,74a83c348ff7127c385948ee
+NYCDCA:L:f0764760ba78c0a5360539eb,NYCDCA,US,NY,NEW YORK,10019,790 8TH AVE,,40.761127,-73.98694,published_point,address_and_recorded_unit_candidate,f0764760ba78c0a5360539eb
+NYCDCA:L:5f5ef93dd3b9aa1292d6cfef,NYCDCA,US,NY,NEW YORK,10013,196 GRAND ST,,40.719193,-73.996883,published_point,address_and_recorded_unit_candidate,5f5ef93dd3b9aa1292d6cfef
+NYCDCA:L:d8fb673679c08ac83796ad4e,NYCDCA,US,NY,NEW YORK,10036,27 W 44TH ST,,40.755244,-73.9810143,published_point,address_and_recorded_unit_candidate,d8fb673679c08ac83796ad4e
+NYCDCA:L:23849854ba2ed103f77715f1,NYCDCA,US,NY,BRONX,10459,1440 SHERIDAN EXPY,,40.831333,-73.88476,published_point,address_and_recorded_unit_candidate,23849854ba2ed103f77715f1
+NYCDCA:L:313cbc3b3b272e2f87204b92,NYCDCA,US,NY,NEW YORK,10012,220 BOWERY,,40.721952,-73.99342,published_point,address_and_recorded_unit_candidate,313cbc3b3b272e2f87204b92
+NYCDCA:L:d15045669e6e3b89744520d0,NYCDCA,US,NY,STATEN ISLAND,10314,290 WILD AVE,,40.587016,-74.191359,published_point,address_and_recorded_unit_candidate,d15045669e6e3b89744520d0
+NYCDCA:L:9adbe764975bf89d52bb0818,NYCDCA,US,NY,NEW YORK,10001,132 W 27TH ST,,40.7458664,-73.9920495,published_point,address_and_recorded_unit_candidate,9adbe764975bf89d52bb0818
+NYCDCA:L:9954ce44532a3113f8e360c9,NYCDCA,US,NY,JAMAICA,11433,9565 TUCKERTON ST,,40.7000169,-73.8012843,published_point,address_and_recorded_unit_candidate,9954ce44532a3113f8e360c9
+NYCDCA:L:e44c4ad5f931c26a84c104d7,NYCDCA,US,NY,BRONX,10473,2338 BRUCKNER BLVD,,40.827513,-73.845503,published_point,address_and_recorded_unit_candidate,e44c4ad5f931c26a84c104d7
+NYCDCA:L:a2ba407cae4e525528fd968c,NYCDCA,US,NY,NEW YORK,10036,538 W 48TH ST,,40.764196,-73.994545,published_point,address_and_recorded_unit_candidate,a2ba407cae4e525528fd968c
+NYCDCA:L:2f21a7cd944e3bd1e7ff923e,NYCDCA,US,NY,NEW YORK,10025,215 W 94TH ST,,40.793024,-73.971939,published_point,address_and_recorded_unit_candidate,2f21a7cd944e3bd1e7ff923e
+NYCDCA:L:32b710f162cfe493af9757d0,NYCDCA,US,NY,NEW YORK,10024,80 RIVERSIDE DR,,40.785574,-73.981713,published_point,address_and_recorded_unit_candidate,32b710f162cfe493af9757d0
+NYCDCA:L:6fcd4a8c627d98edb5684ccd,NYCDCA,US,NY,BRONX,10466,4320 BRONX BLVD,,40.89749,-73.859364,published_point,address_and_recorded_unit_candidate,6fcd4a8c627d98edb5684ccd
+NYCDCA:L:186101d2db54eb187cedb132,NYCDCA,US,NY,BROOKLYN,11206,193 COOK ST,,40.7030689,-73.9355101,published_point,address_and_recorded_unit_candidate,186101d2db54eb187cedb132
+NYCDCA:L:1ee018208634f969b5fbf07f,NYCDCA,US,NY,NEW YORK,10019,1 W 54TH ST,,40.761252,-73.975854,published_point,address_and_recorded_unit_candidate,1ee018208634f969b5fbf07f
+NYCDCA:L:8cb73f00086a736c645542c8,NYCDCA,US,NY,BROOKLYN,11225,169 EMPIRE BLVD,,40.663587,-73.956242,published_point,address_and_recorded_unit_candidate,8cb73f00086a736c645542c8
+NYCDCA:L:b6d60c68ae6e2b2ab1f4677e,NYCDCA,US,NY,FLUSHING,11354,3353 FARRINGTON ST,,40.7663278,-73.83253,published_point,address_and_recorded_unit_candidate,b6d60c68ae6e2b2ab1f4677e
+NYCDCA:L:e4575556bb09576f307c2ad6,NYCDCA,US,NY,BROOKLYN,11231,140 HAMILTON AVE,,40.6818697,-74.0056786,published_point,address_and_recorded_unit_candidate,e4575556bb09576f307c2ad6
+NYCDCA:L:4072d00d57b5cc7253f9ef34,NYCDCA,US,NY,BROOKLYN,11216,1464 ATLANTIC AVE,,40.678082,-73.9429,published_point,address_and_recorded_unit_candidate,4072d00d57b5cc7253f9ef34
+NYCDCA:L:f2ed9e4ba626db0d0bf1fc02,NYCDCA,US,NY,BROOKLYN,11207,55 SHEFFIELD AVE,,40.676228,-73.897977,published_point,address_and_recorded_unit_candidate,f2ed9e4ba626db0d0bf1fc02
+NYCDCA:L:c70c070c28a6f4badb7fc3c1,NYCDCA,US,NY,BRONX,10451,346 GRAND CONCOURSE,,40.815325,-73.928674,published_point,address_and_recorded_unit_candidate,c70c070c28a6f4badb7fc3c1
+NYCDCA:L:2b4f66cd7b584e14311e478f,NYCDCA,US,NY,NEW YORK,10033,505 W 181ST ST,,40.848272,-73.931216,published_point,address_and_recorded_unit_candidate,2b4f66cd7b584e14311e478f
+NYCDCA:L:4c56df030d628cd7f0956e93,NYCDCA,US,NY,NEW YORK,10036,270 W 43RD ST,,40.757477,-73.988294,published_point,address_and_recorded_unit_candidate,4c56df030d628cd7f0956e93
+NYCDCA:L:2bfab3f10e0e16da47d2b34b,NYCDCA,US,NY,NEW YORK,10036,1567 BROADWAY,,40.759247,-73.985168,published_point,address_and_recorded_unit_candidate,2bfab3f10e0e16da47d2b34b
+NYCDCA:L:71d0327903b2cbffe3be6929,NYCDCA,US,NY,BRONX,10469,3320 BOSTON RD,,40.873809,-73.852953,published_point,address_and_recorded_unit_candidate,71d0327903b2cbffe3be6929
+NYCDCA:L:3c9883834297e2b4636364b2,NYCDCA,US,NY,BRONX,10458,500 E 185TH ST,,40.8560521,-73.8914369,published_point,address_and_recorded_unit_candidate,3c9883834297e2b4636364b2
+NYCDCA:L:c123886596abbbc677efbe3d,NYCDCA,US,NY,NEW YORK,10065,2 E 61ST ST,,40.765409,-73.971864,published_point,address_and_recorded_unit_candidate,c123886596abbbc677efbe3d
+NYCDCA:L:b5360960bf36dbc1dcc83225,NYCDCA,US,NY,NEW YORK,10002,190 ALLEN ST,,40.722248,-73.988899,published_point,address_and_recorded_unit_candidate,b5360960bf36dbc1dcc83225
+NYCDCA:L:48b68c5b5f925a9cc57a1105,NYCDCA,US,NY,BROOKLYN,11219,4624 13TH AVE,,40.636532,-73.990567,published_point,address_and_recorded_unit_candidate,48b68c5b5f925a9cc57a1105
+NYCDCA:L:c7017cd8b579ada70bd0fb70,NYCDCA,US,NY,FLUSHING,11354,13343 37TH AVE,,40.760684,-73.83349,published_point,address_and_recorded_unit_candidate,c7017cd8b579ada70bd0fb70
+NYCDCA:L:8a5d22312763a727088a8264,NYCDCA,US,NY,NEW YORK,10006,85 WEST ST,,40.7096761,-74.0149293,published_point,address_and_recorded_unit_candidate,8a5d22312763a727088a8264
+NYCDCA:L:14dcf008efca6f27c488cc8d,NYCDCA,US,NY,BRONX,10461,1776 EASTCHESTER RD,,40.8504356,-73.8430355,published_point,address_and_recorded_unit_candidate,14dcf008efca6f27c488cc8d
+NYCDCA:L:1e79955c2e71ab83f596ee23,NYCDCA,US,NY,NEW YORK,10019,790 7TH AVE,,40.762005,-73.982612,published_point,address_and_recorded_unit_candidate,1e79955c2e71ab83f596ee23
+NYCDCA:L:de4064efcad09c235400b3c0,NYCDCA,US,NY,BRONX,10454,154 BRUCKNER BLVD,,40.8033653,-73.9191586,published_point,address_and_recorded_unit_candidate,de4064efcad09c235400b3c0
+NYCDCA:L:199bec31480cb2b1c966aad5,NYCDCA,US,NY,NEW YORK,10036,133 W 44TH ST,,40.7565701,-73.9841687,published_point,address_and_recorded_unit_candidate,199bec31480cb2b1c966aad5
+NYCDCA:L:60c62fbf576a3f48c91c0233,NYCDCA,US,NY,NEW YORK,10019,142 W 49TH ST,,40.759798,-73.982172,published_point,address_and_recorded_unit_candidate,60c62fbf576a3f48c91c0233
+NYCDCA:L:b5b106f490faf0e6c4afb9ec,NYCDCA,US,NY,NEW YORK,10005,129 FRONT ST,LBBY 1,40.7051865,-74.0063695,published_point,address_and_recorded_unit_candidate,b5b106f490faf0e6c4afb9ec
+NYCDCA:L:3784f11d749abd7dfd7129eb,NYCDCA,US,NY,NEW YORK,10002,11 RIVINGTON ST,,40.721337,-73.992561,published_point,address_and_recorded_unit_candidate,3784f11d749abd7dfd7129eb
+NYCDCA:L:f7c95324e1c4675742899bc2,NYCDCA,US,NY,BRONX,10467,3701 WHITE PLAINS RD,,40.881541,-73.863948,published_point,address_and_recorded_unit_candidate,f7c95324e1c4675742899bc2
+NYCDCA:L:07e2eacfc116363d1ea5b661,NYCDCA,US,NY,JAMAICA,11434,14426 153RD CT,,40.665671,-73.784038,published_point,address_and_recorded_unit_candidate,07e2eacfc116363d1ea5b661
+NYCDCA:L:cf731aafedc0f6849528e58e,NYCDCA,US,NY,NEW YORK,10019,700 5TH AVE,,40.7617342,-73.9753379,published_point,address_and_recorded_unit_candidate,cf731aafedc0f6849528e58e
+NYCDCA:L:b8464fff90147ffaaee12bce,NYCDCA,US,NY,BROOKLYN,11232,850 4TH AVE,,40.657477,-74.0011389,published_point,address_and_recorded_unit_candidate,b8464fff90147ffaaee12bce
+NYCDCA:L:6164aea0a6e2ac31c8946407,NYCDCA,US,NY,BRONX,10457,1893 WASHINGTON AVE,,40.846598,-73.898312,published_point,address_and_recorded_unit_candidate,6164aea0a6e2ac31c8946407
+NYCDCA:L:caa76f10a6c6dcd2e602b04e,NYCDCA,US,NY,NEW YORK,10019,36 CENTRAL PARK S,,40.765053,-73.974795,published_point,address_and_recorded_unit_candidate,caa76f10a6c6dcd2e602b04e
+NYCDCA:L:694c5244c6eebc685f070b68,NYCDCA,US,NY,BRONX,10462,1275 PUGSLEY AVE,,40.83313,-73.857643,published_point,address_and_recorded_unit_candidate,694c5244c6eebc685f070b68
+NYCDCA:L:88270b876d011d5158d25e23,NYCDCA,US,NY,BROOKLYN,11215,529 PRESIDENT ST,,40.677502,-73.985301,published_point,address_and_recorded_unit_candidate,88270b876d011d5158d25e23
+NYCDCA:L:521f9323de2aa800d33565ab,NYCDCA,US,NY,NEW YORK,10011,355 W 16TH ST,,40.741733,-74.003082,published_point,address_and_recorded_unit_candidate,521f9323de2aa800d33565ab
+NYCDCA:L:2a658a8516b59d9274ed2cb6,NYCDCA,US,NY,BRONX,10470,4225 WEBSTER AVE,,40.896369,-73.862941,published_point,address_and_recorded_unit_candidate,2a658a8516b59d9274ed2cb6
+NYCDCA:L:39f6ca0dd9cfd8f8d36cafd1,NYCDCA,US,NY,BRONX,10469,1440 E 222ND ST,,40.877367,-73.839153,published_point,address_and_recorded_unit_candidate,39f6ca0dd9cfd8f8d36cafd1
+NYCDCA:L:922181c58e9830f58ceca4d5,NYCDCA,US,NY,NEW YORK,10036,319 W 48TH ST,FRNT 1,40.761509,-73.988117,published_point,address_and_recorded_unit_candidate,922181c58e9830f58ceca4d5
+NYCDCA:L:536b8fa2e84583e36774d47e,NYCDCA,US,NY,BROOKLYN,11223,2632 W 13TH ST,,40.584121,-73.981862,published_point,address_and_recorded_unit_candidate,536b8fa2e84583e36774d47e
+NYCDCA:L:832a453dd20730279260bc5a,NYCDCA,US,NY,BROOKLYN,11215,561 PRESIDENT ST,,40.677184,-73.984487,published_point,address_and_recorded_unit_candidate,832a453dd20730279260bc5a
+NYCDCA:L:89dda8faabd62755e6e7e9a7,NYCDCA,US,NY,ELMHURST,11373,7401 QUEENS BLVD,,40.739084,-73.889535,published_point,address_and_recorded_unit_candidate,89dda8faabd62755e6e7e9a7
+NYCDCA:L:b5ca58fddf03da2685fd1a9a,NYCDCA,US,NY,BROOKLYN,11232,536 39TH ST,,40.6507193,-74.00302,published_point,address_and_recorded_unit_candidate,b5ca58fddf03da2685fd1a9a
+NYCDCA:L:43a104739aea54be7e13aab7,NYCDCA,US,NY,NEW YORK,10128,410 E 92ND ST,,40.780488,-73.946119,published_point,address_and_recorded_unit_candidate,43a104739aea54be7e13aab7
+NYCDCA:L:bf3ca8bed38ed5606d0e8d55,NYCDCA,US,NY,BROOKLYN,11249,160 N 12TH ST,,40.72101,-73.955428,published_point,address_and_recorded_unit_candidate,bf3ca8bed38ed5606d0e8d55
+NYCDCA:L:ef61bfec26f1451e563b465a,NYCDCA,US,NY,NEW YORK,10002,93 BOWERY,,40.717182,-73.995476,published_point,address_and_recorded_unit_candidate,ef61bfec26f1451e563b465a
+NYCDCA:L:f8106692f07e5e733a3ec5a5,NYCDCA,US,NY,NEW YORK,10016,114 E 32ND ST,,40.745465,-73.981512,published_point,address_and_recorded_unit_candidate,f8106692f07e5e733a3ec5a5
+NYCDCA:L:fab78b47beaf51f3336ead97,NYCDCA,US,NY,BROOKLYN,11207,2550 E NEW YORK AVE,,40.67684,-73.90015,published_point,address_and_recorded_unit_candidate,fab78b47beaf51f3336ead97
+NYCDCA:L:f671d8ca722e1c34351a2718,NYCDCA,US,NY,NEW YORK,10001,125 W 26TH ST,,40.745208,-73.992356,published_point,address_and_recorded_unit_candidate,f671d8ca722e1c34351a2718
+NYCDCA:L:66587aa9f497390997a3f2a1,NYCDCA,US,NY,BRONX,10452,1300 SEDGWICK AVE,,40.840513,-73.92842,published_point,address_and_recorded_unit_candidate,66587aa9f497390997a3f2a1
+NYCDCA:L:4a16071740f2151333dcbaac,NYCDCA,US,NY,WOODSIDE,11377,5305 QUEENS BLVD,,40.7423773,-73.9118167,published_point,address_and_recorded_unit_candidate,4a16071740f2151333dcbaac
+NYCDCA:L:c24a3d91111018339a04984b,NYCDCA,US,NY,NEW YORK,10019,160 CENTRAL PARK S,,40.766613,-73.978473,published_point,address_and_recorded_unit_candidate,c24a3d91111018339a04984b
+NYCDCA:L:38f69bb0d3f4573502b1a9c0,NYCDCA,US,NY,NEW YORK,10002,151 E HOUSTON ST,,40.723137,-73.989303,published_point,address_and_recorded_unit_candidate,38f69bb0d3f4573502b1a9c0
+NYCDCA:L:6c705e162946aa57466f3914,NYCDCA,US,NY,JAMAICA,11434,15395 ROCKAWAY BLVD,,40.668293,-73.781329,published_point,address_and_recorded_unit_candidate,6c705e162946aa57466f3914
+NYCDCA:L:3491a561b98e688a4ecf76a8,NYCDCA,US,NY,BRONX,10457,2008 WEBSTER AVE,,40.8503283,-73.8993731,published_point,address_and_recorded_unit_candidate,3491a561b98e688a4ecf76a8
+NYCDCA:L:de0a7c1205c5a7ad8561b9a3,NYCDCA,US,NY,NEW YORK,10001,851 AVENUE OF THE AMERICAS,,40.747187,-73.989696,published_point,address_and_recorded_unit_candidate,de0a7c1205c5a7ad8561b9a3
+NYCDCA:L:ab1150b248dd3749a340677d,NYCDCA,US,NY,NEW YORK,10002,150 DELANCEY ST,,40.717971,-73.986465,published_point,address_and_recorded_unit_candidate,ab1150b248dd3749a340677d
+NYCDCA:L:69233a0e360b5403a29192b2,NYCDCA,US,NY,NEW YORK,10065,28 E 63RD ST,,40.765976,-73.969336,published_point,address_and_recorded_unit_candidate,69233a0e360b5403a29192b2
+NYCDCA:L:76d8c3fd3dd88d9170d4ced6,NYCDCA,US,NY,NEW YORK,10002,154 MADISON ST,,40.712433,-73.992732,published_point,address_and_recorded_unit_candidate,76d8c3fd3dd88d9170d4ced6
+NYCDCA:L:eaaeb8b5f741595d7e845cc8,NYCDCA,US,NY,FLUSHING,11354,13342 39TH AVE,,40.759106,-73.83414,published_point,address_and_recorded_unit_candidate,eaaeb8b5f741595d7e845cc8
+NYCDCA:L:10bb9d614691ed328dce4c19,NYCDCA,US,NY,LONG ISLAND CITY,11101,4101 21ST ST,,40.7538149,-73.9425894,published_point,address_and_recorded_unit_candidate,10bb9d614691ed328dce4c19
+NYCDCA:L:ccb8ad055b97cafb9eed909a,NYCDCA,US,NY,BRONX,10457,4387 3RD AVE,,40.8509684,-73.8938453,published_point,address_and_recorded_unit_candidate,ccb8ad055b97cafb9eed909a
+NYCDCA:L:9f6721f14c156a7af1240ff6,NYCDCA,US,NY,Long Island City,11001,38-43 12th Street,,,,,address_and_recorded_unit_candidate,9f6721f14c156a7af1240ff6
+NYCDCA:L:a57c589dc2f5cf52d7ddccc3,NYCDCA,US,NY,NEW YORK,10006,100 GREENWICH ST,,40.7082628,-74.0134754,published_point,address_and_recorded_unit_candidate,a57c589dc2f5cf52d7ddccc3
+NYCDCA:L:9d1df38941b31c88f11d1135,NYCDCA,US,NY,BROOKLYN,11230,928 CONEY ISLAND AVE,,40.634705,-73.967484,published_point,address_and_recorded_unit_candidate,9d1df38941b31c88f11d1135
+NYCDCA:L:6d0c83a13316cfd860ae2a72,NYCDCA,US,NY,NEW YORK,10018,326 W 37TH ST,,40.7544878,-73.9930375,published_point,address_and_recorded_unit_candidate,6d0c83a13316cfd860ae2a72
+NYCDCA:L:2967c76ad6e3156cae5d0c98,NYCDCA,US,NY,NEW YORK,10018,560 7TH AVE,,40.754847,-73.987833,published_point,address_and_recorded_unit_candidate,2967c76ad6e3156cae5d0c98
+NYCDCA:L:dd7ca068d9ec45e3b4d90b79,NYCDCA,US,NY,NEW YORK,10001,518 W 27TH ST,,40.750662,-74.003432,published_point,address_and_recorded_unit_candidate,dd7ca068d9ec45e3b4d90b79
+NYCDCA:L:761bf4656d41ebcb7666d75f,NYCDCA,US,NY,NEW YORK,10036,1535 BROADWAY,,40.758267,-73.985468,published_point,address_and_recorded_unit_candidate,761bf4656d41ebcb7666d75f
+NYCDCA:L:71e477f847034816502f05e6,NYCDCA,US,NY,BRONX,10451,646 GERARD AVE,,40.82161,-73.928212,published_point,address_and_recorded_unit_candidate,71e477f847034816502f05e6
+NYCDCA:L:053d5d0c5a921948775e5cc3,NYCDCA,US,NY,BROOKLYN,11211,500 METROPOLITAN AVE,,40.714056,-73.952244,published_point,address_and_recorded_unit_candidate,053d5d0c5a921948775e5cc3
+NYCDCA:L:691ad45eede71e930ad4069f,NYCDCA,US,NY,JAMAICA,11435,14507 95TH AVE,,40.6981495,-73.8071935,published_point,address_and_recorded_unit_candidate,691ad45eede71e930ad4069f
+NYCDCA:L:7221b119243b423615d7f471,NYCDCA,US,NY,NEW YORK,10019,160 W 56TH ST,,40.76456,-73.979867,published_point,address_and_recorded_unit_candidate,7221b119243b423615d7f471
+NYCDCA:L:f44170a4f84aa18aff38221f,NYCDCA,US,NY,BROOKLYN,11249,2 FRANKLIN AVE,,40.699333,-73.959009,published_point,address_and_recorded_unit_candidate,f44170a4f84aa18aff38221f
+NYCDCA:L:a9e95e3af5a5c3c6a8e285fc,NYCDCA,US,NY,BROOKLYN,11209,8315 4TH AVE,,40.6248437,-74.0275007,published_point,address_and_recorded_unit_candidate,a9e95e3af5a5c3c6a8e285fc
+NYCDCA:L:81768d426246471c88d414a3,NYCDCA,US,NY,BROOKLYN,11233,1668 EASTERN PKWY,,40.672116,-73.913525,published_point,address_and_recorded_unit_candidate,81768d426246471c88d414a3
+NYCDCA:L:0d6d7d7f6bb7a4aa81935e08,NYCDCA,US,NY,NEW YORK,10038,215 PEARL ST,,40.7070859,-74.0062434,published_point,address_and_recorded_unit_candidate,0d6d7d7f6bb7a4aa81935e08
+NYCDCA:L:7c6fe783752afe465eb75e15,NYCDCA,US,NY,NEW YORK,10018,342 W 40TH ST,,40.756481,-73.992009,published_point,address_and_recorded_unit_candidate,7c6fe783752afe465eb75e15
+NYCDCA:L:85412ff77e49218e338282a3,NYCDCA,US,NY,BRONX,10451,222 E 135TH ST,,40.809977,-73.930382,published_point,address_and_recorded_unit_candidate,85412ff77e49218e338282a3
+NYCDCA:L:d8ca3805b3b7efcd3ec7841d,NYCDCA,US,NY,FLUSHING,11354,3536 LEAVITT ST,,40.7643572,-73.8288636,published_point,address_and_recorded_unit_candidate,d8ca3805b3b7efcd3ec7841d
+NYCDCA:L:6f9dfc51fcc30b93e07fa2d4,NYCDCA,US,NY,BROOKLYN,11207,369 GLENMORE AVE,,40.6730624,-73.8969007,published_point,address_and_recorded_unit_candidate,6f9dfc51fcc30b93e07fa2d4
+NYCDCA:L:d192f28eaaba5a46a806cde8,NYCDCA,US,NY,NEW YORK,10018,525 8TH AVE,,40.753678,-73.992391,published_point,address_and_recorded_unit_candidate,d192f28eaaba5a46a806cde8
+NYCDCA:L:38be3d95b25261c4f6098d9e,NYCDCA,US,NY,NEW YORK,10018,321 W 38TH ST,,40.755067,-73.992456,published_point,address_and_recorded_unit_candidate,38be3d95b25261c4f6098d9e
+NYCDCA:L:9d7e3840ae5594f357b7356b,NYCDCA,US,NY,NEW YORK,10016,24 E 39TH ST,,40.750636,-73.980063,published_point,address_and_recorded_unit_candidate,9d7e3840ae5594f357b7356b
+NYCDCA:L:070f7543c75a70474b961cf2,NYCDCA,US,NY,NEW YORK,10016,16 E 30TH ST,,40.7455364,-73.9855066,published_point,address_and_recorded_unit_candidate,070f7543c75a70474b961cf2
+NYCDCA:L:9e12df5a9e6a6027d932edfb,NYCDCA,US,NY,NEW YORK,10001,25 W 28TH ST,,40.7454463,-73.9890866,published_point,address_and_recorded_unit_candidate,9e12df5a9e6a6027d932edfb
+NYCDCA:L:4cdb08211e639491f0d59ab9,NYCDCA,US,NY,NEW YORK,10013,50 BOWERY,,40.715763,-73.996378,published_point,address_and_recorded_unit_candidate,4cdb08211e639491f0d59ab9
+NYCDCA:L:eae6dae292b93e3837546223,NYCDCA,US,NY,NEW YORK,10013,370 CANAL ST,,40.721,-74.004152,published_point,address_and_recorded_unit_candidate,eae6dae292b93e3837546223
+NYCDCA:L:2bd8b8dbe90d07c4611313f6,NYCDCA,US,NY,NEW YORK,10016,373 5TH AVE,,40.749193,-73.984001,published_point,address_and_recorded_unit_candidate,2bd8b8dbe90d07c4611313f6
+NYCDCA:L:064e445c8080e39114a9f1fa,NYCDCA,US,NY,NEW YORK,10003,201 PARK AVE S,,40.736644,-73.988944,published_point,address_and_recorded_unit_candidate,064e445c8080e39114a9f1fa
+NYCDCA:L:70db62d69e71391cdc0bacdd,NYCDCA,US,NY,NEW YORK,10017,517 LEXINGTON AVE,,40.755232,-73.972969,published_point,address_and_recorded_unit_candidate,70db62d69e71391cdc0bacdd
+NYCDCA:L:b733113eb94f182da0e0009f,NYCDCA,US,NY,LONG ISLAND CITY,11101,3003 40TH AVE,,40.7519058,-73.9345929,published_point,address_and_recorded_unit_candidate,b733113eb94f182da0e0009f
+NYCDCA:L:73c74d47cacd774e271c7428,NYCDCA,US,NY,NEW YORK,10022,60 E 54TH ST,,,,,address_and_recorded_unit_candidate,73c74d47cacd774e271c7428
+NYCDCA:L:2757cdfca924a9a8b0e9df0d,NYCDCA,US,NY,LONG ISLAND CITY,11101,1103 43RD AVE,,40.751781,-73.947911,published_point,address_and_recorded_unit_candidate,2757cdfca924a9a8b0e9df0d
+NYCDCA:L:a9a369ee043d0897e5a9262d,NYCDCA,US,NY,NEW YORK,10001,345 W 35TH ST,,40.753506,-73.994492,published_point,address_and_recorded_unit_candidate,a9a369ee043d0897e5a9262d
+NYCDCA:L:2c5df6ad9c500a50bf8fdfe8,NYCDCA,US,NY,NEW YORK,10016,145 E 39TH ST,,40.749345,-73.976938,published_point,address_and_recorded_unit_candidate,2c5df6ad9c500a50bf8fdfe8
+NYCDCA:L:89acd3ac5969a3865ea46194,NYCDCA,US,NY,LONG ISLAND CITY,11101,3934 21ST ST,,40.7560014,-73.9405193,published_point,address_and_recorded_unit_candidate,89acd3ac5969a3865ea46194
+NYCDCA:L:d165366dd7c9cfc503e5340c,NYCDCA,US,NY,NEW YORK,10018,45 W 38TH ST,,40.7515967,-73.9842132,published_point,address_and_recorded_unit_candidate,d165366dd7c9cfc503e5340c
+NYCDCA:L:a01d760fb92a24d6ad1ab458,NYCDCA,US,NY,NEW YORK,10017,145 E 47TH ST,,40.754381,-73.973146,published_point,address_and_recorded_unit_candidate,a01d760fb92a24d6ad1ab458
+NYCDCA:L:b7d10a691dafc4103b36bff8,NYCDCA,US,NY,CORONA,11368,11226 ROOSEVELT AVE,,40.752052,-73.854225,published_point,address_and_recorded_unit_candidate,b7d10a691dafc4103b36bff8
+NYCDCA:L:d625685670332299e66a1a18,NYCDCA,US,NY,BROOKLYN,11249,97 WYTHE AVE,,40.721039,-73.95879,published_point,address_and_recorded_unit_candidate,d625685670332299e66a1a18
+NYCDCA:L:8376d4b4c6a7b82c9831441e,NYCDCA,US,NY,BROOKLYN,11201,125 FLATBUSH AVENUE EXT,,40.695357,-73.984176,published_point,address_and_recorded_unit_candidate,8376d4b4c6a7b82c9831441e
+NYCDCA:L:44d4462f635d943f689ec123,NYCDCA,US,NY,ASTORIA,11103,4520 ASTORIA BLVD,,40.767896,-73.9057,published_point,address_and_recorded_unit_candidate,44d4462f635d943f689ec123
+NYCDCA:L:567d83bd32bad6f94c72663d,NYCDCA,US,NY,FAR ROCKAWAY,11691,1021 BEACH 21ST ST,,40.602928,-73.75398,published_point,address_and_recorded_unit_candidate,567d83bd32bad6f94c72663d
+NYCDCA:L:169334aad78eea7dfe5f6c1d,NYCDCA,US,NY,NEW YORK,10005,88 WALL ST,,40.705286,-74.007534,published_point,address_and_recorded_unit_candidate,169334aad78eea7dfe5f6c1d
+NYCDCA:L:653ee5f4ed3860f188ff3d7c,NYCDCA,US,NY,NEW YORK,10002,94 CANAL ST,,40.71545,-73.993741,published_point,address_and_recorded_unit_candidate,653ee5f4ed3860f188ff3d7c
+NYCDCA:L:db5a9864acd5b13d9e75169e,NYCDCA,US,NY,JAMAICA,11436,13530 140TH ST,,40.667651,-73.798086,published_point,address_and_recorded_unit_candidate,db5a9864acd5b13d9e75169e
+NYCDCA:L:e02bb78c554c59cffdacb3f3,NYCDCA,US,NY,NEW YORK,10036,145 W 47TH ST,,40.758577,-73.9831,published_point,address_and_recorded_unit_candidate,e02bb78c554c59cffdacb3f3
+NYCDCA:L:040e5dbf4e6ce07da1a09b7b,NYCDCA,US,NY,OZONE PARK,11417,13708 REDDING ST,,40.6720996,-73.8438915,published_point,address_and_recorded_unit_candidate,040e5dbf4e6ce07da1a09b7b
+NYCDCA:L:ab9e75d089e07bdcde5cd6ac,NYCDCA,US,NY,SOUTH OZONE PARK,11420,11318 ROCKAWAY BLVD,,40.6771066,-73.8251939,published_point,address_and_recorded_unit_candidate,ab9e75d089e07bdcde5cd6ac
+NYCDCA:L:b18cd5ce4243794240fb24c8,NYCDCA,US,NY,NEW YORK,10019,1335 AVE OF THE AMERICAS,FL 44,,,,address_and_recorded_unit_candidate,b18cd5ce4243794240fb24c8
+NYCDCA:L:7af3090a3d40856b12b1c70a,NYCDCA,US,NY,NEW YORK,10001,1155 BROADWAY,,40.744368,-73.988914,published_point,address_and_recorded_unit_candidate,7af3090a3d40856b12b1c70a
+NYCDCA:L:f483d3d28f982bee526769b1,NYCDCA,US,NY,LONG ISLAND CITY,11101,3317 GREENPOINT AVE,,40.73577,-73.934223,published_point,address_and_recorded_unit_candidate,f483d3d28f982bee526769b1
+NYCDCA:L:a255a58dd541d729302bc911,NYCDCA,US,NY,NEW YORK,10018,60 W 36TH ST,,40.750667,-73.985884,published_point,address_and_recorded_unit_candidate,a255a58dd541d729302bc911
+NYCDCA:L:619dfcbb36210ae7b71561d1,NYCDCA,US,NY,NEW YORK,10035,65 E 129TH ST,,40.807997,-73.9381,published_point,address_and_recorded_unit_candidate,619dfcbb36210ae7b71561d1
+NYCDCA:L:f6bc3526b89873eec3972106,NYCDCA,US,NY,NEW YORK,10016,303 LEXINGTON AVE,,40.7486066,-73.9781037,published_point,address_and_recorded_unit_candidate,f6bc3526b89873eec3972106
+NYCDCA:L:ec93af49ff5e3684b246ca8b,NYCDCA,US,NY,BROOKLYN,11211,247 METROPOLITAN AVE,,40.714893,-73.95904,published_point,address_and_recorded_unit_candidate,ec93af49ff5e3684b246ca8b
+NYCDCA:L:2b51a33fbf30744152693ef7,NYCDCA,US,NY,NEW YORK,10038,26 ANN ST,,40.710764,-74.007708,published_point,address_and_recorded_unit_candidate,2b51a33fbf30744152693ef7
+NYCDCA:L:e99f1a4f0e72dd049d851e55,NYCDCA,US,NY,NEW YORK,10018,11 W 37TH ST,,40.75065,-73.983881,published_point,address_and_recorded_unit_candidate,e99f1a4f0e72dd049d851e55
+NYCDCA:L:373dec46d174f8971cc75c06,NYCDCA,US,NY,LONG ISLAND CITY,11101,3815 9TH ST,,40.758715,-73.943571,published_point,address_and_recorded_unit_candidate,373dec46d174f8971cc75c06
+NYCDCA:L:00cfe4e7a08f50a1011cb38a,NYCDCA,US,NY,NEW YORK,10002,189 BOWERY,,40.720695,-73.993882,published_point,address_and_recorded_unit_candidate,00cfe4e7a08f50a1011cb38a
+NYCDCA:L:9aaa0fa5b00da0ea7ada591b,NYCDCA,US,NY,BROOKLYN,11220,731 61ST ST,,40.6357652,-74.0115548,published_point,address_and_recorded_unit_candidate,9aaa0fa5b00da0ea7ada591b
+NYCDCA:L:1015c4bca34a7ee749969e1e,NYCDCA,US,NY,NEW YORK,10001,19 W 31ST ST,,40.746956,-73.986917,published_point,address_and_recorded_unit_candidate,1015c4bca34a7ee749969e1e
+NYCDCA:L:4a52ec50277ed8d95314f2bc,NYCDCA,US,NY,NEW YORK,10001,17 W 32ND ST,LBBY 1,40.7474661,-73.9862099,published_point,address_and_recorded_unit_candidate,4a52ec50277ed8d95314f2bc
+NYCDCA:L:0626cdb018e0ee8b97cc26da,NYCDCA,US,NY,ASTORIA,11103,2438 STEINWAY ST,,40.768526,-73.911226,published_point,address_and_recorded_unit_candidate,0626cdb018e0ee8b97cc26da
+NYCDCA:L:1e6518c5d8b6eb3d8680d729,NYCDCA,US,NY,NEW YORK,10018,343 W 39TH ST,,40.755877,-73.992453,published_point,address_and_recorded_unit_candidate,1e6518c5d8b6eb3d8680d729
+NYCDCA:L:c652db2b7f16d4820f8374d6,NYCDCA,US,NY,NEW YORK,10001,1 W 28TH ST,,40.7447791,-73.9875061,published_point,address_and_recorded_unit_candidate,c652db2b7f16d4820f8374d6
+NYCDCA:L:7c6224b5a1ff2181c272acef,NYCDCA,US,NY,NEW YORK,10036,234 W 42ND ST,,40.756747,-73.988659,published_point,address_and_recorded_unit_candidate,7c6224b5a1ff2181c272acef
+NYCDCA:L:d65a08eb545442e906392c0a,NYCDCA,US,NY,NEW YORK,10004,8 STONE ST,,40.704025,-74.012638,published_point,address_and_recorded_unit_candidate,d65a08eb545442e906392c0a
+NYCDCA:L:afd254119a3bb0d19995b8fb,NYCDCA,US,NY,FLUSHING,11354,3631 PRINCE ST,,40.761416,-73.832882,published_point,address_and_recorded_unit_candidate,afd254119a3bb0d19995b8fb
+NYCDCA:L:9af689260052158c6948b71a,NYCDCA,US,NY,NEW YORK,10018,350 W 40TH ST,,40.756549,-73.992171,published_point,address_and_recorded_unit_candidate,9af689260052158c6948b71a
+NYCDCA:L:b25881ed308d24a971cdcc60,NYCDCA,US,NY,BROOKLYN,11232,820 39TH ST,,40.646877,-73.996663,published_point,address_and_recorded_unit_candidate,b25881ed308d24a971cdcc60
+NYCDCA:L:fca04f2a4c6f19e4b30b5352,NYCDCA,US,NY,NEW YORK,10001,1170 BROADWAY,,40.744996,-73.988773,published_point,address_and_recorded_unit_candidate,fca04f2a4c6f19e4b30b5352
+NYCDCA:L:44b5ba65bdc62e52b186031c,NYCDCA,US,NY,NEW YORK,10001,815 AVENUE OF THE AMERICAS,,40.746237,-73.990736,published_point,address_and_recorded_unit_candidate,44b5ba65bdc62e52b186031c
+NYCDCA:L:c7bf4baee501d66d79de7b14,NYCDCA,US,NY,NEW YORK,10005,110 WALL ST,,40.704638,-74.006694,published_point,address_and_recorded_unit_candidate,c7bf4baee501d66d79de7b14
+NYCDCA:L:9ca22f0b665ad41d52a8b6a5,NYCDCA,US,NY,NEW YORK,10036,136 W 42ND ST,,40.755338,-73.985313,published_point,address_and_recorded_unit_candidate,9ca22f0b665ad41d52a8b6a5
+NYCDCA:L:750197ab5019e380dc721d56,NYCDCA,US,NY,NEW YORK,10002,120 ALLEN ST,,40.719569,-73.990166,published_point,address_and_recorded_unit_candidate,750197ab5019e380dc721d56
+NYCDCA:L:f27d86565da1534f293623b2,NYCDCA,US,NY,NEW YORK,10003,147 1ST AVE,,40.728269,-73.984803,published_point,address_and_recorded_unit_candidate,f27d86565da1534f293623b2
+NYCDCA:L:606cde2d819e3efc8f19ee2a,NYCDCA,US,NY,NEW YORK,10022,301 PARK AVE,,40.756648,-73.974358,published_point,address_and_recorded_unit_candidate,606cde2d819e3efc8f19ee2a
+NYCDCA:L:016965d46e3702a00f3560be,NYCDCA,US,NY,BROOKLYN,11213,1768 ATLANTIC AVE,,40.6774827,-73.9317565,published_point,address_and_recorded_unit_candidate,016965d46e3702a00f3560be
+NYCDCA:L:cc730b8cbc3076d0a71f894d,NYCDCA,US,NY,NEW YORK,10002,95 HENRY ST,,40.713149,-73.9929841,published_point,address_and_recorded_unit_candidate,cc730b8cbc3076d0a71f894d
+NYCDCA:L:d4c7bf32e09436a9f02b306b,NYCDCA,US,NY,NEW YORK,10036,223 W 46TH ST,,40.759038,-73.986128,published_point,address_and_recorded_unit_candidate,d4c7bf32e09436a9f02b306b
+NYCDCA:L:da0d132f6c2a39c5cce491de,NYCDCA,US,NY,NEW YORK,10036,109 W 45TH ST,,40.757026,-73.983291,published_point,address_and_recorded_unit_candidate,da0d132f6c2a39c5cce491de
+NYCDCA:L:0b660b92bce6d6d0b808d70f,NYCDCA,US,NY,NEW YORK,10011,300 W 22ND ST,,40.744802,-73.999401,published_point,address_and_recorded_unit_candidate,0b660b92bce6d6d0b808d70f
+NYCDCA:L:a84eac5f391a3b209b1175ec,NYCDCA,US,NY,LONG ISLAND CITY,11101,3935 27TH ST,,40.753842,-73.936457,published_point,address_and_recorded_unit_candidate,a84eac5f391a3b209b1175ec
+NYCDCA:L:1849639f356b7de38ed70998,NYCDCA,US,NY,NEW YORK,10038,161 FRONT ST,,40.706051,-74.0051,published_point,address_and_recorded_unit_candidate,1849639f356b7de38ed70998
+NYCDCA:L:50ec34e3949817cdd0eeddad,NYCDCA,US,NY,NEW YORK,10016,222 E 39TH ST,,40.748409,-73.974773,published_point,address_and_recorded_unit_candidate,50ec34e3949817cdd0eeddad
+NYCDCA:L:f947a7d49b1eae30009f9ee6,NYCDCA,US,NY,NEW YORK,10014,113 JANE ST,,40.738154,-74.009025,published_point,address_and_recorded_unit_candidate,f947a7d49b1eae30009f9ee6
+NYCDCA:L:081fe8defcde35bd90078197,NYCDCA,US,NY,NEW YORK,10017,231 E 43RD ST,,40.7511033,-73.9731366,published_point,address_and_recorded_unit_candidate,081fe8defcde35bd90078197
+NYCDCA:L:6911a8b32bb283b3ea508636,NYCDCA,US,NY,NEW YORK,10022,206 E 52ND ST,,40.756886,-73.969424,published_point,address_and_recorded_unit_candidate,6911a8b32bb283b3ea508636
+NYCDCA:L:ae0485d17e2064aadaf4b0e1,NYCDCA,US,NY,NEW YORK,10013,310 W BROADWAY,,40.721713,-74.004347,published_point,address_and_recorded_unit_candidate,ae0485d17e2064aadaf4b0e1
+NYCDCA:L:4f745adabe67f2207f4ae701,NYCDCA,US,NY,FLUSHING,11354,2866 COLLEGE POINT BLVD,,40.77154,-73.844055,published_point,address_and_recorded_unit_candidate,4f745adabe67f2207f4ae701
+NYCDCA:L:964d711a1d6ae19a6b467d0f,NYCDCA,US,NY,NEW YORK,10011,363 W 16TH ST,,40.7418017,-74.0032442,published_point,address_and_recorded_unit_candidate,964d711a1d6ae19a6b467d0f
+NYCDCA:L:1b9226fe8ef8d41e1284258c,NYCDCA,US,NY,BROOKLYN,11232,513 39TH ST,,40.6509581,-74.0033804,published_point,address_and_recorded_unit_candidate,1b9226fe8ef8d41e1284258c
+NYCDCA:L:289d317b6324ba6cf098d091,NYCDCA,US,NY,BROOKLYN,11207,12091 FLATLANDS AVE,,40.652287,-73.887401,published_point,address_and_recorded_unit_candidate,289d317b6324ba6cf098d091
+NYCDCA:L:5833a93e8a725fdf763f3362,NYCDCA,US,NY,NEW YORK,10019,1335 AVENUE OF THE AMERICAS,,40.762218,-73.978742,published_point,address_and_recorded_unit_candidate,5833a93e8a725fdf763f3362
+NYCDCA:L:91d24ef8b0b97e14e103fbfb,NYCDCA,US,NY,NEW YORK,10038,33 PECK SLIP,,40.707871,-74.001623,published_point,address_and_recorded_unit_candidate,91d24ef8b0b97e14e103fbfb
+NYCDCA:L:6b103e3cf710509a805727b7,NYCDCA,US,NY,NEW YORK,10017,111 E 48TH ST,,40.75555,-73.973979,published_point,address_and_recorded_unit_candidate,6b103e3cf710509a805727b7
+NYCDCA:L:59c3c57d1d4c665f1d759598,NYCDCA,US,NY,NEW YORK,10001,45 W 35TH ST,,40.7497881,-73.9856861,published_point,address_and_recorded_unit_candidate,59c3c57d1d4c665f1d759598
+NYCDCA:L:921e4627f1cee7412a19df57,NYCDCA,US,NY,JAMAICA,11430,14818 134TH ST,,40.6660223,-73.8057976,published_point,address_and_recorded_unit_candidate,921e4627f1cee7412a19df57
+NYCDCA:L:b200dff623231f329746bc08,NYCDCA,US,NY,BROOKLYN,11212,1755 PITKIN AVE,,40.67005,-73.908344,published_point,address_and_recorded_unit_candidate,b200dff623231f329746bc08
+NYCDCA:L:e80d8d19db0cc8a2860bb88e,NYCDCA,US,NY,NEW YORK,10001,232 W 29TH ST,,40.748301,-73.993987,published_point,address_and_recorded_unit_candidate,e80d8d19db0cc8a2860bb88e
+NYCDCA:L:bbd0e783055821a489ec2a03,NYCDCA,US,NY,NEW YORK,10019,11 W 51ST ST,,40.7594812,-73.9774684,published_point,address_and_recorded_unit_candidate,bbd0e783055821a489ec2a03
+NYCDCA:L:325be6c68eb3e92c95b6f095,NYCDCA,US,NY,FRESH MEADOWS,11365,18331 HORACE HARDING EXPY,,40.739996,-73.790974,published_point,address_and_recorded_unit_candidate,325be6c68eb3e92c95b6f095
+NYCDCA:L:25150c35cfc84df79574c785,NYCDCA,US,NY,NEW YORK,10001,218 W 35TH ST,,40.7519844,-73.9909299,published_point,address_and_recorded_unit_candidate,25150c35cfc84df79574c785
+NYCDCA:L:c75d9cd676034ea10cb07d9b,NYCDCA,US,NY,NEW YORK,10036,30 W 46TH ST,,40.7565037,-73.980173,published_point,address_and_recorded_unit_candidate,c75d9cd676034ea10cb07d9b
+NYCDCA:L:769fd0a416fd73a7623eb99f,NYCDCA,US,NY,NEW YORK,10016,38 E 37TH ST,,40.749458,-73.981103,published_point,address_and_recorded_unit_candidate,769fd0a416fd73a7623eb99f
+NYCDCA:L:f744280066a56231b978a4e0,NYCDCA,US,NY,NEW YORK,10023,80 COLUMBUS CIR,,40.769029,-73.982801,published_point,address_and_recorded_unit_candidate,f744280066a56231b978a4e0
+NYCDCA:L:08b53661447628f54804cd6a,NYCDCA,US,NY,LONG ISLAND CITY,11101,3839 9TH ST,,40.75869,-73.943596,published_point,address_and_recorded_unit_candidate,08b53661447628f54804cd6a
+NYCDCA:L:53b192f3a553d9743eaa19da,NYCDCA,US,NY,NEW YORK,10004,2 WASHINGTON ST,UNIT 3A,40.705126,-74.015592,published_point,address_and_recorded_unit_candidate,53b192f3a553d9743eaa19da
+NYCDCA:L:6f573ab9e9e900c817369f9a,NYCDCA,US,NY,NEW YORK,10017,52 E 41ST ST,,40.751893,-73.979214,published_point,address_and_recorded_unit_candidate,6f573ab9e9e900c817369f9a
+NYCDCA:L:6949c2bb14056a998718936d,NYCDCA,US,NY,NEW YORK,10002,145 BOWERY,,40.719114,-73.994527,published_point,address_and_recorded_unit_candidate,6949c2bb14056a998718936d
+NYCDCA:L:c2596d6ead0ec208e938a623,NYCDCA,US,NY,NEW YORK,10002,107 RIVINGTON ST,,40.719967,-73.988023,published_point,address_and_recorded_unit_candidate,c2596d6ead0ec208e938a623
+NYCDCA:L:63e93c15e33d9320c0017e26,NYCDCA,US,NY,NEW YORK,10018,343 W 36TH ST,,40.7540267,-73.9937955,published_point,address_and_recorded_unit_candidate,63e93c15e33d9320c0017e26
+NYCDCA:L:d8238da326361cb821e30b9e,NYCDCA,US,NY,NEW YORK,10036,120 W 41ST ST,,40.754529,-73.985458,published_point,address_and_recorded_unit_candidate,d8238da326361cb821e30b9e
+NYCDCA:L:6f10953d07584615b864aaf3,NYCDCA,US,NY,NEW YORK,10016,34 E 32ND ST,,40.746324,-73.98355,published_point,address_and_recorded_unit_candidate,6f10953d07584615b864aaf3
+NYCDCA:L:442d60a41744b0cb2567dce0,NYCDCA,US,NY,NEW YORK,10018,337 W 36TH ST,,40.753978,-73.993673,published_point,address_and_recorded_unit_candidate,442d60a41744b0cb2567dce0
+NYCDCA:L:ed976777bcc9b853d59d425b,NYCDCA,US,NY,NEW YORK,10014,848 WASHINGTON ST,,40.740624,-74.007719,published_point,address_and_recorded_unit_candidate,ed976777bcc9b853d59d425b
+NYCDCA:L:f59b834d6099ce40f83479db,NYCDCA,US,NY,LONG ISLAND CITY,11101,29-21 41 AVENUE,,40.7507487,-73.9366369,published_point,address_and_recorded_unit_candidate,f59b834d6099ce40f83479db
+NYCDCA:L:121554f0350abf7a952bf0f2,NYCDCA,US,NY,NEW YORK,10001,303 W 30TH ST,,40.74988,-73.995756,published_point,address_and_recorded_unit_candidate,121554f0350abf7a952bf0f2
+NYCDCA:L:9da4e1c9055bca38e43b39f6,NYCDCA,US,NY,STATEN ISLAND,10302,35 PORT RICHMOND AVE,,40.639846,-74.131935,published_point,address_and_recorded_unit_candidate,9da4e1c9055bca38e43b39f6
+NYCDCA:L:db46cc105b1508a44f660934,NYCDCA,US,NY,BROOKLYN,11235,3003 EMMONS AVE,,40.583917,-73.938502,published_point,address_and_recorded_unit_candidate,db46cc105b1508a44f660934
+NYCDCA:L:622a3c0ed78d0b5fa5c29955,NYCDCA,US,NY,NEW YORK,10011,222 W 23RD ST,,40.7444586,-73.9965211,published_point,address_and_recorded_unit_candidate,622a3c0ed78d0b5fa5c29955
+NYCDCA:L:e733ef981289754098485bb4,NYCDCA,US,NY,NEW YORK,10024,2175 BROADWAY,,40.782253,-73.980898,published_point,address_and_recorded_unit_candidate,e733ef981289754098485bb4
+NYCDCA:L:2e0cb37148c61025695161e7,NYCDCA,US,NY,NEW YORK,10001,128 W 29TH ST,,40.7470713,-73.9910677,published_point,address_and_recorded_unit_candidate,2e0cb37148c61025695161e7
+NYCDCA:L:ad4ca84c6841a260b0f8ba4d,NYCDCA,US,NY,NEW YORK,10003,2 SAINT MARKS PL,FRNT,40.729409,-73.989598,published_point,address_and_recorded_unit_candidate,ad4ca84c6841a260b0f8ba4d
+NYCDCA:L:693243ea77ef568720b5297e,NYCDCA,US,NY,NEW YORK,10011,5 W 8TH ST,,40.7324284,-73.9967454,published_point,address_and_recorded_unit_candidate,693243ea77ef568720b5297e
+NYCDCA:L:ef47131ff7fad98f72d7d0d5,NYCDCA,US,NY,NEW YORK,10018,312 W 37TH ST,,40.754367,-73.9927523,published_point,address_and_recorded_unit_candidate,ef47131ff7fad98f72d7d0d5
+NYCDCA:L:298b2e3656311ecc0f22f0d8,NYCDCA,US,NY,OZONE PARK,11417,13730 REDDING ST,,40.672081,-73.843902,published_point,address_and_recorded_unit_candidate,298b2e3656311ecc0f22f0d8
+NYCDCA:L:37689e7d78a19a4a8caaa4d0,NYCDCA,US,NY,LONG ISLAND CITY,11101,1302 44TH AVE,,40.749651,-73.947487,published_point,address_and_recorded_unit_candidate,37689e7d78a19a4a8caaa4d0
+NYCDCA:L:f0757cfc975ef444bac50ba2,NYCDCA,US,NY,BROOKLYN,11235,3206 EMMONS AVE,,40.58415,-73.932626,published_point,address_and_recorded_unit_candidate,f0757cfc975ef444bac50ba2
+NYCDCA:L:901494e032e12a232e777e02,NYCDCA,US,NY,NEW YORK,10019,102 W 57TH ST,,40.764455,-73.977532,published_point,address_and_recorded_unit_candidate,901494e032e12a232e777e02
+NYCDCA:L:82d1fcaadb5e53aa380d511d,NYCDCA,US,NY,MASPETH,11378,7251 GRAND AVE,,40.72894,-73.890525,published_point,address_and_recorded_unit_candidate,82d1fcaadb5e53aa380d511d
+NYCDCA:L:79385e0e38b08b8ebe51b6e0,NYCDCA,US,NY,NEW YORK,10038,170 BROADWAY,,40.709669,-74.010092,published_point,address_and_recorded_unit_candidate,79385e0e38b08b8ebe51b6e0
+NYCDCA:L:caf6e1490a20c8606b87885a,NYCDCA,US,NY,LONG ISLAND CITY,11101,3804 11TH ST,,40.7581046,-73.9419577,published_point,address_and_recorded_unit_candidate,caf6e1490a20c8606b87885a
+NYCDCA:L:a471f9a7a8e7e08d3818fa4e,NYCDCA,US,NY,NEW YORK,10018,33 W 37TH ST,,40.750864,-73.98439,published_point,address_and_recorded_unit_candidate,a471f9a7a8e7e08d3818fa4e
+NYCDCA:L:bd421489d0913c85b33cdd40,NYCDCA,US,NY,NEW YORK,10018,30 W 39TH ST,,40.752053,-73.983419,published_point,address_and_recorded_unit_candidate,bd421489d0913c85b33cdd40
+NYCDCA:L:79f2c1b06001730c9524773e,NYCDCA,US,NY,NEW YORK,10016,22 E 38TH ST,,40.750177,-73.980897,published_point,address_and_recorded_unit_candidate,79f2c1b06001730c9524773e
+NYCDCA:L:131e5e70f922bcdca617102e,NYCDCA,US,NY,NEW YORK,10036,40 W 45TH ST,,40.7559823,-73.9808697,published_point,address_and_recorded_unit_candidate,131e5e70f922bcdca617102e
+NYCDCA:L:d5dbc3783bfa2f1e6c69bef2,NYCDCA,US,NY,LONG ISLAND CITY,11101,3842 11TH ST,,40.758058,-73.9420046,published_point,address_and_recorded_unit_candidate,d5dbc3783bfa2f1e6c69bef2
+NYCDCA:L:7bf50b9b182cdd352f961b73,NYCDCA,US,NY,JAMAICA,11435,14035 QUEENS BLVD,,40.7034349,-73.8148747,published_point,address_and_recorded_unit_candidate,7bf50b9b182cdd352f961b73
+NYCDCA:L:f92f7afdbaae33e2abb87746,NYCDCA,US,NY,NEW YORK,10018,50 W 36TH ST,,40.750587,-73.985697,published_point,address_and_recorded_unit_candidate,f92f7afdbaae33e2abb87746
+NYCDCA:L:9da7f8a02282ddd30a8d6078,NYCDCA,US,NY,NEW YORK,10019,153 W 57TH ST,,40.76518,-73.979221,published_point,address_and_recorded_unit_candidate,9da7f8a02282ddd30a8d6078
+NYCDCA:L:3c81a1f0e0d763f43adabc01,NYCDCA,US,NY,BROOKLYN,11217,489 BALTIC ST,,40.682506,-73.985798,published_point,address_and_recorded_unit_candidate,3c81a1f0e0d763f43adabc01
+NYCDCA:L:59dc6a5f3101a048cef8150b,NYCDCA,US,NY,NEW YORK,10031,327 CONVENT AVE,,40.823624,-73.946963,published_point,address_and_recorded_unit_candidate,59dc6a5f3101a048cef8150b
+NYCDCA:L:89e62da93e62eeca1013e686,NYCDCA,US,NY,JAMAICA,11434,15399 ROCKAWAY BLVD,,40.6681245,-73.7811567,published_point,address_and_recorded_unit_candidate,89e62da93e62eeca1013e686
+NYCDCA:L:0c9136503078fcbd3f96b040,NYCDCA,US,NY,NEW YORK,10016,444 PARK AVE S,,40.744705,-73.983082,published_point,address_and_recorded_unit_candidate,0c9136503078fcbd3f96b040
+NYCDCA:L:02342c64cc9c2d9ac708e8ba,NYCDCA,US,NY,NEW YORK,10011,140 W 24TH ST,,40.7440797,-73.9935582,published_point,address_and_recorded_unit_candidate,02342c64cc9c2d9ac708e8ba
+NYCDCA:L:0d1df44c1528b94a4d55eade,NYCDCA,US,NY,NEW YORK,10036,548 W 48TH ST,,40.764251,-73.994679,published_point,address_and_recorded_unit_candidate,0d1df44c1528b94a4d55eade
+NYCDCA:L:83f8f8c0fb61e36cb667ef23,NYCDCA,US,NY,JAMAICA,11436,14410 135TH AVE,,40.668032,-73.795028,published_point,address_and_recorded_unit_candidate,83f8f8c0fb61e36cb667ef23
+NYCDCA:L:d6c1177131fbdbccc7da07fb,NYCDCA,US,NY,LONG ISLAND CITY,11101,3828 27TH ST,,40.7550298,-73.9353876,published_point,address_and_recorded_unit_candidate,d6c1177131fbdbccc7da07fb
+NYCDCA:L:82ffccc27ae286f696bc9518,NYCDCA,US,NY,NEW YORK,10014,181 VARICK ST,,40.727581,-74.005488,published_point,address_and_recorded_unit_candidate,82ffccc27ae286f696bc9518
+NYCDCA:L:8581f757380637ccc5fa16d9,NYCDCA,US,NY,NEW YORK,10005,126 WATER ST,,40.705431,-74.007055,published_point,address_and_recorded_unit_candidate,8581f757380637ccc5fa16d9
+NYCDCA:L:c1ffe000c59ecc75d7a9a0e6,NYCDCA,US,NY,NEW YORK,10014,18 9TH AVE,,40.740114,-74.005961,published_point,address_and_recorded_unit_candidate,c1ffe000c59ecc75d7a9a0e6
+NYCDCA:L:68c15515fe67bbdbfb0cb3f6,NYCDCA,US,NY,NEW YORK,10022,21 E 52ND ST,,40.759432,-73.975415,published_point,address_and_recorded_unit_candidate,68c15515fe67bbdbfb0cb3f6
+NYCDCA:L:5bc1a96e329102ae4317df8e,NYCDCA,US,NY,NEW YORK,10003,134 4TH AVE,,40.7332926,-73.9899294,published_point,address_and_recorded_unit_candidate,5bc1a96e329102ae4317df8e
+NYCDCA:L:962de5db3d007a4aeb7c145e,NYCDCA,US,NY,BROOKLYN,11201,85 SMITH ST,,40.688817,-73.989017,published_point,address_and_recorded_unit_candidate,962de5db3d007a4aeb7c145e
+NYCDCA:L:4dc44d0863f72f75da5845b0,NYCDCA,US,NY,NEW YORK,10018,4 W 37TH ST,,40.7505591,-73.9837081,published_point,address_and_recorded_unit_candidate,4dc44d0863f72f75da5845b0
+NYCDCA:L:4c045b633ae18e114be83988,NYCDCA,US,NY,FLUSHING,11368,11310 HORACE HARDING EXPY,,40.7388505,-73.8486607,published_point,address_and_recorded_unit_candidate,4c045b633ae18e114be83988
+NYCDCA:L:fe7b5b2febb55c30d6a9d3f4,NYCDCA,US,NY,EAST ELMHURST,11369,10205 DITMARS BLVD,,40.768801,-73.868315,published_point,address_and_recorded_unit_candidate,fe7b5b2febb55c30d6a9d3f4
+NYCDCA:L:f071e3acf2d1826e13fb9466,NYCDCA,US,NY,NEW YORK,10013,523 GREENWICH ST,,40.7263649,-74.0090233,published_point,address_and_recorded_unit_candidate,f071e3acf2d1826e13fb9466
+NYCDCA:L:91baa45256b4b719608c6f0f,NYCDCA,US,NY,BROOKLYN,11201,140 SCHERMERHORN ST,,40.689799,-73.988144,published_point,address_and_recorded_unit_candidate,91baa45256b4b719608c6f0f
+NYCDCA:L:12d8c07f2d8539d2c073a1f7,NYCDCA,US,NY,NEW YORK,10002,180 ORCHARD ST,,40.721853,-73.988304,published_point,address_and_recorded_unit_candidate,12d8c07f2d8539d2c073a1f7
+NYCDCA:L:c6d5fb9170af1ac784cc1d27,NYCDCA,US,NY,LONG ISLAND CITY,11101,2632 SKILLMAN AVE,,40.74406,-73.941198,published_point,address_and_recorded_unit_candidate,c6d5fb9170af1ac784cc1d27
+NYCDCA:L:39d9f692decb1459e493252d,NYCDCA,US,NY,NEW YORK,10005,120 WATER ST,# 122,40.705299,-74.0072423,published_point,address_and_recorded_unit_candidate,39d9f692decb1459e493252d
+NYCDCA:L:9b8e3cb02ba01a34d09c8098,NYCDCA,US,NY,NEW YORK,10001,1141 BROADWAY,,40.743835,-73.989015,published_point,address_and_recorded_unit_candidate,9b8e3cb02ba01a34d09c8098
+NYCDCA:L:9369718ff5e2f3b564501a24,NYCDCA,US,NY,JAMAICA,11434,14436 153RD LN,,40.6660868,-73.7849735,published_point,address_and_recorded_unit_candidate,9369718ff5e2f3b564501a24
+NYCDCA:L:7135ba3534351e9487464ba4,NYCDCA,US,NY,CORONA,11368,10917 HORACE HARDING EXPY,,40.73811,-73.850636,published_point,address_and_recorded_unit_candidate,7135ba3534351e9487464ba4
+NYCDCA:L:c9bd1f40df2009a3456beaf2,NYCDCA,US,NY,NEW YORK,10022,2 E 55TH ST,,40.761559,-73.974681,published_point,address_and_recorded_unit_candidate,c9bd1f40df2009a3456beaf2
+NYCDCA:L:51b13974c27916a0003b5ecb,NYCDCA,US,NY,NEW YORK,10018,60 W 37TH ST,,40.751114,-73.985025,published_point,address_and_recorded_unit_candidate,51b13974c27916a0003b5ecb
+NYCDCA:L:bcb029023a40699f388458b2,NYCDCA,US,NY,BROOKLYN,11217,181 3RD AVE,,40.680535,-73.983931,published_point,address_and_recorded_unit_candidate,bcb029023a40699f388458b2
+NYCDCA:L:224935f5e541676d928dd6bf,NYCDCA,US,NY,NEW YORK,10002,135 E HOUSTON ST,,40.7233813,-73.9901437,published_point,address_and_recorded_unit_candidate,224935f5e541676d928dd6bf
+NYCDCA:L:cac79041ca00da0e9678be18,NYCDCA,US,NY,NEW YORK,10001,135 W 30TH ST,,40.747752,-73.9907284,published_point,address_and_recorded_unit_candidate,cac79041ca00da0e9678be18
+NYCDCA:L:05cdb9973585be439c3e363e,NYCDCA,US,NY,JAMAICA,11435,9216 147TH PL,,40.701517,-73.806938,published_point,address_and_recorded_unit_candidate,05cdb9973585be439c3e363e
+NYCDCA:L:203939720b95a228c4068ae2,NYCDCA,US,NY,NEW YORK,10007,27 BARCLAY ST,,40.712427,-74.0090106,published_point,address_and_recorded_unit_candidate,203939720b95a228c4068ae2
+NYCDCA:L:7a4c097f263c2a8a84097548,NYCDCA,US,NY,LONG ISLAND CITY,11101,3859 12TH ST,,40.757723,-73.941218,published_point,address_and_recorded_unit_candidate,7a4c097f263c2a8a84097548
+NYCDCA:L:e5113e343e8f9c25812677a0,NYCDCA,US,NY,EAST ELMHURST,11369,10404 DITMARS BLVD,,40.767715,-73.86657,published_point,address_and_recorded_unit_candidate,e5113e343e8f9c25812677a0
+NYCDCA:L:da1fc3db82c0629eaa602548,NYCDCA,US,NY,NEW YORK,10018,442 W 36TH ST,,40.7554376,-73.9972171,published_point,address_and_recorded_unit_candidate,da1fc3db82c0629eaa602548
+NYCDCA:L:6458b96ca58a3ceffd10ae1e,NYCDCA,US,NY,NEW YORK,10025,36 W 106TH ST,,40.798458,-73.961032,published_point,address_and_recorded_unit_candidate,6458b96ca58a3ceffd10ae1e
+NYCDCA:L:3c068c978884f1e04ff1f311,NYCDCA,US,NY,NEW YORK,10036,544 W 48TH ST,,40.764229,-73.994625,published_point,address_and_recorded_unit_candidate,3c068c978884f1e04ff1f311
+NYCDCA:L:04c300c7c01ea1b188c828d6,NYCDCA,US,NY,NEW YORK,10001,481 8TH AVE,,40.752295,-73.993402,published_point,address_and_recorded_unit_candidate,04c300c7c01ea1b188c828d6
+NYCDCA:L:012104a8584fdf22bbcb5072,NYCDCA,US,NY,NEW YORK,10019,101 W 57TH ST,,40.764441,-73.97746,published_point,address_and_recorded_unit_candidate,012104a8584fdf22bbcb5072
+NYCDCA:L:1cc80abff03620c32656b9bd,NYCDCA,US,NY,NEW YORK,10002,9 ORCHARD ST,,40.714829,-73.991938,published_point,address_and_recorded_unit_candidate,1cc80abff03620c32656b9bd
+NYCDCA:L:02a5f5895611619692220d6d,NYCDCA,US,NY,LONG ISLAND CITY,11101,3858 12TH ST,,40.757734,-73.941236,published_point,address_and_recorded_unit_candidate,02a5f5895611619692220d6d
+NYCDCA:L:324c44032070197fd9c46b76,NYCDCA,US,NY,NEW YORK,10006,50 TRINITY PL,,40.707632,-74.013068,published_point,address_and_recorded_unit_candidate,324c44032070197fd9c46b76
+NYCDCA:L:eebeb091ecc245936f23c127,NYCDCA,US,NY,FLUSHING,11354,3916 COLLEGE POINT BLVD,,40.758805,-73.83448,published_point,address_and_recorded_unit_candidate,eebeb091ecc245936f23c127
+NYCDCA:L:70bb670d77139008ca84a185,NYCDCA,US,NY,NEW YORK,10019,870 7TH AVE,,40.764521,-73.980773,published_point,address_and_recorded_unit_candidate,70bb670d77139008ca84a185
+NYCDCA:L:d176cc4b052ceaacb8a8b1a1,NYCDCA,US,NY,NEW YORK,10005,52 WILLIAM STREET,,40.7067728,-74.0091433,published_point,address_and_recorded_unit_candidate,d176cc4b052ceaacb8a8b1a1
+NYCDCA:L:44ef4b62a9550b03e4b267ed,NYCDCA,US,NY,NEW YORK,10011,108 W 24TH ST,,40.7438079,-73.9929123,published_point,address_and_recorded_unit_candidate,44ef4b62a9550b03e4b267ed
+NYCDCA:L:4b051a374c1d07e1c828abbc,NYCDCA,US,NY,ASTORIA,11106,3162 14TH ST,,40.76665,-73.933347,published_point,address_and_recorded_unit_candidate,4b051a374c1d07e1c828abbc
+NYCDCA:L:2e59f776578163405489a730,NYCDCA,US,NY,NEW YORK,10038,1 DUTCH ST,,40.709213,-74.007704,published_point,address_and_recorded_unit_candidate,2e59f776578163405489a730
+NYCDCA:L:88019a5d995211f1cb8cc811,NYCDCA,US,NY,NEW YORK,10001,325 W 33RD ST,,40.751916,-73.9948568,published_point,address_and_recorded_unit_candidate,88019a5d995211f1cb8cc811
+NYCDCA:L:d0c1c1c064267548d155eb53,NYCDCA,US,NY,NEW YORK,10005,75 WALL ST,,40.7054856,-74.0078735,published_point,address_and_recorded_unit_candidate,d0c1c1c064267548d155eb53
+NYCDCA:L:404f76555d044b9aef3ea315,NYCDCA,US,NY,NEW YORK,10001,49 W 32ND ST,,40.747738,-73.986849,published_point,address_and_recorded_unit_candidate,404f76555d044b9aef3ea315
+NYCDCA:L:b6151c50d42166dde4302eff,NYCDCA,US,NY,BROOKLYN,11232,150 20TH ST,,40.663785,-73.995981,published_point,address_and_recorded_unit_candidate,b6151c50d42166dde4302eff
+NYCDCA:L:57031eb78fe2c5b5159105f3,NYCDCA,US,NY,NEW YORK,10017,299 MADISON AVE,,40.7521009,-73.9794163,published_point,address_and_recorded_unit_candidate,57031eb78fe2c5b5159105f3
+NYCDCA:L:d738d0611bf755687f07d64f,NYCDCA,US,NY,BROOKLYN,11232,646 39TH ST,,40.649298,-74.000667,published_point,address_and_recorded_unit_candidate,d738d0611bf755687f07d64f
+NYCDCA:L:6e8542d4ae74354fde00ec2d,NYCDCA,US,NY,NEW YORK,10018,339 W 39TH ST,,40.7558409,-73.9923696,published_point,address_and_recorded_unit_candidate,6e8542d4ae74354fde00ec2d
+NYCDCA:L:6c29fcd74ad005c7298b6c53,NYCDCA,US,NY,NEW YORK,10017,1 UNITED NATIONS PLZ,,40.750441,-73.968676,published_point,address_and_recorded_unit_candidate,6c29fcd74ad005c7298b6c53
+NYCDCA:L:51ee8dcb0674c3630c392fea,NYCDCA,US,NY,NEW YORK,10019,18 W 56TH ST,,40.7626482,-73.9753231,published_point,address_and_recorded_unit_candidate,51ee8dcb0674c3630c392fea
+NYCDCA:L:ce7cdaa8855a53c9e5921a6c,NYCDCA,US,NY,New York,10013,377 Greenwich St,,40.719783,-74.010227,published_point,address_and_recorded_unit_candidate,ce7cdaa8855a53c9e5921a6c
+NYCDCA:L:4484596f53e75cf2ebaf169c,NYCDCA,US,NY,LONG ISLAND CITY,11101,4259 CRESCENT ST,,40.749157,-73.941879,published_point,address_and_recorded_unit_candidate,4484596f53e75cf2ebaf169c
+NYCDCA:L:b1a9d59b9363c9e36bef1a70,NYCDCA,US,NY,BROOKLYN,11211,426 S 5TH ST,,40.707131,-73.951841,published_point,address_and_recorded_unit_candidate,b1a9d59b9363c9e36bef1a70
+NYCDCA:L:82144744b41768d3b13b09dc,NYCDCA,US,NY,JAMAICA,11432,8285 PARSONS BLVD,,40.7163514,-73.8079452,published_point,address_and_recorded_unit_candidate,82144744b41768d3b13b09dc
+NYCDCA:L:60f3ae62d1d4423521c3d69d,NYCDCA,US,NY,NEW YORK,10017,148 E 48TH ST,,40.755031,-73.972796,published_point,address_and_recorded_unit_candidate,60f3ae62d1d4423521c3d69d
+NYCDCA:L:3e972b009fe43aa98e46da04,NYCDCA,US,NY,NEW YORK,10019,151 W 54TH ST,,40.763245,-73.980582,published_point,address_and_recorded_unit_candidate,3e972b009fe43aa98e46da04
+NYCDCA:L:0fe42af923439086997753b4,NYCDCA,US,NY,LONG ISLAND CITY,11101,2745 JACKSON AVE,,40.7481153,-73.9396277,published_point,address_and_recorded_unit_candidate,0fe42af923439086997753b4
+NYCDCA:L:a19cb788772d7f20b0c14306,NYCDCA,US,NY,NEW YORK,10036,45 W 44TH ST,,40.75542,-73.981429,published_point,address_and_recorded_unit_candidate,a19cb788772d7f20b0c14306
+NYCDCA:L:df05d6e359ab03c9397debf6,NYCDCA,US,NY,CORONA,11368,11215 NORTHERN BLVD,,40.7581076,-73.8572006,published_point,address_and_recorded_unit_candidate,df05d6e359ab03c9397debf6
+NYCDCA:L:97468cfde8a878109c203d50,NYCDCA,US,NY,NEW YORK,10002,88 ALLEN ST,,40.718095,-73.990938,published_point,address_and_recorded_unit_candidate,97468cfde8a878109c203d50
+NYCDCA:L:a1f2ca46fd013cd5b0ec0829,NYCDCA,US,NY,NEW YORK,10019,15 W 56TH ST,,40.76264,-73.975258,published_point,address_and_recorded_unit_candidate,a1f2ca46fd013cd5b0ec0829
+NYCDCA:L:12e10040d5f758b2781ba059,NYCDCA,US,NY,BROOKLYN,11211,353 BEDFORD AVE,,40.711763,-73.96302,published_point,address_and_recorded_unit_candidate,12e10040d5f758b2781ba059
+NYCDCA:L:069e26867bd99831622c6349,NYCDCA,US,NY,MASPETH,11378,6030 MAURICE AVE,,40.7291504,-73.9050078,published_point,address_and_recorded_unit_candidate,069e26867bd99831622c6349
+NYCDCA:L:f06b6c2d175f43d497938788,NYCDCA,US,NY,NEW YORK,10022,125 E 50TH ST,,40.75639,-73.972088,published_point,address_and_recorded_unit_candidate,f06b6c2d175f43d497938788
+NYCDCA:L:c0143800acb0823af10b8630,NYCDCA,US,NY,FLUSHING,11354,13416 36TH RD,,40.761397,-73.8335675,published_point,address_and_recorded_unit_candidate,c0143800acb0823af10b8630
+NYCDCA:L:79dce55bb645b52a53523863,NYCDCA,US,NY,STATEN ISLAND,10314,535 N GANNON AVE,,40.6085148,-74.1470137,published_point,address_and_recorded_unit_candidate,79dce55bb645b52a53523863
+NYCDCA:L:7ae62147f75d417bf17e1178,NYCDCA,US,NY,BRONX,10451,2477 3RD AVE,,40.809762,-73.928991,published_point,address_and_recorded_unit_candidate,7ae62147f75d417bf17e1178
+NYCDCA:L:f62cfd00cdd805f6ba0f72d5,NYCDCA,US,NY,BROOKLYN,11201,333 ADAMS ST,,40.693598,-73.988904,published_point,address_and_recorded_unit_candidate,f62cfd00cdd805f6ba0f72d5
+NYCDCA:L:30ab067e2b4e46e202810c56,NYCDCA,US,NY,NEW YORK,10038,123 NASSAU ST,,40.710962,-74.006864,published_point,address_and_recorded_unit_candidate,30ab067e2b4e46e202810c56
+NYCDCA:L:aa2f44ba14b0bc1b6afd8ec0,NYCDCA,US,NY,JAMAICA,11434,15370 S CONDUIT AVE,,40.66641,-73.784662,published_point,address_and_recorded_unit_candidate,aa2f44ba14b0bc1b6afd8ec0
+NYCDCA:L:80b0126f891db19125aa05c9,NYCDCA,US,NY,NEW YORK,10017,304 E 42ND ST,,40.749701,-73.971928,published_point,address_and_recorded_unit_candidate,80b0126f891db19125aa05c9
+NYCDCA:L:4148610a25445f9f7dd6b733,NYCDCA,US,NY,NEW YORK,10013,39 AVENUE OF THE AMERICAS,,40.720827,-74.005242,published_point,address_and_recorded_unit_candidate,4148610a25445f9f7dd6b733
+NYCDCA:L:0d7c6806dcf157b0e223cffc,NYCDCA,US,NY,NEW YORK,10036,228 W 47TH ST,,40.759727,-73.985886,published_point,address_and_recorded_unit_candidate,0d7c6806dcf157b0e223cffc
+NYCDCA:L:8c0cc2b1568d0168653359c7,NYCDCA,US,NY,BRONX,10470,691 E 241ST ST,,40.903622,-73.850673,published_point,address_and_recorded_unit_candidate,8c0cc2b1568d0168653359c7
+NYCDCA:L:c584ffea265b758660036865,NYCDCA,US,NY,NEW YORK,10018,326 W 40TH ST,,40.756343,-73.991684,published_point,address_and_recorded_unit_candidate,c584ffea265b758660036865
+NYCDCA:L:45793a5defed3c47f2b9b387,NYCDCA,US,NY,NEW YORK,10001,59 W 35TH ST,,40.749986,-73.986159,published_point,address_and_recorded_unit_candidate,45793a5defed3c47f2b9b387
+NYCDCA:L:fd337bc48b90a6f702f8cfb6,NYCDCA,US,NY,NEW YORK,10036,302 W 47TH ST,,40.760595,-73.987947,published_point,address_and_recorded_unit_candidate,fd337bc48b90a6f702f8cfb6
+NYCDCA:L:16c6d6950c1d51739fde9d44,NYCDCA,US,NY,BROOKLYN,11219,1206 48TH ST,,40.63665,-73.99332,published_point,address_and_recorded_unit_candidate,16c6d6950c1d51739fde9d44
+NYCDCA:L:a7a8d0d8157a5b08bdc6b22d,NYCDCA,US,NY,HOWARD BEACH,11414,16433 CROSSBAY BLVD,,40.650177,-73.837636,published_point,address_and_recorded_unit_candidate,a7a8d0d8157a5b08bdc6b22d
+NYCDCA:L:7713c05d15a6b235160d3d6d,NYCDCA,US,NY,NEW YORK,10018,485 7TH AVE,,40.752465,-73.989544,published_point,address_and_recorded_unit_candidate,7713c05d15a6b235160d3d6d
+NYCDCA:L:484685ec11f1a96b41713b7b,NYCDCA,US,NY,NEW YORK,10001,30 W 31ST ST,,40.7471231,-73.9873613,published_point,address_and_recorded_unit_candidate,484685ec11f1a96b41713b7b
+NYCDCA:L:428e5c95c2bc5ea7cf985e1d,NYCDCA,US,NY,NEW YORK,10001,105 W 28TH ST,,40.7462589,-73.9910173,published_point,address_and_recorded_unit_candidate,428e5c95c2bc5ea7cf985e1d
+NYCDCA:L:5dd8b8b86b587ad15b4d8644,NYCDCA,US,NY,NEW YORK,10016,22 E 29TH ST,,40.744722,-73.985489,published_point,address_and_recorded_unit_candidate,5dd8b8b86b587ad15b4d8644
+NYCDCA:L:6a6fe6ca420abe99f19b1231,NYCDCA,US,NY,BRONX,10451,997 BROOK AVE,,40.826817,-73.911773,published_point,address_and_recorded_unit_candidate,6a6fe6ca420abe99f19b1231
+NYCDCA:L:b8781ec84981cffad1f905fe,NYCDCA,US,NY,NEW YORK,10019,25 W 51ST ST,,40.7598656,-73.9783852,published_point,address_and_recorded_unit_candidate,b8781ec84981cffad1f905fe
+NYCDCA:L:bd1735662ff3380701ee8d4a,NYCDCA,US,NY,NEW YORK,10016,45 E 33RD ST,# SR,40.7468947,-73.9829439,published_point,address_and_recorded_unit_candidate,bd1735662ff3380701ee8d4a
+NYCDCA:L:4e591df052c2d96301cd8080,NYCDCA,US,NY,NEW YORK,10016,70 PARK AVE,,40.74976,-73.979403,published_point,address_and_recorded_unit_candidate,4e591df052c2d96301cd8080
+NYCDCA:L:13065fdd48b2e82a015b2ed6,NYCDCA,US,NY,STATEN ISLAND,10314,1100 SOUTH AVE,,40.612381,-74.175508,published_point,address_and_recorded_unit_candidate,13065fdd48b2e82a015b2ed6
+NYCDCA:L:5a91beb34b8946f3ddf0c6ca,NYCDCA,US,NY,NEW YORK,10011,52 W 13TH ST,,40.736005,-73.995782,published_point,address_and_recorded_unit_candidate,5a91beb34b8946f3ddf0c6ca
+NYCDCA:L:2811ea56c96d974cd2f930d0,NYCDCA,US,NY,NEW YORK,10018,330 W 40TH ST,,40.756379,-73.991767,published_point,address_and_recorded_unit_candidate,2811ea56c96d974cd2f930d0
+NYCDCA:L:52fb2a3af1cc9b2ab1652a2b,NYCDCA,US,NY,NEW YORK,10012,58 THOMPSON ST,,40.7241365,-74.0032362,published_point,address_and_recorded_unit_candidate,52fb2a3af1cc9b2ab1652a2b
+NYCDCA:L:1ab44991f7ed0cbffe00344c,NYCDCA,US,NY,NEW YORK,10038,1 PLATT ST,,40.707767,-74.006698,published_point,address_and_recorded_unit_candidate,1ab44991f7ed0cbffe00344c
+NYCDCA:L:03bd3de0c9f26ce3d4a4d1a5,NYCDCA,US,NY,NEW YORK,10001,123 W 28TH ST,,40.746413,-73.991382,published_point,address_and_recorded_unit_candidate,03bd3de0c9f26ce3d4a4d1a5
+NYCDCA:L:18184a0a3e89a6b76bafe723,NYCDCA,US,NY,NEW YORK,10001,32 W 29TH ST,,40.746149,-73.988877,published_point,address_and_recorded_unit_candidate,18184a0a3e89a6b76bafe723
+NYCDCA:L:f992002556c66a20d3a054a9,NYCDCA,US,NY,NEW YORK,10001,132 W 28TH ST,,40.746484,-73.9915983,published_point,address_and_recorded_unit_candidate,f992002556c66a20d3a054a9
+NYCDCA:L:38cbe7c80ee772449291daca,NYCDCA,US,NY,NEW YORK,10007,85 W BROADWAY,,40.715205,-74.009476,published_point,address_and_recorded_unit_candidate,38cbe7c80ee772449291daca
+NYCDCA:L:f0a4b674d045a3f534e51eb2,NYCDCA,US,NY,NEW YORK,10027,412 W 126TH ST,,40.812467,-73.954258,published_point,address_and_recorded_unit_candidate,f0a4b674d045a3f534e51eb2
+NYCDCA:L:71acd5e78b3990778bb2a292,NYCDCA,US,NY,NEW YORK,10036,220 W 41ST ST,,40.755717,-73.9882801,published_point,address_and_recorded_unit_candidate,71acd5e78b3990778bb2a292
+NYCDCA:L:26a8c4e040c10207b24d7100,NYCDCA,US,NY,JAMAICA,11436,14511 N CONDUIT AVE,,40.6672262,-73.7941221,published_point,address_and_recorded_unit_candidate,26a8c4e040c10207b24d7100
+NYCDCA:L:1226460f2e1b2c8f81046914,NYCDCA,US,NY,NEW YORK,10014,317 W 14TH ST,,40.740238,-74.003652,published_point,address_and_recorded_unit_candidate,1226460f2e1b2c8f81046914
+NYCDCA:L:23333b528459f730711e2182,NYCDCA,US,NY,CORONA,11368,11223 ROOSEVELT AVE,,40.752066,-73.85424,published_point,address_and_recorded_unit_candidate,23333b528459f730711e2182
+NYCDCA:L:08e5ebc6211f9f5156bb4ea9,NYCDCA,US,NY,NEW YORK,10018,36 W 38TH ST,,40.751493,-73.984011,published_point,address_and_recorded_unit_candidate,08e5ebc6211f9f5156bb4ea9
+NYCDCA:L:829cdfdaba89222f2b8b4168,NYCDCA,US,NY,BROOKLYN,11232,833 39TH ST,,40.646778,-73.996461,published_point,address_and_recorded_unit_candidate,829cdfdaba89222f2b8b4168
+NYCDCA:L:01f7c95cd6d6f0e33fe01286,NYCDCA,US,NY,NEW YORK,10001,152 W 26TH ST,,40.7454219,-73.9929049,published_point,address_and_recorded_unit_candidate,01f7c95cd6d6f0e33fe01286
+NYCDCA:L:6733418700af36bb5ac111c1,NYCDCA,US,NY,NEW YORK,10036,701 7TH AVE,,40.759293,-73.984543,published_point,address_and_recorded_unit_candidate,6733418700af36bb5ac111c1
+NYCDCA:L:68e5f19e810b7fd97043a9ee,NYCDCA,US,NY,LONG ISLAND CITY,11101,3870 12TH ST,,40.7577173,-73.9412505,published_point,address_and_recorded_unit_candidate,68e5f19e810b7fd97043a9ee
+NYCDCA:L:0162b6eb14355888221d0dd9,NYCDCA,US,NY,NEW YORK,10011,180 10TH AVE,,40.746216,-74.005229,published_point,address_and_recorded_unit_candidate,0162b6eb14355888221d0dd9
+NYCDCA:L:416b95f0576b4f84db4b1dea,NYCDCA,US,NY,NEW YORK,10036,15 W 45TH ST,,40.7557544,-73.9802851,published_point,address_and_recorded_unit_candidate,416b95f0576b4f84db4b1dea
+NYCDCA:L:7a91069756ebb254fe14ba74,NYCDCA,US,NY,EAST ELMHURST,11369,10240 DITMARS BLVD,,40.768306,-73.867533,published_point,address_and_recorded_unit_candidate,7a91069756ebb254fe14ba74
+NYCDCA:L:b9fbf7d0e0377fc8f8616810,NYCDCA,US,NY,BRONX,10469,1990 E GUN HILL RD,,40.8614457,-73.8302045,published_point,address_and_recorded_unit_candidate,b9fbf7d0e0377fc8f8616810
+NYCDCA:L:daddf503c1658e1bc8d9d7e8,NYCDCA,US,NY,NEW YORK,10011,113 W 24TH ST,,40.743858,-73.992984,published_point,address_and_recorded_unit_candidate,daddf503c1658e1bc8d9d7e8
+NYCDCA:L:76771a4efa42416b65ce437c,NYCDCA,US,NY,NEW YORK,10023,242 W 76TH ST,,40.7819696,-73.9816097,published_point,address_and_recorded_unit_candidate,76771a4efa42416b65ce437c
+NYCDCA:L:dde3f86cdfe82840a905e910,NYCDCA,US,NY,NEW YORK,10016,118 E 40TH ST,,40.750402,-73.977591,published_point,address_and_recorded_unit_candidate,dde3f86cdfe82840a905e910
+NYCDCA:L:d38708e54f60b0a947827b9d,NYCDCA,US,NY,BROOKLYN,11212,393 ROCKAWAY AVE,,40.670374,-73.910906,published_point,address_and_recorded_unit_candidate,d38708e54f60b0a947827b9d
+NYCDCA:L:8ce2d7001360f66c4d391ba9,NYCDCA,US,NY,NEW YORK,10013,2 AVENUE OF THE AMERICAS,,40.7191272,-74.0051659,published_point,address_and_recorded_unit_candidate,8ce2d7001360f66c4d391ba9
+NYCDCA:L:156356402911fade4a748312,NYCDCA,US,NY,LONG ISLAND CITY,11101,3912 29TH ST,,40.753235,-73.934747,published_point,address_and_recorded_unit_candidate,156356402911fade4a748312
+NYCDCA:L:36b8395ce15746cd7eb3698a,NYCDCA,US,NY,NEW YORK,10018,18 W 40TH ST,,40.7525351,-73.9826465,published_point,address_and_recorded_unit_candidate,36b8395ce15746cd7eb3698a
+NYCDCA:L:343d0394a64e35a6e4053475,NYCDCA,US,NY,BROOKLYN,11232,134 22ND ST,,40.662885,-73.997527,published_point,address_and_recorded_unit_candidate,343d0394a64e35a6e4053475
+NYCDCA:L:d963e10f2569ac11fbfe2e9e,NYCDCA,US,NY,BROOKLYN,11215,267 3RD AVE,,40.677851,-73.985752,published_point,address_and_recorded_unit_candidate,d963e10f2569ac11fbfe2e9e
+NYCDCA:L:ce9b610427c725adb11275c7,NYCDCA,US,NY,NEW YORK,10018,307 W 37TH ST,,40.754332,-73.992622,published_point,address_and_recorded_unit_candidate,ce9b610427c725adb11275c7
+NYCDCA:L:f9fe39436d784d2711d247b0,NYCDCA,US,NY,NEW YORK,10018,337 W 39TH ST,,40.755825,-73.99233,published_point,address_and_recorded_unit_candidate,f9fe39436d784d2711d247b0
+NYCDCA:L:ac1604d6f02df2e1d54a4c31,NYCDCA,US,NY,NEW YORK,10016,429 PARK AVE S,,40.744178,-73.983443,published_point,address_and_recorded_unit_candidate,ac1604d6f02df2e1d54a4c31
+NYCDCA:L:7bf92fba13a4a7f2e0fdef4a,NYCDCA,US,NY,NEW YORK,10022,145 E 50TH ST,,40.756266,-73.971792,published_point,address_and_recorded_unit_candidate,7bf92fba13a4a7f2e0fdef4a
+NYCDCA:L:f1d57a95a9ec3db21fa93b0b,NYCDCA,US,NY,JAMAICA,11434,13605 CRANSTON ST,,40.668057,-73.783266,published_point,address_and_recorded_unit_candidate,f1d57a95a9ec3db21fa93b0b
+NYCDCA:L:8c362b79889d8ecf92a58b33,NYCDCA,US,NY,BROOKLYN,11201,85 FLATBUSH AVENUE EXT,,40.696469,-73.984724,published_point,address_and_recorded_unit_candidate,8c362b79889d8ecf92a58b33
+NYCDCA:L:1190f7ad094af907325b36f5,NYCDCA,US,NY,NEW YORK,10036,30 W 44TH ST,,40.755255,-73.981087,published_point,address_and_recorded_unit_candidate,1190f7ad094af907325b36f5
+NYCDCA:L:b367ce378f1e1812b5baf0f8,NYCDCA,US,NY,NEW YORK,10002,180 LUDLOW ST,,40.721811,-73.9874671,published_point,address_and_recorded_unit_candidate,b367ce378f1e1812b5baf0f8
+NYCDCA:L:0b773a728ceefad9718ecce0,NYCDCA,US,NY,NEW YORK,10003,112 E 11TH ST,,40.73183,-73.989836,published_point,address_and_recorded_unit_candidate,0b773a728ceefad9718ecce0
+NYCDCA:L:1a83917d64f55b8eaaa74486,NYCDCA,US,NY,NEW YORK,10018,52 W 36TH ST,,40.7506033,-73.9857365,published_point,address_and_recorded_unit_candidate,1a83917d64f55b8eaaa74486
+NYCDCA:L:1aa901a993174b6770bfa1ab,NYCDCA,US,NY,NEW YORK,10007,95 W BROADWAY,,40.715559,-74.009191,published_point,address_and_recorded_unit_candidate,1aa901a993174b6770bfa1ab
+NYCDCA:L:d84d575099771432450b2432,NYCDCA,US,NY,NEW YORK,10013,54 WATTS ST,,40.723692,-74.005426,published_point,address_and_recorded_unit_candidate,d84d575099771432450b2432
+NYCDCA:L:1da28a95c224c31a1a43d6a7,NYCDCA,US,NY,STATEN ISLAND,10314,1120 SOUTH AVE,,40.612692,-74.175268,published_point,address_and_recorded_unit_candidate,1da28a95c224c31a1a43d6a7
+NYCDCA:L:57090ba71976abf6c26c298c,NYCDCA,US,NY,NEW YORK,10017,221 E 44TH ST,,40.7517949,-73.972844,published_point,address_and_recorded_unit_candidate,57090ba71976abf6c26c298c
+NYCDCA:L:4aa28fc9d5e50118ee7e3526,NYCDCA,US,NY,LONG ISLAND CITY,11101,4224 CRESCENT ST,,40.750029,-73.941102,published_point,address_and_recorded_unit_candidate,4aa28fc9d5e50118ee7e3526
+NYCDCA:L:f5333e6c84f015c9bb91d0da,NYCDCA,US,NY,LONG ISLAND CITY,11101,2915 QUEENS PLZ N,,40.7498624,-73.9370925,published_point,address_and_recorded_unit_candidate,f5333e6c84f015c9bb91d0da
+NYCDCA:L:c43a13381a4ffa0194be3d42,NYCDCA,US,NY,SOUTH OZONE PARK,11436,14230 135TH AVE,,40.668211,-73.796888,published_point,address_and_recorded_unit_candidate,c43a13381a4ffa0194be3d42
+NYCDCA:L:bf45e9a66194aeced96661ee,NYCDCA,US,NY,FLUSHING,11354,13707 NORTHERN BLVD,,40.7632185,-73.8309422,published_point,address_and_recorded_unit_candidate,bf45e9a66194aeced96661ee
+NYCDCA:L:88eb2c5f488dd02529b1004b,NYCDCA,US,NY,NEW YORK,10017,128 E 45TH ST,,40.7532335,-73.9743521,published_point,address_and_recorded_unit_candidate,88eb2c5f488dd02529b1004b
+NYCDCA:L:d4b04516e4ae97d72ecbbb0e,NYCDCA,US,NY,NEW YORK,10018,350 W 39TH ST,,40.755932,-73.992626,published_point,address_and_recorded_unit_candidate,d4b04516e4ae97d72ecbbb0e
+NYCDCA:L:8f3d125c3e295a19fbd554fc,NYCDCA,US,NY,NEW YORK,10024,201 W 79TH ST,,40.783251,-73.978555,published_point,address_and_recorded_unit_candidate,8f3d125c3e295a19fbd554fc
+NYCDCA:L:a085459e9fd6515ec0fc4a24,NYCDCA,US,NY,NEW YORK,10016,7 E 27TH ST,,40.7438431,-73.9871959,published_point,address_and_recorded_unit_candidate,a085459e9fd6515ec0fc4a24
+NYCDCA:L:7c2ebd532b496423fd3bccd5,NYCDCA,US,NY,NEW YORK,10018,310 W 40TH ST,,40.756209,-73.991359,published_point,address_and_recorded_unit_candidate,7c2ebd532b496423fd3bccd5
+NYCDCA:L:65a3f1cbd7e4b027a407501d,NYCDCA,US,NY,JAMAICA,11434,15120 BAISLEY BLVD,,40.667485,-73.786869,published_point,address_and_recorded_unit_candidate,65a3f1cbd7e4b027a407501d
+NYCDCA:L:e39d5d3c30f0e915ed6e94f7,NYCDCA,US,NY,JAMAICA,11434,15410 S CONDUIT AVE,,40.666592,-73.782038,published_point,address_and_recorded_unit_candidate,e39d5d3c30f0e915ed6e94f7
+NYCDCA:L:cdb464de9a9b7c9e0659fd8c,NYCDCA,US,NY,NEW YORK,10038,15 GOLD ST,,40.7077528,-74.006918,published_point,address_and_recorded_unit_candidate,cdb464de9a9b7c9e0659fd8c
+NYCDCA:L:cfc6549f9a03f94a8912bdd1,NYCDCA,US,NY,NEW YORK,10038,24 JOHN ST,,40.7097646,-74.008765,published_point,address_and_recorded_unit_candidate,cfc6549f9a03f94a8912bdd1
+NYCDCA:L:9be744b25013267783bd6b45,NYCDCA,US,NY,LONG ISLAND CITY,11101,3871 13TH ST,,40.7573847,-73.9404098,published_point,address_and_recorded_unit_candidate,9be744b25013267783bd6b45
+NYCDCA:L:8261bbb933d0b232250177f5,NYCDCA,US,NY,NEW YORK,10036,400 W 42ND ST,,40.758504,-73.992835,published_point,address_and_recorded_unit_candidate,8261bbb933d0b232250177f5
+NYCDCA:L:17248d2013022747eab89dd1,NYCDCA,US,NY,JAMAICA,11435,14818 ARCHER AVE,,40.700994,-73.805826,published_point,address_and_recorded_unit_candidate,17248d2013022747eab89dd1
+NYCDCA:L:b9c8847454a09f22fe030eb8,NYCDCA,US,NY,NEW YORK,10004,6 WATER ST,,40.7027432,-74.0122011,published_point,address_and_recorded_unit_candidate,b9c8847454a09f22fe030eb8
+NYCDCA:L:ad3491077f611647228690b8,NYCDCA,US,NY,NEW YORK,10012,147 MERCER ST,,40.724938,-73.9983404,published_point,address_and_recorded_unit_candidate,ad3491077f611647228690b8
+NYCDCA:L:7cc5cc679e874340940227ff,NYCDCA,US,NY,NEW YORK,10036,1568 BROADWAY,,40.759055,-73.98471,published_point,address_and_recorded_unit_candidate,7cc5cc679e874340940227ff
+NYCDCA:L:0ee1b2e3312a594a70f37601,NYCDCA,US,NY,NEW YORK,10038,5 PLATT ST,,40.707682,-74.006586,published_point,address_and_recorded_unit_candidate,0ee1b2e3312a594a70f37601
+NYCDCA:L:5774410db435e1b26de63075,NYCDCA,US,NY,FLUSHING,11354,3375 PRINCE ST,,40.764614,-73.833354,published_point,address_and_recorded_unit_candidate,5774410db435e1b26de63075
+NYCDCA:L:4ae041e84d57d6cc89a4a5b3,NYCDCA,US,NY,NEW YORK,10002,125 BOWERY,,40.718227,-73.994921,published_point,address_and_recorded_unit_candidate,4ae041e84d57d6cc89a4a5b3
+NYCDCA:L:0cc9fa0917b3a35f9998afbb,NYCDCA,US,NY,BROOKLYN,11211,288 N 8TH ST,,40.7156318,-73.9527228,published_point,address_and_recorded_unit_candidate,0cc9fa0917b3a35f9998afbb
+NYCDCA:L:7756834f6fd89119027e7226,NYCDCA,US,NY,NEW YORK,10024,201 W 87TH ST,,40.788449,-73.974714,published_point,address_and_recorded_unit_candidate,7756834f6fd89119027e7226
+NYCDCA:L:ea3a4d7672bd145e79cf239d,NYCDCA,US,NY,NEW YORK,10036,119 W 45TH ST,,40.7571135,-73.9834936,published_point,address_and_recorded_unit_candidate,ea3a4d7672bd145e79cf239d
+NYCDCA:L:83605695ddc197564f7c101e,NYCDCA,US,NY,NEW YORK,10012,79 CROSBY ST,,40.722954,-73.99772,published_point,address_and_recorded_unit_candidate,83605695ddc197564f7c101e
+NYCDCA:L:f5bb809e97f68f24970c278d,NYCDCA,US,NY,JAMAICA,11434,15608 ROCKAWAY BLVD,,40.666668,-73.779875,published_point,address_and_recorded_unit_candidate,f5bb809e97f68f24970c278d
+NYCDCA:L:8610828ab16d4eb99a0129dd,NYCDCA,US,NY,NEW YORK,10013,246 SPRING ST,,40.725616,-74.005253,published_point,address_and_recorded_unit_candidate,8610828ab16d4eb99a0129dd
+NYCDCA:L:21ffcac355dcc7a5761ce116,NYCDCA,US,NY,NEW YORK,10001,292 5TH AVE,,40.746286,-73.986142,published_point,address_and_recorded_unit_candidate,21ffcac355dcc7a5761ce116
+NYCDCA:L:4dd36ba0d8b455531ad540f5,NYCDCA,US,NY,NEW YORK,10036,37 W 44TH ST,,40.755343,-73.981245,published_point,address_and_recorded_unit_candidate,4dd36ba0d8b455531ad540f5
+NYCDCA:L:d251e9fd760507fa804465df,NYCDCA,US,NY,FLUSHING,11354,3603 PRINCE ST,,40.762168,-73.833111,published_point,address_and_recorded_unit_candidate,d251e9fd760507fa804465df
+NYCDCA:L:bde4784ad362277cb5e60ab1,NYCDCA,US,NY,BROOKLYN,11208,2969 ATLANTIC AVE,,40.677967,-73.88465,published_point,address_and_recorded_unit_candidate,bde4784ad362277cb5e60ab1
+NYCDCA:L:07bfa3e331512809e1028e48,NYCDCA,US,NY,WOODSIDE,11377,6410 QUEENS BLVD,,40.7410759,-73.9011981,published_point,address_and_recorded_unit_candidate,07bfa3e331512809e1028e48
+NYCDCA:L:6053bbab3c55ff55c963ab48,NYCDCA,US,NY,NEW YORK,10018,338 W 36TH ST,,40.75398,-73.993723,published_point,address_and_recorded_unit_candidate,6053bbab3c55ff55c963ab48
+NYCDCA:L:3b0ceb7ade1998243c7d28bc,NYCDCA,US,NY,NEW YORK,10013,431 BROOME ST,,40.721524,-73.999278,published_point,address_and_recorded_unit_candidate,3b0ceb7ade1998243c7d28bc
+NYCDCA:L:bbd5c2bfb6ef3d3a446af072,NYCDCA,US,NY,NEW YORK,10002,81 BOWERY,,40.716885,-73.995653,published_point,address_and_recorded_unit_candidate,bbd5c2bfb6ef3d3a446af072
+NYCDCA:L:4fce1c5effc46745024eba23,NYCDCA,US,NY,BROOKLYN,11228,636 86TH ST,,40.619051,-74.022207,published_point,address_and_recorded_unit_candidate,4fce1c5effc46745024eba23
+NYCDCA:L:d6964528c49a0a3a6e3d8ecd,NYCDCA,US,NY,NEW YORK,10018,311 W 39TH ST,,40.755602,-73.9918029,published_point,address_and_recorded_unit_candidate,d6964528c49a0a3a6e3d8ecd
+NYCDCA:L:c415c4e69371949395d76b77,NYCDCA,US,NY,NEW YORK,10001,140 W 28TH ST,,40.7465526,-73.9917607,published_point,address_and_recorded_unit_candidate,c415c4e69371949395d76b77
+NYCDCA:L:2adc07f2d64fdd158be70da4,NYCDCA,US,NY,BROOKLYN,11249,80 WYTHE AVE,,40.7220427,-73.9577364,published_point,address_and_recorded_unit_candidate,2adc07f2d64fdd158be70da4
+NYCDCA:L:f7ff76322399ce26ea06949a,NYCDCA,US,NY,NEW YORK,10036,44 W 44TH ST,,40.755395,-73.981415,published_point,address_and_recorded_unit_candidate,f7ff76322399ce26ea06949a
+NYCDCA:L:6fc61482a0b1ab9cec816a43,NYCDCA,US,NY,BROOKLYN,11216,1229 ATLANTIC AVE,,40.678497,-73.950265,published_point,address_and_recorded_unit_candidate,6fc61482a0b1ab9cec816a43
+NYCDCA:L:03d90c3eb3b8e4f31fe3cef5,NYCDCA,US,NY,NEW YORK,10017,511 LEXINGTON AVE,,40.755103,-73.973204,published_point,address_and_recorded_unit_candidate,03d90c3eb3b8e4f31fe3cef5
+NYCDCA:L:f713825a1cc9a1dc0716b734,NYCDCA,US,NY,NEW YORK,10036,570 10TH AVE,,40.759418,-73.995614,published_point,address_and_recorded_unit_candidate,f713825a1cc9a1dc0716b734
+NYCDCA:L:f0fa0e9c590565e8d217443d,NYCDCA,US,NY,NEW YORK,10013,9 CROSBY ST,,40.719904,-74.000307,published_point,address_and_recorded_unit_candidate,f0fa0e9c590565e8d217443d
+NYCDCA:L:ab750c5fbccc09ad85c3cfbc,NYCDCA,US,NY,NEW YORK,10019,811 7TH AVE,,40.762674,-73.982095,published_point,address_and_recorded_unit_candidate,ab750c5fbccc09ad85c3cfbc
+NYCDCA:L:0ef8015cad93479d3b5c5ad6,NYCDCA,US,NY,NEW YORK,10003,335 BOWERY,,40.726047,-73.991908,published_point,address_and_recorded_unit_candidate,0ef8015cad93479d3b5c5ad6
+NYCDCA:L:b40c7114bc2f2cd5cf636512,NYCDCA,US,NY,NEW YORK,10018,333 W 38TH ST,,40.7551684,-73.9927017,published_point,address_and_recorded_unit_candidate,b40c7114bc2f2cd5cf636512
+NYCDCA:L:ab9e50fa4017f3b0222351ce,NYCDCA,US,NY,NEW YORK,10019,152 W 51ST ST,,40.761439,-73.982168,published_point,address_and_recorded_unit_candidate,ab9e50fa4017f3b0222351ce
+NYCDCA:L:3da5b88c18fee68bde5845b8,NYCDCA,US,NY,FLUSHING,11354,13520 39TH AVE,,40.759847,-73.831799,published_point,address_and_recorded_unit_candidate,3da5b88c18fee68bde5845b8
+NYCDCA:L:d9689cbe15be048dd9bf4624,NYCDCA,US,NY,NEW YORK,10038,51 NASSAU ST,,40.708931,-74.009035,published_point,address_and_recorded_unit_candidate,d9689cbe15be048dd9bf4624
+NYCDCA:L:e1ed2a238f52a5ad31b7cbae,NYCDCA,US,NY,NEW YORK,10016,66 PARK AVE,,40.749513,-73.979583,published_point,address_and_recorded_unit_candidate,e1ed2a238f52a5ad31b7cbae
+NYCDCA:L:bebf5971d28efa464f3aaaa6,NYCDCA,US,NY,NEW YORK,10006,140 WASHINGTON ST,,40.709729,-74.013818,published_point,address_and_recorded_unit_candidate,bebf5971d28efa464f3aaaa6
+NYCDCA:L:e47bef340f5bd02992d1f6dc,NYCDCA,US,NY,LONG ISLAND CITY,11101,5209 31ST PL,,40.737237,-73.936668,published_point,address_and_recorded_unit_candidate,e47bef340f5bd02992d1f6dc
+NYCDCA:L:ba4a3831a171c52c84e3c0c4,NYCDCA,US,NY,NEW YORK,10022,230 E 51ST ST,FRNT 2,40.7561006,-73.9695034,published_point,address_and_recorded_unit_candidate,ba4a3831a171c52c84e3c0c4
+NYCDCA:L:c525b58136f35af5664394a9,NYCDCA,US,NY,NEW YORK,10026,137 W 111TH ST,,,,,address_and_recorded_unit_candidate,c525b58136f35af5664394a9
+NYCDCA:L:7e584a3509fd184b94156c34,NYCDCA,US,NY,NEW YORK,10001,35 HUDSON YARDS,,40.754557,-74.002866,published_point,address_and_recorded_unit_candidate,7e584a3509fd184b94156c34
+NYCDCA:L:c764db5cc927abb67c943762,NYCDCA,US,NY,STATEN ISLAND,10314,300 WILD AVE,,40.586823,-74.191527,published_point,address_and_recorded_unit_candidate,c764db5cc927abb67c943762
+NYCDCA:L:a126cdfb4c0b5048003ebbfd,NYCDCA,US,NY,NEW YORK,10016,11 E 31ST ST,,40.746206,-73.985142,published_point,address_and_recorded_unit_candidate,a126cdfb4c0b5048003ebbfd
+NYCDCA:L:1a1e92be2a7dac74d0088a15,NYCDCA,US,NY,NEW YORK,10013,11 HOWARD ST,,40.7192399,-73.9999639,published_point,address_and_recorded_unit_candidate,1a1e92be2a7dac74d0088a15
+NYCDCA:L:96c7069d7de4d9b1742751ad,NYCDCA,US,NY,NEW YORK,10017,50 VANDERBILT AVE,BLDG,40.7539807,-73.9772537,published_point,address_and_recorded_unit_candidate,96c7069d7de4d9b1742751ad
+NYCDCA:L:cb21a5dc235dd8a8ad50ad5d,NYCDCA,US,NY,NEW YORK,10011,232 7TH AVE,,40.744434,-73.99541,published_point,address_and_recorded_unit_candidate,cb21a5dc235dd8a8ad50ad5d
+NYCDCA:L:fe3a2ee0640851a12655156e,NYCDCA,US,NY,NEW YORK,10002,139 ORCHARD ST,,40.720041,-73.98926,published_point,address_and_recorded_unit_candidate,fe3a2ee0640851a12655156e
+NYCDCA:L:8f8bf353fb1f4eea7e880670,NYCDCA,US,NY,JACKSON HEIGHTS,11372,37-59 81ST ST,,40.7492953,-73.885165,published_point,address_and_recorded_unit_candidate,8f8bf353fb1f4eea7e880670
+NYCDCA:L:de1273be9d68c5d51378bb52,NYCDCA,US,NY,NEW YORK,10014,29 9TH AVE,,40.7403688,-74.0057991,published_point,address_and_recorded_unit_candidate,de1273be9d68c5d51378bb52
+NYCDCA:L:7d89da2550df465b2bad30ba,NYCDCA,US,NY,NEW YORK,10017,837 2ND AVE,,40.751548,-73.970964,published_point,address_and_recorded_unit_candidate,7d89da2550df465b2bad30ba
+NYCDCA:L:9c2e55330322712cb502e68f,NYCDCA,US,NY,JAMAICA,11435,14402 94TH AVE,,40.698514,-73.8083,published_point,address_and_recorded_unit_candidate,9c2e55330322712cb502e68f
+NYCDCA:L:887e116a8183cad727a1dca1,NYCDCA,US,NY,NEW YORK,10128,164 E 87TH ST,,40.7799008,-73.9544717,published_point,address_and_recorded_unit_candidate,887e116a8183cad727a1dca1
+NYCDCA:L:586864bb8581c3c8ab23085b,NYCDCA,US,NY,JAMAICA,11435,139-01 JAMAICA AVE,,40.7024819,-73.8128541,published_point,address_and_recorded_unit_candidate,586864bb8581c3c8ab23085b
+NYCDCA:L:63276c3d301329656d5032ce,NYCDCA,US,NY,BAYSIDE,11361,221-17 NORTHERN BLVD,,40.761734,-73.760071,published_point,address_and_recorded_unit_candidate,63276c3d301329656d5032ce
+NYCDCA:L:587c2a53f208a12aaf50d464,NYCDCA,US,NY,NEW YORK,10014,66 CHARLTON ST,,40.727222,-74.00631,published_point,address_and_recorded_unit_candidate,587c2a53f208a12aaf50d464
+NYCDCA:L:4743636e923123871ed9335d,NYCDCA,US,NY,NEW YORK,10016,16 E 39TH ST,,40.751141,-73.981254,published_point,address_and_recorded_unit_candidate,4743636e923123871ed9335d
+NYCDCA:L:bdcf7df824a4d5c671f9e3dd,NYCDCA,US,NY,NEW YORK,10023,2130 BROADWAY,,40.780737,-73.981379,published_point,address_and_recorded_unit_candidate,bdcf7df824a4d5c671f9e3dd
+NYCDCA:L:61229c7faf3d33bae84b7252,NYCDCA,US,NY,BROOKLYN,11233,73 MOTHER GASTON BLVD,,40.6789815,-73.9082483,published_point,address_and_recorded_unit_candidate,61229c7faf3d33bae84b7252
+NYCDCA:L:01c3762f546f94853698d3f6,NYCDCA,US,NY,LONG ISLAND CITY,11101,38-60 13TH ST,,40.757407,-73.940413,published_point,address_and_recorded_unit_candidate,01c3762f546f94853698d3f6
+NYCDCA:L:e9a837e0bb0c940afb9abfbc,NYCDCA,US,NY,NEW YORK,10007,86 WARREN ST,BLDG,40.7153775,-74.0106126,published_point,address_and_recorded_unit_candidate,e9a837e0bb0c940afb9abfbc
+NYCDCA:L:956ae6366c31d828f90ba288,NYCDCA,US,NY,LONG ISLAND CITY,11101,39-05 29TH ST,,40.753298,-73.934664,published_point,address_and_recorded_unit_candidate,956ae6366c31d828f90ba288
+NYCDCA:L:690f5ef9c624699b4f9ac48b,NYCDCA,US,NY,NEW YORK,10065,215 E 64TH ST,,40.764452,-73.963735,published_point,address_and_recorded_unit_candidate,690f5ef9c624699b4f9ac48b
+NYCDCA:L:085283442b32132b84da011c,NYCDCA,US,NY,NEW YORK,10017,485 5TH AVE,FRNT 2,40.7530125,-73.9812135,published_point,address_and_recorded_unit_candidate,085283442b32132b84da011c
+NYCDCA:L:4f9bb3371fa0dea6ed3cd026,NYCDCA,US,NY,NEW YORK,10014,309 W 14TH ST,,40.740133,-74.003403,published_point,address_and_recorded_unit_candidate,4f9bb3371fa0dea6ed3cd026
+NYCDCA:L:9409e6ded6c6d2a483dcb3a8,NYCDCA,US,NY,NEW YORK,10017,109 E 42ND ST,,40.751862,-73.977034,published_point,address_and_recorded_unit_candidate,9409e6ded6c6d2a483dcb3a8
+NYCDCA:L:b5e02ab71f0f991c09d95e68,NYCDCA,US,NY,NEW YORK,10022,155 E 50TH ST,,40.756206,-73.971644,published_point,address_and_recorded_unit_candidate,b5e02ab71f0f991c09d95e68
+NYCDCA:L:c81977a4e68f7f9dbfa40696,NYCDCA,US,NY,NEW YORK,10018,515 9TH AVE,,40.756253,-73.994228,published_point,address_and_recorded_unit_candidate,c81977a4e68f7f9dbfa40696
+NYCDCA:L:ed5b450b76b8452e9fb3f6c5,NYCDCA,US,NY,NEW YORK,10016,23 E 39TH ST,,40.7506518,-73.980052,published_point,address_and_recorded_unit_candidate,ed5b450b76b8452e9fb3f6c5
+NYCDCA:L:06dccca25b39341539f066b2,NYCDCA,US,NY,NEW YORK,10001,43 W 32ND ST,,40.7476857,-73.9867296,published_point,address_and_recorded_unit_candidate,06dccca25b39341539f066b2
+NYCDCA:L:a3129d45d21ec67e10a514d9,NYCDCA,US,NY,BROOKLYN,11232,135 32ND ST,,40.657099,-74.002984,published_point,address_and_recorded_unit_candidate,a3129d45d21ec67e10a514d9
+NYCDCA:L:19a56fa5256637c155c48f14,NYCDCA,US,NY,BROOKLYN,11232,764 4TH AVE,,40.6602794,-73.9982267,published_point,address_and_recorded_unit_candidate,19a56fa5256637c155c48f14
+NYCDCA:L:6581d1706f38da0ec07a80b9,NYCDCA,US,NY,ASTORIA,11102,30-13 31ST ST,,40.766429,-73.921752,published_point,address_and_recorded_unit_candidate,6581d1706f38da0ec07a80b9
+NYCDCA:L:dfe35265e3014c22e46111a5,NYCDCA,US,NY,LONG ISLAND CITY,11101,3830 28TH ST,,40.754626,-73.934673,published_point,address_and_recorded_unit_candidate,dfe35265e3014c22e46111a5
+NYCDCA:L:42051dea69cfa8b17ce51b7f,NYCDCA,US,NY,LONG ISLAND CITY,11101,2927 40TH RD,,40.751481,-73.935658,published_point,address_and_recorded_unit_candidate,42051dea69cfa8b17ce51b7f
+NYCDCA:L:bfadd3cc192541ae22147a50,NYCDCA,US,NY,NEW YORK,10011,332 W 23RD ST,RM,40.7457405,-73.9995669,published_point,address_and_recorded_unit_candidate,bfadd3cc192541ae22147a50
+NYCDCA:L:f9a983e2623bdc76da869f8e,NYCDCA,US,NY,NEW YORK,10036,135 W 45TH ST,,40.757251,-73.983815,published_point,address_and_recorded_unit_candidate,f9a983e2623bdc76da869f8e
+NYCDCA:L:dabb87f1c007f395145e9639,NYCDCA,US,NY,NEW YORK,10018,338 W 39TH ST,,40.7558272,-73.9923804,published_point,address_and_recorded_unit_candidate,dabb87f1c007f395145e9639
+NYCDCA:L:7953722abf5d3effc191f8be,NYCDCA,US,NY,BRONX,10455,436 E 149TH ST,,40.8154565,-73.9162177,published_point,address_and_recorded_unit_candidate,7953722abf5d3effc191f8be
+NYCDCA:L:6c671ced8201f1143feb6576,NYCDCA,US,NY,BROOKLYN,11201,60 FURMAN ST,,40.701605,-73.995517,published_point,address_and_recorded_unit_candidate,6c671ced8201f1143feb6576
+NYCDCA:L:6b889094e23cde7ec9dfb713,NYCDCA,US,NY,NEW YORK,10018,25 W 37TH ST,,40.750787,-73.9842061,published_point,address_and_recorded_unit_candidate,6b889094e23cde7ec9dfb713
+NYCDCA:L:110f6ff08cc0da582902c064,NYCDCA,US,NY,NEW YORK,10018,38 W 36TH ST,,40.7504934,-73.985473,published_point,address_and_recorded_unit_candidate,110f6ff08cc0da582902c064
+NYCDCA:L:644c6a8f2097e39cbd1b932e,NYCDCA,US,NY,NEW YORK,10033,2420 AMSTERDAM AVE,,40.847552,-73.931315,published_point,address_and_recorded_unit_candidate,644c6a8f2097e39cbd1b932e
+NYCDCA:L:3a83885cb1772061ed0e1cd8,NYCDCA,US,NY,FAR ROCKAWAY,11691,1025 BEACH 21ST ST,,40.602993,-73.753961,published_point,address_and_recorded_unit_candidate,3a83885cb1772061ed0e1cd8
+NYCDCA:L:a2874687e952bf5315f8e6cd,NYCDCA,US,NY,LONG ISLAND CITY,11101,27-05 39TH AVE,,40.7542752,-73.9358647,published_point,address_and_recorded_unit_candidate,a2874687e952bf5315f8e6cd
+NYCDCA:L:e1af75f060ce151685b2e1f8,NYCDCA,US,NY,NEW YORK,10038,17 JOHN ST,,40.709916,-74.008949,published_point,address_and_recorded_unit_candidate,e1af75f060ce151685b2e1f8
+NYCDCA:L:b9bc89d64659ce66d81b25d8,NYCDCA,US,NY,BROOKLYN,11212,30 E 98TH ST,,,,,address_and_recorded_unit_candidate,b9bc89d64659ce66d81b25d8
+NYCDCA:L:2f0020712c637c7bef1c7495,NYCDCA,US,NY,BROOKLYN,11206,101 BOGART ST,,40.7071768,-73.9338361,published_point,address_and_recorded_unit_candidate,2f0020712c637c7bef1c7495
+NYCDCA:L:6b6c73d008b1a2c3aa873702,NYCDCA,US,NY,NEW YORK,10036,235 W 46TH ST,,40.759132,-73.986348,published_point,address_and_recorded_unit_candidate,6b6c73d008b1a2c3aa873702
+NYCDCA:L:fb007b36f9f8b5c84c0e023d,NYCDCA,US,NY,NEW YORK,10036,59 W 44TH ST,,40.755555,-73.981754,published_point,address_and_recorded_unit_candidate,fb007b36f9f8b5c84c0e023d
+NYCDCA:L:0a04a50aaacdbf30c49edea8,NYCDCA,US,NY,NEW YORK,10001,116 W 31ST ST,,40.748208,-73.98992,published_point,address_and_recorded_unit_candidate,0a04a50aaacdbf30c49edea8
+NYCDCA:L:b490364ab45838e4752347e7,NYCDCA,US,NY,NEW YORK,10016,120 E 39TH ST,,40.749779,-73.978024,published_point,address_and_recorded_unit_candidate,b490364ab45838e4752347e7
+NYCDCA:L:3db3f57b17e621c00eeb7264,NYCDCA,US,NY,FRESH MEADOWS,11365,18315 HORACE HARDING EXPY,,40.73999,-73.790992,published_point,address_and_recorded_unit_candidate,3db3f57b17e621c00eeb7264
+NYCDCA:L:cbbb2fa6853e3a735cc8c5b9,NYCDCA,US,NY,BRONX,10457,1996 WEBSTER AVE,,40.849967,-73.899601,published_point,address_and_recorded_unit_candidate,cbbb2fa6853e3a735cc8c5b9
+NYCDCA:L:142c8c1011850295ff691aa1,NYCDCA,US,NY,NEW YORK,10036,150 W 48TH ST,,40.759504,-73.983399,published_point,address_and_recorded_unit_candidate,142c8c1011850295ff691aa1
+NYCDCA:L:0d61493c5edda8eeebce8d2f,NYCDCA,US,NY,NEW YORK,10036,120 W 44TH ST,FRNT 2,40.7564603,-73.9839521,published_point,address_and_recorded_unit_candidate,0d61493c5edda8eeebce8d2f
+NYCDCA:L:209fc9a47db351aef773851d,NYCDCA,US,NY,BROOKLYN,11207,27 PENNSYLVANIA AVE,,40.67751,-73.897305,published_point,address_and_recorded_unit_candidate,209fc9a47db351aef773851d
+NYCDCA:L:5d8bb5868054611061ef62c6,NYCDCA,US,NY,BROOKLYN,11214,1950 BATH AVE,,40.6017935,-74.0022075,published_point,address_and_recorded_unit_candidate,5d8bb5868054611061ef62c6
+NYCDCA:L:8b101b294c768d34c8368399,NYCDCA,US,NY,BROOKLYN,11207,390 HENDRIX ST,,40.6723087,-73.8892918,published_point,address_and_recorded_unit_candidate,8b101b294c768d34c8368399
+NYCDCA:L:b7761f7dc5a59830693721c2,NYCDCA,US,NY,LONG ISLAND CITY,11101,902 38TH AVE,,40.7589287,-73.9431626,published_point,address_and_recorded_unit_candidate,b7761f7dc5a59830693721c2
+NYCDCA:L:ca7351914f89e3ccf27f392b,NYCDCA,US,NY,NEW YORK,10018,114 W 40TH ST,,40.753881,-73.985848,published_point,address_and_recorded_unit_candidate,ca7351914f89e3ccf27f392b
+NYCDCA:L:7fe078636a04788ae2887c1c,NYCDCA,US,NY,NEW YORK,10016,124 E 28TH ST,,40.74283,-73.982912,published_point,address_and_recorded_unit_candidate,7fe078636a04788ae2887c1c
+NYCDCA:L:41469f538d0f63bde7e61d70,NYCDCA,US,NY,NEW YORK,10010,111 E 24TH ST,,40.740591,-73.985237,published_point,address_and_recorded_unit_candidate,41469f538d0f63bde7e61d70
+NYCDCA:L:4c7b893768bc7460b7829360,NYCDCA,US,NY,NEW YORK,10036,59 W 46TH ST,,40.7568029,-73.9808406,published_point,address_and_recorded_unit_candidate,4c7b893768bc7460b7829360
+NYCDCA:L:fed639f4091dbf0231267e29,NYCDCA,US,NY,ELMHURST,11373,4036 77TH ST,,40.7464688,-73.8885623,published_point,address_and_recorded_unit_candidate,fed639f4091dbf0231267e29
+NYCDCA:L:ba722ed83d19d39a710dc031,NYCDCA,US,NY,NEW YORK,10036,70 W 45TH ST,,40.756282,-73.981574,published_point,address_and_recorded_unit_candidate,ba722ed83d19d39a710dc031
+NYCDCA:L:d015342e05a7a90a998832d1,NYCDCA,US,NY,FLUSHING,11354,3370 PRINCE ST,STE 209,40.7642431,-73.8333655,published_point,address_and_recorded_unit_candidate,d015342e05a7a90a998832d1
+NYCDCA:L:6bd0e11aacdc7d0f4375a75a,NYCDCA,US,NY,BROOKLYN,11215,651 UNION ST,,40.677689,-73.98374,published_point,address_and_recorded_unit_candidate,6bd0e11aacdc7d0f4375a75a
+NYCDCA:L:d5f4de8ef0f0372e37684698,NYCDCA,US,NY,NEW YORK,10016,222 E 39TH ST,APT 2G,40.748409,-73.974773,published_point,address_and_recorded_unit_candidate,d5f4de8ef0f0372e37684698
+NYCDCA:L:a86e83b1bbbc4aecabd06705,NYCDCA,US,NY,NEW YORK,10036,170 W 48TH ST,,40.759614,-73.983659,published_point,address_and_recorded_unit_candidate,a86e83b1bbbc4aecabd06705
+NYCDCA:L:c92205a54187ad561a1ed924,NYCDCA,US,NY,NEW YORK,10006,102 GREENWICH ST,,40.708321,-74.01345,published_point,address_and_recorded_unit_candidate,c92205a54187ad561a1ed924
+NYCDCA:L:7ace8a38f5f970a403beb254,NYCDCA,US,NY,EAST ELMHURST,11370,2345 83RD ST,,40.765812,-73.886277,published_point,address_and_recorded_unit_candidate,7ace8a38f5f970a403beb254
+NYCDCA:L:e3a5bfea981331d8f6999e9e,NYCDCA,US,NY,NEW YORK,10013,130 DUANE ST,,40.716114,-74.00737,published_point,address_and_recorded_unit_candidate,e3a5bfea981331d8f6999e9e
+NYCDCA:L:0002ab3b482d21d1120c1413,NYCDCA,US,NY,BROOKLYN,11207,100 NEW JERSEY AVE,,40.677654,-73.896302,published_point,address_and_recorded_unit_candidate,0002ab3b482d21d1120c1413
+NYCDCA:L:f5a8c77a779416c5a59fce2e,NYCDCA,US,NY,NEW YORK,10010,37 W 24TH ST,,40.742823,-73.990538,published_point,address_and_recorded_unit_candidate,f5a8c77a779416c5a59fce2e
+NYCDCA:L:ee3379c99917b05b1f782cd2,NYCDCA,US,NY,NEW YORK,10011,103 WAVERLY PL,,40.73236,-73.998889,published_point,address_and_recorded_unit_candidate,ee3379c99917b05b1f782cd2
+NYCDCA:L:4597b77dc05d503d5c4e450f,NYCDCA,US,NY,NEW YORK,10044,22 N LOOP RD,,40.756222,-73.955116,published_point,address_and_recorded_unit_candidate,4597b77dc05d503d5c4e450f
+NYCDCA:L:090a7bfdb753d2bceeaedd9c,NYCDCA,US,NY,NEW YORK,10017,12 E 48TH ST,,40.756978,-73.977408,published_point,address_and_recorded_unit_candidate,090a7bfdb753d2bceeaedd9c
+NYCDCA:L:096660be8fcf68545907ea4b,NYCDCA,US,NY,FLUSHING,11354,3368 FARRINGTON ST,,40.766301,-73.832541,published_point,address_and_recorded_unit_candidate,096660be8fcf68545907ea4b
+NYCDCA:L:b58f71a23f0897f46843daeb,NYCDCA,US,NY,NEW YORK,10014,32 8TH AVE,,40.7378574,-74.0044673,published_point,address_and_recorded_unit_candidate,b58f71a23f0897f46843daeb
+NYCDCA:L:fcca2a16554f81797de9086b,NYCDCA,US,NY,NEW YORK,10004,2 WASHINGTON ST,,40.705126,-74.015592,published_point,address_and_recorded_unit_candidate,fcca2a16554f81797de9086b
