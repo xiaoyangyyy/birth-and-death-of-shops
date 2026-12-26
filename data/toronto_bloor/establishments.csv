@@ -1,0 +1,1358 @@
+establishment_id,location_id,source,source_id,operator_id,name,brand,brand_id,category_code,category_raw,first_observed,last_observed,identity_basis
+BLR:B484,BLR:L275,BLR,484,,Nice Cleaners,,,13,laundry,2003,2026,directory_or_survey_business_id
+BLR:B1009,BLR:L277,BLR,1009,,Majestic Shawarma,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B960,BLR:L278,BLR,960,,The Daily Dumpling Wonton Co,,,1,restaurant,2021,2026,directory_or_survey_business_id
+BLR:B1393,BLR:L125,BLR,1393,,Woojoo Bunsik: Korean Street Food,,,1,restaurant,2024,2026,directory_or_survey_business_id
+BLR:B2290,BLR:L109,BLR,2290,,Metro,,,6,supermarket,2009,2026,directory_or_survey_business_id
+BLR:B244,BLR:L177,BLR,244,,Knob Hill Cleaners,,,13,laundry,1955,2026,directory_or_survey_business_id
+BLR:B1394,BLR:L224,BLR,1394,,Myeongdong Gyoza Kalguksu: Korean Cuisine,,,1,restaurant,2024,2026,directory_or_survey_business_id
+BLR:B934,BLR:L206,BLR,934,,Indian Desire: Modern Indian Cuisine,,,1,restaurant,2020,2026,directory_or_survey_business_id
+BLR:B584,BLR:L815,BLR,584,,"BMV Books: Books, Music, Videos",,,10,bookshop,2007,2026,directory_or_survey_business_id
+BLR:B1010,BLR:L6,BLR,1010,,Value Village Boutique,,,8,clothing_store,2023,2026,directory_or_survey_business_id
+BLR:B166,BLR:L816,BLR,166,,Future Bistro,,,1,restaurant,1991,2026,directory_or_survey_business_id
+BLR:B2631,BLR:L222,BLR,2631,,Brown Donkatsu: Original Korean Donkatsu House,,,1,restaurant,2025,2026,directory_or_survey_business_id
+BLR:B2632,BLR:L15,BLR,2632,,M Chá Bar: Premium Tea & Coffee & Gelato,,,2,cafe,2025,2026,directory_or_survey_business_id
+BLR:B907,BLR:L241,BLR,907,,Monkey Sushi: All you can eat,,,1,restaurant,2019,2026,directory_or_survey_business_id
+BLR:B1395,BLR:L252,BLR,1395,,Souvlaki Place: Greek Authentic Cuisine,,,1,restaurant,2024,2026,directory_or_survey_business_id
+BLR:B1397,BLR:L129,BLR,1397,,Relocation: Vintage,,,8,clothing_store,2024,2026,directory_or_survey_business_id
+BLR:B2633,BLR:L66,BLR,2633,,Ahmetzade: Traditional taste,,,2,cafe,2025,2026,directory_or_survey_business_id
+BLR:B808,BLR:L47,BLR,808,,Bulk Barn,,,6,supermarket,2015,2026,directory_or_survey_business_id
+BLR:B363,BLR:L231,BLR,363,,Seeker's Books,,,10,bookshop,1989,2026,directory_or_survey_business_id
+BLR:B1011,BLR:L174,BLR,1011,,Mezcalero,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B833,BLR:L111,BLR,833,,Crafty Coyote,,,16,bar,2016,2026,directory_or_survey_business_id
+BLR:B963,BLR:L189,BLR,963,,Eat BKK: Thai Bar & Restaurant,,,1,restaurant,2021,2026,directory_or_survey_business_id
+BLR:B2634,BLR:L188,BLR,2634,,Peaceful Restaurant,,,1,restaurant,2025,2026,directory_or_survey_business_id
+BLR:B1014,BLR:L98,BLR,1014,,Gully: Contemporary Indian Restaurant & Bar,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B390,BLR:L61,BLR,390,,Sushi on Bloor: Japanese Restaurant,,,1,restaurant,1999,2026,directory_or_survey_business_id
+BLR:B869,BLR:L100,BLR,869,,Common Sort,,,8,clothing_store,2017,2026,directory_or_survey_business_id
+BLR:B2635,BLR:L298,BLR,2635,,Zabardast Biryani,,,1,restaurant,2025,2026,directory_or_survey_business_id
+BLR:B2678,BLR:L214,BLR,2678,,La Mixteca: Mexican & Seafood Cuisine,,,1,restaurant,2026,2026,directory_or_survey_business_id
+BLR:B2679,BLR:L23,BLR,2679,,Mr. Mart,,,7,convenience_store,2026,2026,directory_or_survey_business_id
+BLR:B2680,BLR:L854,BLR,2680,,Taisho: Japanese BBQ,,,1,restaurant,2026,2026,directory_or_survey_business_id
+BLR:B323,BLR:L213,BLR,323,,Pauper's Pub,,,16,bar,1985,2026,directory_or_survey_business_id
+BLR:B937,BLR:L106,BLR,937,,Kibo Sushi House: Sushi + Sake Bar,,,1,restaurant,2020,2026,directory_or_survey_business_id
+BLR:B1399,BLR:L89,BLR,1399,,Shelby's Shwarma: Legendary Shwarma,,,1,restaurant,2024,2026,directory_or_survey_business_id
+BLR:B764,BLR:L5,BLR,764,,Popeyes: Louisiana Kitchen,,,4,fast_food,2013,2026,directory_or_survey_business_id
+BLR:B2636,BLR:L67,BLR,2636,,Big Way Hot Pot,,,1,restaurant,2025,2026,directory_or_survey_business_id
+BLR:B2681,BLR:L244,BLR,2681,,Nomas Hotel,,,14,hotel,2026,2026,directory_or_survey_business_id
+BLR:B215,BLR:L159,BLR,215,,Insomnia: Restaurant & Lounge,,,1,restaurant,1997,2026,directory_or_survey_business_id
+BLR:B1400,BLR:L321,BLR,1400,,The Fancy Induced Burger,,,1,restaurant,2024,2026,directory_or_survey_business_id
+BLR:B41,BLR:L713,BLR,41,,Bank of Montreal,,,11,bank,1963,2026,directory_or_survey_business_id
+BLR:B916,BLR:L113,BLR,916,,"HerChef: Rice Bowl, Korean Fusion",,,1,restaurant,2019,2026,directory_or_survey_business_id
+BLR:B837,BLR:L70,BLR,837,,Hancook Cheese Dakgalbi,,,1,restaurant,2016,2026,directory_or_survey_business_id
+BLR:B994,BLR:L299,BLR,994,,Ed's Mercantile,,,8,clothing_store,2022,2026,directory_or_survey_business_id
+BLR:B880,BLR:L183,BLR,880,,"Rustle & Still Cafe: Coffee, Bánh mì, Dessert, Plants",,,2,cafe,2018,2026,directory_or_survey_business_id
+BLR:B862,BLR:L145,BLR,862,,Mr. Nonno Barber Shop,,,12,hairdresser,2017,2026,directory_or_survey_business_id
+BLR:B787,BLR:L187,BLR,787,,H2Goa: Hair Studio,,,12,hairdresser,2014,2026,directory_or_survey_business_id
+BLR:B940,BLR:L221,BLR,940,,Chung Chun: Rice hotdog,,,1,restaurant,2020,2026,directory_or_survey_business_id
+BLR:B919,BLR:L228,BLR,919,,The Alley: It's time for tea,,,2,cafe,2019,2026,directory_or_survey_business_id
+BLR:B250,BLR:L291,BLR,250,,Hana Bank Canada,,,11,bank,1982,2026,directory_or_survey_business_id
+BLR:B789,BLR:L195,BLR,789,,Ave Maria: Latin Cafe,,,2,cafe,2014,2026,directory_or_survey_business_id
+BLR:B920,BLR:L142,BLR,920,,Kung Fu Tea (Taiwan),,,2,cafe,2019,2026,directory_or_survey_business_id
+BLR:B1017,BLR:L143,BLR,1017,,Dessert Fox: Cafe & Dessert,,,2,cafe,2023,2026,directory_or_survey_business_id
+BLR:B944,BLR:L55,BLR,944,,Nice Fade Barber Shop,,,12,hairdresser,2020,2026,directory_or_survey_business_id
+BLR:B1402,BLR:L236,BLR,1402,,Nuttea: Nut Mylk Café,,,2,cafe,2024,2026,directory_or_survey_business_id
+BLR:B969,BLR:L60,BLR,969,,"Grillies: Burgers, Burritos, Tacos, Salad",,,1,restaurant,2021,2026,directory_or_survey_business_id
+BLR:B1018,BLR:L29,BLR,1018,,"The Biryani Walla: Biryani, Kebab, Curries",,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B863,BLR:L176,BLR,863,,Jin Dal Lae: Korean Restaurant,,,1,restaurant,2017,2026,directory_or_survey_business_id
+BLR:B945,BLR:L88,BLR,945,,Ninetails: Coffee bar,,,2,cafe,2020,2026,directory_or_survey_business_id
+BLR:B1019,BLR:L53,BLR,1019,,"Recess Fit Club: Group Fitness Classes, Personal Training, Workout Clubs",,,18,gym,2023,2026,directory_or_survey_business_id
+BLR:B1020,BLR:L108,BLR,1020,,Damda,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B682,BLR:L178,BLR,682,,Sunrise House,,,1,restaurant,2010,2026,directory_or_survey_business_id
+BLR:B970,BLR:L32,BLR,970,,C: Café & Bottle Shop,,,16,bar,2021,2026,directory_or_survey_business_id
+BLR:B211,BLR:L158,BLR,211,,Imonay Korean Restaurant,,,1,restaurant,1994,2026,directory_or_survey_business_id
+BLR:B779,BLR:L14,BLR,779,,7 Days Convenience,,,7,convenience_store,2013,2026,directory_or_survey_business_id
+BLR:B546,BLR:L107,BLR,546,,P. A. T. Central,,,6,supermarket,2005,2026,directory_or_survey_business_id
+BLR:B842,BLR:L198,BLR,842,,Basecamp climbing,,,18,gym,2016,2026,directory_or_survey_business_id
+BLR:B921,BLR:L279,BLR,921,,"Chatime: Good Tea, Good Time",,,2,cafe,2019,2026,directory_or_survey_business_id
+BLR:B1021,BLR:L1,BLR,1021,,Snow Day: K-Dessert & Bingsu Café,,,2,cafe,2023,2026,directory_or_survey_business_id
+BLR:B396,BLR:L163,BLR,396,,Tacos El Asador,,,1,restaurant,1994,2026,directory_or_survey_business_id
+BLR:B512,BLR:L68,BLR,512,,Buk Chang Dong Soon Tofu,,,1,restaurant,2003,2026,directory_or_survey_business_id
+BLR:B2639,BLR:L808,BLR,2639,,Zui Beer Bar,,,16,bar,2025,2026,directory_or_survey_business_id
+BLR:B1405,BLR:L4,BLR,1405,,The K BBQ: Korean Table BBQ (with The K Karaoke),,,1,restaurant,2024,2026,directory_or_survey_business_id
+BLR:B188,BLR:L167,BLR,188,,Gus the Other Barber,,,12,hairdresser,1962,2026,directory_or_survey_business_id
+BLR:B2683,BLR:L287,BLR,2683,,J.Fasion,,,8,clothing_store,2026,2026,directory_or_survey_business_id
+BLR:B2640,BLR:L170,BLR,2640,,Shawarma Daddy,,,1,restaurant,2025,2026,directory_or_survey_business_id
+BLR:B827,BLR:L110,BLR,827,,Subway,,,4,fast_food,2004,2026,directory_or_survey_business_id
+BLR:B972,BLR:L149,BLR,972,,Lamhan: Bánh Mì,,,2,cafe,2021,2026,directory_or_survey_business_id
+BLR:B998,BLR:L59,BLR,998,,"Simple Burger: Smash Burgers, Poutine, Chicken Tenders",,,1,restaurant,2022,2026,directory_or_survey_business_id
+BLR:B1249,BLR:L446,BLR,1249,,Omni Pharmacy,,,9,pharmacy,2023,2026,directory_or_survey_business_id
+BLR:B1150,BLR:L451,BLR,1150,,"Toronto BJJ: Brazilian Jiu-Jitsu, Kick Boxing, MMA",,,18,gym,2023,2026,directory_or_survey_business_id
+BLR:B2641,BLR:L452,BLR,2641,,Gochu Libre: Kantina,,,1,restaurant,2025,2026,directory_or_survey_business_id
+BLR:B1250,BLR:L454,BLR,1250,,Bloorcourt Cowlick,,,12,hairdresser,2023,2026,directory_or_survey_business_id
+BLR:B2684,BLR:L456,BLR,2684,,OneCup,,,2,cafe,2026,2026,directory_or_survey_business_id
+BLR:B2686,BLR:L457,BLR,2686,,Tacos,,,1,restaurant,2026,2026,directory_or_survey_business_id
+BLR:B1152,BLR:L461,BLR,1152,,"Clarisse: Hair Salon, Hair Braiding",,,12,hairdresser,2023,2026,directory_or_survey_business_id
+BLR:B1155,BLR:L465,BLR,1155,,Riki Sushi,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B2642,BLR:L466,BLR,2642,,"Gluten Free by L'Artisan: Coffee, sandwiches, French pastries ...",,,5,bakery,2025,2026,directory_or_survey_business_id
+BLR:B1157,BLR:L467,BLR,1157,,A L Minimart,,,7,convenience_store,2023,2026,directory_or_survey_business_id
+BLR:B1158,BLR:L468,BLR,1158,,Menalon Restaurant: Dining Lounge,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B1160,BLR:L470,BLR,1160,,Shaw Coin Laundry: Wash & Fold,,,13,laundry,2023,2026,directory_or_survey_business_id
+BLR:B1161,BLR:L472,BLR,1161,,Bloor Street Pharmacy,,,9,pharmacy,2023,2026,directory_or_survey_business_id
+BLR:B1255,BLR:L568,BLR,1255,,"Saving Gigi: Coffee, Breakfast",,,2,cafe,2023,2026,directory_or_survey_business_id
+BLR:B2688,BLR:L481,BLR,2688,,Lalibela Bar & Lounge,,,16,bar,2026,2026,directory_or_survey_business_id
+BLR:B1172,BLR:L482,BLR,1172,,Lalibela Restaurant: Ethiopian Cuisine,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B1173,BLR:L483,BLR,1173,,"DK Nails & Hair: Hair styling, nail services, make up, manicure, pedicure, facial waxing",,,12,hairdresser,2023,2026,directory_or_survey_business_id
+BLR:B1174,BLR:L484,BLR,1174,,Bloomer's,,,5,bakery,2023,2026,directory_or_survey_business_id
+BLR:B1177,BLR:L487,BLR,1177,,Monica's Bar,,,16,bar,2023,2026,directory_or_survey_business_id
+BLR:B1178,BLR:L488,BLR,1178,,McDonald's (Ossington),,,4,fast_food,2023,2026,directory_or_survey_business_id
+BLR:B2689,BLR:L491,BLR,2689,,Futsum: Modern Bar & Restaurant,,,1,restaurant,2026,2026,directory_or_survey_business_id
+BLR:B1181,BLR:L492,BLR,1181,,Levant (not) pizza,,,4,fast_food,2023,2026,directory_or_survey_business_id
+BLR:B1182,BLR:L493,BLR,1182,,R. Geelah Shisha Lounge,,,2,cafe,2023,2026,directory_or_survey_business_id
+BLR:B1186,BLR:L497,BLR,1186,,Double Double Convenience,,,7,convenience_store,2023,2026,directory_or_survey_business_id
+BLR:B1187,BLR:L498,BLR,1187,,The Piston,,,2,cafe,2025,2026,directory_or_survey_business_id
+BLR:B1408,BLR:L717,BLR,1408,,Ella Beauty Salon,,,12,hairdresser,2024,2026,directory_or_survey_business_id
+BLR:B1193,BLR:L504,BLR,1193,,Stop'n Shop Convenience Store,,,7,convenience_store,2023,2026,directory_or_survey_business_id
+BLR:B1194,BLR:L961,BLR,1194,,Siberia Vintage,,,8,clothing_store,2023,2026,directory_or_survey_business_id
+BLR:B1198,BLR:L509,BLR,1198,,Hurricanes Roadhouse Restaurant,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B2645,BLR:L510,BLR,2645,,Arada Bar & Restaurant: Authentic Ethiopian/Eritrean Cuisine,,,1,restaurant,2025,2026,directory_or_survey_business_id
+BLR:B1200,BLR:L511,BLR,1200,,Nazareth Bar: Ethiopian Dining,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B1202,BLR:L513,BLR,1202,,Muddy George,,,8,clothing_store,2023,2026,directory_or_survey_business_id
+BLR:B2690,BLR:L514,BLR,2690,,Taqueria Vegana: 100% plant based Mexican food,,,1,restaurant,2026,2026,directory_or_survey_business_id
+BLR:B1204,BLR:L515,BLR,1204,,African Palace: Ethiopian-Eritrean Restaurant,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B1206,BLR:L517,BLR,1206,,"Bloor Mini Mart: ATM, Lotto",,,7,convenience_store,2023,2026,directory_or_survey_business_id
+BLR:B1207,BLR:L518,BLR,1207,,Jankie's Place: New York New York Business Club,,,16,bar,2023,2026,directory_or_survey_business_id
+BLR:B1210,BLR:L521,BLR,1210,,"Epheson Beauty Salon: Straightening, Braiding, Twisting, Weave, Hair Care & Styling, Relaxer, ...",,,12,hairdresser,2023,2026,directory_or_survey_business_id
+BLR:B1410,BLR:L522,BLR,1410,,1910 La Mexicana: Sabor a Patria,,,1,restaurant,2024,2026,directory_or_survey_business_id
+BLR:B2692,BLR:L524,BLR,2692,,The Dum Spot: South Indian Restaurant,,,1,restaurant,2026,2026,directory_or_survey_business_id
+BLR:B1216,BLR:L528,BLR,1216,,Hair by Lina: Unisex,,,12,hairdresser,2023,2026,directory_or_survey_business_id
+BLR:B2693,BLR:L529,BLR,2693,,Tonton: Matcha + Coffee,,,2,cafe,2026,2026,directory_or_survey_business_id
+BLR:B1218,BLR:L530,BLR,1218,,"Now & Later: Wine, Coffee, Beer",,,16,bar,2023,2026,directory_or_survey_business_id
+BLR:B1219,BLR:L531,BLR,1219,,His and Her Hair Place: Professional Unisex Hair Designs,,,12,hairdresser,2023,2026,directory_or_survey_business_id
+BLR:B2694,BLR:L532,BLR,2694,,Himalayan Souvenir,,,8,clothing_store,2026,2026,directory_or_survey_business_id
+BLR:B1223,BLR:L535,BLR,1223,,Zoinks! Music and Books,,,10,bookshop,2023,2026,directory_or_survey_business_id
+BLR:B1224,BLR:L536,BLR,1224,,Kembass Cleaners: Dry Cleaning,,,13,laundry,2023,2026,directory_or_survey_business_id
+BLR:B1229,BLR:L541,BLR,1229,,Hana Sushi: Japanese Restaurant,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B2695,BLR:L542,BLR,2695,,"Chakhna: Indian Kitchen, Hakka, Bar",,,1,restaurant,2026,2026,directory_or_survey_business_id
+BLR:B1230,BLR:L543,BLR,1230,,Hollow Ground Barber Shop,,,12,hairdresser,2023,2026,directory_or_survey_business_id
+BLR:B1231,BLR:L544,BLR,1231,,241 Pizza,,,4,fast_food,2023,2026,directory_or_survey_business_id
+BLR:B2648,BLR:L545,BLR,2648,,Antylia,,,1,restaurant,2025,2026,directory_or_survey_business_id
+BLR:B2696,BLR:L546,BLR,2696,,Biranyi Flames,,,1,restaurant,2026,2026,directory_or_survey_business_id
+BLR:B1235,BLR:L548,BLR,1235,,Monkey's Paw: Old & Unusual Printed Matter,,,10,bookshop,2023,2026,directory_or_survey_business_id
+BLR:B1236,BLR:L549,BLR,1236,,Wenona,,,16,bar,2023,2026,directory_or_survey_business_id
+BLR:B1241,BLR:L558,BLR,1241,,Pam's Roti,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B1244,BLR:L561,BLR,1244,,Popeyes Louisiana Kitchen,,,4,fast_food,2023,2026,directory_or_survey_business_id
+BLR:B1245,BLR:L562,BLR,1245,,Azteca Resaurant: Mexican Cuisine & Latinamerican Products,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B1247,BLR:L564,BLR,1247,,A & W: Home of the Burger Family,,,4,fast_food,2023,2026,directory_or_survey_business_id
+BLR:B1248,BLR:L566,BLR,1248,,CIBC,,,11,bank,2023,2026,directory_or_survey_business_id
+BLR:B1259,BLR:L571,BLR,1259,,The Three Speed,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B1385,BLR:L573,BLR,1385,,"Island Oysters: Restaurant, Bar",,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B1261,BLR:L574,BLR,1261,,Queen's Shop - Fine Hairdressing,,,12,hairdresser,2023,2026,directory_or_survey_business_id
+BLR:B1262,BLR:L575,BLR,1262,,Subway (Dufferin),,,4,fast_food,2023,2026,directory_or_survey_business_id
+BLR:B1265,BLR:L579,BLR,1265,,Mona-Lisa Hair Salon,,,12,hairdresser,2023,2026,directory_or_survey_business_id
+BLR:B2652,BLR:L584,BLR,2652,,Bunna Aroma: Where Coffee's Story Begins,,,2,cafe,2025,2026,directory_or_survey_business_id
+BLR:B1271,BLR:L585,BLR,1271,,Pizza Pizza,,,4,fast_food,2023,2026,directory_or_survey_business_id
+BLR:B1388,BLR:L588,BLR,1388,,Monte Bianco: Pizza + Pasta,,,4,fast_food,2023,2026,directory_or_survey_business_id
+BLR:B1275,BLR:L591,BLR,1275,,"Supermart Convenience, Northern International Exchange: Money Transfer Service to & from Pakistan",,,7,convenience_store,2023,2026,directory_or_survey_business_id
+BLR:B1279,BLR:L597,BLR,1279,,Salvation Army Thrift Store,,,8,clothing_store,2023,2026,directory_or_survey_business_id
+BLR:B2697,BLR:L599,BLR,2697,,Los Reyes del Sazón,,,1,restaurant,2026,2026,directory_or_survey_business_id
+BLR:B1286,BLR:L603,BLR,1286,,Tim Hortons,,,2,cafe,2023,2026,directory_or_survey_business_id
+BLR:B1390,BLR:L605,BLR,1390,,Shakers Club: Diner,,,16,bar,2023,2026,directory_or_survey_business_id
+BLR:B2699,BLR:L607,BLR,2699,,Babytroll Vintage,,,8,clothing_store,2026,2026,directory_or_survey_business_id
+BLR:B2700,BLR:L963,BLR,2700,,Proudest Pony,,,12,hairdresser,2026,2026,directory_or_survey_business_id
+BLR:B2701,BLR:L964,BLR,2701,,Good Mood Hair Shop,,,12,hairdresser,2026,2026,directory_or_survey_business_id
+BLR:B1294,BLR:L612,BLR,1294,,Bar Sugo,,,4,fast_food,2023,2026,directory_or_survey_business_id
+BLR:B1295,BLR:L614,BLR,1295,,"Ali Baba's: Wraps, Platters, Felafel, Shawarma, Soups, Salads, Samosas, Baklawa",,,4,fast_food,2023,2026,directory_or_survey_business_id
+BLR:B1296,BLR:L615,BLR,1296,,South Indian Dosa Mahal,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B2655,BLR:L619,BLR,2655,,Bloor Flea Market,,,8,clothing_store,2025,2026,directory_or_survey_business_id
+BLR:B828,BLR:L281,BLR,828,,Tim Hortons,,,2,cafe,2023,2026,directory_or_survey_business_id
+BLR:B932,BLR:L226,BLR,932,,Duke Barber Shop,,,12,hairdresser,2020,2026,directory_or_survey_business_id
+BLR:B885,BLR:L124,BLR,885,,Zaad: Traditions .. Reinvented,,,1,restaurant,2018,2026,directory_or_survey_business_id
+BLR:B370,BLR:L304,BLR,370,,Shoppers Drug Mart,,,9,pharmacy,1972,2026,directory_or_survey_business_id
+BLR:B793,BLR:L146,BLR,793,,Sushi Maido: Japanese Restaurant,,,1,restaurant,2014,2026,directory_or_survey_business_id
+BLR:B948,BLR:L57,BLR,948,,Wild Wing,,,16,bar,2020,2026,directory_or_survey_business_id
+BLR:B1023,BLR:L38,BLR,1023,,Tso Famous,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B716,BLR:L132,BLR,716,,"Kenzo: Japanese Noodle House, and Palgong Tea (bubble tea, coffee, shaved ice)",,,3,bubble_tea,2011,2026,directory_or_survey_business_id
+BLR:B599,BLR:L265,BLR,599,,St. Louis Bar & Grill,,,16,bar,2007,2026,directory_or_survey_business_id
+BLR:B867,BLR:L233,BLR,867,,"Vietnam Lovely Noodle: Noodle Soup, Vermicelli, Rice Snack, Shish Kebab",,,1,restaurant,2017,2026,directory_or_survey_business_id
+BLR:B2703,BLR:L247,BLR,2703,,"Heal: Acai bowls, Smoothies, Wellness",,,1,restaurant,2026,2026,directory_or_survey_business_id
+BLR:B850,BLR:L130,BLR,850,,Freshii,,,1,restaurant,2016,2026,directory_or_survey_business_id
+BLR:B2657,BLR:L58,BLR,2657,,Blanco: Cantina,,,1,restaurant,2025,2026,directory_or_survey_business_id
+BLR:B887,BLR:L10,BLR,887,,"Thunder Struck Books: Comics, Art Books, Manga and more",,,10,bookshop,2018,2026,directory_or_survey_business_id
+BLR:B1412,BLR:L254,BLR,1412,,Fresh: Kitchen + Juice Bar,,,1,restaurant,2024,2026,directory_or_survey_business_id
+BLR:B2704,BLR:L246,BLR,2704,,Souper: Hot Pot & Tea,,,1,restaurant,2026,2026,directory_or_survey_business_id
+BLR:B1025,BLR:L204,BLR,1025,,The Chulo: Flavour of Himalaya,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B2705,BLR:L77,BLR,2705,,Celeb: Thai Kitchen & Bar,,,1,restaurant,2026,2026,directory_or_survey_business_id
+BLR:B2706,BLR:L69,BLR,2706,,Côte,,,1,restaurant,2026,2026,directory_or_survey_business_id
+BLR:B975,BLR:L72,BLR,975,,ScottyBons: Caribbean Grill,,,1,restaurant,2021,2026,directory_or_survey_business_id
+BLR:B851,BLR:L255,BLR,851,,Burger's Priest,,,1,restaurant,2016,2026,directory_or_survey_business_id
+BLR:B890,BLR:L144,BLR,890,,Fuwa Fuwa: Japanese pancakes,,,1,restaurant,2018,2026,directory_or_survey_business_id
+BLR:B795,BLR:L123,BLR,795,,El Furniture,,,16,bar,2014,2026,directory_or_survey_business_id
+BLR:B952,BLR:L13,BLR,952,,Pizzaiolo: The pizza maker's pizza,,,4,fast_food,2020,2026,directory_or_survey_business_id
+BLR:B328,BLR:L75,BLR,328,,Piya's Boutique,,,8,clothing_store,1994,2026,directory_or_survey_business_id
+BLR:B1415,BLR:L7,BLR,1415,,Cộng Càphê,,,2,cafe,2024,2026,directory_or_survey_business_id
+BLR:B892,BLR:L197,BLR,892,,Victory Cafe: Pub & Co.,,,2,cafe,2018,2026,directory_or_survey_business_id
+BLR:B2658,BLR:L99,BLR,2658,,Nắng Saigon: Vietnamese Restaurant,,,1,restaurant,2025,2026,directory_or_survey_business_id
+BLR:B870,BLR:L85,BLR,870,,Eva's Original: Chimney Cakes & Ice Cream,,,1,restaurant,2022,2026,directory_or_survey_business_id
+BLR:B2707,BLR:L273,BLR,2707,,Hong Dae Banjeom: Korean Restaurant,,,1,restaurant,2026,2026,directory_or_survey_business_id
+BLR:B798,BLR:L84,BLR,798,,XBow: Barbers Lounge,,,12,hairdresser,2014,2026,directory_or_survey_business_id
+BLR:B221,BLR:L42,BLR,221,,Japan Sushi,,,1,restaurant,2001,2026,directory_or_survey_business_id
+BLR:B961,BLR:L157,BLR,961,,Tenon Vegan Sushi,,,1,restaurant,2021,2026,directory_or_survey_business_id
+BLR:B1002,BLR:L127,BLR,1002,,"Top Gun Burgers: Steak Sandwich, Fries, Poutine, Milk Shake, & More",,,4,fast_food,2022,2026,directory_or_survey_business_id
+BLR:B1003,BLR:L216,BLR,1003,,Nadège: Patisserie-Café,,,2,cafe,2022,2026,directory_or_survey_business_id
+BLR:B894,BLR:L293,BLR,894,,A & W: Home of the burger family,,,4,fast_food,2018,2026,directory_or_survey_business_id
+BLR:B747,BLR:L48,BLR,747,,The Bloor: Hot Docs Cinema,,,17,cinema,2012,2026,directory_or_survey_business_id
+BLR:B820,BLR:L212,BLR,820,,Tonkatsu: By GBM,,,1,restaurant,2015,2026,directory_or_survey_business_id
+BLR:B693,BLR:L122,BLR,693,,Jerk King: Caribbean Grill,,,1,restaurant,2010,2026,directory_or_survey_business_id
+BLR:B821,BLR:L225,BLR,821,,The Fry,,,1,restaurant,2015,2026,directory_or_survey_business_id
+BLR:B2708,BLR:L16,BLR,2708,,Tim Hortons,,,2,cafe,2026,2026,directory_or_survey_business_id
+BLR:B516,BLR:L91,BLR,516,,CIBC,,,11,bank,1961,2026,directory_or_survey_business_id
+BLR:B329,BLR:L41,BLR,329,,Pizza Pizza,,,4,fast_food,1989,2026,directory_or_survey_business_id
+BLR:B362,BLR:L3,BLR,362,,Secrets from Your Sister,,,8,clothing_store,1999,2026,directory_or_survey_business_id
+BLR:B2659,BLR:L219,BLR,2659,,Pizzeria Fornace: Italian Pizza,,,4,fast_food,2025,2026,directory_or_survey_business_id
+BLR:B826,BLR:L71,BLR,826,,TD,,,11,bank,2002,2026,directory_or_survey_business_id
+BLR:B457,BLR:L267,BLR,457,,Village Market,,,6,supermarket,1992,2026,directory_or_survey_business_id
+BLR:B695,BLR:L814,BLR,695,,"Arisu: Authentic Korean & Japanese Restaurant, BBQ & Sushi",,,1,restaurant,2010,2026,directory_or_survey_business_id
+BLR:B896,BLR:L263,BLR,896,,Kimchi House: Korean Fine Food,,,1,restaurant,2018,2026,directory_or_survey_business_id
+BLR:B1028,BLR:L2,BLR,1028,,Jimmy's Athletic Club,,,18,gym,2023,2026,directory_or_survey_business_id
+BLR:B2660,BLR:L250,BLR,2660,,Sammie's,,,2,cafe,2025,2026,directory_or_survey_business_id
+BLR:B980,BLR:L54,BLR,980,,"Trendy Laundromat: Dry Cleaning, Wash & Fold, Alternations",,,13,laundry,2021,2026,directory_or_survey_business_id
+BLR:B697,BLR:L297,BLR,697,,Snakes and Lattes: Annex,,,2,cafe,2010,2026,directory_or_survey_business_id
+BLR:B928,BLR:L74,BLR,928,,Yupdduk: Dongdaemun Yupdduk,,,1,restaurant,2019,2026,directory_or_survey_business_id
+BLR:B177,BLR:L137,BLR,177,,Gig@bites: Internet café,,,19,internet_cafe,2001,2026,directory_or_survey_business_id
+BLR:B1031,BLR:L112,BLR,1031,,Kimsoonrye Soonsal Chicken,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B755,BLR:L43,BLR,755,,Green Pharmacy: PharmaChoice,,,9,pharmacy,2012,2026,directory_or_survey_business_id
+BLR:B263,BLR:L185,BLR,263,,Korean Village Restaurant,,,1,restaurant,1978,2026,directory_or_survey_business_id
+BLR:B2709,BLR:L151,BLR,2709,,Mapo Gamjatang: Authentic Korean Pork Bone Soup,,,1,restaurant,2026,2026,directory_or_survey_business_id
+BLR:B1032,BLR:L172,BLR,1032,,Mary Brown's Chicken,,,4,fast_food,2023,2026,directory_or_survey_business_id
+BLR:B855,BLR:L118,BLR,855,,Mama Chef: Korean Restaurant,,,1,restaurant,2016,2026,directory_or_survey_business_id
+BLR:B714,BLR:L141,BLR,714,,Doug Miller Books,,,10,bookshop,2011,2026,directory_or_survey_business_id
+BLR:B984,BLR:L96,BLR,984,,First Kiss Tattoo and Vintage,,,8,clothing_store,2021,2026,directory_or_survey_business_id
+BLR:B199,BLR:L150,BLR,199,,"Hodo Kwaja [Walnut Cake]: Korean Snacks: Walnut Cakes, Korean Pancakes, Red Bean Sherbet",,,2,cafe,1998,2026,directory_or_survey_business_id
+BLR:B958,BLR:L232,BLR,958,,Daldongnae: Korean BBQ,,,1,restaurant,2020,2026,directory_or_survey_business_id
+BLR:B825,BLR:L35,BLR,825,,Risqué Clothing,,,8,clothing_store,2015,2026,directory_or_survey_business_id
+BLR:B665,BLR:L257,BLR,665,,Real Fruit: Bubble Tea,,,3,bubble_tea,2017,2026,directory_or_survey_business_id
+BLR:B1417,BLR:L21,BLR,1417,,"What a Shwarma: Sandwiches, Wraps, Pizzaz, Poutine, Felafel, Souvlaki",,,1,restaurant,2024,2026,directory_or_survey_business_id
+BLR:B251,BLR:L181,BLR,251,,Korea House Restaurant,,,1,restaurant,1973,2026,directory_or_survey_business_id
+BLR:B805,BLR:L156,BLR,805,,Kinton Ramen,,,1,restaurant,2014,2026,directory_or_survey_business_id
+BLR:B930,BLR:L155,BLR,930,,Hone Fitness,,,18,gym,2019,2026,directory_or_survey_business_id
+BLR:B2662,BLR:L182,BLR,2662,,Tobbi,,,2,cafe,2025,2026,directory_or_survey_business_id
+BLR:B985,BLR:L165,BLR,985,,Mapo Pocha Korean Pub,,,16,bar,2021,2026,directory_or_survey_business_id
+BLR:B986,BLR:L26,BLR,986,,Cactus: Vietnamese Tea & Coffee,,,2,cafe,2021,2026,directory_or_survey_business_id
+BLR:B1034,BLR:L121,BLR,1034,,Seor Ak San: Korean Restaurant,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B727,BLR:L51,BLR,727,,Coffee Pocket,,,2,cafe,2016,2026,directory_or_survey_business_id
+BLR:B777,BLR:L248,BLR,777,,Japas,,,1,restaurant,2013,2026,directory_or_survey_business_id
+BLR:B2663,BLR:L259,BLR,2663,,Gyodong Restaurant,,,1,restaurant,2025,2026,directory_or_survey_business_id
+BLR:B515,BLR:L117,BLR,515,,The Owl of Minerva,,,1,restaurant,2002,2026,directory_or_survey_business_id
+BLR:B2712,BLR:L966,BLR,2712,,Bánh Mì Journey,,,1,restaurant,2026,2026,directory_or_survey_business_id
+BLR:B2711,BLR:L965,BLR,2711,,MakiMart: Japanese Sushi Handroll,,,1,restaurant,2026,2026,directory_or_survey_business_id
+BLR:B899,BLR:L154,BLR,899,,Mapo Korean BBQ,,,1,restaurant,2018,2026,directory_or_survey_business_id
+BLR:B754,BLR:L251,BLR,754,,Yummy Korean Restaurant,,,1,restaurant,2012,2026,directory_or_survey_business_id
+BLR:B1420,BLR:L93,BLR,1420,,Sinjeon Topokki & Pocha,,,1,restaurant,2024,2026,directory_or_survey_business_id
+BLR:B179,BLR:L307,BLR,179,,Goa Hair Salon,,,12,hairdresser,1996,2026,directory_or_survey_business_id
+BLR:B761,BLR:L87,BLR,761,,The Manna,,,1,restaurant,2012,2026,directory_or_survey_business_id
+BLR:B58,BLR:L56,BLR,58,,Bloor Park Pharmacy,,,9,pharmacy,1985,2026,directory_or_survey_business_id
+BLR:B1037,BLR:L309,BLR,1037,,Banjara: Indian Cuisine,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B1038,BLR:L310,BLR,1038,,Madras Masala: South Indian Cuisine,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B1039,BLR:L311,BLR,1039,,Chantecler,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B1040,BLR:L312,BLR,1040,,Hello Coffee,,,2,cafe,2023,2026,directory_or_survey_business_id
+BLR:B1043,BLR:L315,BLR,1043,,Bà Nội,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B2664,BLR:L316,BLR,2664,,Fresh Habesha BBQ Restaurant & Bar,,,1,restaurant,2025,2026,directory_or_survey_business_id
+BLR:B1045,BLR:L317,BLR,1045,,Selam: Restaurant & Lounge,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B1046,BLR:L318,BLR,1046,,Christie Pits Pub,,,16,bar,2023,2026,directory_or_survey_business_id
+BLR:B1048,BLR:L322,BLR,1048,,Shrinking Violet,,,16,bar,2024,2026,directory_or_survey_business_id
+BLR:B1049,BLR:L323,BLR,1049,,Fave: Gluten-free,,,5,bakery,2023,2026,directory_or_survey_business_id
+BLR:B1051,BLR:L326,BLR,1051,,Ossington Medical Pharmacy: Dr. Luis Noronha,,,9,pharmacy,2023,2026,directory_or_survey_business_id
+BLR:B1052,BLR:L327,BLR,1052,,Tallboys: Craft Beer House,,,16,bar,2023,2026,directory_or_survey_business_id
+BLR:B2714,BLR:L328,BLR,2714,,The Wine Thief,,,16,bar,2026,2026,directory_or_survey_business_id
+BLR:B1054,BLR:L329,BLR,1054,,Habesha: Sports Bar & Cafe,,,2,cafe,2023,2026,directory_or_survey_business_id
+BLR:B1055,BLR:L330,BLR,1055,,Jolly Bar & Restaurant,,,16,bar,2023,2026,directory_or_survey_business_id
+BLR:B1057,BLR:L333,BLR,1057,,Hwunet: Bar & Café,,,16,bar,2023,2026,directory_or_survey_business_id
+BLR:B1058,BLR:L334,BLR,1058,,Vit Béo,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B679,BLR:L336,BLR,679,,Eggsmart,,,1,restaurant,2010,2026,directory_or_survey_business_id
+BLR:B1422,BLR:L337,BLR,1422,,Electric Bill,,,16,bar,2024,2026,directory_or_survey_business_id
+BLR:B2715,BLR:L339,BLR,2715,,Carling Mini Mart,,,7,convenience_store,2026,2026,directory_or_survey_business_id
+BLR:B1062,BLR:L340,BLR,1062,,La Bella Managua: Traditional Nicaraguan Dishes,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B1258,BLR:L341,BLR,1258,,"Tim Hortons: Coffee, Donuts, Espresso, Sandwiches, Latte, Bagels, Smoothies",,,2,cafe,2023,2026,directory_or_survey_business_id
+BLR:B1063,BLR:L342,BLR,1063,,This must be the place,,,16,bar,2023,2026,directory_or_survey_business_id
+BLR:B2716,BLR:L343,BLR,2716,,Star Glow: Boba & Coffee,,,2,cafe,2026,2026,directory_or_survey_business_id
+BLR:B1064,BLR:L344,BLR,1064,,"Frena Beauty Salon: Supplies, Esthetics, Henna",,,12,hairdresser,2023,2026,directory_or_survey_business_id
+BLR:B1065,BLR:L345,BLR,1065,,"Ossington Minimart: Milk, Bread, Groceries, Phone Cards, & All Variety",,,7,convenience_store,2023,2026,directory_or_survey_business_id
+BLR:B1067,BLR:L347,BLR,1067,,Bloor Street Bar & Grill,,,16,bar,2023,2026,directory_or_survey_business_id
+BLR:B2717,BLR:L348,BLR,2717,,Tahini's: Mediterranean Fusion,,,1,restaurant,2026,2026,directory_or_survey_business_id
+BLR:B1068,BLR:L349,BLR,1068,,CIBC (Ossington),,,11,bank,2023,2026,directory_or_survey_business_id
+BLR:B1069,BLR:L350,BLR,1069,,Yohana Convenience Store,,,7,convenience_store,2023,2026,directory_or_survey_business_id
+BLR:B1070,BLR:L351,BLR,1070,,Reb Luc Hair Salon,,,12,hairdresser,2023,2026,directory_or_survey_business_id
+BLR:B1071,BLR:L352,BLR,1071,,Elegant Gifts and Picture Frames,,,8,clothing_store,2024,2026,directory_or_survey_business_id
+BLR:B2718,BLR:L353,BLR,2718,,Cafe Juventus,,,2,cafe,2026,2026,directory_or_survey_business_id
+BLR:B1424,BLR:L355,BLR,1424,,Ethio Natural Coffee: Ethiopian Breakfast,,,2,cafe,2024,2026,directory_or_survey_business_id
+BLR:B1075,BLR:L357,BLR,1075,,Filosophy: Pastry & Espresso Bar,,,2,cafe,2023,2026,directory_or_survey_business_id
+BLR:B1076,BLR:L358,BLR,1076,,BBQ @ Bloor,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B1079,BLR:L362,BLR,1079,,Pizza Hut,,,4,fast_food,2023,2026,directory_or_survey_business_id
+BLR:B1078,BLR:L361,BLR,1078,,Angel Hair Salon,,,12,hairdresser,2023,2026,directory_or_survey_business_id
+BLR:B1080,BLR:L363,BLR,1080,,Strictly Bulk: The Bulk Food Emporium,,,6,supermarket,2023,2026,directory_or_survey_business_id
+BLR:B2720,BLR:L365,BLR,2720,,Michael Collins: Irish Pub,,,16,bar,2026,2026,directory_or_survey_business_id
+BLR:B1425,BLR:L366,BLR,1425,,Teddy Beer,,,16,bar,2024,2026,directory_or_survey_business_id
+BLR:B2665,BLR:L367,BLR,2665,,Fat Bastard Burrito,,,1,restaurant,2025,2026,directory_or_survey_business_id
+BLR:B1084,BLR:L368,BLR,1084,,CAFE,,,2,cafe,2023,2026,directory_or_survey_business_id
+BLR:B1085,BLR:L369,BLR,1085,,Ferré Sposa: Bridal Boutique,,,8,clothing_store,2023,2026,directory_or_survey_business_id
+BLR:B1086,BLR:L370,BLR,1086,,Guardian Bloorcourt Pharmacy,,,9,pharmacy,2023,2026,directory_or_survey_business_id
+BLR:B1088,BLR:L373,BLR,1088,,Ambassador Tavern,,,16,bar,2023,2026,directory_or_survey_business_id
+BLR:B1090,BLR:L375,BLR,1090,,Laziza: Mediterranean Cuisine,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B1093,BLR:L378,BLR,1093,,Shoppers Drug Mart (Dovercourt),,,9,pharmacy,2023,2026,directory_or_survey_business_id
+BLR:B1097,BLR:L383,BLR,1097,,Black Belt World,,,18,gym,2023,2026,directory_or_survey_business_id
+BLR:B1098,BLR:L382,BLR,1098,,RBC Royal Bank,,,11,bank,2023,2026,directory_or_survey_business_id
+BLR:B2666,BLR:L385,BLR,2666,,INS Market (Dovercourt),,,7,convenience_store,2025,2026,directory_or_survey_business_id
+BLR:B2721,BLR:L393,BLR,2721,,Fresh Slice Pizza,,,4,fast_food,2026,2026,directory_or_survey_business_id
+BLR:B1101,BLR:L390,BLR,1101,,Scotiabank (Dovercourt),,,11,bank,2023,2026,directory_or_survey_business_id
+BLR:B1103,BLR:L394,BLR,1103,,Paradise Theatre,,,17,cinema,2023,2026,directory_or_survey_business_id
+BLR:B2667,BLR:L395,BLR,2667,,Piano Piano,,,1,restaurant,2025,2026,directory_or_survey_business_id
+BLR:B1106,BLR:L396,BLR,1106,,Cafe Paradise,,,2,cafe,2023,2026,directory_or_survey_business_id
+BLR:B1107,BLR:L398,BLR,1107,,"Bloorcourt Post Office: Stationery, Passport Photo & Convenience",,,7,convenience_store,2025,2026,directory_or_survey_business_id
+BLR:B1109,BLR:L400,BLR,1109,,Laundroworld: Coin Laundry & Dry Cleaning,,,13,laundry,2023,2026,directory_or_survey_business_id
+BLR:B2722,BLR:L402,BLR,2722,,T & K Convenience Store,,,7,convenience_store,2026,2026,directory_or_survey_business_id
+BLR:B1112,BLR:L403,BLR,1112,,Cabin Sports Bar,,,16,bar,2023,2026,directory_or_survey_business_id
+BLR:B1427,BLR:L404,BLR,1427,,Gus Tacos,,,1,restaurant,2024,2026,directory_or_survey_business_id
+BLR:B1027,BLR:L405,BLR,1027,,Szechuan Noodle Bowl,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B1115,BLR:L407,BLR,1115,,United Boxing Club,,,18,gym,2023,2026,directory_or_survey_business_id
+BLR:B1116,BLR:L408,BLR,1116,,O Nosso Talho,,,6,supermarket,2023,2026,directory_or_survey_business_id
+BLR:B1117,BLR:L410,BLR,1117,,The Maker Bean Café,,,2,cafe,2023,2026,directory_or_survey_business_id
+BLR:B1119,BLR:L412,BLR,1119,,Sarang Kitchen: Korean Fried Chicken & Bar,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B208,BLR:L415,BLR,208,,IDA: Bloor Hopewood Pharmacy,,,9,pharmacy,1995,2026,directory_or_survey_business_id
+BLR:B1142,BLR:L422,BLR,1142,,Main Drug Mart,,,9,pharmacy,2023,2026,directory_or_survey_business_id
+BLR:B1132,BLR:L425,BLR,1132,,Star Coin Laundry,,,13,laundry,2023,2026,directory_or_survey_business_id
+BLR:B2724,BLR:L426,BLR,2724,,"Maison Afro Chic: African Fashion, Accessories, Henna",,,8,clothing_store,2026,2026,directory_or_survey_business_id
+BLR:B1430,BLR:L427,BLR,1430,,Taco Bell,,,4,fast_food,2024,2026,directory_or_survey_business_id
+BLR:B1134,BLR:L428,BLR,1134,,"Tim Hortons (Dufferin): coffee, donuts, espresso, sandwiches, latte, bagels, smoothies",,,2,cafe,2023,2026,directory_or_survey_business_id
+BLR:B1136,BLR:L430,BLR,1136,,Komi Banh Mi Bar,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B1137,BLR:L431,BLR,1137,,Jerk King (Dufferin): Caribbean Cuisine,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B2726,BLR:L432,BLR,2726,,Osmow's,,,1,restaurant,2026,2026,directory_or_survey_business_id
+BLR:B1140,BLR:L435,BLR,1140,,ABC Convenient,,,7,convenience_store,2023,2026,directory_or_survey_business_id
+BLR:B971,BLR:L706,BLR,971,,"JBI African Salon: Beauty Supplies, Salon & Spa",,,12,hairdresser,2021,2026,directory_or_survey_business_id
+BLR:B1370,BLR:L704,BLR,1370,,"Gino's Pizza, Wing Machine",,,4,fast_food,2023,2026,directory_or_survey_business_id
+BLR:B1374,BLR:L703,BLR,1374,,"Taquería ""El Pastorcito"": Mexican Food",,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B1375,BLR:L696,BLR,1375,,Odd Finds General Store: Vintage Retro,,,8,clothing_store,2023,2026,directory_or_survey_business_id
+BLR:B1361,BLR:L695,BLR,1361,,African Delight Cafe & Restaurant: Halal Food,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B1359,BLR:L693,BLR,1359,,Burdock Beer Shop,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B1358,BLR:L691,BLR,1358,,Grey Tiger: Boozy Slushies,,,16,bar,2023,2026,directory_or_survey_business_id
+BLR:B1356,BLR:L690,BLR,1356,,Alma,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B1350,BLR:L682,BLR,1350,,Five Star Variety,,,7,convenience_store,2023,2026,directory_or_survey_business_id
+BLR:B1349,BLR:L681,BLR,1349,,Bloor Army Surplus,,,8,clothing_store,2023,2026,directory_or_survey_business_id
+BLR:B1440,BLR:L959,BLR,1440,,TG Grocery,,,8,clothing_store,2024,2026,directory_or_survey_business_id
+BLR:B1344,BLR:L675,BLR,1344,,Bar Neon,,,16,bar,2023,2026,directory_or_survey_business_id
+BLR:B1377,BLR:L673,BLR,1377,,"Blue Collar Bakery: Coffee, Tea, Espresso, Artisan Bread & Pastries",,,5,bakery,2023,2026,directory_or_survey_business_id
+BLR:B1341,BLR:L669,BLR,1341,,Duffys Tavern,,,16,bar,2023,2026,directory_or_survey_business_id
+BLR:B1334,BLR:L662,BLR,1334,,Ultra Bloor Pharmacy,,,9,pharmacy,2023,2026,directory_or_survey_business_id
+BLR:B1332,BLR:L660,BLR,1332,,Vito's Barbershop & Ladies Hairdressing,,,12,hairdresser,2023,2026,directory_or_survey_business_id
+BLR:B1436,BLR:L659,BLR,1436,,ibet Sushi,,,1,restaurant,2024,2026,directory_or_survey_business_id
+BLR:B1330,BLR:L656,BLR,1330,,Green Bamboo: Vietnamese Cuisine,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B1329,BLR:L655,BLR,1329,,Bloordale Village Laundromat,,,13,laundry,2023,2026,directory_or_survey_business_id
+BLR:B1328,BLR:L654,BLR,1328,,Redefine Fit: Pole Dancing & Fitness Studio,,,18,gym,2023,2026,directory_or_survey_business_id
+BLR:B1327,BLR:L652,BLR,1327,,Happy Cup Bar & Restaurant,,,16,bar,2023,2026,directory_or_survey_business_id
+BLR:B1380,BLR:L648,BLR,1380,,Re-Life: Vintage Clothing & Accessories,,,8,clothing_store,2023,2026,directory_or_survey_business_id
+BLR:B1320,BLR:L645,BLR,1320,,Tara Thrift,,,8,clothing_store,2023,2026,directory_or_survey_business_id
+BLR:B1319,BLR:L644,BLR,1319,,"Caribbean Queen of Patties: Roti, Ox Tail, Jerk",,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B1314,BLR:L639,BLR,1314,,Penny's,,,16,bar,2023,2026,directory_or_survey_business_id
+BLR:B1313,BLR:L638,BLR,1313,,Chito's,,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B1312,BLR:L637,BLR,1312,,Hasty Market,,,7,convenience_store,2023,2026,directory_or_survey_business_id
+BLR:B1310,BLR:L635,BLR,1310,,"The Burger Bros: Burgers & Sandwiches, and The Burrito Bros: Burritos, Quesadillas & Tacos",,,1,restaurant,2023,2026,directory_or_survey_business_id
+BLR:B1438,BLR:L630,BLR,1438,,9 Mile: Jamaican and International Cuisine,,,1,restaurant,2024,2026,directory_or_survey_business_id
+BLR:B1382,BLR:L627,BLR,1382,,Waybach,,,8,clothing_store,2023,2026,directory_or_survey_business_id
+BLR:B1304,BLR:L626,BLR,1304,,Africa Modern & Traditional Dresses,,,8,clothing_store,2023,2026,directory_or_survey_business_id
+BLR:B1398,BLR:L214,BLR,1398,,Barber Shisha,,,12,hairdresser,2024,2025,directory_or_survey_business_id
+BLR:B24,BLR:L23,BLR,24,,Annex Mart,,,7,convenience_store,1989,2025,directory_or_survey_business_id
+BLR:B613,BLR:L286,BLR,613,,"Joanne & Beauty Co.: Hair Salon, Women & Men",,,12,hairdresser,1962,2025,directory_or_survey_business_id
+BLR:B1281,BLR:L599,BLR,1281,,"Latin World: Tienda Latina-Restaurante, 100% Mexican Food",,,1,restaurant,2023,2025,directory_or_survey_business_id
+BLR:B1171,BLR:L481,BLR,1171,,Zema Bar & Lounge,,,16,bar,2023,2025,directory_or_survey_business_id
+BLR:B1180,BLR:L491,BLR,1180,,Shawl Cafe,,,2,cafe,2023,2025,directory_or_survey_business_id
+BLR:B1203,BLR:L514,BLR,1203,,"The Saj: Wraps, Pasta, Pide, Manakish",,,1,restaurant,2023,2025,directory_or_survey_business_id
+BLR:B2646,BLR:L523,BLR,2646,,"World Peace: Mini Donuts, Ice Cream",,,2,cafe,2025,2025,directory_or_survey_business_id
+BLR:B1212,BLR:L524,BLR,1212,,Maker Pizza,,,4,fast_food,2023,2025,directory_or_survey_business_id
+BLR:B1220,BLR:L532,BLR,1220,,"Lilith's Garden: Clothing, Accessories, Art",,,8,clothing_store,2023,2025,directory_or_survey_business_id
+BLR:B2647,BLR:L542,BLR,2647,,Desi Food Junction,,,1,restaurant,2025,2025,directory_or_survey_business_id
+BLR:B1233,BLR:L546,BLR,1233,,Mumbaikar: Indian Restaurant & Bar,,,1,restaurant,2023,2025,directory_or_survey_business_id
+BLR:B1432,BLR:L595,BLR,1432,,Sad Songs Cantina,,,1,restaurant,2024,2025,directory_or_survey_business_id
+BLR:B2674,BLR:L611,BLR,2674,,Longh-Time: Mexican Bakery,,,5,bakery,2025,2025,directory_or_survey_business_id
+BLR:B1298,BLR:L617,BLR,1298,,BMO (Bank of Montreal),,,11,bank,2023,2025,directory_or_survey_business_id
+BLR:B528,BLR:L280,BLR,528,,7-Eleven,,,7,convenience_store,2004,2025,directory_or_survey_business_id
+BLR:B974,BLR:L226,BLR,974,,Là Lá Bakeshop,,,5,bakery,2021,2025,directory_or_survey_business_id
+BLR:B1024,BLR:L247,BLR,1024,,Belly Buster Submarines,,,4,fast_food,2023,2025,directory_or_survey_business_id
+BLR:B893,BLR:L253,BLR,893,,"Slanted Door: Coffee, Art",,,2,cafe,2018,2025,directory_or_survey_business_id
+BLR:B236,BLR:L171,BLR,236,,Kensington Natural Bakery and Café: Fresh baked organic bread. Pastries. Cakes. Muffins. Vegetarian,,,2,cafe,1991,2025,directory_or_survey_business_id
+BLR:B981,BLR:L128,BLR,981,,Namaste: Indian Cuisine,,,1,restaurant,2021,2025,directory_or_survey_business_id
+BLR:B1035,BLR:L245,BLR,1035,,C-Block Taiwanese Street Bento,,,1,restaurant,2023,2025,directory_or_survey_business_id
+BLR:B1036,BLR:L200,BLR,1036,,Good Juice Box: Vintage,,,8,clothing_store,2023,2025,directory_or_survey_business_id
+BLR:B1421,BLR:L328,BLR,1421,,The Fall Bright: Tavern,,,16,bar,2024,2025,directory_or_survey_business_id
+BLR:B1059,BLR:L335,BLR,1059,,Addis Live,,,16,bar,2023,2025,directory_or_survey_business_id
+BLR:B1082,BLR:L365,BLR,1082,,Another Bar,,,16,bar,2023,2025,directory_or_survey_business_id
+BLR:B1087,BLR:L371,BLR,1087,,"Banquet Burger: Smash Burgers, Fries, Milkshakes",,,1,restaurant,2023,2025,directory_or_survey_business_id
+BLR:B1108,BLR:L399,BLR,1108,,The Empire: mid eastern & East African cousine,,,1,restaurant,2023,2025,directory_or_survey_business_id
+BLR:B1111,BLR:L402,BLR,1111,,Abbie's Convenience & Grocery Store,,,7,convenience_store,2023,2025,directory_or_survey_business_id
+BLR:B1428,BLR:L405,BLR,1428,,Pat's Jamaican Jerk,,,1,restaurant,2024,2025,directory_or_survey_business_id
+BLR:B2675,BLR:L409,BLR,2675,,Bloor Bar Café,,,16,bar,2023,2025,directory_or_survey_business_id
+BLR:B2668,BLR:L432,BLR,2668,,Chef Shawarma,,,1,restaurant,2025,2025,directory_or_survey_business_id
+BLR:B1431,BLR:L437,BLR,1431,,INS Market (with Pizza Pizza inside),,,7,convenience_store,2024,2025,directory_or_survey_business_id
+BLR:B1372,BLR:L706,BLR,1372,,Virgo Beauty Salon [no sign],,,12,hairdresser,2023,2025,directory_or_survey_business_id
+BLR:B1339,BLR:L668,BLR,1339,,Home Baking Company,,,5,bakery,2023,2025,directory_or_survey_business_id
+BLR:B1331,BLR:L658,BLR,1331,,"Latin World: Cocina Mexicana, Authentic Taqueria Mexicana",,,1,restaurant,2023,2025,directory_or_survey_business_id
+BLR:B1324,BLR:L649,BLR,1324,,The Spot,,,8,clothing_store,2023,2025,directory_or_survey_business_id
+BLR:B1321,BLR:L646,BLR,1321,,Bloordale Pharmacy,,,9,pharmacy,2023,2025,directory_or_survey_business_id
+BLR:B1012,BLR:L188,BLR,1012,,Maji Curry,,,1,restaurant,2023,2024,directory_or_survey_business_id
+BLR:B912,BLR:L298,BLR,912,,Bombay Roti: Indian Take-out,,,1,restaurant,2019,2024,directory_or_survey_business_id
+BLR:B835,BLR:L67,BLR,835,,Kinka Izakaya,,,1,restaurant,2016,2024,directory_or_survey_business_id
+BLR:B1406,BLR:L452,BLR,1406,,Overpressure Club,,,16,bar,2024,2024,directory_or_survey_business_id
+BLR:B1252,BLR:L456,BLR,1252,,The Lions Den: Tattoo & Barber,,,12,hairdresser,2023,2024,directory_or_survey_business_id
+BLR:B1156,BLR:L466,BLR,1156,,Tapi Go!: Brazilian Tapioca Crepes,,,1,restaurant,2023,2024,directory_or_survey_business_id
+BLR:B1199,BLR:L510,BLR,1199,,Maida Restaurant & Lounge: Eritrean/Ethiopian,,,1,restaurant,2023,2024,directory_or_survey_business_id
+BLR:B1411,BLR:L542,BLR,1411,,Zesty Burgers,,,1,restaurant,2024,2024,directory_or_survey_business_id
+BLR:B1290,BLR:L608,BLR,1290,,96 Tears,,,8,clothing_store,2023,2024,directory_or_survey_business_id
+BLR:B1433,BLR:L611,BLR,1433,,Tribal Rhythm,,,8,clothing_store,2024,2024,directory_or_survey_business_id
+BLR:B1434,BLR:L619,BLR,1434,,Wear 6ix: Clothing and Accessories,,,8,clothing_store,2024,2024,directory_or_survey_business_id
+BLR:B947,BLR:L8,BLR,947,,"Cuppa Tea: Drinks & Pastries, Hong Kong Inspired",,,2,cafe,2020,2024,directory_or_survey_business_id
+BLR:B1413,BLR:L77,BLR,1413,,Casa Lugo: Mexican Cuisine,,,1,restaurant,2024,2024,directory_or_survey_business_id
+BLR:B77,BLR:L69,BLR,77,,By the Way: Restaurant,,,1,restaurant,1976,2024,directory_or_survey_business_id
+BLR:B603,BLR:L157,BLR,603,,New Generation,,,1,restaurant,2007,2024,directory_or_survey_business_id
+BLR:B1029,BLR:L250,BLR,1029,,Industry Snack Bar,,,1,restaurant,2023,2024,directory_or_survey_business_id
+BLR:B1416,BLR:L151,BLR,1416,,Bone Soup Malatang,,,1,restaurant,2024,2024,directory_or_survey_business_id
+BLR:B957,BLR:L31,BLR,957,,Thirstea,,,2,cafe,2023,2024,directory_or_survey_business_id
+BLR:B875,BLR:L182,BLR,875,,Poop Café,,,2,cafe,2017,2024,directory_or_survey_business_id
+BLR:B1418,BLR:L259,BLR,1418,,O'Neul: Restaurant & Bar,,,1,restaurant,2024,2024,directory_or_survey_business_id
+BLR:B1044,BLR:L316,BLR,1044,,"My Roti Place, My Dosa Place",,,1,restaurant,2023,2024,directory_or_survey_business_id
+BLR:B709,BLR:L348,BLR,709,,"Ali Baba's: Felafel, Shawarma, Soups, Salads, Samosas, Baklava",,,1,restaurant,2011,2024,directory_or_survey_business_id
+BLR:B1104,BLR:L395,BLR,1104,,Osteria Rialto,,,1,restaurant,2023,2024,directory_or_survey_business_id
+BLR:B1122,BLR:L415,BLR,1122,,Bloor Medical Pharmacy,,,9,pharmacy,2023,2024,directory_or_survey_business_id
+BLR:B1138,BLR:L432,BLR,1138,,"2 for 1 Shawarma: felafel, shawarma, soups, salads",,,1,restaurant,2023,2024,directory_or_survey_business_id
+BLR:B1365,BLR:L698,BLR,1365,,The John: A Ouivibe Experience,,,16,bar,2023,2024,directory_or_survey_business_id
+BLR:B1439,BLR:L628,BLR,1439,,Uncle Vintage Co.,,,8,clothing_store,2024,2024,directory_or_survey_business_id
+BLR:B543,BLR:L224,BLR,543,,Thai Basil: Thai chefs. Thai food. Thai taste.,,,1,restaurant,2005,2023,directory_or_survey_business_id
+BLR:B1016,BLR:L321,BLR,1016,,Fatburger,,,1,restaurant,2023,2023,directory_or_survey_business_id
+BLR:B997,BLR:L266,BLR,997,,Lucky Tiger Vintage,,,8,clothing_store,2022,2023,directory_or_survey_business_id
+BLR:B1022,BLR:L808,BLR,1022,,Bar 693,,,16,bar,2023,2023,directory_or_survey_business_id
+BLR:B1211,BLR:L523,BLR,1211,,Mazz Sushi: Korean & Japanese Restaurant,,,1,restaurant,2023,2023,directory_or_survey_business_id
+BLR:B1217,BLR:L529,BLR,1217,,Gladrags Atelier,,,8,clothing_store,2023,2023,directory_or_survey_business_id
+BLR:B1232,BLR:L545,BLR,1232,,"Caramel: Café, Desserts",,,2,cafe,2023,2023,directory_or_survey_business_id
+BLR:B1289,BLR:L607,BLR,1289,,Shred Salon,,,12,hairdresser,2023,2023,directory_or_survey_business_id
+BLR:B1291,BLR:L609,BLR,1291,,Lucky Tiger Vintage,,,8,clothing_store,2023,2023,directory_or_survey_business_id
+BLR:B745,BLR:L254,BLR,745,,Famoso: Neapolitan Pizzeria,,,4,fast_food,2012,2023,directory_or_survey_business_id
+BLR:B898,BLR:L151,BLR,898,,"Coco: Global bubble tea brand, fresh tea & juice",,,3,bubble_tea,2018,2023,directory_or_survey_business_id
+BLR:B929,BLR:L21,BLR,929,,East-Coast: Donair & Grill,,,1,restaurant,2019,2023,directory_or_survey_business_id
+BLR:B540,BLR:L259,BLR,540,,Pal Do Gang San,,,1,restaurant,2004,2023,directory_or_survey_business_id
+BLR:B690,BLR:L168,BLR,690,,Nué,,,8,clothing_store,2010,2023,directory_or_survey_business_id
+BLR:B989,BLR:L93,BLR,989,,K-Seoul Hotdog,,,1,restaurant,2021,2023,directory_or_survey_business_id
+BLR:B1053,BLR:L328,BLR,1053,,Little Sito,,,1,restaurant,2023,2023,directory_or_survey_business_id
+BLR:B1060,BLR:L338,BLR,1060,,Bloorcourt Village Market,,,6,supermarket,2023,2023,directory_or_survey_business_id
+BLR:B1083,BLR:L366,BLR,1083,,Black Horse: Restaurant & Bar,,,16,bar,2023,2023,directory_or_survey_business_id
+BLR:B1113,BLR:L405,BLR,1113,,Butter Chicken Roti,,,1,restaurant,2023,2023,directory_or_survey_business_id
+BLR:B1306,BLR:L630,BLR,1306,,Island Hot & Spicy,,,1,restaurant,2023,2023,directory_or_survey_business_id
+BLR:B517,BLR:L274,BLR,517,,Second Cup,,,2,cafe,2004,2022,directory_or_survey_business_id
+BLR:B990,BLR:L277,BLR,990,,Doner Chi Kitchen,,,1,restaurant,2022,2022,directory_or_survey_business_id
+BLR:B933,BLR:L125,BLR,933,,Shuyi Tealicious,,,2,cafe,2020,2022,directory_or_survey_business_id
+BLR:B905,BLR:L238,BLR,905,,BMV Café,,,2,cafe,2019,2022,directory_or_survey_business_id
+BLR:B996,BLR:L143,BLR,996,,L'Watea: Bubble Tea,,,3,bubble_tea,2022,2022,directory_or_survey_business_id
+BLR:B767,BLR:L29,BLR,767,,Regal Garden: Chinese Restaurant,,,1,restaurant,2013,2022,directory_or_survey_business_id
+BLR:B790,BLR:L108,BLR,790,,Doo Roo Ae,,,1,restaurant,2014,2022,directory_or_survey_business_id
+BLR:B684,BLR:L1,BLR,684,,Tofu Village - House of Soon Tofu,,,1,restaurant,2010,2022,directory_or_survey_business_id
+BLR:B101,BLR:L808,BLR,101,,Clinton's,,,16,bar,1950,2022,directory_or_survey_business_id
+BLR:B999,BLR:L58,BLR,999,,"Superfresh: Bao Bird, Big Beef Bowl, Jajan, Katsupan, Ssam Cha, The Good Goods",,,16,bar,2022,2022,directory_or_survey_business_id
+BLR:B1000,BLR:L204,BLR,1000,,Mr. X Kitchen: Asian Cuisine,,,1,restaurant,2022,2022,directory_or_survey_business_id
+BLR:B112,BLR:L99,BLR,112,,Country Style Hungarian Restaurant,,,1,restaurant,1972,2022,directory_or_survey_business_id
+BLR:B1005,BLR:L16,BLR,1005,,Hey Noodles: Chongqing Street Food,,,1,restaurant,2022,2022,directory_or_survey_business_id
+BLR:B1006,BLR:L2,BLR,1006,,Remix My Fitness,,,18,gym,2022,2022,directory_or_survey_business_id
+BLR:B872,BLR:L250,BLR,872,,Pho 88,,,1,restaurant,2017,2022,directory_or_survey_business_id
+BLR:B959,BLR:L277,BLR,959,,Original Shawarma,,,1,restaurant,2021,2021,directory_or_survey_business_id
+BLR:B936,BLR:L252,BLR,936,,"Tea 18: Genuine tea store, bubble tea & sushi",,,3,bubble_tea,2020,2021,directory_or_survey_business_id
+BLR:B909,BLR:L98,BLR,909,,Mi Taco (Taqueria) and Bubba's Chicken (Crispy fried),,,1,restaurant,2019,2021,directory_or_survey_business_id
+BLR:B964,BLR:L89,BLR,964,,Bagel Time: Montreal Style,,,2,cafe,2021,2021,directory_or_survey_business_id
+BLR:B943,BLR:L143,BLR,943,,1011 Siptea,,,2,cafe,2020,2021,directory_or_survey_business_id
+BLR:B927,BLR:L305,BLR,927,,Mama Don,,,1,restaurant,2019,2021,directory_or_survey_business_id
+BLR:B844,BLR:L4,BLR,844,,The Korean Kitchen,,,1,restaurant,2016,2021,directory_or_survey_business_id
+BLR:B973,BLR:L59,BLR,973,,La Burrita: Mexican Food,,,1,restaurant,2021,2021,directory_or_survey_business_id
+BLR:B949,BLR:L38,BLR,949,,Haven: Plant-based eatery,,,1,restaurant,2020,2021,directory_or_survey_business_id
+BLR:B924,BLR:L58,BLR,924,,The Annex Food Hall,,,16,bar,2019,2021,directory_or_survey_business_id
+BLR:B978,BLR:L127,BLR,978,,"Knockout Chicken: Fried Chicken, Wings, Poutine, Mac N' Cheese",,,1,restaurant,2021,2021,directory_or_survey_business_id
+BLR:B237,BLR:L172,BLR,237,,Kentucky Fried Chicken,,,4,fast_food,1994,2021,directory_or_survey_business_id
+BLR:B856,BLR:L182,BLR,856,,The Good Neighbour,,,2,cafe,2016,2021,directory_or_survey_business_id
+BLR:B726,BLR:L121,BLR,726,,Lim Ga Ne Korean Restaurant,,,1,restaurant,2011,2021,directory_or_survey_business_id
+BLR:B858,BLR:L6,BLR,858,,Rexall,,,9,pharmacy,2017,2020,directory_or_survey_business_id
+BLR:B935,BLR:L222,BLR,935,,Chuan Noodle,,,1,restaurant,2020,2020,directory_or_survey_business_id
+BLR:B239,BLR:L174,BLR,239,,Kilgour's,,,16,bar,1995,2020,directory_or_survey_business_id
+BLR:B879,BLR:L188,BLR,879,,Santouka: Hokkaido Ramen,,,1,restaurant,2018,2020,directory_or_survey_business_id
+BLR:B913,BLR:L230,BLR,913,,Pi Co: Pizza bar,,,4,fast_food,2019,2020,directory_or_survey_business_id
+BLR:B938,BLR:L244,BLR,938,,Unicorn Cafe,,,2,cafe,2020,2020,directory_or_survey_business_id
+BLR:B617,BLR:L249,BLR,617,,Green Beanery,,,2,cafe,2017,2020,directory_or_survey_business_id
+BLR:B941,BLR:L131,BLR,941,,Lam's Chicken: Original & spicy,,,1,restaurant,2020,2020,directory_or_survey_business_id
+BLR:B946,BLR:L149,BLR,946,,Pizza & Burger House,,,4,fast_food,2020,2020,directory_or_survey_business_id
+BLR:B815,BLR:L59,BLR,815,,Apiecalypse Now!: Pizza and Snack Bar,,,4,fast_food,2015,2020,directory_or_survey_business_id
+BLR:B829,BLR:L226,BLR,829,,Pizzaioli,,,4,fast_food,2011,2020,directory_or_survey_business_id
+BLR:B349,BLR:L223,BLR,349,,Risqué: Clothing and Accessories,,,8,clothing_store,1989,2020,directory_or_survey_business_id
+BLR:B381,BLR:L216,BLR,381,,Starbucks,,,2,cafe,2002,2020,directory_or_survey_business_id
+BLR:B696,BLR:L54,BLR,696,,Idryl Laundromat,,,13,laundry,2010,2020,directory_or_survey_business_id
+BLR:B563,BLR:L172,BLR,563,,Kentucky Fried Chicken/Taco Bell,,,4,fast_food,2005,2020,directory_or_survey_business_id
+BLR:B804,BLR:L86,BLR,804,,Barrio Coreano,,,1,restaurant,2014,2020,directory_or_survey_business_id
+BLR:B701,BLR:L96,BLR,701,,Vivace,,,8,clothing_store,2010,2020,directory_or_survey_business_id
+BLR:B857,BLR:L26,BLR,857,,Cup O House: Bubble Tea and Shaved Cream,,,3,bubble_tea,2016,2020,directory_or_survey_business_id
+BLR:B931,BLR:L251,BLR,931,,"Burning Friday's: Chicken, Korean Food, Bar",,,1,restaurant,2019,2020,directory_or_survey_business_id
+BLR:B877,BLR:L93,BLR,877,,Japanhako: Sushi and Yakitori,,,1,restaurant,2017,2020,directory_or_survey_business_id
+BLR:B731,BLR:L276,BLR,731,,Crêpes à GoGo: Fine French Crêpes on the Go,,,2,cafe,2012,2019,directory_or_survey_business_id
+BLR:B541,BLR:L277,BLR,541,,Pita Q,,,1,restaurant,2005,2019,directory_or_survey_business_id
+BLR:B902,BLR:L116,BLR,902,,Rendez Vous: Meet your best self,,,12,hairdresser,2019,2019,directory_or_survey_business_id
+BLR:B903,BLR:L125,BLR,903,,Gong Cha,,,2,cafe,2019,2019,directory_or_survey_business_id
+BLR:B830,BLR:L206,BLR,830,,Little Piggy's: Authentic Korean BBQ,,,1,restaurant,2016,2019,directory_or_survey_business_id
+BLR:B906,BLR:L222,BLR,906,,Hua Jia Rice Noodle,,,1,restaurant,2019,2019,directory_or_survey_business_id
+BLR:B908,BLR:L189,BLR,908,,Udon - Kitanoya,,,1,restaurant,2019,2019,directory_or_survey_business_id
+BLR:B914,BLR:L106,BLR,914,,Myato,,,16,bar,2019,2019,directory_or_survey_business_id
+BLR:B915,BLR:L244,BLR,915,,Chopstick on Bloor,,,1,restaurant,2019,2019,directory_or_survey_business_id
+BLR:B918,BLR:L221,BLR,918,,Yi Fang: Taiwan Fruit Tea,,,2,cafe,2019,2019,directory_or_survey_business_id
+BLR:B881,BLR:L131,BLR,881,,Do Eat: Noodle Dumpling Cuisine,,,1,restaurant,2018,2019,directory_or_survey_business_id
+BLR:B811,BLR:L164,BLR,811,,Aria,,,8,clothing_store,2015,2019,directory_or_survey_business_id
+BLR:B839,BLR:L143,BLR,839,,Sharetea: Est. 1992 Taiwan,,,2,cafe,2016,2019,directory_or_survey_business_id
+BLR:B740,BLR:L60,BLR,740,,The White Brick Kitchen,,,2,cafe,2012,2019,directory_or_survey_business_id
+BLR:B813,BLR:L266,BLR,813,,The Dot,,,8,clothing_store,2015,2019,directory_or_survey_business_id
+BLR:B923,BLR:L170,BLR,923,,Al Sherooq,,,1,restaurant,2019,2019,directory_or_survey_business_id
+BLR:B884,BLR:L149,BLR,884,,Taste of Pizza,,,4,fast_food,2018,2019,directory_or_survey_business_id
+BLR:B688,BLR:L57,BLR,688,,The Puck Sports Bar & Grill,,,16,bar,2010,2019,directory_or_survey_business_id
+BLR:B886,BLR:L38,BLR,886,,Bang Bang Burrito,,,1,restaurant,2018,2019,directory_or_survey_business_id
+BLR:B888,BLR:L204,BLR,888,,Mymy Chicken,,,1,restaurant,2018,2019,directory_or_survey_business_id
+BLR:B718,BLR:L77,BLR,718,,Sakura: Japanese cuisine,,,1,restaurant,2011,2019,directory_or_survey_business_id
+BLR:B925,BLR:L11,BLR,925,,"Zarin's Boutique: Antiques, Afghan Jewlry, Accessories, Rugs & Scarves",,,8,clothing_store,2019,2019,directory_or_survey_business_id
+BLR:B926,BLR:L72,BLR,926,,Gyugyuya,,,1,restaurant,2019,2019,directory_or_survey_business_id
+BLR:B692,BLR:L273,BLR,692,,Sushi Couture,,,1,restaurant,2010,2019,directory_or_survey_business_id
+BLR:B722,BLR:L127,BLR,722,,Smoke's Poutinerie,,,4,fast_food,2011,2019,directory_or_survey_business_id
+BLR:B604,BLR:L292,BLR,604,,Aroma Espresso Bar,,,2,cafe,2017,2019,directory_or_survey_business_id
+BLR:B15,BLR:L16,BLR,15,,Amnesia,,,16,bar,2002,2019,directory_or_survey_business_id
+BLR:B874,BLR:L245,BLR,874,,Nish Dish,,,1,restaurant,2017,2019,directory_or_survey_business_id
+BLR:B760,BLR:L154,BLR,760,,Jangwon Korean Cuisine,,,1,restaurant,2012,2019,directory_or_survey_business_id
+BLR:B671,BLR:L116,BLR,671,,Monsieur Barber Shop and Spa,,,12,hairdresser,2010,2018,directory_or_survey_business_id
+BLR:B357,BLR:L222,BLR,357,,Sarah's Shawarma,,,1,restaurant,1998,2018,directory_or_survey_business_id
+BLR:B389,BLR:L241,BLR,389,,New Generation Sushi Japanese Restaurant,,,1,restaurant,1999,2018,directory_or_survey_business_id
+BLR:B402,BLR:L252,BLR,402,,Tea Shop 168,,,2,cafe,2002,2018,directory_or_survey_business_id
+BLR:B733,BLR:L189,BLR,733,,Noka: Japanese cuisine and sushi,,,1,restaurant,2012,2018,directory_or_survey_business_id
+BLR:B834,BLR:L100,BLR,834,,Dirtybird: Chicken and Waffles and Yogurty's: Froyo,,,4,fast_food,2016,2018,directory_or_survey_business_id
+BLR:B859,BLR:L298,BLR,859,,"Rancho Relaxo: To go: Tacos, burritos, quesadillas",,,4,fast_food,2017,2018,directory_or_survey_business_id
+BLR:B360,BLR:L230,BLR,360,,Second Cup,,,2,cafe,1994,2018,directory_or_survey_business_id
+BLR:B366,BLR:L228,BLR,366,,Seoul Restaurant,,,1,restaurant,1998,2018,directory_or_survey_business_id
+BLR:B681,BLR:L88,BLR,681,,[No name in English],,,8,clothing_store,2010,2018,directory_or_survey_business_id
+BLR:B843,BLR:L279,BLR,843,,Black Rock Coffee,,,2,cafe,2016,2018,directory_or_survey_business_id
+BLR:B883,BLR:L170,BLR,883,,Shak & Raf: Mediterranean Cuisine,,,1,restaurant,2018,2018,directory_or_survey_business_id
+BLR:B585,BLR:L227,BLR,585,,Theodore 1922,,,8,clothing_store,2007,2018,directory_or_survey_business_id
+BLR:B554,BLR:L246,BLR,554,,Big Sushi,,,1,restaurant,2005,2018,directory_or_survey_business_id
+BLR:B889,BLR:L72,BLR,889,,Noodle and more,,,1,restaurant,2018,2018,directory_or_survey_business_id
+BLR:B342,BLR:L296,BLR,342,,Real Thailand Restaurant,,,1,restaurant,2000,2018,directory_or_survey_business_id
+BLR:B897,BLR:L128,BLR,897,,Han Ki: Banchan House and Table BBQ,,,1,restaurant,2018,2018,directory_or_survey_business_id
+BLR:B773,BLR:L74,BLR,773,,Mom's Korean Food,,,1,restaurant,2013,2018,directory_or_survey_business_id
+BLR:B854,BLR:L31,BLR,854,,"Gather: Bubble Tea, Smoothies, Coffee, Juices, Crepes",,,3,bubble_tea,2016,2018,directory_or_survey_business_id
+BLR:B873,BLR:L232,BLR,873,,Home of Hot Taste: Korean Style Fried Chicken,,,1,restaurant,2017,2018,directory_or_survey_business_id
+BLR:B824,BLR:L21,BLR,824,,Greek in the Village: Mediterranean Restaurant & Bar,,,1,restaurant,2015,2018,directory_or_survey_business_id
+BLR:B901,BLR:L251,BLR,901,,"Soup Cooks Korea Cuisine: Noodle & Rice, Hot Pot",,,1,restaurant,2018,2018,directory_or_survey_business_id
+BLR:B832,BLR:L66,BLR,832,,Chipotle Mexican Grill,,,1,restaurant,2016,2017,directory_or_survey_business_id
+BLR:B569,BLR:L106,BLR,569,,The Beer Station,,,16,bar,2006,2017,directory_or_survey_business_id
+BLR:B836,BLR:L113,BLR,836,,Big Tuna: Poké Bar,,,1,restaurant,2016,2017,directory_or_survey_business_id
+BLR:B788,BLR:L131,BLR,788,,Chinese Dumpling House,,,1,restaurant,2014,2017,directory_or_survey_business_id
+BLR:B226,BLR:L167,BLR,226,,John's Barber Shop and Hair Styling,,,12,hairdresser,1975,2017,directory_or_survey_business_id
+BLR:B846,BLR:L170,BLR,846,,Shmsine,,,1,restaurant,2016,2017,directory_or_survey_business_id
+BLR:B652,BLR:L149,BLR,652,,Pizza Park,,,4,fast_food,2009,2017,directory_or_survey_business_id
+BLR:B394,BLR:L8,BLR,394,,Swiss Chalet,,,4,fast_food,1989,2017,directory_or_survey_business_id
+BLR:B847,BLR:L38,BLR,847,,Greek & Co.,,,1,restaurant,2016,2017,directory_or_survey_business_id
+BLR:B632,BLR:L58,BLR,632,,Bloor Superfresh,,,6,supermarket,2008,2017,directory_or_survey_business_id
+BLR:B600,BLR:L10,BLR,600,,"The Labyrinth - Books, Manga, Comics",,,10,bookshop,2007,2017,directory_or_survey_business_id
+BLR:B817,BLR:L204,BLR,817,,Aka: Fusion Teppan,,,1,restaurant,2015,2017,directory_or_survey_business_id
+BLR:B818,BLR:L72,BLR,818,,Za Pizzeria,,,4,fast_food,2015,2017,directory_or_survey_business_id
+BLR:B868,BLR:L253,BLR,868,,The Boil Bar,,,1,restaurant,2017,2017,directory_or_survey_business_id
+BLR:B801,BLR:L263,BLR,801,,Kimchi Tofu: Korean Fine Food,,,1,restaurant,2014,2017,directory_or_survey_business_id
+BLR:B753,BLR:L128,BLR,753,,Bryan's B.B.Q.: Korean Cuisine,,,1,restaurant,2012,2017,directory_or_survey_business_id
+BLR:B611,BLR:L165,BLR,611,,Ajuker Chicken,,,1,restaurant,2007,2017,directory_or_survey_business_id
+BLR:B876,BLR:L251,BLR,876,,Sharon Garden Express Bloor: Hot Pot Korean Cuisine,,,1,restaurant,2017,2017,directory_or_survey_business_id
+BLR:B383,BLR:L238,BLR,383,,Subway,,,4,fast_food,1995,2016,directory_or_survey_business_id
+BLR:B674,BLR:L298,BLR,674,,Big Fat Burrito,,,4,fast_food,2010,2016,directory_or_survey_business_id
+BLR:B763,BLR:L214,BLR,763,,Kind Exchange,,,8,clothing_store,2013,2016,directory_or_survey_business_id
+BLR:B508,BLR:L79,BLR,508,,Ka Chi Korean Restaurant,,,1,restaurant,2003,2016,directory_or_survey_business_id
+BLR:B783,BLR:L36,BLR,783,,Space Vintage,,,8,clothing_store,2014,2016,directory_or_survey_business_id
+BLR:B676,BLR:L183,BLR,676,,Sky Blue Sky Sandwich Company,,,1,restaurant,2010,2016,directory_or_survey_business_id
+BLR:B766,BLR:L19,BLR,766,,House of Rinka,,,8,clothing_store,2013,2016,directory_or_survey_business_id
+BLR:B427,BLR:L145,BLR,427,,Top Notch Cleaners and Alterations,,,13,laundry,1953,2016,directory_or_survey_business_id
+BLR:B441,BLR:L221,BLR,441,,Umji Bunsik Thumbs-Up Korean Fast Food,,,1,restaurant,1996,2016,directory_or_survey_business_id
+BLR:B374,BLR:L236,BLR,374,,Six Penny Variety,,,7,convenience_store,1985,2016,directory_or_survey_business_id
+BLR:B768,BLR:L176,BLR,768,,Royal Boonsik,,,1,restaurant,2013,2016,directory_or_survey_business_id
+BLR:B529,BLR:L124,BLR,529,,Noodle Bowl,,,1,restaurant,2004,2016,directory_or_survey_business_id
+BLR:B848,BLR:L233,BLR,848,,Flaming Bull,,,1,restaurant,2016,2016,directory_or_survey_business_id
+BLR:B691,BLR:L197,BLR,691,,Hey Lucy,,,16,bar,2010,2016,directory_or_survey_business_id
+BLR:B637,BLR:L2,BLR,637,,Pëlo: Hair and Spa,,,12,hairdresser,2008,2016,directory_or_survey_business_id
+BLR:B853,BLR:L18,BLR,853,,Black Daffodil,,,8,clothing_store,2016,2016,directory_or_survey_business_id
+BLR:B702,BLR:L232,BLR,702,,Pho Rex: Thai and Vietnamese Cuisine,,,1,restaurant,2010,2016,directory_or_survey_business_id
+BLR:B778,BLR:L93,BLR,778,,[no name visible],,,16,bar,2013,2016,directory_or_survey_business_id
+BLR:B780,BLR:L206,BLR,780,,Mackenzies,,,16,bar,2014,2015,directory_or_survey_business_id
+BLR:B6,BLR:L6,BLR,6,,Albert's Hall/Ye Olde Brunswick House and Champions Off-Track Betting,,,16,bar,1950,2015,directory_or_survey_business_id
+BLR:B809,BLR:L98,BLR,809,,Gyutaro: Japanese Kitchen,,,1,restaurant,2015,2015,directory_or_survey_business_id
+BLR:B544,BLR:L89,BLR,544,,Mariko,,,1,restaurant,2005,2015,directory_or_survey_business_id
+BLR:B708,BLR:L67,BLR,708,,Guu -- Saka Bar,,,1,restaurant,2011,2015,directory_or_survey_business_id
+BLR:B784,BLR:L113,BLR,784,,Hi! There,,,1,restaurant,2014,2015,directory_or_survey_business_id
+BLR:B228,BLR:L70,BLR,228,,Joons Korean Cuisine,,,2,cafe,2002,2015,directory_or_survey_business_id
+BLR:B626,BLR:L4,BLR,626,,Sake Sushi Bar,,,16,bar,2008,2015,directory_or_survey_business_id
+BLR:B792,BLR:L170,BLR,792,,Wrapido: Fresh Made Roti Wrap,,,4,fast_food,2014,2015,directory_or_survey_business_id
+BLR:B794,BLR:L38,BLR,794,,It's All Grk: Authentic Gyros,,,1,restaurant,2014,2015,directory_or_survey_business_id
+BLR:B368,BLR:L233,BLR,368,,Serra,,,1,restaurant,1994,2015,directory_or_survey_business_id
+BLR:B797,BLR:L85,BLR,797,,Menchella's Gourmet Pizza,,,4,fast_food,2014,2015,directory_or_survey_business_id
+BLR:B608,BLR:L151,BLR,608,,Maroli: Indian and Malabri Cuisine,,,1,restaurant,2007,2015,directory_or_survey_business_id
+BLR:B700,BLR:L118,BLR,700,,Roll House,,,1,restaurant,2010,2015,directory_or_survey_business_id
+BLR:B587,BLR:L98,BLR,587,,Ginger - Taste of Health,,,1,restaurant,2007,2014,directory_or_survey_business_id
+BLR:B782,BLR:L61,BLR,782,,Yaki Kushi Izakaya,,,1,restaurant,2014,2014,directory_or_survey_business_id
+BLR:B786,BLR:L12,BLR,786,,Eve of Desire,,,8,clothing_store,2014,2014,directory_or_survey_business_id
+BLR:B261,BLR:L53,BLR,261,,Korean (Toronto) Credit Union,,,11,bank,1985,2014,directory_or_survey_business_id
+BLR:B791,BLR:L287,BLR,791,,DLR,,,8,clothing_store,2014,2014,directory_or_survey_business_id
+BLR:B771,BLR:L59,BLR,771,,La Burrita: Mexican Food,,,1,restaurant,2013,2014,directory_or_survey_business_id
+BLR:B51,BLR:L49,BLR,51,,Bloor Convenience,,,7,convenience_store,1985,2014,directory_or_survey_business_id
+BLR:B654,BLR:L293,BLR,654,,Acme Burger,,,4,fast_food,2009,2014,directory_or_survey_business_id
+BLR:B749,BLR:L212,BLR,749,,Gino's Pizza/Wing Machine,,,4,fast_food,2012,2014,directory_or_survey_business_id
+BLR:B800,BLR:L225,BLR,800,,Billy's Dumplings,,,1,restaurant,2014,2014,directory_or_survey_business_id
+BLR:B699,BLR:L18,BLR,699,,Ted's Style Shoppe,,,8,clothing_store,2010,2014,directory_or_survey_business_id
+BLR:B227,BLR:L141,BLR,227,,Jong Ro Korean Books and Musics,,,10,bookshop,1997,2014,directory_or_survey_business_id
+BLR:B668,BLR:L211,BLR,668,,E-Mart,,,6,supermarket,2009,2014,directory_or_survey_business_id
+BLR:B521,BLR:L206,BLR,521,,Mt. Everest Restaurant,,,1,restaurant,2004,2013,directory_or_survey_business_id
+BLR:B70,BLR:L66,BLR,70,,Book City,,,10,bookshop,1976,2013,directory_or_survey_business_id
+BLR:B616,BLR:L47,BLR,616,,Sobey's: Urban Fresh,,,6,supermarket,2008,2013,directory_or_survey_business_id
+BLR:B735,BLR:L61,BLR,735,,Lakvino,,,1,restaurant,2012,2013,directory_or_survey_business_id
+BLR:B765,BLR:L113,BLR,765,,One Shot,,,16,bar,2013,2013,directory_or_survey_business_id
+BLR:B545,BLR:L194,BLR,545,,Mapsi Hair Salon,,,12,hairdresser,2005,2013,directory_or_survey_business_id
+BLR:B677,BLR:L12,BLR,677,,Cherie,,,8,clothing_store,2010,2013,directory_or_survey_business_id
+BLR:B265,BLR:L187,BLR,265,,Kyounghee Hair Salon,,,12,hairdresser,2000,2013,directory_or_survey_business_id
+BLR:B712,BLR:L131,BLR,712,,Mi Hwa,,,1,restaurant,2011,2013,directory_or_survey_business_id
+BLR:B495,BLR:L195,BLR,495,,"Cake House, BnC Patisserie",,,2,cafe,2003,2013,directory_or_survey_business_id
+BLR:B220,BLR:L164,BLR,220,,J. Fashions,,,8,clothing_store,1994,2013,directory_or_survey_business_id
+BLR:B288,BLR:L198,BLR,288,,Metro Theatre,,,17,cinema,1950,2013,directory_or_survey_business_id
+BLR:B548,BLR:L286,BLR,548,,Beauty,,,12,hairdresser,2005,2013,directory_or_survey_business_id
+BLR:B425,BLR:L146,BLR,425,,Tokyo Sushi,,,1,restaurant,1999,2013,directory_or_survey_business_id
+BLR:B689,BLR:L38,BLR,689,,K. O. Burgers,,,4,fast_food,2010,2013,directory_or_survey_business_id
+BLR:B717,BLR:L204,BLR,717,,The Indian Kitchen,,,1,restaurant,2011,2013,directory_or_survey_business_id
+BLR:B576,BLR:L11,BLR,576,,Mandala Store,,,8,clothing_store,2006,2013,directory_or_survey_business_id
+BLR:B577,BLR:L123,BLR,577,,The Pump,,,16,bar,2006,2013,directory_or_survey_business_id
+BLR:B633,BLR:L85,BLR,633,,Pizzaiolo,,,4,fast_food,2008,2013,directory_or_survey_business_id
+BLR:B721,BLR:L136,BLR,721,,Skirt,,,8,clothing_store,2011,2013,directory_or_survey_business_id
+BLR:B750,BLR:L225,BLR,750,,Indian Village,,,1,restaurant,2012,2013,directory_or_survey_business_id
+BLR:B657,BLR:L263,BLR,657,,Better and Better Bakery and Café,,,5,bakery,2009,2013,directory_or_survey_business_id
+BLR:B304,BLR:L203,BLR,304,,N. Markus Fashions,,,8,clothing_store,1978,2013,directory_or_survey_business_id
+BLR:B757,BLR:L21,BLR,757,,Ottoman: Authentic Döner Gyros,,,1,restaurant,2012,2013,directory_or_survey_business_id
+BLR:B737,BLR:L79,BLR,737,,Sichuan Secret,,,1,restaurant,2012,2012,directory_or_survey_business_id
+BLR:B738,BLR:L113,BLR,738,,Korean Restaurant OurHouse,,,1,restaurant,2012,2012,directory_or_survey_business_id
+BLR:B680,BLR:L29,BLR,680,,Pho Ngon,,,1,restaurant,2010,2012,directory_or_survey_business_id
+BLR:B591,BLR:L176,BLR,591,,Royal Mandu Plus: Specialized in Kimbab and Dumpling,,,1,restaurant,2007,2012,directory_or_survey_business_id
+BLR:B13,BLR:L14,BLR,13,,Alpha Milk,,,7,convenience_store,1982,2012,directory_or_survey_business_id
+BLR:B248,BLR:L163,BLR,248,,Korea Bakery,,,2,cafe,1989,2012,directory_or_survey_business_id
+BLR:B549,BLR:L287,BLR,549,,Top Half,,,8,clothing_store,2005,2012,directory_or_survey_business_id
+BLR:B687,BLR:L59,BLR,687,,Abyssinia Bar & Restaurant,,,1,restaurant,2010,2012,directory_or_survey_business_id
+BLR:B656,BLR:L296,BLR,656,,The Rowers,,,16,bar,2009,2012,directory_or_survey_business_id
+BLR:B725,BLR:L86,BLR,725,,Rajput's Bistro,,,1,restaurant,1987,2012,directory_or_survey_business_id
+BLR:B209,BLR:L156,BLR,209,,Il Bun Ji: Korean and Japanese Restaurant,,,1,restaurant,1995,2012,directory_or_survey_business_id
+BLR:B253,BLR:L182,BLR,253,,Korean Book and Video Centre,,,10,bookshop,1987,2012,directory_or_survey_business_id
+BLR:B729,BLR:L93,BLR,729,,Ding Ho,,,1,restaurant,2011,2012,directory_or_survey_business_id
+BLR:B646,BLR:L189,BLR,646,,Sushi 101,,,1,restaurant,2009,2011,directory_or_survey_business_id
+BLR:B522,BLR:L61,BLR,522,,Thai Spring Roll,,,1,restaurant,2004,2011,directory_or_survey_business_id
+BLR:B423,BLR:L100,BLR,423,,Tim Hortons,,,4,fast_food,2001,2011,directory_or_survey_business_id
+BLR:B489,BLR:L5,BLR,489,,Laila,,,1,restaurant,2003,2011,directory_or_survey_business_id
+BLR:B618,BLR:L36,BLR,618,,Omega PC,,,19,internet_cafe,2008,2011,directory_or_survey_business_id
+BLR:B619,BLR:L113,BLR,619,,E. Wang Korean Japanese Restaurant,,,1,restaurant,2008,2011,directory_or_survey_business_id
+BLR:B411,BLR:L254,BLR,411,,The James Joyce,,,16,bar,1995,2011,directory_or_survey_business_id
+BLR:B50,BLR:L48,BLR,50,,Bloor Cinema,,,17,cinema,1985,2011,directory_or_survey_business_id
+BLR:B465,BLR:L212,BLR,465,,Wing Machine,,,4,fast_food,1999,2011,directory_or_survey_business_id
+BLR:B479,BLR:L225,BLR,479,,Royal Thai,,,1,restaurant,2001,2011,directory_or_survey_business_id
+BLR:B659,BLR:L128,BLR,659,,La Soft Tofu Stone Pot,,,1,restaurant,2009,2011,directory_or_survey_business_id
+BLR:B581,BLR:L112,BLR,581,,Soft To-Fu Soup Special Restaurant - Meong Dong Soon To-Fu,,,1,restaurant,2006,2011,directory_or_survey_business_id
+BLR:B666,BLR:L21,BLR,666,,The Grill Pit,,,1,restaurant,2009,2011,directory_or_survey_business_id
+BLR:B703,BLR:L82,BLR,703,,Hair 21 and Spa,,,12,hairdresser,2010,2011,directory_or_survey_business_id
+BLR:B641,BLR:L248,BLR,641,,Camto,,,1,restaurant,2008,2011,directory_or_survey_business_id
+BLR:B728,BLR:L154,BLR,728,,Masikoma Japanese and Korean Restaurant,,,1,restaurant,2011,2011,directory_or_survey_business_id
+BLR:B704,BLR:L87,BLR,704,,Born Jook,,,1,restaurant,2010,2011,directory_or_survey_business_id
+BLR:B485,BLR:L276,BLR,485,,Bubble Tease,,,2,cafe,2003,2010,directory_or_survey_business_id
+BLR:B644,BLR:L252,BLR,644,,Walk In Wok Out,,,1,restaurant,2009,2010,directory_or_survey_business_id
+BLR:B490,BLR:L244,BLR,490,,Yummy Bar-B-Q,,,4,fast_food,2003,2010,directory_or_survey_business_id
+BLR:B351,BLR:L79,BLR,351,,Rocco's The Plum Tomato Trattoria,,,1,restaurant,2002,2010,directory_or_survey_business_id
+BLR:B491,BLR:L34,BLR,491,,Céline (Hair and Spa),,,12,hairdresser,2003,2010,directory_or_survey_business_id
+BLR:B649,BLR:L131,BLR,649,,Cutlet House,,,1,restaurant,2009,2010,directory_or_survey_business_id
+BLR:B274,BLR:L53,BLR,274,,Lotte,,,8,clothing_store,1995,2010,directory_or_survey_business_id
+BLR:B631,BLR:L132,BLR,631,,Crystal Rolls,,,1,restaurant,2008,2010,directory_or_survey_business_id
+BLR:B306,BLR:L204,BLR,306,,Nataraj,,,1,restaurant,1992,2010,directory_or_survey_business_id
+BLR:B575,BLR:L77,BLR,575,,J.time,,,1,restaurant,2006,2010,directory_or_survey_business_id
+BLR:B7,BLR:L7,BLR,7,,Alex Cuts,,,12,hairdresser,1999,2010,directory_or_survey_business_id
+BLR:B556,BLR:L127,BLR,556,,Chippy's,,,4,fast_food,2005,2010,directory_or_survey_business_id
+BLR:B27,BLR:L26,BLR,27,,Annex Submarine,,,4,fast_food,1987,2010,directory_or_survey_business_id
+BLR:B640,BLR:L121,BLR,640,,Soonderella,,,1,restaurant,2008,2010,directory_or_survey_business_id
+BLR:B295,BLR:L200,BLR,295,,Moda,,,8,clothing_store,1997,2010,directory_or_survey_business_id
+BLR:B223,BLR:L154,BLR,223,,Jin Mirak Korean and Japanese Restaurant,,,1,restaurant,2000,2010,directory_or_survey_business_id
+BLR:B669,BLR:L93,BLR,669,,Mul Rae Bang-A,,,1,restaurant,2009,2010,directory_or_survey_business_id
+BLR:B643,BLR:L125,BLR,643,,Bagel World,,,1,restaurant,2009,2009,directory_or_survey_business_id
+BLR:B586,BLR:L129,BLR,586,,Clik Klak,,,8,clothing_store,2007,2009,directory_or_survey_business_id
+BLR:B645,BLR:L111,BLR,645,,T Café,,,2,cafe,2009,2009,directory_or_survey_business_id
+BLR:B420,BLR:L256,BLR,420,,The Tap Bar and Grill,,,16,bar,1989,2009,directory_or_survey_business_id
+BLR:B74,BLR:L67,BLR,74,,Burger King,,,4,fast_food,2000,2009,directory_or_survey_business_id
+BLR:B69,BLR:L12,BLR,69,,Boli's Spanish Books,,,10,bookshop,1997,2009,directory_or_survey_business_id
+BLR:B63,BLR:L60,BLR,63,,Bloor Sweet Café,,,2,cafe,1989,2009,directory_or_survey_business_id
+BLR:B501,BLR:L178,BLR,501,,[Korean for 'Ko Ryo'] Korean Fastfood Restaurant,,,1,restaurant,2003,2009,directory_or_survey_business_id
+BLR:B625,BLR:L1,BLR,625,,Song Cook's Corean Chilli,,,1,restaurant,2008,2009,directory_or_survey_business_id
+BLR:B573,BLR:L20,BLR,573,,Venus Lingerie House,,,8,clothing_store,2006,2009,directory_or_survey_business_id
+BLR:B630,BLR:L59,BLR,630,,No Neul-Mok: Home Style Korean Restaurant,,,1,restaurant,2008,2009,directory_or_survey_business_id
+BLR:B653,BLR:L38,BLR,653,,Wing Shop 366: Burgers and Juices,,,4,fast_food,2009,2009,directory_or_survey_business_id
+BLR:B287,BLR:L197,BLR,287,,Mel's Montreal Delicatessan,,,1,restaurant,1998,2009,directory_or_survey_business_id
+BLR:B605,BLR:L122,BLR,605,,E-Sushi,,,1,restaurant,2007,2009,directory_or_survey_business_id
+BLR:B56,BLR:L54,BLR,56,,Bloor Laundromat,,,13,laundry,1982,2009,directory_or_survey_business_id
+BLR:B663,BLR:L118,BLR,663,,Hannah BBQ,,,1,restaurant,2009,2009,directory_or_survey_business_id
+BLR:B364,BLR:L232,BLR,364,,Sejong Restaurant,,,1,restaurant,1994,2009,directory_or_survey_business_id
+BLR:B317,BLR:L51,BLR,317,,Ora Ora,,,8,clothing_store,2002,2009,directory_or_survey_business_id
+BLR:B97,BLR:L87,BLR,97,,Chrisa Coffee,,,2,cafe,1994,2009,directory_or_survey_business_id
+BLR:B482,BLR:L116,BLR,482,,The Beauty Supply Outlet,,,12,hairdresser,2003,2008,directory_or_survey_business_id
+BLR:B124,BLR:L109,BLR,124,,Dominion,,,6,supermarket,1956,2008,directory_or_survey_business_id
+BLR:B417,BLR:L252,BLR,417,,The Pita Pit,,,4,fast_food,2000,2008,directory_or_survey_business_id
+BLR:B126,BLR:L111,BLR,126,,Dooney's,,,2,cafe,1982,2008,directory_or_survey_business_id
+BLR:B623,BLR:L131,BLR,623,,Inoodle,,,1,restaurant,2008,2008,directory_or_survey_business_id
+BLR:B627,BLR:L208,BLR,627,,Village Coffee Shop,,,2,cafe,2008,2008,directory_or_survey_business_id
+BLR:B596,BLR:L57,BLR,596,,"Cluck, Grunt and Low",,,1,restaurant,2007,2008,directory_or_survey_business_id
+BLR:B638,BLR:L128,BLR,638,,Go Re Deung: Korean Restaurant,,,1,restaurant,2008,2008,directory_or_survey_business_id
+BLR:B52,BLR:L50,BLR,52,,Bloor Discount Food and Variety(?) [no name on store],,,7,convenience_store,1974,2008,directory_or_survey_business_id
+BLR:B610,BLR:L86,BLR,610,,The Taste of Magic - Bukyung - Korean Style Chinese Food,,,1,restaurant,2007,2008,directory_or_survey_business_id
+BLR:B536,BLR:L118,BLR,536,,Oh Nara Restaurant,,,1,restaurant,2004,2008,directory_or_survey_business_id
+BLR:B566,BLR:L211,BLR,566,,Woori Food Ltd.,,,6,supermarket,2007,2008,directory_or_survey_business_id
+BLR:B642,BLR:L93,BLR,642,,Bong Ju Roo China,,,1,restaurant,2008,2008,directory_or_survey_business_id
+BLR:B429,BLR:L258,BLR,429,,Toronto Christian Book and Gift Centre,,,10,bookshop,1979,2008,directory_or_survey_business_id
+BLR:B568,BLR:L294,BLR,568,,[No name],,,8,clothing_store,2005,2007,directory_or_survey_business_id
+BLR:B267,BLR:L189,BLR,267,,Las Iguanas,,,1,restaurant,1995,2007,directory_or_survey_business_id
+BLR:B293,BLR:L160,BLR,293,,Mini Internet Mart,,,19,internet_cafe,2002,2007,directory_or_survey_business_id
+BLR:B523,BLR:L36,BLR,523,,Double Clik,,,19,internet_cafe,2004,2007,directory_or_survey_business_id
+BLR:B588,BLR:L113,BLR,588,,Pho Ever - Korean/Vietnamese Restaurant,,,1,restaurant,2007,2007,directory_or_survey_business_id
+BLR:B524,BLR:L183,BLR,524,,No=i,,,16,bar,2004,2007,directory_or_survey_business_id
+BLR:B195,BLR:L131,BLR,195,,Happy House,,,1,restaurant,2000,2007,directory_or_survey_business_id
+BLR:B594,BLR:L1,BLR,594,,Slice of Italia,,,1,restaurant,2007,2007,directory_or_survey_business_id
+BLR:B547,BLR:L4,BLR,547,,Mittomi,,,16,bar,2005,2007,directory_or_survey_business_id
+BLR:B316,BLR:L208,BLR,316,,Opera Coffee,,,2,cafe,2002,2007,directory_or_survey_business_id
+BLR:B583,BLR:L59,BLR,583,,Fusion Taste of Korea/Fusion po-jiang-ma-cha [in Korean],,,1,restaurant,2006,2007,directory_or_survey_business_id
+BLR:B598,BLR:L132,BLR,598,,Asia Republik,,,1,restaurant,2007,2007,directory_or_survey_business_id
+BLR:B61,BLR:L58,BLR,61,,Bloor Supersave,,,6,supermarket,1978,2007,directory_or_survey_business_id
+BLR:B601,BLR:L273,BLR,601,,Red House - Dim Sum Restaurant,,,1,restaurant,2007,2007,directory_or_survey_business_id
+BLR:B578,BLR:L138,BLR,578,,Simple Fusion Wear,,,8,clothing_store,2006,2007,directory_or_survey_business_id
+BLR:B607,BLR:L128,BLR,607,,BBQ Korean Restaurant,,,1,restaurant,2007,2007,directory_or_survey_business_id
+BLR:B609,BLR:L31,BLR,609,,Boutique,,,8,clothing_store,2007,2007,directory_or_survey_business_id
+BLR:B21,BLR:L21,BLR,21,,Angel's Fast Food,,,2,cafe,1992,2007,directory_or_survey_business_id
+BLR:B612,BLR:L121,BLR,612,,Yogi,,,1,restaurant,2007,2007,directory_or_survey_business_id
+BLR:B615,BLR:L93,BLR,615,,Corean Chilli,,,1,restaurant,2007,2007,directory_or_survey_business_id
+BLR:B229,BLR:L125,BLR,229,,JoyNet,,,19,internet_cafe,2002,2006,directory_or_survey_business_id
+BLR:B407,BLR:L126,BLR,407,,The Eternal Moment,,,10,bookshop,1997,2006,directory_or_survey_business_id
+BLR:B492,BLR:L113,BLR,492,,Double Happiness Restaurant,,,1,restaurant,2003,2006,directory_or_survey_business_id
+BLR:B572,BLR:L176,BLR,572,,Plus - Korean Popular Food,,,1,restaurant,2006,2006,directory_or_survey_business_id
+BLR:B502,BLR:L279,BLR,502,,Mindulay,,,8,clothing_store,2003,2006,directory_or_survey_business_id
+BLR:B574,BLR:L57,BLR,574,,Hotspot,,,1,restaurant,2006,2006,directory_or_survey_business_id
+BLR:B181,BLR:L132,BLR,181,,Goldfish,,,1,restaurant,1999,2006,directory_or_survey_business_id
+BLR:B454,BLR:L265,BLR,454,,Via Oliveto,,,1,restaurant,1989,2006,directory_or_survey_business_id
+BLR:B471,BLR:L273,BLR,471,,Zizi Trattoria,,,1,restaurant,1995,2006,directory_or_survey_business_id
+BLR:B560,BLR:L140,BLR,560,,Skylark Outlet,,,8,clothing_store,2005,2006,directory_or_survey_business_id
+BLR:B105,BLR:L95,BLR,105,,Coffee Time,,,2,cafe,1994,2006,directory_or_survey_business_id
+BLR:B580,BLR:L128,BLR,580,,Korean Restaurant Sin Sun,,,1,restaurant,2006,2006,directory_or_survey_business_id
+BLR:B344,BLR:L121,BLR,344,,Mr. 7 (Beer and Soju Bar),,,16,bar,2000,2006,directory_or_survey_business_id
+BLR:B230,BLR:L168,BLR,230,,K -- a hair salon,,,12,hairdresser,1999,2006,directory_or_survey_business_id
+BLR:B403,BLR:L251,BLR,403,,Terra,,,8,clothing_store,1987,2006,directory_or_survey_business_id
+BLR:B582,BLR:L93,BLR,582,,Shin Chon Hong Cho BBQ Chicken,,,1,restaurant,2006,2006,directory_or_survey_business_id
+BLR:B164,BLR:L98,BLR,164,,Fresh by Juice for Life,,,1,restaurant,1996,2005,directory_or_survey_business_id
+BLR:B487,BLR:L106,BLR,487,,Blur on Bloor,,,2,cafe,2003,2005,directory_or_survey_business_id
+BLR:B526,BLR:L1,BLR,526,,Vivien Lingerie House,,,8,clothing_store,2004,2005,directory_or_survey_business_id
+BLR:B514,BLR:L59,BLR,514,,Wol nam guk su [Korean only] (= South Vietnamese Noodle),,,1,restaurant,2003,2005,directory_or_survey_business_id
+BLR:B391,BLR:L77,BLR,391,,Sushi Time,,,1,restaurant,1999,2005,directory_or_survey_business_id
+BLR:B433,BLR:L157,BLR,433,,Tre-Fontane,,,1,restaurant,1999,2005,directory_or_survey_business_id
+BLR:B557,BLR:L166,BLR,557,,JD's Grill House,,,1,restaurant,2005,2005,directory_or_survey_business_id
+BLR:B434,BLR:L138,BLR,434,,[No name],,,8,clothing_store,2002,2005,directory_or_survey_business_id
+BLR:B558,BLR:L122,BLR,558,,Takomi Sushi,,,1,restaurant,2005,2005,directory_or_survey_business_id
+BLR:B534,BLR:L128,BLR,534,,Korean Restaurant Mat de Mat,,,1,restaurant,2004,2005,directory_or_survey_business_id
+BLR:B300,BLR:L112,BLR,300,,Moya Japanese Restaurant,,,1,restaurant,2000,2005,directory_or_survey_business_id
+BLR:B310,BLR:L151,BLR,310,,Nexus Web Café,,,2,cafe,2002,2005,directory_or_survey_business_id
+BLR:B509,BLR:L86,BLR,509,,Chang Chong Grandmother Restaurant,,,1,restaurant,2003,2005,directory_or_survey_business_id
+BLR:B46,BLR:L44,BLR,46,,Bishop,,,8,clothing_store,2002,2005,directory_or_survey_business_id
+BLR:B178,BLR:L119,BLR,178,,Gloria Fashion and Gifts,,,8,clothing_store,1994,2005,directory_or_survey_business_id
+BLR:B445,BLR:L165,BLR,445,,Uni Kim Walnut Cake,,,2,cafe,1999,2005,directory_or_survey_business_id
+BLR:B399,BLR:L248,BLR,399,,Tasty Restaurant,,,2,cafe,1971,2005,directory_or_survey_business_id
+BLR:B539,BLR:L93,BLR,539,,Xue Yue Shan Korean Restaurant,,,1,restaurant,2004,2005,directory_or_survey_business_id
+BLR:B520,BLR:L224,BLR,520,,350 degrees Fahrenheit,,,1,restaurant,2004,2004,directory_or_survey_business_id
+BLR:B488,BLR:L89,BLR,488,,Memo Pizza,,,4,fast_food,2003,2004,directory_or_survey_business_id
+BLR:B401,BLR:L249,BLR,401,,TD Canada Trust,,,11,bank,2002,2004,directory_or_survey_business_id
+BLR:B525,BLR:L60,BLR,525,,Jardin,,,2,cafe,2004,2004,directory_or_survey_business_id
+BLR:B254,BLR:L107,BLR,254,,Korean Central Market,,,6,supermarket,1996,2004,directory_or_survey_business_id
+BLR:B473,BLR:L4,BLR,473,,0.1 café: Coffee Shop--Bubble Tea,,,3,bubble_tea,2002,2004,directory_or_survey_business_id
+BLR:B369,BLR:L57,BLR,369,,Shakespeare's Café,,,2,cafe,1999,2004,directory_or_survey_business_id
+BLR:B530,BLR:L246,BLR,530,,Samraat Indian Cuisine,,,1,restaurant,2004,2004,directory_or_survey_business_id
+BLR:B533,BLR:L166,BLR,533,,Albany Bar and Grill,,,1,restaurant,2004,2004,directory_or_survey_business_id
+BLR:B140,BLR:L122,BLR,140,,Elixir,,,1,restaurant,2001,2004,directory_or_survey_business_id
+BLR:B311,BLR:L140,BLR,311,,[Clothes store],,,8,clothing_store,1999,2004,directory_or_survey_business_id
+BLR:B285,BLR:L814,BLR,285,,McDonald's,,,4,fast_food,1979,2004,directory_or_survey_business_id
+BLR:B486,BLR:L278,BLR,486,,Gateway Newstands,,,7,convenience_store,2003,2003,directory_or_survey_business_id
+BLR:B352,BLR:L224,BLR,352,,Rouge,,,1,restaurant,2002,2003,directory_or_survey_business_id
+BLR:B301,BLR:L61,BLR,301,,Mr. Sub,,,4,fast_food,2002,2003,directory_or_survey_business_id
+BLR:B511,BLR:L183,BLR,511,,Suljip Tokyo [Korean only] (=Tokyo Pub),,,16,bar,2003,2003,directory_or_survey_business_id
+BLR:B496,BLR:L60,BLR,496,,Café Azit,,,2,cafe,2003,2003,directory_or_survey_business_id
+BLR:B500,BLR:L108,BLR,500,,Internet Fusion,,,19,internet_cafe,2003,2003,directory_or_survey_business_id
+BLR:B80,BLR:L38,BLR,80,,California Dry Cleaners Coin Laundry,,,13,laundry,2002,2003,directory_or_survey_business_id
+BLR:B397,BLR:L246,BLR,397,,Taste of India,,,1,restaurant,2002,2003,directory_or_survey_business_id
+BLR:B12,BLR:L13,BLR,12,,Allure,,,8,clothing_store,1999,2003,directory_or_survey_business_id
+BLR:B148,BLR:L127,BLR,148,,Factor's Pharmacy,,,9,pharmacy,1959,2003,directory_or_survey_business_id
+BLR:B504,BLR:L166,BLR,504,,J. J. Albany Fine Food,,,1,restaurant,2003,2003,directory_or_survey_business_id
+BLR:B505,BLR:L3,BLR,505,,Authentic Classic Lingerie Outlet,,,8,clothing_store,2003,2003,directory_or_survey_business_id
+BLR:B186,BLR:L118,BLR,186,,Green Restaurant,,,1,restaurant,1998,2003,directory_or_survey_business_id
+BLR:B430,BLR:L259,BLR,430,,Toronto Comtang,,,1,restaurant,1995,2003,directory_or_survey_business_id
+BLR:B103,BLR:L93,BLR,103,,Coco's Restaurant,,,1,restaurant,2001,2003,directory_or_survey_business_id
+BLR:B309,BLR:L206,BLR,309,,Nexus Cyber Café,,,2,cafe,2001,2002,directory_or_survey_business_id
+BLR:B371,BLR:L106,BLR,371,,Siam Thai Garden,,,1,restaurant,2000,2002,directory_or_survey_business_id
+BLR:B130,BLR:L89,BLR,130,,Durango Cocktail Bar,,,16,bar,2000,2002,directory_or_survey_business_id
+BLR:B5,BLR:L5,BLR,5,,Aida's,,,1,restaurant,1989,2002,directory_or_survey_business_id
+BLR:B395,BLR:L244,BLR,395,,Taco Bell,,,4,fast_food,1995,2002,directory_or_survey_business_id
+BLR:B224,BLR:L34,BLR,224,,Jina Hair Form,,,12,hairdresser,2002,2002,directory_or_survey_business_id
+BLR:B128,BLR:L113,BLR,128,,Double Happiness Restaurant,,,1,restaurant,1994,2002,directory_or_survey_business_id
+BLR:B259,BLR:L183,BLR,259,,Korean restaurant/club: Yeusai 'member only',,,1,restaurant,2001,2002,directory_or_survey_business_id
+BLR:B497,BLR:L176,BLR,497,,Silver Town Fashion Store,,,8,clothing_store,2000,2002,directory_or_survey_business_id
+BLR:B123,BLR:L108,BLR,123,,Digital Fusion,,,19,internet_cafe,2001,2002,directory_or_survey_business_id
+BLR:B73,BLR:L68,BLR,73,,Buk Chang Dong Soon To Fu Korean Restaurant,,,1,restaurant,2002,2002,directory_or_survey_business_id
+BLR:B191,BLR:L59,BLR,191,,Haksa Joojum Korean Restaurant,,,1,restaurant,1997,2002,directory_or_survey_business_id
+BLR:B85,BLR:L75,BLR,85,,C.C.I.,,,8,clothing_store,1997,2002,directory_or_survey_business_id
+BLR:B115,BLR:L102,BLR,115,,Curiosity,,,1,restaurant,2001,2002,directory_or_survey_business_id
+BLR:B225,BLR:L166,BLR,225,,J.J. Muggs,,,1,restaurant,1989,2002,directory_or_survey_business_id
+BLR:B84,BLR:L74,BLR,84,,Casa Tropical,,,2,cafe,2002,2002,directory_or_survey_business_id
+BLR:B96,BLR:L86,BLR,96,,Chinese Restaurant,,,1,restaurant,1996,2002,directory_or_survey_business_id
+BLR:B292,BLR:L116,BLR,292,,Min-A-Mart,,,7,convenience_store,2000,2001,directory_or_survey_business_id
+BLR:B143,BLR:L125,BLR,143,,Ends,,,8,clothing_store,1996,2001,directory_or_survey_business_id
+BLR:B400,BLR:L249,BLR,400,,TD Bank,,,11,bank,1950,2001,directory_or_survey_business_id
+BLR:B418,BLR:L79,BLR,418,,The Purple Whale,,,16,bar,2001,2001,directory_or_survey_business_id
+BLR:B291,BLR:L70,BLR,291,,Milbat Café,,,16,bar,1997,2001,directory_or_survey_business_id
+BLR:B314,BLR:L195,BLR,314,,Ollo,,,8,clothing_store,1998,2001,directory_or_survey_business_id
+BLR:B513,BLR:L68,BLR,513,,Hodori Korean Buffet Restaurant,,,1,restaurant,1992,2001,directory_or_survey_business_id
+BLR:B100,BLR:L90,BLR,100,,CIBC,,,11,bank,1967,2001,directory_or_survey_business_id
+BLR:B106,BLR:L38,BLR,106,,Coin Laundry,,,13,laundry,2001,2001,directory_or_survey_business_id
+BLR:B419,BLR:L246,BLR,419,,The Rajput/Felafel Plus,,,1,restaurant,1992,2001,directory_or_survey_business_id
+BLR:B60,BLR:L16,BLR,60,,Bloor Street Eatery and Bar,,,16,bar,2001,2001,directory_or_survey_business_id
+BLR:B467,BLR:L3,BLR,467,,World of Bras,,,8,clothing_store,2000,2001,directory_or_survey_business_id
+BLR:B81,BLR:L71,BLR,81,,Canada Trust,,,11,bank,1979,2001,directory_or_survey_business_id
+BLR:B462,BLR:L250,BLR,462,,Web St@tion,,,2,cafe,2000,2001,directory_or_survey_business_id
+BLR:B437,BLR:L74,BLR,437,,Tropical Corner,,,2,cafe,1995,2001,directory_or_survey_business_id
+BLR:B212,BLR:L44,BLR,212,,In Seong,,,8,clothing_store,1994,2001,directory_or_survey_business_id
+BLR:B134,BLR:L117,BLR,134,,E-ga Korean and Japanese Restaurant,,,1,restaurant,2001,2001,directory_or_survey_business_id
+BLR:B463,BLR:L173,BLR,463,,What's Up Fashion,,,8,clothing_store,2001,2001,directory_or_survey_business_id
+BLR:B138,BLR:L120,BLR,138,,El-Basha Restaurant,,,1,restaurant,1985,2000,directory_or_survey_business_id
+BLR:B409,BLR:L61,BLR,409,,The Friendly Greek,,,1,restaurant,2000,2000,directory_or_survey_business_id
+BLR:B303,BLR:L100,BLR,303,,Mumbo Jumbo,,,16,bar,1999,2000,directory_or_survey_business_id
+BLR:B421,BLR:L79,BLR,421,,The Village Fish Market,,,1,restaurant,2000,2000,directory_or_survey_business_id
+BLR:B260,BLR:L183,BLR,260,,Korean Restaurant (no name in English),,,1,restaurant,2000,2000,directory_or_survey_business_id
+BLR:B4,BLR:L4,BLR,4,,Ahssibang Fashions and Gifts,,,8,clothing_store,1999,2000,directory_or_survey_business_id
+BLR:B40,BLR:L38,BLR,40,,Bangkok Express,,,1,restaurant,1997,2000,directory_or_survey_business_id
+BLR:B353,BLR:L225,BLR,353,,Royal Thai Garden,,,1,restaurant,1995,2000,directory_or_survey_business_id
+BLR:B23,BLR:L16,BLR,23,,Annex Donuts & Sweets,,,2,cafe,1998,2000,directory_or_survey_business_id
+BLR:B235,BLR:L137,BLR,235,,Kenney Traders Inc.,,,8,clothing_store,1998,2000,directory_or_survey_business_id
+BLR:B149,BLR:L51,BLR,149,,Fashion Accessory,,,8,clothing_store,2000,2000,directory_or_survey_business_id
+BLR:B192,BLR:L117,BLR,192,,Hana Korean Restaurant,,,1,restaurant,2000,2000,directory_or_survey_business_id
+BLR:B238,BLR:L173,BLR,238,,Kidsco,,,8,clothing_store,1995,2000,directory_or_survey_business_id
+BLR:B183,BLR:L93,BLR,183,,Grapes Eatery,,,2,cafe,2000,2000,directory_or_survey_business_id
+BLR:B160,BLR:L116,BLR,160,,Food Plus Convenience,,,7,convenience_store,1997,1999,directory_or_survey_business_id
+BLR:B270,BLR:L191,BLR,270,,L'Europe Dining Room and Tavern,,,1,restaurant,1950,1999,directory_or_survey_business_id
+BLR:B408,BLR:L252,BLR,408,,The Extreme Pita,,,4,fast_food,1999,1999,directory_or_survey_business_id
+BLR:B476,BLR:L61,BLR,476,,525 West,,,16,bar,1996,1999,directory_or_survey_business_id
+BLR:B120,BLR:L106,BLR,120,,Dang de Lion,,,1,restaurant,1997,1999,directory_or_survey_business_id
+BLR:B378,BLR:L89,BLR,378,,Sports Page,,,16,bar,1999,1999,directory_or_survey_business_id
+BLR:B333,BLR:L67,BLR,333,,Pozzo,,,4,fast_food,1998,1999,directory_or_survey_business_id
+BLR:B268,BLR:L183,BLR,268,,Le Kashmir,,,1,restaurant,1982,1999,directory_or_survey_business_id
+BLR:B460,BLR:L187,BLR,460,,Walmer Hairwaves/Anes Lee Hair Deco,,,12,hairdresser,1998,1999,directory_or_survey_business_id
+BLR:B286,BLR:L131,BLR,286,,Mei Japanese Restaurant,,,1,restaurant,1999,1999,directory_or_survey_business_id
+BLR:B242,BLR:L176,BLR,242,,Kiwi Fashion,,,8,clothing_store,1989,1999,directory_or_survey_business_id
+BLR:B104,BLR:L94,BLR,104,,Coffee Plus,,,2,cafe,1995,1999,directory_or_survey_business_id
+BLR:B405,BLR:L80,BLR,405,,The Caribbean Kitchen,,,1,restaurant,1995,1999,directory_or_survey_business_id
+BLR:B142,BLR:L124,BLR,142,,Emke Restaurant,,,1,restaurant,1992,1999,directory_or_survey_business_id
+BLR:B442,BLR:L162,BLR,442,,Uncle George's #2 Family Restaurant,,,1,restaurant,1998,1999,directory_or_survey_business_id
+BLR:B174,BLR:L84,BLR,174,,Giant Booksale,,,10,bookshop,1999,1999,directory_or_survey_business_id
+BLR:B47,BLR:L45,BLR,47,,Biway,,,8,clothing_store,1996,1999,directory_or_survey_business_id
+BLR:B325,BLR:L112,BLR,325,,Pearl Japanese Resaurant/Sushi Bar,,,1,restaurant,1998,1999,directory_or_survey_business_id
+BLR:B139,BLR:L121,BLR,139,,El‚phant Korean Restaurant,,,1,restaurant,1999,1999,directory_or_survey_business_id
+BLR:B365,BLR:L117,BLR,365,,Seoul Gak-Du-Ki,,,1,restaurant,1998,1999,directory_or_survey_business_id
+BLR:B205,BLR:L154,BLR,205,,Hyang Chon Korean Hut Restaurant,,,1,restaurant,1997,1999,directory_or_survey_business_id
+BLR:B264,BLR:L186,BLR,264,,Korona Restaurant,,,1,restaurant,1973,1998,directory_or_survey_business_id
+BLR:B113,BLR:L100,BLR,113,,Croft St. Bar,,,16,bar,1998,1998,directory_or_survey_business_id
+BLR:B379,BLR:L89,BLR,379,,Sri Devi,,,1,restaurant,1997,1998,directory_or_survey_business_id
+BLR:B88,BLR:L79,BLR,88,,Cello's Restaurant,,,2,cafe,1995,1998,directory_or_survey_business_id
+BLR:B37,BLR:L36,BLR,37,,Aycan Tailors,,,8,clothing_store,1978,1998,directory_or_survey_business_id
+BLR:B283,BLR:L131,BLR,283,,Mat Bae Ki Korean Restaurant,,,1,restaurant,1997,1998,directory_or_survey_business_id
+BLR:B350,BLR:L124,BLR,350,,Riviera Restaurant Tavern,,,1,restaurant,1960,1998,directory_or_survey_business_id
+BLR:B194,BLR:L146,BLR,194,,Hanaza Restaurant,,,1,restaurant,1992,1998,directory_or_survey_business_id
+BLR:B59,BLR:L57,BLR,59,,Bloor Street Café,,,2,cafe,1997,1998,directory_or_survey_business_id
+BLR:B87,BLR:L77,BLR,87,,Cedar's,,,1,restaurant,1994,1998,directory_or_survey_business_id
+BLR:B477,BLR:L13,BLR,477,,66 Degrees,,,8,clothing_store,1996,1998,directory_or_survey_business_id
+BLR:B173,BLR:L140,BLR,173,,Giant Book Sale,,,10,bookshop,1989,1998,directory_or_survey_business_id
+BLR:B382,BLR:L114,BLR,382,,Street Scene,,,8,clothing_store,1997,1998,directory_or_survey_business_id
+BLR:B189,BLR:L121,BLR,189,,Gwi-Bin Korean Restaurant,,,1,restaurant,1997,1998,directory_or_survey_business_id
+BLR:B343,BLR:L93,BLR,343,,Renaissance Sports Café and Restaurant,,,2,cafe,1997,1998,directory_or_survey_business_id
+BLR:B266,BLR:L188,BLR,266,,La Cumparista,,,1,restaurant,1994,1997,directory_or_survey_business_id
+BLR:B422,BLR:L100,BLR,422,,Threshold Cyber Café,,,2,cafe,1997,1997,directory_or_survey_business_id
+BLR:B78,BLR:L67,BLR,78,,Café Orgasmo,,,2,cafe,1997,1997,directory_or_survey_business_id
+BLR:B459,BLR:L187,BLR,459,,Walmer Hairwaves,,,12,hairdresser,1985,1997,directory_or_survey_business_id
+BLR:B280,BLR:L195,BLR,280,,Mamos,,,8,clothing_store,1994,1997,directory_or_survey_business_id
+BLR:B218,BLR:L162,BLR,218,,Ionian,,,1,restaurant,1994,1997,directory_or_survey_business_id
+BLR:B161,BLR:L132,BLR,161,,Forkchops,,,1,restaurant,1995,1997,directory_or_survey_business_id
+BLR:B298,BLR:L130,BLR,298,,Moonstar,,,8,clothing_store,1995,1997,directory_or_survey_business_id
+BLR:B319,BLR:L10,BLR,319,,P. A. M.'s Coffee and Tea Co.,,,2,cafe,1996,1997,directory_or_survey_business_id
+BLR:B297,BLR:L72,BLR,297,,Moon Indigo,,,8,clothing_store,1996,1997,directory_or_survey_business_id
+BLR:B210,BLR:L157,BLR,210,,Il Fornello,,,1,restaurant,1987,1997,directory_or_survey_business_id
+BLR:B414,BLR:L138,BLR,414,,The Men Shop,,,8,clothing_store,1995,1997,directory_or_survey_business_id
+BLR:B322,BLR:L212,BLR,322,,Panzerotto Pizza 2 for 1,,,4,fast_food,1996,1997,directory_or_survey_business_id
+BLR:B39,BLR:L16,BLR,39,,Baker's Dozen Donuts,,,2,cafe,1997,1997,directory_or_survey_business_id
+BLR:B168,BLR:L137,BLR,168,,Gallery Mink. Mutton,,,8,clothing_store,1996,1997,directory_or_survey_business_id
+BLR:B294,BLR:L112,BLR,294,,Miracle Restaurant,,,1,restaurant,1997,1997,directory_or_survey_business_id
+BLR:B332,BLR:L118,BLR,332,,Poong Nyun Restaurant,,,1,restaurant,1996,1997,directory_or_survey_business_id
+BLR:B340,BLR:L150,BLR,340,,Rainbow Walnut Cake,,,2,cafe,1992,1997,directory_or_survey_business_id
+BLR:B358,BLR:L117,BLR,358,,Satay Satay,,,1,restaurant,1985,1997,directory_or_survey_business_id
+BLR:B132,BLR:L116,BLR,132,,Easy Pick Variety,,,7,convenience_store,1994,1996,directory_or_survey_business_id
+BLR:B348,BLR:L222,BLR,348,,Rio Bravo,,,1,restaurant,1994,1996,directory_or_survey_business_id
+BLR:B159,BLR:L89,BLR,159,,Food Palace,,,1,restaurant,1996,1996,directory_or_survey_business_id
+BLR:B71,BLR:L67,BLR,71,,Bookstore (no name),,,10,bookshop,1996,1996,directory_or_survey_business_id
+BLR:B415,BLR:L159,BLR,415,,The Moghul,,,1,restaurant,1970,1996,directory_or_survey_business_id
+BLR:B79,BLR:L70,BLR,79,,Café 55,,,16,bar,1994,1996,directory_or_survey_business_id
+BLR:B158,BLR:L131,BLR,158,,Fonda Columbiana Restaurant,,,1,restaurant,1987,1996,directory_or_survey_business_id
+BLR:B345,BLR:L179,BLR,345,,Richard Han Boutique,,,8,clothing_store,1995,1996,directory_or_survey_business_id
+BLR:B290,BLR:L20,BLR,290,,Midtown 2hr Cleaners,,,13,laundry,1958,1996,directory_or_survey_business_id
+BLR:B478,BLR:L59,BLR,478,,Korean Restaurant (no name in English),,,1,restaurant,1996,1996,directory_or_survey_business_id
+BLR:B406,BLR:L57,BLR,406,,The Donut Shoppe,,,2,cafe,1995,1996,directory_or_survey_business_id
+BLR:B404,BLR:L38,BLR,404,,The Annex Diner,,,2,cafe,1985,1996,directory_or_survey_business_id
+BLR:B456,BLR:L75,BLR,456,,Village Belle Boutique,,,8,clothing_store,1969,1996,directory_or_survey_business_id
+BLR:B330,BLR:L197,BLR,330,,Pizzédélic,,,4,fast_food,1996,1996,directory_or_survey_business_id
+BLR:B472,BLR:L122,BLR,472,,Zoya,,,1,restaurant,1995,1996,directory_or_survey_business_id
+BLR:B231,BLR:L16,BLR,231,,Kali's Donuts,,,2,cafe,1985,1996,directory_or_survey_business_id
+BLR:B203,BLR:L114,BLR,203,,Hot Newz,,,8,clothing_store,1992,1996,directory_or_survey_business_id
+BLR:B169,BLR:L103,BLR,169,,Gartrade Enterprise,,,8,clothing_store,1996,1996,directory_or_survey_business_id
+BLR:B127,BLR:L112,BLR,127,,Doori Doori Corner,,,1,restaurant,1996,1996,directory_or_survey_business_id
+BLR:B480,BLR:L141,BLR,480,,[Clothes store],,,8,clothing_store,1996,1996,directory_or_survey_business_id
+BLR:B258,BLR:L121,BLR,258,,Korean Restaurant,,,1,restaurant,1996,1996,directory_or_survey_business_id
+BLR:B481,BLR:L200,BLR,481,,[Clothes store],,,8,clothing_store,1996,1996,directory_or_survey_business_id
+BLR:B247,BLR:L154,BLR,247,,Korea and Chinese Restaurant,,,1,restaurant,1995,1996,directory_or_survey_business_id
+BLR:B144,BLR:L126,BLR,144,,Ends Shmatas,,,8,clothing_store,1995,1995,directory_or_survey_business_id
+BLR:B110,BLR:L98,BLR,110,,Continental Restaurant,,,1,restaurant,1959,1995,directory_or_survey_business_id
+BLR:B64,BLR:L61,BLR,64,,Blueberry Hill,,,1,restaurant,1985,1995,directory_or_survey_business_id
+BLR:B271,BLR:L106,BLR,271,,Lion Pub and Pizzeria,,,16,bar,1995,1995,directory_or_survey_business_id
+BLR:B99,BLR:L89,BLR,99,,Ciao,,,1,restaurant,1985,1995,directory_or_survey_business_id
+BLR:B436,BLR:L262,BLR,436,,Trio,,,16,bar,1995,1995,directory_or_survey_business_id
+BLR:B335,BLR:L81,BLR,335,,Price and Quality Clothiers,,,8,clothing_store,1995,1995,directory_or_survey_business_id
+BLR:B187,BLR:L145,BLR,187,,Gulliver's Travel Book Shop,,,10,bookshop,1981,1995,directory_or_survey_business_id
+BLR:B341,BLR:L221,BLR,341,,Rasa Ria Restaurant,,,1,restaurant,1985,1995,directory_or_survey_business_id
+BLR:B245,BLR:L104,BLR,245,,Kobawoo Bakery and Coffee,,,2,cafe,1995,1995,directory_or_survey_business_id
+BLR:B122,BLR:L107,BLR,122,,Di Maria Family Food Fair,,,6,supermarket,1989,1995,directory_or_survey_business_id
+BLR:B147,BLR:L4,BLR,147,,Ethiopian Palace,,,1,restaurant,1992,1995,directory_or_survey_business_id
+BLR:B125,BLR:L110,BLR,125,,Dona Variety,,,7,convenience_store,1992,1995,directory_or_survey_business_id
+BLR:B62,BLR:L59,BLR,62,,Bloor Sushi and Sashimi,,,1,restaurant,1995,1995,directory_or_survey_business_id
+BLR:B10,BLR:L10,BLR,10,,Alley Katz Café,,,2,cafe,1994,1995,directory_or_survey_business_id
+BLR:B277,BLR:L13,BLR,277,,Madison Furs,,,8,clothing_store,1950,1995,directory_or_survey_business_id
+BLR:B213,BLR:L102,BLR,213,,Indala,,,8,clothing_store,1992,1995,directory_or_survey_business_id
+BLR:B438,BLR:L197,BLR,438,,Tropical Eyes,,,1,restaurant,1995,1995,directory_or_survey_business_id
+BLR:B185,BLR:L139,BLR,185,,Great Collections,,,8,clothing_store,1995,1995,directory_or_survey_business_id
+BLR:B83,BLR:L73,BLR,83,,Casa Musical,,,10,bookshop,1989,1995,directory_or_survey_business_id
+BLR:B38,BLR:L103,BLR,38,,Bags N' Such,,,8,clothing_store,1995,1995,directory_or_survey_business_id
+BLR:B150,BLR:L112,BLR,150,,Felafel Village,,,1,restaurant,1994,1995,directory_or_survey_business_id
+BLR:B135,BLR:L86,BLR,135,,El Avocado Express,,,1,restaurant,1994,1995,directory_or_survey_business_id
+BLR:B136,BLR:L118,BLR,136,,El Camino,,,2,cafe,1974,1995,directory_or_survey_business_id
+BLR:B1588,BLR:L126,BLR,1588,,Longhouse Book Shop,,,10,bookshop,1989,1994,directory_or_survey_business_id
+BLR:B1452,BLR:L174,BLR,1452,,Renaissance Vegetarian Café,,,2,cafe,1981,1994,directory_or_survey_business_id
+BLR:B1589,BLR:L189,BLR,1589,,T. C. Chili's,,,1,restaurant,1991,1994,directory_or_survey_business_id
+BLR:B1461,BLR:L106,BLR,1461,,Foodworks on Bloor,,,1,restaurant,1985,1994,directory_or_survey_business_id
+BLR:B202,BLR:L152,BLR,202,,"Honest Ed's (with Dental Office, Pharmacy, Bright's Wines, and Coffee Time Donuts)",,,9,pharmacy,1950,1994,directory_or_survey_business_id
+BLR:B1594,BLR:L81,BLR,1594,,Jenny H Clothing,,,8,clothing_store,1994,1994,directory_or_survey_business_id
+BLR:B1642,BLR:L80,BLR,1642,,Sylvan's Takeout Restaurant,,,1,restaurant,1987,1994,directory_or_survey_business_id
+BLR:B1643,BLR:L59,BLR,1643,,Home Arirang Korean and Japanese,,,1,restaurant,1989,1994,directory_or_survey_business_id
+BLR:B1502,BLR:L731,BLR,1502,,Walmer Mini Mart,,,7,convenience_store,1982,1994,directory_or_survey_business_id
+BLR:B1602,BLR:L254,BLR,1602,,Toby's Goodeats,,,1,restaurant,1994,1994,directory_or_survey_business_id
+BLR:B1605,BLR:L144,BLR,1605,,Montania Fashion Trading,,,8,clothing_store,1994,1994,directory_or_survey_business_id
+BLR:B1606,BLR:L75,BLR,1606,,Cotton Club Imports,,,8,clothing_store,1994,1994,directory_or_survey_business_id
+BLR:B1607,BLR:L197,BLR,1607,,Angel Hair,,,12,hairdresser,1994,1994,directory_or_survey_business_id
+BLR:B1608,BLR:L273,BLR,1608,,Duan Corzo Restaurant,,,1,restaurant,1994,1994,directory_or_survey_business_id
+BLR:B1614,BLR:L219,BLR,1614,,Sophia's Café,,,2,cafe,1991,1994,directory_or_survey_business_id
+BLR:B1615,BLR:L263,BLR,1615,,Via Oliveto Bakery,,,5,bakery,1991,1994,directory_or_survey_business_id
+BLR:B1616,BLR:L73,BLR,1616,,Libreria Nacional,,,10,bookshop,1991,1994,directory_or_survey_business_id
+BLR:B1634,BLR:L156,BLR,1634,,Ichiban Japanese & Korean,,,1,restaurant,1987,1994,directory_or_survey_business_id
+BLR:B1636,BLR:L155,BLR,1636,,Shoppers Drug Mart (Christie),,,9,pharmacy,1987,1994,directory_or_survey_business_id
+BLR:B1639,BLR:L121,BLR,1639,,Café Verite,,,2,cafe,1994,1994,directory_or_survey_business_id
+BLR:B1644,BLR:L51,BLR,1644,,Boo Tee,,,8,clothing_store,1992,1994,directory_or_survey_business_id
+BLR:B1629,BLR:L154,BLR,1629,,Hyang Chon-Koria Hut Restaurant,,,1,restaurant,1991,1994,directory_or_survey_business_id
+BLR:B1641,BLR:L821,BLR,1641,,Christie Convenience,,,7,convenience_store,1992,1994,directory_or_survey_business_id
+BLR:B1444,BLR:L781,BLR,1444,,La Mod Boutique,,,8,clothing_store,1992,1992,directory_or_survey_business_id
+BLR:B1456,BLR:L15,BLR,1456,,First Edition,,,10,bookshop,1989,1992,directory_or_survey_business_id
+BLR:B1648,BLR:L215,BLR,1648,,Tuff Times,,,8,clothing_store,1992,1992,directory_or_survey_business_id
+BLR:B1649,BLR:L188,BLR,1649,,Don Sancho,,,1,restaurant,1989,1992,directory_or_survey_business_id
+BLR:B1467,BLR:L113,BLR,1467,,Bites and Bits,,,4,fast_food,1985,1992,directory_or_survey_business_id
+BLR:B1480,BLR:L104,BLR,1480,,Foot Loose,,,8,clothing_store,1985,1992,directory_or_survey_business_id
+BLR:B1486,BLR:L158,BLR,1486,,J & B Steak Burgers,,,1,restaurant,1985,1992,directory_or_survey_business_id
+BLR:B1496,BLR:L162,BLR,1496,,Asklepeion Restaurant,,,1,restaurant,1985,1992,directory_or_survey_business_id
+BLR:B1658,BLR:L132,BLR,1658,,Blue Moon Saloon Cocktail & Kitchen,,,16,bar,1987,1992,directory_or_survey_business_id
+BLR:B1659,BLR:L254,BLR,1659,,Lisa's Sweets and Treats,,,5,bakery,1989,1992,directory_or_survey_business_id
+BLR:B1520,BLR:L253,BLR,1520,,Alexander Books,,,10,bookshop,1985,1992,directory_or_survey_business_id
+BLR:B1660,BLR:L139,BLR,1660,,Changing Attitudes,,,8,clothing_store,1992,1992,directory_or_survey_business_id
+BLR:B1533,BLR:L212,BLR,1533,,Original Panzerotto & Pizza,,,4,fast_food,1985,1992,directory_or_survey_business_id
+BLR:B1535,BLR:L225,BLR,1535,,Combo's Eatery,,,1,restaurant,1985,1992,directory_or_survey_business_id
+BLR:B1664,BLR:L112,BLR,1664,,Tec Bookroom,,,10,bookshop,1991,1992,directory_or_survey_business_id
+BLR:B1560,BLR:L172,BLR,1560,,Scott's Chicken Villa,,,4,fast_food,1973,1992,directory_or_survey_business_id
+BLR:B1568,BLR:L736,BLR,1568,,My Home Town Restaurant,,,1,restaurant,1985,1992,directory_or_survey_business_id
+BLR:B1667,BLR:L210,BLR,1667,,Royal Korean Martial Arts,,,18,gym,1989,1992,directory_or_survey_business_id
+BLR:B2089,BLR:L777,BLR,2089,,Canada Mink Centre,,,8,clothing_store,1982,1992,directory_or_survey_business_id
+BLR:B1669,BLR:L175,BLR,1669,,Yorkville Hair Studio,,,12,hairdresser,1989,1991,directory_or_survey_business_id
+BLR:B1670,BLR:L222,BLR,1670,,The Coffee Tree,,,2,cafe,1989,1991,directory_or_survey_business_id
+BLR:B2090,BLR:L822,BLR,2090,,Honey Bee Pastry,,,5,bakery,1989,1991,directory_or_survey_business_id
+BLR:B2091,BLR:L67,BLR,2091,,Sposa Nova Bridal Boutique,,,8,clothing_store,1989,1991,directory_or_survey_business_id
+BLR:B356,BLR:L228,BLR,356,,Sam Mi Oriental Foods,,,5,bakery,1987,1991,directory_or_survey_business_id
+BLR:B1704,BLR:L142,BLR,1704,,Blue Junction,,,8,clothing_store,1976,1991,directory_or_survey_business_id
+BLR:B1492,BLR:L4,BLR,1492,,Punjabi Village Restaurant,,,1,restaurant,1981,1991,directory_or_survey_business_id
+BLR:B1497,BLR:L217,BLR,1497,,La Bonita II,,,8,clothing_store,1981,1991,directory_or_survey_business_id
+BLR:B1500,BLR:L146,BLR,1500,,Pizza Delight,,,4,fast_food,1979,1991,directory_or_survey_business_id
+BLR:B1673,BLR:L10,BLR,1673,,Alan Davis Hair Salon,,,12,hairdresser,1989,1991,directory_or_survey_business_id
+BLR:B1676,BLR:L9,BLR,1676,,Flames Shish Kebob House,,,1,restaurant,1991,1991,directory_or_survey_business_id
+BLR:B1678,BLR:L141,BLR,1678,,The Smart Child,,,8,clothing_store,1987,1991,directory_or_survey_business_id
+BLR:B1679,BLR:L165,BLR,1679,,Hot Line Clothing,,,8,clothing_store,1989,1991,directory_or_survey_business_id
+BLR:B1445,BLR:L816,BLR,1445,,The Other Café,,,2,cafe,1985,1989,directory_or_survey_business_id
+BLR:B1682,BLR:L189,BLR,1682,,Snyder McFlys,,,1,restaurant,1989,1989,directory_or_survey_business_id
+BLR:B1683,BLR:L214,BLR,1683,,Main Street Fashions,,,8,clothing_store,1987,1989,directory_or_survey_business_id
+BLR:B1684,BLR:L194,BLR,1684,,Efes Restaurant,,,1,restaurant,1989,1989,directory_or_survey_business_id
+BLR:B1687,BLR:L63,BLR,1687,,Post Card Fashion,,,8,clothing_store,1989,1989,directory_or_survey_business_id
+BLR:B1688,BLR:L1,BLR,1688,,Chico's Pizza,,,4,fast_food,1978,1989,directory_or_survey_business_id
+BLR:B1494,BLR:L728,BLR,1494,,Tony Barber Shop,,,12,hairdresser,1970,1989,directory_or_survey_business_id
+BLR:B1690,BLR:L273,BLR,1690,,Woodlands Indian Restaurant,,,1,restaurant,1989,1989,directory_or_survey_business_id
+BLR:B2095,BLR:L122,BLR,2095,,Joley Fashion,,,8,clothing_store,1989,1989,directory_or_survey_business_id
+BLR:B1691,BLR:L219,BLR,1691,,Sneaky Dee's,,,1,restaurant,1987,1989,directory_or_survey_business_id
+BLR:B1692,BLR:L263,BLR,1692,,Bloor Street Bakery,,,5,bakery,1989,1989,directory_or_survey_business_id
+BLR:B1546,BLR:L73,BLR,1546,,Marjuly Imported Books,,,10,bookshop,1981,1989,directory_or_survey_business_id
+BLR:B2096,BLR:L95,BLR,2096,,Mount Royal Leathers,,,8,clothing_store,1989,1989,directory_or_survey_business_id
+BLR:B1693,BLR:L288,BLR,1693,,Manina Coffee Shop,,,2,cafe,1989,1989,directory_or_survey_business_id
+BLR:B1561,BLR:L86,BLR,1561,,Margaret's Boutique,,,8,clothing_store,1985,1989,directory_or_survey_business_id
+BLR:B1698,BLR:L264,BLR,1698,,Budapest Bakery & Delicatessen,,,5,bakery,1967,1987,directory_or_survey_business_id
+BLR:B1446,BLR:L222,BLR,1446,,Jesse K's Café,,,2,cafe,1985,1987,directory_or_survey_business_id
+BLR:B1447,BLR:L15,BLR,1447,,The Worldhouse,,,10,bookshop,1987,1987,directory_or_survey_business_id
+BLR:B1700,BLR:L189,BLR,1700,,Maison Suisse,,,1,restaurant,1987,1987,directory_or_survey_business_id
+BLR:B1455,BLR:L256,BLR,1455,,Master Chef Restaurant,,,1,restaurant,1982,1987,directory_or_survey_business_id
+BLR:B1458,BLR:L23,BLR,1458,,Choice Milk Store,,,7,convenience_store,1982,1987,directory_or_survey_business_id
+BLR:B2097,BLR:L822,BLR,2097,,Second Thoughts Clothing,,,8,clothing_store,1987,1987,directory_or_survey_business_id
+BLR:B1701,BLR:L5,BLR,1701,,Café Monaco,,,2,cafe,1987,1987,directory_or_survey_business_id
+BLR:B1702,BLR:L70,BLR,1702,,The Sandwich Bar,,,2,cafe,1987,1987,directory_or_survey_business_id
+BLR:B1479,BLR:L176,BLR,1479,,Curinga Bakery,,,5,bakery,1982,1987,directory_or_survey_business_id
+BLR:B1484,BLR:L178,BLR,1484,,Cyrano's Bakery,,,5,bakery,1975,1987,directory_or_survey_business_id
+BLR:B1706,BLR:L17,BLR,1706,,Clifton Fashions,,,8,clothing_store,1987,1987,directory_or_survey_business_id
+BLR:B1756,BLR:L110,BLR,1756,,Foxtrap Jeans,,,8,clothing_store,1981,1987,directory_or_survey_business_id
+BLR:B1707,BLR:L59,BLR,1707,,Costa Azul Restaurant,,,1,restaurant,1987,1987,directory_or_survey_business_id
+BLR:B1504,BLR:L192,BLR,1504,,Continental Cleaners,,,13,laundry,1985,1987,directory_or_survey_business_id
+BLR:B1508,BLR:L246,BLR,1508,,Felafel Hut,,,1,restaurant,1985,1987,directory_or_survey_business_id
+BLR:B1514,BLR:L223,BLR,1514,,Astoria Sportswear & Lingerie/Uniform Centre,,,8,clothing_store,1950,1987,directory_or_survey_business_id
+BLR:B1507,BLR:L102,BLR,1507,,Allen Pharmacy,,,9,pharmacy,1968,1987,directory_or_survey_business_id
+BLR:B1518,BLR:L197,BLR,1518,,Mr. Submarine,,,4,fast_food,1974,1987,directory_or_survey_business_id
+BLR:B1522,BLR:L273,BLR,1522,,Intracontinental Two Restaurant,,,1,restaurant,1981,1987,directory_or_survey_business_id
+BLR:B1529,BLR:L216,BLR,1529,,Victory Fur Company,,,8,clothing_store,1950,1987,directory_or_survey_business_id
+BLR:B1531,BLR:L139,BLR,1531,,Hertz Jewellers & Gift Show/Hertz Fur Sales & Rentals,,,8,clothing_store,1981,1987,directory_or_survey_business_id
+BLR:B1543,BLR:L263,BLR,1543,,Midtown Bakery,,,5,bakery,1950,1987,directory_or_survey_business_id
+BLR:B1547,BLR:L95,BLR,1547,,Incognito Fashion,,,8,clothing_store,1985,1987,directory_or_survey_business_id
+BLR:B1573,BLR:L209,BLR,1573,,Mirage Boutique,,,8,clothing_store,1982,1987,directory_or_survey_business_id
+BLR:B1620,BLR:L271,BLR,1620,,Arirang House,,,1,restaurant,1978,1987,directory_or_survey_business_id
+BLR:B1621,BLR:L87,BLR,1621,,Bi-Way Stores,,,8,clothing_store,1985,1987,directory_or_survey_business_id
+BLR:B1443,BLR:L264,BLR,1443,,Hungarian Castle Dining Lounge & Delicatessen,,,1,restaurant,1973,1985,directory_or_survey_business_id
+BLR:B1459,BLR:L845,BLR,1459,,Monarch Dry Cleaners,,,13,laundry,1985,1985,directory_or_survey_business_id
+BLR:B1460,BLR:L822,BLR,1460,,Alfie's Place,,,8,clothing_store,1981,1985,directory_or_survey_business_id
+BLR:B1462,BLR:L5,BLR,1462,,Tarogato Restaurant,,,1,restaurant,1970,1985,directory_or_survey_business_id
+BLR:B1472,BLR:L12,BLR,1472,,Cheeky Jean Shop,,,8,clothing_store,1985,1985,directory_or_survey_business_id
+BLR:B1473,BLR:L131,BLR,1473,,Best of Greece Restaurant,,,1,restaurant,1985,1985,directory_or_survey_business_id
+BLR:B1483,BLR:L179,BLR,1483,,Men's Boutique,,,8,clothing_store,1973,1985,directory_or_survey_business_id
+BLR:B1488,BLR:L107,BLR,1488,,Red & White Foodmaster,,,6,supermarket,1973,1985,directory_or_survey_business_id
+BLR:B1489,BLR:L1,BLR,1489,,Chic's Pizza,,,4,fast_food,1982,1985,directory_or_survey_business_id
+BLR:B1623,BLR:L80,BLR,1623,,Mark's Milk,,,7,convenience_store,1981,1985,directory_or_survey_business_id
+BLR:B1626,BLR:L59,BLR,1626,,La Cumbre Restaurant,,,1,restaurant,1981,1985,directory_or_survey_business_id
+BLR:B1506,BLR:L265,BLR,1506,,The Rajput Restaurant & Dining Room,,,1,restaurant,1972,1985,directory_or_survey_business_id
+BLR:B1519,BLR:L253,BLR,1519,,Shop-n-Milk,,,7,convenience_store,1978,1985,directory_or_survey_business_id
+BLR:B1525,BLR:L240,BLR,1525,,Meran's Fashions,,,8,clothing_store,1985,1985,directory_or_survey_business_id
+BLR:B1527,BLR:L157,BLR,1527,,Nicolino's Restaurant,,,1,restaurant,1985,1985,directory_or_survey_business_id
+BLR:B1530,BLR:L292,BLR,1530,,The Mug,,,16,bar,1973,1985,directory_or_survey_business_id
+BLR:B1537,BLR:L219,BLR,1537,,Bloor Inn,,,1,restaurant,1965,1985,directory_or_survey_business_id
+BLR:B1539,BLR:L735,BLR,1539,,Eve Cinema,,,17,cinema,1973,1985,directory_or_survey_business_id
+BLR:B1551,BLR:L128,BLR,1551,,R & R Fashion,,,8,clothing_store,1985,1985,directory_or_survey_business_id
+BLR:B1552,BLR:L103,BLR,1552,,The Leather Bar,,,8,clothing_store,1985,1985,directory_or_survey_business_id
+BLR:B1555,BLR:L18,BLR,1555,,Victor's Bakery,,,5,bakery,1950,1985,directory_or_survey_business_id
+BLR:B1572,BLR:L156,BLR,1572,,Koogil Kwan Restaurant,,,1,restaurant,1985,1985,directory_or_survey_business_id
+BLR:B1576,BLR:L26,BLR,1576,,Sam's Submarine,,,4,fast_food,1978,1985,directory_or_survey_business_id
+BLR:B1583,BLR:L168,BLR,1583,,Trust Cleaners,,,13,laundry,1985,1985,directory_or_survey_business_id
+BLR:B1714,BLR:L120,BLR,1714,,Mister Hamburger,,,4,fast_food,1976,1982,directory_or_survey_business_id
+BLR:B1717,BLR:L816,BLR,1717,,The Other Bookstore,,,10,bookshop,1974,1982,directory_or_survey_business_id
+BLR:B1720,BLR:L725,BLR,1720,,City Burger & Steak Bar,,,1,restaurant,1972,1982,directory_or_survey_business_id
+BLR:B1724,BLR:L61,BLR,1724,,Bonanza Barb-Q Restaurant,,,1,restaurant,1982,1982,directory_or_survey_business_id
+BLR:B1726,BLR:L190,BLR,1726,,Oriental Palace,,,16,bar,1975,1982,directory_or_survey_business_id
+BLR:B1728,BLR:L845,BLR,1728,,Olympionic Dry Cleaners,,,13,laundry,1973,1982,directory_or_survey_business_id
+BLR:B1729,BLR:L213,BLR,1729,,Canadian Imperial Bank of Commerce,,,11,bank,1961,1982,directory_or_survey_business_id
+BLR:B1730,BLR:L106,BLR,1730,,Avanti Formal Wear,,,8,clothing_store,1979,1982,directory_or_survey_business_id
+BLR:B1731,BLR:L742,BLR,1731,,Andrew's Formal Rentals,,,8,clothing_store,1973,1982,directory_or_survey_business_id
+BLR:B1732,BLR:L743,BLR,1732,,Nat Freedman Clothes,,,8,clothing_store,1950,1982,directory_or_survey_business_id
+BLR:B1734,BLR:L745,BLR,1734,,Baby Boutique,,,8,clothing_store,1981,1982,directory_or_survey_business_id
+BLR:B1867,BLR:L766,BLR,1867,,Intown Restaurant & Dining Lounge,,,1,restaurant,1976,1982,directory_or_survey_business_id
+BLR:B1744,BLR:L131,BLR,1744,,Thessalia Restaurant & Dining Room,,,1,restaurant,1978,1982,directory_or_survey_business_id
+BLR:B1748,BLR:L104,BLR,1748,,Nu-Style Men's & Boy's Wear,,,8,clothing_store,1969,1982,directory_or_survey_business_id
+BLR:B1752,BLR:L158,BLR,1752,,Ham-Burgers (Jim Alafogiannis),,,1,restaurant,1964,1982,directory_or_survey_business_id
+BLR:B1753,BLR:L17,BLR,1753,,Angel Dance & Gym Wear,,,8,clothing_store,1981,1982,directory_or_survey_business_id
+BLR:B1757,BLR:L8,BLR,1757,,Toronto Dominion Bank,,,11,bank,1960,1982,directory_or_survey_business_id
+BLR:B1758,BLR:L162,BLR,1758,,Erik the Red Dining Lounge,,,1,restaurant,1975,1982,directory_or_survey_business_id
+BLR:B1759,BLR:L192,BLR,1759,,Cadet Cleaners,,,13,laundry,1976,1982,directory_or_survey_business_id
+BLR:B1708,BLR:L132,BLR,1708,,Sport Restaurant,,,1,restaurant,1959,1982,directory_or_survey_business_id
+BLR:B1760,BLR:L732,BLR,1760,,La Bonita,,,8,clothing_store,1975,1982,directory_or_survey_business_id
+BLR:B1762,BLR:L246,BLR,1762,,Rajput's Global Gift & Café,,,2,cafe,1982,1982,directory_or_survey_business_id
+BLR:B1764,BLR:L102,BLR,1764,,Leslie Clothing,,,8,clothing_store,1961,1982,directory_or_survey_business_id
+BLR:B1765,BLR:L161,BLR,1765,,Maxi Ladies Fashions,,,8,clothing_store,1970,1982,directory_or_survey_business_id
+BLR:B1769,BLR:L48,BLR,1769,,Eden Theatre,,,17,cinema,1973,1982,directory_or_survey_business_id
+BLR:B1772,BLR:L225,BLR,1772,,Jimmy's Restaurant,,,1,restaurant,1981,1982,directory_or_survey_business_id
+BLR:B1774,BLR:L751,BLR,1774,,Zelda's Fashions,,,8,clothing_store,1981,1982,directory_or_survey_business_id
+BLR:B1777,BLR:L95,BLR,1777,,B & W Shoes and Fashions,,,8,clothing_store,1982,1982,directory_or_survey_business_id
+BLR:B1778,BLR:L128,BLR,1778,,Wonder-Lane Fashions,,,8,clothing_store,1982,1982,directory_or_survey_business_id
+BLR:B1782,BLR:L44,BLR,1782,,Pap's Coin Laundry,,,13,laundry,1970,1982,directory_or_survey_business_id
+BLR:B1785,BLR:L736,BLR,1785,,Village Chicken Place,,,1,restaurant,1982,1982,directory_or_survey_business_id
+BLR:B1786,BLR:L35,BLR,1786,,Discount Sweaters and Fashion Garments,,,8,clothing_store,1982,1982,directory_or_survey_business_id
+BLR:B1791,BLR:L117,BLR,1791,,Vietnam Delights Restaurant,,,1,restaurant,1982,1982,directory_or_survey_business_id
+BLR:B1827,BLR:L61,BLR,1827,,Canadian Fashion,,,8,clothing_store,1981,1981,directory_or_survey_business_id
+BLR:B1828,BLR:L23,BLR,1828,,Mac's Milk,,,7,convenience_store,1967,1981,directory_or_survey_business_id
+BLR:B2147,BLR:L855,BLR,2147,,Lorene Corset and Lingerie Shoppe,,,8,clothing_store,1950,1981,directory_or_survey_business_id
+BLR:B1872,BLR:L772,BLR,1872,,Fashion Annex (Mirvish Enterprises),,,8,clothing_store,1981,1981,directory_or_survey_business_id
+BLR:B2100,BLR:L841,BLR,2100,,Allegro Restaurant,,,1,restaurant,1981,1981,directory_or_survey_business_id
+BLR:B2101,BLR:L842,BLR,2101,,Allseasons Fashions,,,8,clothing_store,1981,1981,directory_or_survey_business_id
+BLR:B1834,BLR:L176,BLR,1834,,Seven Stars Bakery & Delicatessen,,,5,bakery,1966,1981,directory_or_survey_business_id
+BLR:B1837,BLR:L1,BLR,1837,,Pantheon Book & Gift Store,,,10,bookshop,1970,1981,directory_or_survey_business_id
+BLR:B1808,BLR:L267,BLR,1808,,J & M Sport Shop,,,8,clothing_store,1958,1981,directory_or_survey_business_id
+BLR:B1816,BLR:L35,BLR,1816,,Nova Mode,,,8,clothing_store,1978,1981,directory_or_survey_business_id
+BLR:B1820,BLR:L117,BLR,1820,,Highview Restaurant,,,1,restaurant,1981,1981,directory_or_survey_business_id
+BLR:B1889,BLR:L776,BLR,1889,,Caffe Espresso,,,2,cafe,1979,1981,directory_or_survey_business_id
+BLR:B1895,BLR:L129,BLR,1895,,Other Books,,,10,bookshop,1975,1979,directory_or_survey_business_id
+BLR:B1896,BLR:L215,BLR,1896,,The Other Barber,,,12,hairdresser,1978,1979,directory_or_survey_business_id
+BLR:B1842,BLR:L111,BLR,1842,,H. L. Caplan & Sons,,,8,clothing_store,1950,1979,directory_or_survey_business_id
+BLR:B1843,BLR:L189,BLR,1843,,Veglio's Maison Suisse,,,1,restaurant,1961,1979,directory_or_survey_business_id
+BLR:B1844,BLR:L214,BLR,1844,,Elegant Tailors,,,8,clothing_store,1964,1979,directory_or_survey_business_id
+BLR:B1873,BLR:L768,BLR,1873,,Lovely Lady Shoppes,,,8,clothing_store,1970,1979,directory_or_survey_business_id
+BLR:B1874,BLR:L771,BLR,1874,,Royal Bank of Canada,,,11,bank,1950,1979,directory_or_survey_business_id
+BLR:B1850,BLR:L12,BLR,1850,,Super T-Shirts & Records,,,8,clothing_store,1979,1979,directory_or_survey_business_id
+BLR:B1854,BLR:L761,BLR,1854,,Pasquale's Barber Shop,,,12,hairdresser,1964,1979,directory_or_survey_business_id
+BLR:B1857,BLR:L764,BLR,1857,,Cosmo's Coffee Shop,,,2,cafe,1979,1979,directory_or_survey_business_id
+BLR:B1858,BLR:L727,BLR,1858,,Borisso Ladies Wear Boutique,,,8,clothing_store,1976,1979,directory_or_survey_business_id
+BLR:B1859,BLR:L88,BLR,1859,,Lucky's Leather Wear,,,8,clothing_store,1978,1979,directory_or_survey_business_id
+BLR:B1860,BLR:L17,BLR,1860,,Men's Women's and Children's Wear,,,8,clothing_store,1979,1979,directory_or_survey_business_id
+BLR:B1861,BLR:L731,BLR,1861,,Milk City General Store,,,7,convenience_store,1979,1979,directory_or_survey_business_id
+BLR:B1862,BLR:L246,BLR,1862,,Spice of Life Restaurant,,,1,restaurant,1979,1979,directory_or_survey_business_id
+BLR:B1863,BLR:L273,BLR,1863,,Astoria Hungarian Restaurant,,,1,restaurant,1978,1979,directory_or_survey_business_id
+BLR:B1865,BLR:L831,BLR,1865,,Dave Mallins Fur Company,,,8,clothing_store,1969,1979,directory_or_survey_business_id
+BLR:B1866,BLR:L751,BLR,1866,,Ira's Berts Fashions,,,8,clothing_store,1979,1979,directory_or_survey_business_id
+BLR:B1881,BLR:L31,BLR,1881,,Twin Service Cleaners and Laundry,,,13,laundry,1979,1979,directory_or_survey_business_id
+BLR:B1882,BLR:L119,BLR,1882,,Kzr Men's Wear,,,8,clothing_store,1973,1979,directory_or_survey_business_id
+BLR:B1501,BLR:L134,BLR,1501,,Spiro's Hair Styling,,,12,hairdresser,1976,1978,directory_or_survey_business_id
+BLR:B1897,BLR:L76,BLR,1897,,Princess Formals,,,8,clothing_store,1969,1978,directory_or_survey_business_id
+BLR:B72,BLR:L61,BLR,72,,Bruno's School of Hair Design,,,12,hairdresser,1968,1978,directory_or_survey_business_id
+BLR:B1898,BLR:L106,BLR,1898,,Classy Formal Wear,,,8,clothing_store,1972,1978,directory_or_survey_business_id
+BLR:B2109,BLR:L12,BLR,2109,,T-Shirt Boutique,,,8,clothing_store,1978,1978,directory_or_survey_business_id
+BLR:B1945,BLR:L157,BLR,1945,,Junior World,,,8,clothing_store,1960,1978,directory_or_survey_business_id
+BLR:B1909,BLR:L225,BLR,1909,,Chico Restaurant,,,1,restaurant,1961,1978,directory_or_survey_business_id
+BLR:B1946,BLR:L41,BLR,1946,,Ontario Trust,,,11,bank,1974,1978,directory_or_survey_business_id
+BLR:B1916,BLR:L121,BLR,1916,,Hispano American Barber Shop,,,12,hairdresser,1978,1978,directory_or_survey_business_id
+BLR:B1821,BLR:L200,BLR,1821,,Better Look,,,8,clothing_store,1978,1978,directory_or_survey_business_id
+BLR:B1918,BLR:L737,BLR,1918,,Studt Prince Schnitzel House,,,1,restaurant,1976,1976,directory_or_survey_business_id
+BLR:B1919,BLR:L854,BLR,1919,,Royal Submarine,,,4,fast_food,1974,1976,directory_or_survey_business_id
+BLR:B1920,BLR:L786,BLR,1920,,Unisex Boutique,,,8,clothing_store,1976,1976,directory_or_survey_business_id
+BLR:B1922,BLR:L36,BLR,1922,,Perry's Leather Fashion,,,8,clothing_store,1974,1976,directory_or_survey_business_id
+BLR:B1924,BLR:L788,BLR,1924,,Eleganza Boutique,,,8,clothing_store,1976,1976,directory_or_survey_business_id
+BLR:B1925,BLR:L12,BLR,1925,,Andreacchi Boutique,,,8,clothing_store,1976,1976,directory_or_survey_business_id
+BLR:B1926,BLR:L221,BLR,1926,,Ram's Roti Shop & Restaurant,,,1,restaurant,1970,1976,directory_or_survey_business_id
+BLR:B1927,BLR:L131,BLR,1927,,North American Pizza & Spaghetti House,,,4,fast_food,1974,1976,directory_or_survey_business_id
+BLR:B1930,BLR:L763,BLR,1930,,Rokko Sarees & Fabrics,,,8,clothing_store,1974,1976,directory_or_survey_business_id
+BLR:B1932,BLR:L176,BLR,1932,,Picadilly Bakery,,,5,bakery,1975,1976,directory_or_survey_business_id
+BLR:B1938,BLR:L794,BLR,1938,,Bank of Montreal,,,11,bank,1972,1976,directory_or_survey_business_id
+BLR:B1941,BLR:L58,BLR,1941,,Top Drug Mart,,,9,pharmacy,1974,1976,directory_or_survey_business_id
+BLR:B1942,BLR:L246,BLR,1942,,Domino Restaurant,,,1,restaurant,1975,1976,directory_or_survey_business_id
+BLR:B1944,BLR:L273,BLR,1944,,Canadian Three Restaurant,,,1,restaurant,1975,1976,directory_or_survey_business_id
+BLR:B1948,BLR:L71,BLR,1948,,United Trust,,,11,bank,1973,1976,directory_or_survey_business_id
+BLR:B2073,BLR:L813,BLR,2073,,Bond Clothes,,,8,clothing_store,1960,1976,directory_or_survey_business_id
+BLR:B1951,BLR:L95,BLR,1951,,Carmen Fashion Children's Wear,,,8,clothing_store,1957,1976,directory_or_survey_business_id
+BLR:B1955,BLR:L185,BLR,1955,,Olympia Restaurant,,,1,restaurant,1966,1976,directory_or_survey_business_id
+BLR:B1956,BLR:L151,BLR,1956,,Myung Dong Restaurant,,,1,restaurant,1976,1976,directory_or_survey_business_id
+BLR:B2047,BLR:L851,BLR,2047,,Oliphant Academy of Physical Culture,,,18,gym,1950,1976,directory_or_survey_business_id
+BLR:B1959,BLR:L121,BLR,1959,,Linda's World of Fashion,,,8,clothing_store,1976,1976,directory_or_survey_business_id
+BLR:B1963,BLR:L800,BLR,1963,,Europa Bar,,,16,bar,1976,1976,directory_or_survey_business_id
+BLR:B1964,BLR:L783,BLR,1964,,Rose's Hair Stylist,,,12,hairdresser,1964,1975,directory_or_survey_business_id
+BLR:B1967,BLR:L741,BLR,1967,,Lustre Cleaners,,,13,laundry,1965,1975,directory_or_survey_business_id
+BLR:B1969,BLR:L766,BLR,1969,,Peter's Lunch,,,1,restaurant,1950,1975,directory_or_survey_business_id
+BLR:B1972,BLR:L142,BLR,1972,,Persian Bazaar,,,8,clothing_store,1975,1975,directory_or_survey_business_id
+BLR:B1975,BLR:L798,BLR,1975,,Starkman Chemists,,,9,pharmacy,1950,1975,directory_or_survey_business_id
+BLR:B1976,BLR:L192,BLR,1976,,Cole's Book Store,,,10,bookshop,1950,1975,directory_or_survey_business_id
+BLR:B1979,BLR:L140,BLR,1979,,Readway Book Store,,,10,bookshop,1975,1975,directory_or_survey_business_id
+BLR:B1982,BLR:L151,BLR,1982,,Intercontinental Restaurant,,,1,restaurant,1975,1975,directory_or_survey_business_id
+BLR:B1983,BLR:L193,BLR,1983,,Baronet Restaurant,,,1,restaurant,1974,1975,directory_or_survey_business_id
+BLR:B1986,BLR:L121,BLR,1986,,Top-N-Undercollar Boutique,,,8,clothing_store,1975,1975,directory_or_survey_business_id
+BLR:B1988,BLR:L200,BLR,1988,,European Knits,,,8,clothing_store,1974,1975,directory_or_survey_business_id
+BLR:B1989,BLR:L800,BLR,1989,,Aquarius Coffee House,,,2,cafe,1975,1975,directory_or_survey_business_id
+BLR:B1990,BLR:L271,BLR,1990,,Christie Sweets,,,1,restaurant,1950,1975,directory_or_survey_business_id
+BLR:B1991,BLR:L778,BLR,1991,,House of Dallas Hair Styling,,,12,hairdresser,1974,1974,directory_or_survey_business_id
+BLR:B1992,BLR:L779,BLR,1992,,The Little Palace Restaurant,,,1,restaurant,1974,1974,directory_or_survey_business_id
+BLR:B1993,BLR:L737,BLR,1993,,Annie's Place Restaurant,,,1,restaurant,1973,1974,directory_or_survey_business_id
+BLR:B1995,BLR:L215,BLR,1995,,Hertz Fur Company,,,8,clothing_store,1962,1974,directory_or_survey_business_id
+BLR:B1997,BLR:L190,BLR,1997,,Blue Orchard,,,16,bar,1966,1974,directory_or_survey_business_id
+BLR:B2000,BLR:L176,BLR,2000,,Lucy Hair Styling,,,12,hairdresser,1962,1974,directory_or_survey_business_id
+BLR:B2001,BLR:L88,BLR,2001,,Nicholas Hosiery & Clothing Centre,,,8,clothing_store,1974,1974,directory_or_survey_business_id
+BLR:B2002,BLR:L791,BLR,2002,,Louis Barber Shop,,,12,hairdresser,1967,1974,directory_or_survey_business_id
+BLR:B2004,BLR:L793,BLR,2004,,El-Castile Restaurant Tavern,,,16,bar,1972,1974,directory_or_survey_business_id
+BLR:B2017,BLR:L778,BLR,2017,,Petit Palais Coiffure,,,12,hairdresser,1962,1973,directory_or_survey_business_id
+BLR:B2016,BLR:L779,BLR,2016,,Mayfair Cleaners,,,13,laundry,1959,1973,directory_or_survey_business_id
+BLR:B2020,BLR:L15,BLR,2020,,Luxor Ladies' Wear,,,8,clothing_store,1957,1973,directory_or_survey_business_id
+BLR:B2021,BLR:L854,BLR,2021,,Jaq's Men's Wear,,,8,clothing_store,1955,1973,directory_or_survey_business_id
+BLR:B2027,BLR:L131,BLR,2027,,Go Go Burgers,,,1,restaurant,1970,1973,directory_or_survey_business_id
+BLR:B1740,BLR:L38,BLR,1740,,Walmer Beauty Shoppe,,,12,hairdresser,1950,1973,directory_or_survey_business_id
+BLR:B2033,BLR:L130,BLR,2033,,Helene Style Shop,,,8,clothing_store,1966,1973,directory_or_survey_business_id
+BLR:B2034,BLR:L246,BLR,2034,,New Korea Restaurant,,,1,restaurant,1973,1973,directory_or_survey_business_id
+BLR:B2035,BLR:L69,BLR,2035,,Szendrovich Pharmacy,,,9,pharmacy,1966,1973,directory_or_survey_business_id
+BLR:B2036,BLR:L197,BLR,2036,,Home Bakery and Appetizer,,,5,bakery,1954,1973,directory_or_survey_business_id
+BLR:B2037,BLR:L41,BLR,2037,,Central Ontario Saving & Loan Corporation,,,11,bank,1970,1973,directory_or_survey_business_id
+BLR:B2039,BLR:L773,BLR,2039,,Save Market,,,8,clothing_store,1973,1973,directory_or_survey_business_id
+BLR:B2045,BLR:L151,BLR,2045,,European Foods Restaurant,,,1,restaurant,1968,1973,directory_or_survey_business_id
+BLR:B2051,BLR:L241,BLR,2051,,Don's Grill,,,1,restaurant,1950,1972,directory_or_survey_business_id
+BLR:B2052,BLR:L845,BLR,2052,,Betty Bright Cleaners,,,13,laundry,1968,1972,directory_or_survey_business_id
+BLR:B2055,BLR:L291,BLR,2055,,Spain Coiffures,,,12,hairdresser,1969,1972,directory_or_survey_business_id
+BLR:B2060,BLR:L107,BLR,2060,,Power Super Markets,,,6,supermarket,1954,1972,directory_or_survey_business_id
+BLR:B2061,BLR:L68,BLR,2061,,Breslin's Pharmacy,,,9,pharmacy,1950,1972,directory_or_survey_business_id
+BLR:B2066,BLR:L246,BLR,2066,,House of Kim,,,1,restaurant,1972,1972,directory_or_survey_business_id
+BLR:B2067,BLR:L812,BLR,2067,,Burger Chalet,,,1,restaurant,1972,1972,directory_or_survey_business_id
+BLR:B2068,BLR:L48,BLR,2068,,Capri Theatre,,,17,cinema,1967,1972,directory_or_survey_business_id
+BLR:B2070,BLR:L735,BLR,2070,,Baronet Cinema,,,17,cinema,1969,1972,directory_or_survey_business_id
+BLR:B2072,BLR:L267,BLR,2072,,House of Values,,,8,clothing_store,1970,1972,directory_or_survey_business_id
+BLR:B2074,BLR:L54,BLR,2074,,Solar Hurricane Boutique,,,8,clothing_store,1970,1972,directory_or_survey_business_id
+BLR:B2078,BLR:L22,BLR,2078,,Food Mart Supermarket,,,6,supermarket,1966,1972,directory_or_survey_business_id
+BLR:B2079,BLR:L806,BLR,2079,,Aurora Restaurant,,,1,restaurant,1964,1972,directory_or_survey_business_id
+BLR:B2082,BLR:L119,BLR,2082,,Charney's Open Kitchen,,,1,restaurant,1955,1972,directory_or_survey_business_id
+BLR:B2085,BLR:L165,BLR,2085,,Pallas Bakery,,,5,bakery,1971,1972,directory_or_survey_business_id
+BLR:B2086,BLR:L200,BLR,2086,,Metro Bakery and Variety Shop,,,5,bakery,1961,1972,directory_or_survey_business_id
+BLR:B2130,BLR:L135,BLR,2130,,Merit Marts,,,8,clothing_store,1968,1971,directory_or_survey_business_id
+BLR:B2132,BLR:L724,BLR,2132,,Budapest Barber Shop,,,12,hairdresser,1969,1971,directory_or_survey_business_id
+BLR:B2136,BLR:L106,BLR,2136,,New Style Fur Company,,,8,clothing_store,1950,1971,directory_or_survey_business_id
+BLR:B2137,BLR:L246,BLR,2137,,Steak and Chicken Resaurant,,,1,restaurant,1965,1971,directory_or_survey_business_id
+BLR:B2141,BLR:L847,BLR,2141,,Metro Coffee Shop,,,2,cafe,1958,1971,directory_or_survey_business_id
+BLR:B2143,BLR:L849,BLR,2143,,Career Girl,,,8,clothing_store,1955,1971,directory_or_survey_business_id
+BLR:B2149,BLR:L781,BLR,2149,,Esquire Hand Laundry and Cleaners,,,13,laundry,1950,1970,directory_or_survey_business_id
+BLR:B2150,BLR:L767,BLR,2150,,Fuller's Ladies' Shops,,,8,clothing_store,1950,1970,directory_or_survey_business_id
+BLR:B2151,BLR:L747,BLR,2151,,Pearl's Fashionwear,,,8,clothing_store,1967,1970,directory_or_survey_business_id
+BLR:B2154,BLR:L265,BLR,2154,,Candlelight Café,,,1,restaurant,1953,1970,directory_or_survey_business_id
+BLR:B2227,BLR:L876,BLR,2227,,Domestic Cleaners,,,13,laundry,1950,1970,directory_or_survey_business_id
+BLR:B2156,BLR:L165,BLR,2156,,Melissa Bakery Shop,,,5,bakery,1967,1970,directory_or_survey_business_id
+BLR:B2158,BLR:L245,BLR,2158,,British American Cleaners,,,13,laundry,1950,1970,directory_or_survey_business_id
+BLR:B2159,BLR:L248,BLR,2159,,Sal's Pizzeria and Restaurant,,,4,fast_food,1968,1970,directory_or_survey_business_id
+BLR:B2165,BLR:L5,BLR,2165,,Midtown Restaurant,,,1,restaurant,1951,1969,directory_or_survey_business_id
+BLR:B2166,BLR:L199,BLR,2166,,Java Shoppe Restaurant,,,1,restaurant,1954,1969,directory_or_survey_business_id
+BLR:B2167,BLR:L768,BLR,2167,,Marshall's No. One Toronto,,,8,clothing_store,1967,1969,directory_or_survey_business_id
+BLR:B2172,BLR:L728,BLR,2172,,Salvatore Moncada,,,12,hairdresser,1961,1969,directory_or_survey_business_id
+BLR:B2175,BLR:L139,BLR,2175,,Individual Lingerie and Millinery,,,8,clothing_store,1950,1969,directory_or_survey_business_id
+BLR:B2177,BLR:L751,BLR,2177,,Marshall's House of Fashion,,,8,clothing_store,1964,1969,directory_or_survey_business_id
+BLR:B2178,BLR:L41,BLR,2178,,Commonwealth Savings and Loan Corporation,,,11,bank,1963,1969,directory_or_survey_business_id
+BLR:B2182,BLR:L203,BLR,2182,,Modernizing Cleaners and Laundry,,,13,laundry,1966,1969,directory_or_survey_business_id
+BLR:B2183,BLR:L54,BLR,2183,,B & T Fashions,,,8,clothing_store,1969,1969,directory_or_survey_business_id
+BLR:B2186,BLR:L780,BLR,2186,,Aniko's Maternity and Oversize Dresses,,,8,clothing_store,1968,1968,directory_or_survey_business_id
+BLR:B2187,BLR:L724,BLR,2187,,Jimmy's Barber Shop,,,12,hairdresser,1963,1968,directory_or_survey_business_id
+BLR:B2188,BLR:L76,BLR,2188,,Edith Hairstylist,,,12,hairdresser,1962,1968,directory_or_survey_business_id
+BLR:B2190,BLR:L866,BLR,2190,,Eddy's Garage,,,15,car_repair,1961,1968,directory_or_survey_business_id
+BLR:B2191,BLR:L291,BLR,2191,,Mel's Hair Design,,,12,hairdresser,1968,1968,directory_or_survey_business_id
+BLR:B2194,BLR:L1,BLR,2194,,Polka Restaurant,,,1,restaurant,1964,1968,directory_or_survey_business_id
+BLR:B2210,BLR:L858,BLR,2210,,Alhambra Theatre,,,17,cinema,1950,1968,directory_or_survey_business_id
+BLR:B2213,BLR:L21,BLR,2213,,Joanna's Hair Styling,,,12,hairdresser,1966,1968,directory_or_survey_business_id
+BLR:B2198,BLR:L786,BLR,2198,,Mr. Mario,,,12,hairdresser,1964,1967,directory_or_survey_business_id
+BLR:B2215,BLR:L233,BLR,2215,,"Taylor Pharmacy, Post Office Sub Statin",,,9,pharmacy,1950,1967,directory_or_survey_business_id
+BLR:B2204,BLR:L869,BLR,2204,,Lillian Dress Shop,,,8,clothing_store,1962,1967,directory_or_survey_business_id
+BLR:B2216,BLR:L240,BLR,2216,,Mallory Discount Jobbers,,,8,clothing_store,1964,1967,directory_or_survey_business_id
+BLR:B2220,BLR:L796,BLR,2220,,Famous Pastries,,,5,bakery,1960,1967,directory_or_survey_business_id
+BLR:B2222,BLR:L736,BLR,2222,,Carmel Bakery,,,5,bakery,1952,1967,directory_or_survey_business_id
+BLR:B2224,BLR:L248,BLR,2224,,Gold Villa Restaurant,,,1,restaurant,1965,1967,directory_or_survey_business_id
+BLR:B2229,BLR:L129,BLR,2229,,George Barber Shop,,,12,hairdresser,1959,1966,directory_or_survey_business_id
+BLR:B2231,BLR:L159,BLR,2231,,Britton's Dress Store,,,8,clothing_store,1950,1966,directory_or_survey_business_id
+BLR:B2232,BLR:L768,BLR,2232,,Claire's Bargain Centre,,,8,clothing_store,1950,1966,directory_or_survey_business_id
+BLR:B2236,BLR:L866,BLR,2236,,Anthony's Garage,,,15,car_repair,1965,1966,directory_or_survey_business_id
+BLR:B2240,BLR:L791,BLR,2240,,Italian Barber Shop,,,12,hairdresser,1959,1966,directory_or_survey_business_id
+BLR:B2241,BLR:L880,BLR,2241,,Marino's Midtown Garage,,,15,car_repair,1966,1966,directory_or_survey_business_id
+BLR:B2242,BLR:L749,BLR,2242,,"Dial Gift and Variety, Dial Grill",,,1,restaurant,1966,1966,directory_or_survey_business_id
+BLR:B2243,BLR:L48,BLR,2243,,Midtown Theatre,,,17,cinema,1950,1966,directory_or_survey_business_id
+BLR:B2248,BLR:L165,BLR,2248,,Isabella Pasticceria Bakery,,,5,bakery,1962,1966,directory_or_survey_business_id
+BLR:B2296,BLR:L894,BLR,2296,,Dial Grill,,,1,restaurant,1952,1965,directory_or_survey_business_id
+BLR:B2257,BLR:L130,BLR,2257,,Abe Feldman,,,8,clothing_store,1950,1965,directory_or_survey_business_id
+BLR:B2259,BLR:L69,BLR,2259,,Allen's Pharmacy,,,9,pharmacy,1950,1965,directory_or_survey_business_id
+BLR:B2264,BLR:L203,BLR,2264,,Knob Hill Cleaners,,,13,laundry,1963,1965,directory_or_survey_business_id
+BLR:B2265,BLR:L50,BLR,2265,,J. W. Struthers and Sons,,,9,pharmacy,1950,1965,directory_or_survey_business_id
+BLR:B2269,BLR:L52,BLR,2269,,Rosenthal Drugs,,,9,pharmacy,1950,1965,directory_or_survey_business_id
+BLR:B2272,BLR:L891,BLR,2272,,Evergreen Restaurant,,,1,restaurant,1953,1964,directory_or_survey_business_id
+BLR:B2299,BLR:L897,BLR,2299,,Helene's Sports Wear,,,8,clothing_store,1962,1964,directory_or_survey_business_id
+BLR:B2278,BLR:L886,BLR,2278,,Uniform Centre,,,8,clothing_store,1963,1964,directory_or_survey_business_id
+BLR:B2260,BLR:L255,BLR,2260,,Deluxe Shoes and Men's Wear,,,8,clothing_store,1961,1964,directory_or_survey_business_id
+BLR:B2303,BLR:L115,BLR,2303,,Orbit Ladies' Wear,,,8,clothing_store,1962,1964,directory_or_survey_business_id
+BLR:B2280,BLR:L751,BLR,2280,,Joseph's Fashion House,,,8,clothing_store,1962,1964,directory_or_survey_business_id
+BLR:B2284,BLR:L54,BLR,2284,,Bloor Snack Bar,,,1,restaurant,1958,1964,directory_or_survey_business_id
+BLR:B2289,BLR:L248,BLR,2289,,Kay's Open Kitchen and Delicatessen,,,1,restaurant,1956,1964,directory_or_survey_business_id
+BLR:B2291,BLR:L779,BLR,2291,,Irene Furs,,,8,clothing_store,1959,1963,directory_or_survey_business_id
+BLR:B2297,BLR:L895,BLR,2297,,Dial Drug Store,,,9,pharmacy,1951,1963,directory_or_survey_business_id
+BLR:B2301,BLR:L246,BLR,2301,,Seven Seas Restaurant,,,1,restaurant,1962,1963,directory_or_survey_business_id
+BLR:B2304,BLR:L240,BLR,2304,,Sybil Dress Shoppe,,,8,clothing_store,1950,1963,directory_or_survey_business_id
+BLR:B2307,BLR:L3,BLR,2307,,Hasty Tasty Lunch,,,1,restaurant,1959,1963,directory_or_survey_business_id
+BLR:B2308,BLR:L140,BLR,2308,,Mil-Jays,,,8,clothing_store,1950,1963,directory_or_survey_business_id
+BLR:B2310,BLR:L813,BLR,2310,,Surplus Stock Liquidators/Manufacturers' Discount Corner,,,8,clothing_store,1957,1963,directory_or_survey_business_id
+BLR:B2311,BLR:L196,BLR,2311,,Fashion World,,,8,clothing_store,1963,1963,directory_or_survey_business_id
+BLR:B2076,BLR:L128,BLR,2076,,Sampson's Department Store,,,8,clothing_store,1959,1963,directory_or_survey_business_id
+BLR:B2316,BLR:L214,BLR,2316,,Korda Book Store,,,10,bookshop,1960,1962,directory_or_survey_business_id
+BLR:B2319,BLR:L1,BLR,2319,,Chin's Café,,,1,restaurant,1955,1962,directory_or_survey_business_id
+BLR:B2322,BLR:L905,BLR,2322,,International Associated Hairdressers (Dom),,,12,hairdresser,1950,1962,directory_or_survey_business_id
+BLR:B2329,BLR:L907,BLR,2329,,Deanna Hosiery Shoppe,,,8,clothing_store,1950,1962,directory_or_survey_business_id
+BLR:B2334,BLR:L903,BLR,2334,,Clean-It-Eria,,,13,laundry,1957,1962,directory_or_survey_business_id
+BLR:B2335,BLR:L39,BLR,2335,,Field's Men's Wear,,,8,clothing_store,1950,1962,directory_or_survey_business_id
+BLR:B2340,BLR:L785,BLR,2340,,Bunny Children's Wear & Toy Shop,,,8,clothing_store,1961,1961,directory_or_survey_business_id
+BLR:B2341,BLR:L76,BLR,2341,,Lewin's Specialty Shoppe,,,8,clothing_store,1950,1961,directory_or_survey_business_id
+BLR:B2342,BLR:L786,BLR,2342,,Emanuele's Barber Shop,,,12,hairdresser,1960,1961,directory_or_survey_business_id
+BLR:B2353,BLR:L72,BLR,2353,,Danny's Barber Shop,,,12,hairdresser,1961,1961,directory_or_survey_business_id
+BLR:B2362,BLR:L912,BLR,2362,,August Steinhauser,,,12,hairdresser,1958,1961,directory_or_survey_business_id
+BLR:B2364,BLR:L112,BLR,2364,,Fischer's Bargain Store,,,8,clothing_store,1960,1961,directory_or_survey_business_id
+BLR:B2366,BLR:L151,BLR,2366,,Vivienne-Doris Exclusive Shoppe,,,8,clothing_store,1950,1961,directory_or_survey_business_id
+BLR:B2367,BLR:L172,BLR,2367,,"G. Douglas Hagan, Anthony B. Lobraico",,,15,car_repair,1958,1961,directory_or_survey_business_id
+BLR:B2375,BLR:L913,BLR,2375,,Nicholas Motta,,,4,fast_food,1956,1960,directory_or_survey_business_id
+BLR:B2377,BLR:L189,BLR,2377,,Bicknell's Roastateria,,,1,restaurant,1956,1960,directory_or_survey_business_id
+BLR:B2401,BLR:L213,BLR,2401,,Canadian Bank of Commerce,,,11,bank,1950,1960,directory_or_survey_business_id
+BLR:B1766,BLR:L34,BLR,1766,,Orbit Imports,,,8,clothing_store,1959,1960,directory_or_survey_business_id
+BLR:B2382,BLR:L17,BLR,2382,,Kuretzky Fur Company,,,8,clothing_store,1950,1960,directory_or_survey_business_id
+BLR:B2383,BLR:L728,BLR,2383,,Joseph Sontosono,,,12,hairdresser,1958,1960,directory_or_survey_business_id
+BLR:B2385,BLR:L72,BLR,2385,,Del-Frate Barber and Beauty Salon,,,12,hairdresser,1960,1960,directory_or_survey_business_id
+BLR:B2388,BLR:L75,BLR,2388,,Elite,,,8,clothing_store,1958,1960,directory_or_survey_business_id
+BLR:B2389,BLR:L102,BLR,2389,,Town Frocks,,,8,clothing_store,1950,1960,directory_or_survey_business_id
+BLR:B2390,BLR:L133,BLR,2390,,Exclusive Glove and Hosiery Shop,,,8,clothing_store,1950,1960,directory_or_survey_business_id
+BLR:B2392,BLR:L225,BLR,2392,,G. Tamblyn Ltd,,,9,pharmacy,1950,1960,directory_or_survey_business_id
+BLR:B2393,BLR:L91,BLR,2393,,Imperial Bank of Canada,,,11,bank,1950,1960,directory_or_survey_business_id
+BLR:B2402,BLR:L786,BLR,2402,,Bill's Barber Shop,,,12,hairdresser,1959,1959,directory_or_survey_business_id
+BLR:B2414,BLR:L157,BLR,2414,,Small Fry Shop,,,8,clothing_store,1955,1959,directory_or_survey_business_id
+BLR:B2417,BLR:L128,BLR,2417,,Sam's Clothing and Shoe Store,,,8,clothing_store,1950,1959,directory_or_survey_business_id
+BLR:B2431,BLR:L129,BLR,2431,,Charles Barber Shop,,,12,hairdresser,1953,1958,directory_or_survey_business_id
+BLR:B2432,BLR:L741,BLR,2432,,Carl's Rite Cleaners Shirt Launderers,,,13,laundry,1957,1958,directory_or_survey_business_id
+BLR:B2433,BLR:L98,BLR,2433,,Midtown Café,,,2,cafe,1956,1958,directory_or_survey_business_id
+BLR:B2435,BLR:L23,BLR,2435,,A & P Cleaners and Pressers,,,13,laundry,1950,1958,directory_or_survey_business_id
+BLR:B2436,BLR:L786,BLR,2436,,Margaret's Barber Shop,,,12,hairdresser,1958,1958,directory_or_survey_business_id
+BLR:B2438,BLR:L34,BLR,2438,,Paris Knitwear,,,8,clothing_store,1955,1958,directory_or_survey_business_id
+BLR:B2441,BLR:L105,BLR,2441,,Lona Fashions,,,8,clothing_store,1958,1958,directory_or_survey_business_id
+BLR:B2450,BLR:L289,BLR,2450,,Pennyworth's Department Store,,,8,clothing_store,1950,1958,directory_or_survey_business_id
+BLR:B2455,BLR:L66,BLR,2455,,Morris Blatt,,,8,clothing_store,1950,1957,directory_or_survey_business_id
+BLR:B2462,BLR:L792,BLR,2462,,Amato Barber Shop,,,12,hairdresser,1957,1957,directory_or_survey_business_id
+BLR:B2463,BLR:L728,BLR,2463,,Antonio Benedetto,,,12,hairdresser,1950,1957,directory_or_survey_business_id
+BLR:B2465,BLR:L75,BLR,2465,,Beube's Coats and Gowns,,,8,clothing_store,1950,1957,directory_or_survey_business_id
+BLR:B2469,BLR:L912,BLR,2469,,Herbert Lightfoot,,,12,hairdresser,1950,1957,directory_or_survey_business_id
+BLR:B2474,BLR:L852,BLR,2474,,Lillian's Specialty Shop,,,8,clothing_store,1953,1957,directory_or_survey_business_id
+BLR:B2478,BLR:L15,BLR,2478,,Lucerne Swiss Bakery,,,5,bakery,1952,1956,directory_or_survey_business_id
+BLR:B2480,BLR:L190,BLR,2480,,Bloor Theatre,,,17,cinema,1950,1956,directory_or_survey_business_id
+BLR:B2482,BLR:L20,BLR,2482,,Jeanette's Fine Food,,,1,restaurant,1952,1956,directory_or_survey_business_id
+BLR:B2483,BLR:L167,BLR,2483,,Conner's Children's Wear,,,8,clothing_store,1950,1956,directory_or_survey_business_id
+BLR:B2489,BLR:L901,BLR,2489,,Frank Guerin,,,8,clothing_store,1954,1956,directory_or_survey_business_id
+BLR:B2492,BLR:L288,BLR,2492,,Adelyne Frock Shoppe,,,8,clothing_store,1950,1956,directory_or_survey_business_id
+BLR:B2493,BLR:L806,BLR,2493,,Lum Chu King,,,13,laundry,1950,1956,directory_or_survey_business_id
+BLR:B2494,BLR:L796,BLR,2494,,Sanitary Barber Shop,,,12,hairdresser,1950,1956,directory_or_survey_business_id
+BLR:B2496,BLR:L903,BLR,2496,,Taylor Service Stores,,,13,laundry,1950,1956,directory_or_survey_business_id
+BLR:B2501,BLR:L82,BLR,2501,,Sidsy's Job Lots,,,8,clothing_store,1956,1956,directory_or_survey_business_id
+BLR:B2504,BLR:L741,BLR,2504,,Dave's Grill,,,1,restaurant,1951,1955,directory_or_survey_business_id
+BLR:B2505,BLR:L98,BLR,2505,,Midtown Fish and Chips,,,1,restaurant,1950,1955,directory_or_survey_business_id
+BLR:B2507,BLR:L745,BLR,2507,,Baby Salon Service,,,8,clothing_store,1950,1955,directory_or_survey_business_id
+BLR:B2508,BLR:L78,BLR,2508,,Peter Pan Shoppe,,,8,clothing_store,1955,1955,directory_or_survey_business_id
+BLR:B2513,BLR:L101,BLR,2513,,Lucille's Ladies' Wear (display and stockroom),,,8,clothing_store,1950,1955,directory_or_survey_business_id
+BLR:B2515,BLR:L813,BLR,2515,,Philip Lane Men's Wear,,,8,clothing_store,1950,1955,directory_or_survey_business_id
+BLR:B2519,BLR:L44,BLR,2519,,Star Service Stores,,,13,laundry,1950,1955,directory_or_survey_business_id
+BLR:B2522,BLR:L248,BLR,2522,,Ell's Open Kitchen & Delicatessen,,,1,restaurant,1952,1955,directory_or_survey_business_id
+BLR:B2529,BLR:L854,BLR,2529,,Raft Clothes,,,8,clothing_store,1950,1954,directory_or_survey_business_id
+BLR:B2533,BLR:L1,BLR,2533,,Manning Fish and Chips,,,1,restaurant,1950,1954,directory_or_survey_business_id
+BLR:B2564,BLR:L224,BLR,2564,,Taylor Service Stores,,,13,laundry,1950,1953,directory_or_survey_business_id
+BLR:B2578,BLR:L947,BLR,2578,,Crystal Fur Company,,,8,clothing_store,1950,1953,directory_or_survey_business_id
+BLR:B2580,BLR:L948,BLR,2580,,Madison Restaurant,,,1,restaurant,1950,1953,directory_or_survey_business_id
+BLR:B2555,BLR:L34,BLR,2555,,H. Sobel Fur Company,,,8,clothing_store,1950,1953,directory_or_survey_business_id
+BLR:B2567,BLR:L941,BLR,2567,,Donald Fenning,,,1,restaurant,1950,1953,directory_or_survey_business_id
+BLR:B2568,BLR:L942,BLR,2568,,Balmoral Ice Cream & Coffee Bar,,,2,cafe,1952,1953,directory_or_survey_business_id
+BLR:B2574,BLR:L165,BLR,2574,,La-Napoletana Italian Pastry Shop,,,5,bakery,1952,1953,directory_or_survey_business_id
+BLR:B2577,BLR:L891,BLR,2577,,Viking Restaurant,,,1,restaurant,1952,1952,directory_or_survey_business_id
+BLR:B2587,BLR:L41,BLR,2587,,Lewis K. Liggett,,,9,pharmacy,1950,1952,directory_or_survey_business_id
+BLR:B2590,BLR:L31,BLR,2590,,Kenwood Clothes Shop,,,8,clothing_store,1950,1952,directory_or_survey_business_id
+BLR:B2591,BLR:L39,BLR,2591,,Elias Pharmacy,,,9,pharmacy,1950,1952,directory_or_survey_business_id
+BLR:B2600,BLR:L215,BLR,2600,,Charles Szabo,,,12,hairdresser,1950,1951,directory_or_survey_business_id
+BLR:B2599,BLR:L129,BLR,2599,,Kay's Dress Shop,,,8,clothing_store,1950,1951,directory_or_survey_business_id
+BLR:B2602,BLR:L891,BLR,2602,,Bassil's Restaurant,,,1,restaurant,1950,1951,directory_or_survey_business_id
+BLR:B2355,BLR:L123,BLR,2355,,William Unser Ltd.,,,5,bakery,1950,1951,directory_or_survey_business_id
+BLR:B2615,BLR:L141,BLR,2615,,Susie-Q Shop,,,8,clothing_store,1951,1951,directory_or_survey_business_id
+BLR:B2617,BLR:L736,BLR,2617,,Anne's Bakery and Creamery,,,5,bakery,1950,1951,directory_or_survey_business_id
+BLR:B2619,BLR:L165,BLR,2619,,Bloor Model Bakery,,,5,bakery,1950,1951,directory_or_survey_business_id
+BLR:B2620,BLR:L248,BLR,2620,,Clinton Club Lunch,,,1,restaurant,1950,1951,directory_or_survey_business_id
+BLR:B2622,BLR:L741,BLR,2622,,White Corner Grill,,,1,restaurant,1950,1950,directory_or_survey_business_id
+BLR:B2624,BLR:L749,BLR,2624,,Owl Drug Stores,,,9,pharmacy,1950,1950,directory_or_survey_business_id

@@ -1,0 +1,570 @@
+location_id,source,country_code,region,locality,postcode,address,unit,latitude,longitude,geometry_basis,identity_basis,address_key
+BLR:L1,BLR,CA,ON,Toronto,,681 Bloor Street West,,,,,survey_location_number,25f86323e1a37798dce5c1f5
+BLR:L10,BLR,CA,ON,Toronto,,386 (L) Bloor Street West,,,,,survey_location_number,c9ab8fa06a9ceac8186247c0
+BLR:L100,BLR,CA,ON,Toronto,,527 Bloor Street West,,,,,survey_location_number,6ea7788ccf27fe1130f2af7a
+BLR:L101,BLR,CA,ON,Toronto,,412 Bloor Street West,,,,,survey_location_number,595d256b086dc7b712991b90
+BLR:L102,BLR,CA,ON,Toronto,,430 Bloor Street West,,,,,survey_location_number,4ca502c532c93f820b31ad71
+BLR:L103,BLR,CA,ON,Toronto,,608 Bloor Street West,,,,,survey_location_number,412e3db348b95a5577ae4d6f
+BLR:L104,BLR,CA,ON,Toronto,,649 Bloor Street West,,,,,survey_location_number,50e6de4d96d763caa4e498fe
+BLR:L105,BLR,CA,ON,Toronto,,617 Bloor Street West,,,,,survey_location_number,bf198055d143935f7bda531a
+BLR:L106,BLR,CA,ON,Toronto,,549 Bloor Street West,,,,,survey_location_number,5496fc6f0fcb7c5d4120ad22
+BLR:L107,BLR,CA,ON,Toronto,,675 Bloor Street West,,,,,survey_location_number,735f6da64f33adae58431d7c
+BLR:L108,BLR,CA,ON,Toronto,,659 Bloor Street West,,,,,survey_location_number,a046774881d83b038fd57554
+BLR:L109,BLR,CA,ON,Toronto,,425 Bloor Street West,,,,,survey_location_number,cfb96eb492a438b6e9992da6
+BLR:L11,BLR,CA,ON,Toronto,,398 (L) Bloor Street West,,,,,survey_location_number,51908bdb4e98ac5468f7a227
+BLR:L110,BLR,CA,ON,Toronto,,731 Bloor Street West,,,,,survey_location_number,90a50ff4b64867629182268c
+BLR:L111,BLR,CA,ON,Toronto,,511 Bloor Street West,,,,,survey_location_number,914b4c43dc9ac9e445422464
+BLR:L112,BLR,CA,ON,Toronto,,620 Bloor Street West,,,,,survey_location_number,713bb5699fd0f1ecbc613f78
+BLR:L113,BLR,CA,ON,Toronto,,599 Bloor Street West,,,,,survey_location_number,a57e23fcd1d73d391e7acebd
+BLR:L114,BLR,CA,ON,Toronto,,588 Bloor Street West,,,,,survey_location_number,2e24ab18c44e630ec9a00dd7
+BLR:L115,BLR,CA,ON,Toronto,,464 Bloor Street West,,,,,survey_location_number,fe9b16c6301b178e99c051fa
+BLR:L116,BLR,CA,ON,Toronto,,415 (L) Bloor Street West,,,,,survey_location_number,ce7ee53c4a6a641126166975
+BLR:L117,BLR,CA,ON,Toronto,,700 (up) Bloor Street West,,,,,survey_location_number,ea85dc6cb6861f56b78b2045
+BLR:L118,BLR,CA,ON,Toronto,,648 Bloor Street West,,,,,survey_location_number,491aaea6df558e315b281dca
+BLR:L119,BLR,CA,ON,Toronto,,654 Bloor Street West,,,,,survey_location_number,515df7cd2b4db532fb99684f
+BLR:L12,BLR,CA,ON,Toronto,,609 (R) Bloor Street West,,,,,survey_location_number,10ae6cb7abd8904391293307
+BLR:L120,BLR,CA,ON,Toronto,,415 (R) Bloor Street West,,,,,survey_location_number,d15b810aa58739e55dfeb69c
+BLR:L121,BLR,CA,ON,Toronto,,686 Bloor Street West,,,,,survey_location_number,b9244cd77302ac885e28616d
+BLR:L122,BLR,CA,ON,Toronto,,522 Bloor Street West,,,,,survey_location_number,ab070323fbe2b4b922340a1d
+BLR:L123,BLR,CA,ON,Toronto,,410 Bloor Street West,,,,,survey_location_number,ebc41ea86b28999879f46916
+BLR:L124,BLR,CA,ON,Toronto,,348 Bloor Street West,,,,,survey_location_number,8a0a98b509c96807798ad4e8
+BLR:L125,BLR,CA,ON,Toronto,,417 Bloor Street West,,,,,survey_location_number,18470ac2d263b47833f13593
+BLR:L126,BLR,CA,ON,Toronto,,497 Bloor Street West,,,,,survey_location_number,c6a0192da5ba91b6cbf7d0d4
+BLR:L127,BLR,CA,ON,Toronto,,490 Bloor Street West,,,,,survey_location_number,81dd2227357bbeef8450fc32
+BLR:L128,BLR,CA,ON,Toronto,,606 Bloor Street West,,,,,survey_location_number,422449df5078097c16097929
+BLR:L129,BLR,CA,ON,Toronto,,499 (R) Bloor Street West,,,,,survey_location_number,d149c0de0776bf9ca56c2a01
+BLR:L13,BLR,CA,ON,Toronto,,416 Bloor Street West,,,,,survey_location_number,dc1d5f0a3d17c29aa2bc5a93
+BLR:L130,BLR,CA,ON,Toronto,,382 Bloor Street West,,,,,survey_location_number,bb4202e24b23d2d843347a6f
+BLR:L131,BLR,CA,ON,Toronto,,623 Bloor Street West,,,,,survey_location_number,ba6bf0c9d399d99df82bbb90
+BLR:L132,BLR,CA,ON,Toronto,,372 Bloor Street West,,,,,survey_location_number,7c4cd7ff51cc128915c44ad8
+BLR:L133,BLR,CA,ON,Toronto,,480 Bloor Street West,,,,,survey_location_number,e1981e9fc648a8994c2b1b2c
+BLR:L134,BLR,CA,ON,Toronto,,461 Bloor Street West,,,,,survey_location_number,f27c7185bbc7620e087193c6
+BLR:L135,BLR,CA,ON,Toronto,,483 Bloor Street West,,,,,survey_location_number,43cb22b503745717aea275f8
+BLR:L136,BLR,CA,ON,Toronto,,476 Bloor Street West,,,,,survey_location_number,0301fb759fafa450ce42ec98
+BLR:L137,BLR,CA,ON,Toronto,,618 Bloor Street West,,,,,survey_location_number,a4c60a33a6dc0cc52be3444e
+BLR:L138,BLR,CA,ON,Toronto,,508 Bloor Street West,,,,,survey_location_number,b5f593b47d3ebf2a52dc84f3
+BLR:L139,BLR,CA,ON,Toronto,,504 Bloor Street West,,,,,survey_location_number,0b146702a0fbf9e424ba015e
+BLR:L14,BLR,CA,ON,Toronto,,669 Bloor Street West,,,,,survey_location_number,7ebcc8146607b6da1d3b6341
+BLR:L140,BLR,CA,ON,Toronto,,564 Bloor Street West,,,,,survey_location_number,98bbb3126ad6fb17c36bfb9e
+BLR:L141,BLR,CA,ON,Toronto,,650 Bloor Street West,,,,,survey_location_number,40edaf59e5636d71ac4da350
+BLR:L142,BLR,CA,ON,Toronto,,633 Bloor Street West,,,,,survey_location_number,ec290bc0673ed2c04aa78a8f
+BLR:L143,BLR,CA,ON,Toronto,,635 Bloor Street West,,,,,survey_location_number,9901198c2f1618ddf2a70d9e
+BLR:L144,BLR,CA,ON,Toronto,,408 Bloor Street West,,,,,survey_location_number,09f0e1d2fa34f55d13e5a20b
+BLR:L145,BLR,CA,ON,Toronto,,609 (L) Bloor Street West,,,,,survey_location_number,13446f107c6361df0be8ec07
+BLR:L146,BLR,CA,ON,Toronto,,362 (L) Bloor Street West,,,,,survey_location_number,308d5be1c2bd95ea5cec3345
+BLR:L149,BLR,CA,ON,Toronto,,733 Bloor Street West,,,,,survey_location_number,25e27417ef1803702afb0d01
+BLR:L15,BLR,CA,ON,Toronto,,491 Bloor Street West,,,,,survey_location_number,bb0f8bb4dee85760ea41b1e4
+BLR:L150,BLR,CA,ON,Toronto,,656 Bloor Street West,,,,,survey_location_number,02d3159571f5b7bb7eafc96c
+BLR:L151,BLR,CA,ON,Toronto,,630 Bloor Street West,,,,,survey_location_number,9009cdbff065c3f3a7772ebd
+BLR:L152,BLR,CA,ON,Toronto,,581 Bloor Street West,,,,,survey_location_number,acd8d4839641b0cbefa8e3b4
+BLR:L154,BLR,CA,ON,Toronto,,708 Bloor Street West,,,,,survey_location_number,53798d864f00d0971711e20a
+BLR:L155,BLR,CA,ON,Toronto,,670 Bloor Street West,,,,,survey_location_number,61d64da0b420100484fb3da2
+BLR:L156,BLR,CA,ON,Toronto,,668 Bloor Street West,,,,,survey_location_number,b471c239f2a4e0bf0162590c
+BLR:L157,BLR,CA,ON,Toronto,,486 Bloor Street West,,,,,survey_location_number,ce548fb771492ef6c2ea3aa9
+BLR:L158,BLR,CA,ON,Toronto,,665 Bloor Street West,,,,,survey_location_number,4c483db37b50da937defc897
+BLR:L159,BLR,CA,ON,Toronto,,563 Bloor Street West,,,,,survey_location_number,6b823c9ef4fd5fc710484b39
+BLR:L16,BLR,CA,ON,Toronto,,526 Bloor Street West,,,,,survey_location_number,106025c8caf4987d5b70fd98
+BLR:L160,BLR,CA,ON,Toronto,,519 Bloor Street West,,,,,survey_location_number,f2efeaefcbd8d2ca1e9a7805
+BLR:L161,BLR,CA,ON,Toronto,,444 Bloor Street West,,,,,survey_location_number,2461b7eca4bbfcd085a625ed
+BLR:L162,BLR,CA,ON,Toronto,,350 Bloor Street West,,,,,survey_location_number,70c60c34680ac662a728d7f3
+BLR:L163,BLR,CA,ON,Toronto,,689 Bloor Street West,,,,,survey_location_number,2d918a9041474168a604cdd1
+BLR:L164,BLR,CA,ON,Toronto,,633 A Bloor Street West,,,,,survey_location_number,5f8f096d982aaeef281184bc
+BLR:L165,BLR,CA,ON,Toronto,,680 Bloor Street West,,,,,survey_location_number,85b2aaa67938c6a8edb09633
+BLR:L166,BLR,CA,ON,Toronto,,500 - 502 Bloor Street West,,,,,survey_location_number,b891b5b15f91ca6073085c3b
+BLR:L167,BLR,CA,ON,Toronto,,701 Bloor Street West,,,,,survey_location_number,01f673a72e68bfc87973e5b7
+BLR:L168,BLR,CA,ON,Toronto,,704 Bloor Street West,,,,,survey_location_number,2fd701d4c51f9936c5291d3a
+BLR:L17,BLR,CA,ON,Toronto,,685 Bloor Street West,,,,,survey_location_number,8963214ad769058949a3b812
+BLR:L170,BLR,CA,ON,Toronto,,729 Bloor Street West,,,,,survey_location_number,e903b5d0e1bcfc5b1e261da4
+BLR:L171,BLR,CA,ON,Toronto,,460 Bloor Street West,,,,,survey_location_number,7790568b1bbad092c7d0bc79
+BLR:L172,BLR,CA,ON,Toronto,,636 Bloor Street West,,,,,survey_location_number,c2802177569b7e4418bf0cde
+BLR:L173,BLR,CA,ON,Toronto,,712 down Bloor Street West,,,,,survey_location_number,de009d3fac562fd91bf48f7c
+BLR:L174,BLR,CA,ON,Toronto,,509 (up) Bloor Street West,,,,,survey_location_number,15063146f489ee878ec52745
+BLR:L175,BLR,CA,ON,Toronto,,459 Bloor Street West,,,,,survey_location_number,15d452c4fc66814f1a556033
+BLR:L176,BLR,CA,ON,Toronto,,647 Bloor Street West,,,,,survey_location_number,2d050c8c36b5c9f7e1d324e0
+BLR:L177,BLR,CA,ON,Toronto,,463 Bloor Street West,,,,,survey_location_number,015ecf679949b270ece56dec
+BLR:L178,BLR,CA,ON,Toronto,,661 Bloor Street West,,,,,survey_location_number,affe8a5cde6355d1a9a76eb4
+BLR:L179,BLR,CA,ON,Toronto,,655 Bloor Street West,,,,,survey_location_number,58cae9c0da78d268c7430293
+BLR:L18,BLR,CA,ON,Toronto,,616 Bloor Street West,,,,,survey_location_number,dcc6ed2589c5c63a3fcd9df8
+BLR:L180,BLR,CA,ON,Toronto,,625 - 627 Bloor Street West,,,,,survey_location_number,1dcd04e811c88d878b28213f
+BLR:L181,BLR,CA,ON,Toronto,,666 Bloor Street West,,,,,survey_location_number,45d5d7bacf1ba7c6dc304ef4
+BLR:L182,BLR,CA,ON,Toronto,,678 Bloor Street West,,,,,survey_location_number,0b1e2b0bdc0a562a7000a9a6
+BLR:L183,BLR,CA,ON,Toronto,,"605 up, L Bloor Street West",,,,,survey_location_number,0fa18a17f4e7324cd7a8b0f9
+BLR:L184,BLR,CA,ON,Toronto,,703 Bloor Street West,,,,,survey_location_number,3d820af8279112c07298052f
+BLR:L185,BLR,CA,ON,Toronto,,626 - 628 Bloor Street West,,,,,survey_location_number,5cd7fa1c65eab2d061930a8c
+BLR:L186,BLR,CA,ON,Toronto,,493 - 495 Bloor Street West,,,,,survey_location_number,92c8683b7d0629edc3e898ca
+BLR:L187,BLR,CA,ON,Toronto,,611 Bloor Street West,,,,,survey_location_number,8684abc99a2a92a37d8af198
+BLR:L188,BLR,CA,ON,Toronto,,515 Bloor Street West,,,,,survey_location_number,ab83d75ece6a23bd3b3646b6
+BLR:L189,BLR,CA,ON,Toronto,,513 Bloor Street West,,,,,survey_location_number,9f931561a6a4a730b5d1e519
+BLR:L19,BLR,CA,ON,Toronto,,"605 up, R Bloor Street West",,,,,survey_location_number,ba883f8b9c963cab114fdc45
+BLR:L190,BLR,CA,ON,Toronto,,529 Bloor Street West,,,,,survey_location_number,8373d4bb441419d3a723941d
+BLR:L191,BLR,CA,ON,Toronto,,467 - 469 Bloor Street West,,,,,survey_location_number,5c5cf10b311172caffcbd743
+BLR:L192,BLR,CA,ON,Toronto,,370 Bloor Street West,,,,,survey_location_number,273790376cc6d074d1ee9eda
+BLR:L193,BLR,CA,ON,Toronto,,646 Bloor Street West,,,,,survey_location_number,b8dbef145e80e3b5312a56bb
+BLR:L194,BLR,CA,ON,Toronto,,"605 down, R Bloor Street West",,,,,survey_location_number,4ac703b5ea7455f441fbd7f2
+BLR:L195,BLR,CA,ON,Toronto,,631 Bloor Street West,,,,,survey_location_number,4e7ce85cae7d04a5854f1a5a
+BLR:L196,BLR,CA,ON,Toronto,,584 Bloor Street West,,,,,survey_location_number,5e3b5006a4af0f01383d4f6a
+BLR:L197,BLR,CA,ON,Toronto,,440 Bloor Street West,,,,,survey_location_number,c279968465687ed155b1bdca
+BLR:L198,BLR,CA,ON,Toronto,,677 Bloor Street West,,,,,survey_location_number,4792e77a649b51713dafb2cd
+BLR:L199,BLR,CA,ON,Toronto,,555 Bloor Street West,,,,,survey_location_number,d550ab14dc4a95390cde5c4c
+BLR:L2,BLR,CA,ON,Toronto,,590 Bloor Street West,,,,,survey_location_number,2555afbb551dcafdbcbcd1ff
+BLR:L20,BLR,CA,ON,Toronto,,683 Bloor Street West,,,,,survey_location_number,a25e4c5f69f14b3c3c6a5348
+BLR:L200,BLR,CA,ON,Toronto,,706 Bloor Street West,,,,,survey_location_number,c180ae781e327acfdf58b416
+BLR:L203,BLR,CA,ON,Toronto,,592 Bloor Street West,,,,,survey_location_number,af795c9bbcecce84b5a96bc6
+BLR:L204,BLR,CA,ON,Toronto,,394 (L) Bloor Street West,,,,,survey_location_number,eaffbd20433c0943cc0498e7
+BLR:L206,BLR,CA,ON,Toronto,,469 Bloor Street West,,,,,survey_location_number,9fe8873e8797647e49f54ea3
+BLR:L208,BLR,CA,ON,Toronto,,719 Bloor Street West,,,,,survey_location_number,3f2f6d79738c5f945d19e1ff
+BLR:L209,BLR,CA,ON,Toronto,,676 Bloor Street West,,,,,survey_location_number,6805a4b8a94f6ef202793534
+BLR:L21,BLR,CA,ON,Toronto,,664 Bloor Street West,,,,,survey_location_number,75b40c36797a0a31105a6f01
+BLR:L210,BLR,CA,ON,Toronto,,698 (down) Bloor Street West,,,,,survey_location_number,f7723f427e00a6b97fabc356
+BLR:L211,BLR,CA,ON,Toronto,,696 - 698 (down) Bloor Street West,,,,,survey_location_number,e43ac96fb492e75ba889d46c
+BLR:L212,BLR,CA,ON,Toronto,,520 Bloor Street West,,,,,survey_location_number,870b13fa46069899977149a5
+BLR:L213,BLR,CA,ON,Toronto,,539 Bloor Street West,,,,,survey_location_number,b247e86f5db66a35422e81e9
+BLR:L214,BLR,CA,ON,Toronto,,533 Bloor Street West,,,,,survey_location_number,ca58e6d6c06d700adf8ba172
+BLR:L215,BLR,CA,ON,Toronto,,499 (L) Bloor Street West,,,,,survey_location_number,19422d72784f559c07687b8c
+BLR:L216,BLR,CA,ON,Toronto,,494 Bloor Street West,,,,,survey_location_number,06329c497e84c92f29507a93
+BLR:L217,BLR,CA,ON,Toronto,,360 (R) Bloor Street West,,,,,survey_location_number,88a8b9d900ace5c2c3876d0a
+BLR:L219,BLR,CA,ON,Toronto,,562 Bloor Street West,,,,,survey_location_number,deee13b2c2ecdfc8883fcaf9
+BLR:L22,BLR,CA,ON,Toronto,,622 Bloor Street West,,,,,survey_location_number,4f0c3d72d70fcef3af41b5f5
+BLR:L220,BLR,CA,ON,Toronto,,558 (R) Bloor Street West,,,,,survey_location_number,a068055a2183949225ac5e9a
+BLR:L221,BLR,CA,ON,Toronto,,615 Bloor Street West,,,,,survey_location_number,a0e4f61af45860fe22501666
+BLR:L222,BLR,CA,ON,Toronto,,487 Bloor Street West,,,,,survey_location_number,0e557b7dd8531ac421e26a9f
+BLR:L223,BLR,CA,ON,Toronto,,404 Bloor Street West,,,,,survey_location_number,48e22ac332354f39846f9507
+BLR:L224,BLR,CA,ON,Toronto,,467 Bloor Street West,,,,,survey_location_number,14f7b5a354a2d794f55f674f
+BLR:L225,BLR,CA,ON,Toronto,,524 Bloor Street West,,,,,survey_location_number,c68c200e228d37f3bdc6813c
+BLR:L226,BLR,CA,ON,Toronto,,346 A Bloor Street West,,,,,survey_location_number,8568ee4a62cd3a650f59229b
+BLR:L227,BLR,CA,ON,Toronto,,374 Bloor Street West,,,,,survey_location_number,ea7bb31bc5b0443ccb80f6e6
+BLR:L228,BLR,CA,ON,Toronto,,621 Bloor Street West,,,,,survey_location_number,bc38ba32a286669225f3c098
+BLR:L23,BLR,CA,ON,Toronto,,535 Bloor Street West,,,,,survey_location_number,051800312bed84ee9074e9cc
+BLR:L230,BLR,CA,ON,Toronto,,537 (R) Bloor Street West,,,,,survey_location_number,e61ae8cb3a09eabaf2ad7aea
+BLR:L231,BLR,CA,ON,Toronto,,509 (down) Bloor Street West,,,,,survey_location_number,3de0fadb63b61d97f5e17e7e
+BLR:L232,BLR,CA,ON,Toronto,,658 Bloor Street West,,,,,survey_location_number,4431be159d69812fed25317c
+BLR:L233,BLR,CA,ON,Toronto,,378 Bloor Street West,,,,,survey_location_number,d31bc5d54061baefc2f552a9
+BLR:L234,BLR,CA,ON,Toronto,,360 (L) Bloor Street West,,,,,survey_location_number,459631151d1df7da2e21a0fc
+BLR:L236,BLR,CA,ON,Toronto,,637 Bloor Street West,,,,,survey_location_number,cb5febb0059ab9c1f43fe290
+BLR:L238,BLR,CA,ON,Toronto,,475 Bloor Street West,,,,,survey_location_number,2628311faf2e4e985d35bb44
+BLR:L240,BLR,CA,ON,Toronto,,474 Bloor Street West,,,,,survey_location_number,348a75608886a5b716b6b387
+BLR:L241,BLR,CA,ON,Toronto,,493 Bloor Street West,,,,,survey_location_number,dab239ff20407c866f5350e6
+BLR:L243,BLR,CA,ON,Toronto,,570 Bloor Street West,,,,,survey_location_number,55f39e20c00fd1a2a4d22dda
+BLR:L244,BLR,CA,ON,Toronto,,561 Bloor Street West,,,,,survey_location_number,a1094c7ec8353971e0f6d393
+BLR:L245,BLR,CA,ON,Toronto,,690 Bloor Street West,,,,,survey_location_number,031be00ac4e15e3dd718fac2
+BLR:L246,BLR,CA,ON,Toronto,,388 Bloor Street West,,,,,survey_location_number,06e69d1ed17f97217935cf84
+BLR:L247,BLR,CA,ON,Toronto,,380 Bloor Street West,,,,,survey_location_number,ffe042d64bf9c999a7baf6ca
+BLR:L248,BLR,CA,ON,Toronto,,692 Bloor Street West,,,,,survey_location_number,8ca4750419408a3547f13598
+BLR:L249,BLR,CA,ON,Toronto,,565 Bloor Street West,,,,,survey_location_number,f3ab2f1f78a42985910c6c2e
+BLR:L250,BLR,CA,ON,Toronto,,594 Bloor Street West,,,,,survey_location_number,5d37a2d2d6bf7b87a50333da
+BLR:L251,BLR,CA,ON,Toronto,,710 Bloor Street West,,,,,survey_location_number,86bfa84d973abb9977268f72
+BLR:L252,BLR,CA,ON,Toronto,,495 Bloor Street West,,,,,survey_location_number,8d4199ddc70d33e5e246575d
+BLR:L253,BLR,CA,ON,Toronto,,442 Bloor Street West,,,,,survey_location_number,8da024bb5afa7e4812157e9b
+BLR:L254,BLR,CA,ON,Toronto,,386 (R) Bloor Street West,,,,,survey_location_number,f970d79dcf27ea6a5e5ebad0
+BLR:L255,BLR,CA,ON,Toronto,,406 Bloor Street West,,,,,survey_location_number,3c7794d9a602e8860db152eb
+BLR:L256,BLR,CA,ON,Toronto,,517 Bloor Street West,,,,,survey_location_number,7f2a03d92574a33c3d8bd826
+BLR:L257,BLR,CA,ON,Toronto,,660 1/2 Bloor Street West,,,,,survey_location_number,58af00ef3c004acf94b496cb
+BLR:L258,BLR,CA,ON,Toronto,,714 up Bloor Street West,,,,,survey_location_number,7e6c127891c60df75028e277
+BLR:L259,BLR,CA,ON,Toronto,,694 (up) Bloor Street West,,,,,survey_location_number,5fd8a795b49fa61eb1045af4
+BLR:L26,BLR,CA,ON,Toronto,,682 Bloor Street West,,,,,survey_location_number,9eb3769ec9462490bfcf4473
+BLR:L262,BLR,CA,ON,Toronto,,587 Bloor Street West,,,,,survey_location_number,c35cfbeeadad82d314021c0f
+BLR:L263,BLR,CA,ON,Toronto,,586 Bloor Street West,,,,,survey_location_number,f11d69451939dcfb321e3294
+BLR:L264,BLR,CA,ON,Toronto,,471 Bloor Street West,,,,,survey_location_number,d2b0af25c2b1c2fa91d2b976
+BLR:L265,BLR,CA,ON,Toronto,,376 Bloor Street West,,,,,survey_location_number,8f400fabb781798e7ea6ffc9
+BLR:L266,BLR,CA,ON,Toronto,,687 Bloor Street West,,,,,survey_location_number,e45cf511545019bbb131c019
+BLR:L267,BLR,CA,ON,Toronto,,580 Bloor Street West,,,,,survey_location_number,38fbfeea438b1faa6bed7d38
+BLR:L271,BLR,CA,ON,Toronto,,716 Bloor Street West,,,,,survey_location_number,414b01ce10665a98ad0bc176
+BLR:L273,BLR,CA,ON,Toronto,,456 Bloor Street West,,,,,survey_location_number,b7af95559511df71935c28c3
+BLR:L274,BLR,CA,ON,Toronto,,413 A Bloor Street West,,,,,survey_location_number,c8322c44e7bc037ca381a672
+BLR:L275,BLR,CA,ON,Toronto,,413 B Bloor Street West,,,,,survey_location_number,470d8667520adfdf34d87fee
+BLR:L276,BLR,CA,ON,Toronto,,413 C Bloor Street West,,,,,survey_location_number,30035589f8891744e2cc709e
+BLR:L277,BLR,CA,ON,Toronto,,413 D Bloor Street West,,,,,survey_location_number,69860860b66225eb6347348d
+BLR:L278,BLR,CA,ON,Toronto,,413 E Bloor Street West,,,,,survey_location_number,a9e01aa23e756acd865c2aa4
+BLR:L279,BLR,CA,ON,Toronto,,679 ? Bloor Street West,,,,,survey_location_number,a61607313989afb4b5deff06
+BLR:L280,BLR,CA,ON,Toronto,,334 (R) Bloor Street West,,,,,survey_location_number,619f9758dc41c35e51cb5784
+BLR:L281,BLR,CA,ON,Toronto,,334 (L) Bloor Street West,,,,,survey_location_number,eb1075288cbd2b258944eb1d
+BLR:L286,BLR,CA,ON,Toronto,,711 (L) Bloor Street West,,,,,survey_location_number,19a81f7a1edf3779b657681e
+BLR:L287,BLR,CA,ON,Toronto,,711 (R) Bloor Street West,,,,,survey_location_number,9a4a0ab9b7fd1a25c3efb835
+BLR:L288,BLR,CA,ON,Toronto,,602 Bloor Street West,,,,,survey_location_number,ae438dbb41d4646635172ab7
+BLR:L289,BLR,CA,ON,Toronto,,604 Bloor Street West,,,,,survey_location_number,fcddd025048156f54f5d7cb0
+BLR:L29,BLR,CA,ON,Toronto,,643 Bloor Street West,,,,,survey_location_number,15ada80be955652ba143e6b0
+BLR:L291,BLR,CA,ON,Toronto,,627 Bloor Street West,,,,,survey_location_number,c984b318dd6673f32fcede3a
+BLR:L292,BLR,CA,ON,Toronto,,500 Bloor Street West,,,,,survey_location_number,099af0964d36fd86eac08d61
+BLR:L293,BLR,CA,ON,Toronto,,502 Bloor Street West,,,,,survey_location_number,7b0e74ff4ba48447e2528974
+BLR:L294,BLR,CA,ON,Toronto,,417 (R) Bloor Street West,,,,,survey_location_number,64ead6e7e33ce1e2645812ac
+BLR:L296,BLR,CA,ON,Toronto,,570 (R) Bloor Street West,,,,,survey_location_number,6b41cd6e0f8467ea07fb8a94
+BLR:L297,BLR,CA,ON,Toronto,,600 - 602 Bloor Street West,,,,,survey_location_number,053726d517307b7877771d03
+BLR:L298,BLR,CA,ON,Toronto,,529 (M) Bloor Street West,,,,,survey_location_number,53de4fb2cd68ce1a5c4b711a
+BLR:L299,BLR,CA,ON,Toronto,,"605 down, M & R Bloor Street West",,,,,survey_location_number,2a92e588c4352de4ec37840f
+BLR:L3,BLR,CA,ON,Toronto,,560 Bloor Street West,,,,,survey_location_number,bffcab119f978bd38de2a698
+BLR:L304,BLR,CA,ON,Toronto,,350 - 360 Bloor Street West,,,,,survey_location_number,c912dfa239722ab7ae79a015
+BLR:L305,BLR,CA,ON,Toronto,,695 Bloor Street West,,,,,survey_location_number,27423737e23a64f69042f5eb
+BLR:L307,BLR,CA,ON,Toronto,,714 Bloor Street West,,,,,survey_location_number,460d44d40c0c62368d746212
+BLR:L308,BLR,CA,ON,Toronto,,471 - 475 Bloor Street West,,,,,survey_location_number,69c229f01693edc4d91f8edf
+BLR:L309,BLR,CA,ON,Toronto,,796 Bloor Street West,,,,,survey_location_number,d2dc6c737bf8fcd9ef974ccb
+BLR:L31,BLR,CA,ON,Toronto,,632 Bloor Street West,,,,,survey_location_number,85936e14d269294955159a3d
+BLR:L310,BLR,CA,ON,Toronto,,796 #1 Bloor Street West,,,,,survey_location_number,fbfbc40d30121855350e1169
+BLR:L311,BLR,CA,ON,Toronto,,798 Bloor Street West,,,,,survey_location_number,4ab4d003cc778cfd4c7d1b19
+BLR:L312,BLR,CA,ON,Toronto,,800 Bloor Street West,,,,,survey_location_number,09b147eea30a7ec4b78c437d
+BLR:L315,BLR,CA,ON,Toronto,,806 Bloor Street West,,,,,survey_location_number,39b8389a94005da6887ee870
+BLR:L316,BLR,CA,ON,Toronto,,810 Bloor Street West,,,,,survey_location_number,6734acd6b3d6937bb659e023
+BLR:L317,BLR,CA,ON,Toronto,,812 Bloor Street West,,,,,survey_location_number,3827de0239f8434d55c72307
+BLR:L318,BLR,CA,ON,Toronto,,814 Bloor Street West,,,,,survey_location_number,a51351e27724ed8e3ed9652a
+BLR:L32,BLR,CA,ON,Toronto,,663 Bloor Street West,,,,,survey_location_number,30b85e817cd95af466e0c75c
+BLR:L321,BLR,CA,ON,Toronto,,565 R Bloor Street West,,,,,survey_location_number,dd2505c461df9f3aeb172a79
+BLR:L322,BLR,CA,ON,Toronto,,828 Bloor Street West,,,,,survey_location_number,387243e38623c52965effe71
+BLR:L323,BLR,CA,ON,Toronto,,830 Bloor Street West,,,,,survey_location_number,9dbd853814964c90b28e5b9e
+BLR:L326,BLR,CA,ON,Toronto,,836 Bloor Street West,,,,,survey_location_number,2c62a5eccf6a47b22d71682c
+BLR:L327,BLR,CA,ON,Toronto,,838 Bloor Street West,,,,,survey_location_number,8cb91e6f9f16c8084d271860
+BLR:L328,BLR,CA,ON,Toronto,,840 Bloor Street West,,,,,survey_location_number,7753c15d7a0e0418d3d51442
+BLR:L329,BLR,CA,ON,Toronto,,842 Bloor Street West,,,,,survey_location_number,7a832984666f94542c898066
+BLR:L330,BLR,CA,ON,Toronto,,844 Bloor Street West,,,,,survey_location_number,dbf59e9dc0f1581575605d0a
+BLR:L333,BLR,CA,ON,Toronto,,856 Bloor Street West,,,,,survey_location_number,8b4d85fc672beaf76068d97b
+BLR:L334,BLR,CA,ON,Toronto,,858 Bloor Street West,,,,,survey_location_number,45ad23d9d9292164f36dbb6a
+BLR:L335,BLR,CA,ON,Toronto,,860 Bloor Street West,,,,,survey_location_number,26a618777dcfdbb468d068e8
+BLR:L336,BLR,CA,ON,Toronto,,864 Bloor Street West,,,,,survey_location_number,e7268b0fd9848884074c9a02
+BLR:L337,BLR,CA,ON,Toronto,,866 Bloor Street West,,,,,survey_location_number,7539dc9acf7a78bc55733a57
+BLR:L338,BLR,CA,ON,Toronto,,868 Bloor Street West,,,,,survey_location_number,7130370b2fc155764c0d3cd0
+BLR:L339,BLR,CA,ON,Toronto,,870 Bloor Street West,,,,,survey_location_number,bee7346f4522644db4bbd1bb
+BLR:L34,BLR,CA,ON,Toronto,,597 Bloor Street West,,,,,survey_location_number,555e119d64d953e8b2b58948
+BLR:L340,BLR,CA,ON,Toronto,,872 Bloor Street West,,,,,survey_location_number,d0a7edea69a090e152b5a5e5
+BLR:L341,BLR,CA,ON,Toronto,,876 Bloor Street West,,,,,survey_location_number,845307593958e4db47d55695
+BLR:L342,BLR,CA,ON,Toronto,,878 Bloor Street West,,,,,survey_location_number,19948c5d9193addb0c63040d
+BLR:L343,BLR,CA,ON,Toronto,,880 Bloor Street West,,,,,survey_location_number,d29d9f28ab27402f9aac657c
+BLR:L344,BLR,CA,ON,Toronto,,882 Bloor Street West,,,,,survey_location_number,8231e5624168fc81cfcbafc7
+BLR:L345,BLR,CA,ON,Toronto,,884 Bloor Street West,,,,,survey_location_number,ab4d74349e5eb5228624fa05
+BLR:L347,BLR,CA,ON,Toronto,,888 Bloor Street West,,,,,survey_location_number,bf050317b9950a1f028d3635
+BLR:L348,BLR,CA,ON,Toronto,,890 Bloor Street West,,,,,survey_location_number,5ed0535e15f1bfa0587de3d8
+BLR:L349,BLR,CA,ON,Toronto,,892 Bloor Street West,,,,,survey_location_number,498ad72dfd3a2371de2a16b6
+BLR:L35,BLR,CA,ON,Toronto,,660 Bloor Street West,,,,,survey_location_number,b25fb47844b50d9b19c1c100
+BLR:L350,BLR,CA,ON,Toronto,,898 Bloor Street West,,,,,survey_location_number,a6d06bbd7fbbdeb08a50624d
+BLR:L351,BLR,CA,ON,Toronto,,900 Bloor Street West,,,,,survey_location_number,f73ae35dcde1c5a97b8ced5b
+BLR:L352,BLR,CA,ON,Toronto,,902 Bloor Street West,,,,,survey_location_number,fa947f9b421fafd46c4406ce
+BLR:L353,BLR,CA,ON,Toronto,,904 Bloor Street West,,,,,survey_location_number,d1da99c88cd266dc8da8cc8b
+BLR:L355,BLR,CA,ON,Toronto,,908 Bloor Street West,,,,,survey_location_number,c51114af6e7b9459bafa36ca
+BLR:L357,BLR,CA,ON,Toronto,,912 Bloor Street West,,,,,survey_location_number,822301a463c6008a4f3d2e59
+BLR:L358,BLR,CA,ON,Toronto,,914 A Bloor Street West,,,,,survey_location_number,566503288afa5c9eaf80b410
+BLR:L36,BLR,CA,ON,Toronto,,595 Bloor Street West,,,,,survey_location_number,4ae346f114d6418cac467f8a
+BLR:L361,BLR,CA,ON,Toronto,,922 R Bloor Street West,,,,,survey_location_number,d121a11c22868c32232bf136
+BLR:L362,BLR,CA,ON,Toronto,,922 L Bloor Street West,,,,,survey_location_number,ec1b5edd39bbf1119d6958ae
+BLR:L363,BLR,CA,ON,Toronto,,924 Bloor Street West,,,,,survey_location_number,232e2bb0ea9a4cc27d881793
+BLR:L365,BLR,CA,ON,Toronto,,926 Bloor Street West,,,,,survey_location_number,e9804506b20c7e36011225d9
+BLR:L366,BLR,CA,ON,Toronto,,928 Bloor Street West,,,,,survey_location_number,0f6112b9f5d016f24cb15f6c
+BLR:L367,BLR,CA,ON,Toronto,,930 Bloor Street West,,,,,survey_location_number,8ee0799790f569b312405974
+BLR:L368,BLR,CA,ON,Toronto,,932 Bloor Street West,,,,,survey_location_number,7a538fbb730a647da9e65cbb
+BLR:L369,BLR,CA,ON,Toronto,,934 Bloor Street West,,,,,survey_location_number,7d21fb80857b2cfb2281dedd
+BLR:L370,BLR,CA,ON,Toronto,,936 Bloor Street West,,,,,survey_location_number,54bb9547f286b8a74578d8a2
+BLR:L371,BLR,CA,ON,Toronto,,940 Bloor Street West,,,,,survey_location_number,558db77efe57713c8d05e0a2
+BLR:L373,BLR,CA,ON,Toronto,,946 Bloor Street West,,,,,survey_location_number,fe2c8bd3cc68632117a4c954
+BLR:L375,BLR,CA,ON,Toronto,,950 Bloor Street West,,,,,survey_location_number,e6520c18a9262eef905659f0
+BLR:L378,BLR,CA,ON,Toronto,,958 Bloor Street West,,,,,survey_location_number,e3c9318937b79d01b8706898
+BLR:L38,BLR,CA,ON,Toronto,,366 Bloor Street West,,,,,survey_location_number,aa489d7d9399798180ed362d
+BLR:L382,BLR,CA,ON,Toronto,,974 up Bloor Street West,,,,,survey_location_number,9f058ac5d80832b01f121074
+BLR:L383,BLR,CA,ON,Toronto,,974 down Bloor Street West,,,,,survey_location_number,f1005bc0650422f9bbc2484f
+BLR:L385,BLR,CA,ON,Toronto,,978 Bloor Street West,,,,,survey_location_number,c380cba1a05c7e625faf7741
+BLR:L39,BLR,CA,ON,Toronto,,640 Bloor Street West,,,,,survey_location_number,e511eb89ef3f362a9bd22c7d
+BLR:L390,BLR,CA,ON,Toronto,,992 Bloor Street West,,,,,survey_location_number,c40daff5b9faffdbb29f1dd9
+BLR:L393,BLR,CA,ON,Toronto,,990 Bloor Street West,,,,,survey_location_number,1c68b9559c59ae0653b5fd73
+BLR:L394,BLR,CA,ON,Toronto,,1006 L Bloor Street West,,,,,survey_location_number,79d2276db745194bb0d50882
+BLR:L395,BLR,CA,ON,Toronto,,1006 R Bloor Street West,,,,,survey_location_number,c69299b2b797dcbb496d2885
+BLR:L396,BLR,CA,ON,Toronto,,1010 L Bloor Street West,,,,,survey_location_number,be65f375a27b31cea5045ad5
+BLR:L398,BLR,CA,ON,Toronto,,1016 Bloor Street West,,,,,survey_location_number,b8b18a7a8a5ba685e1c0fb19
+BLR:L399,BLR,CA,ON,Toronto,,1018 Bloor Street West,,,,,survey_location_number,c72bc852db06a07eea78c40c
+BLR:L4,BLR,CA,ON,Toronto,,699 Bloor Street West,,,,,survey_location_number,75ab1a24dd8b1db29fb3ff41
+BLR:L400,BLR,CA,ON,Toronto,,1020 Bloor Street West,,,,,survey_location_number,cdc9aec2ab06ab0fc063e9a7
+BLR:L402,BLR,CA,ON,Toronto,,1024 Bloor Street West,,,,,survey_location_number,6dc4935b250f4126a337f2b0
+BLR:L403,BLR,CA,ON,Toronto,,1026 Bloor Street West,,,,,survey_location_number,8033e3926ac4380c8f8bb7a9
+BLR:L404,BLR,CA,ON,Toronto,,1028 Bloor Street West,,,,,survey_location_number,806bd004e7454d01b7429288
+BLR:L405,BLR,CA,ON,Toronto,,1030 Bloor Street West,,,,,survey_location_number,da9b627d3272078e8b3f0aba
+BLR:L407,BLR,CA,ON,Toronto,,1034 Bloor Street West,,,,,survey_location_number,e9dca4bb7be678be122d21b1
+BLR:L408,BLR,CA,ON,Toronto,,1042 Bloor Street West,,,,,survey_location_number,8f0d404a93f9a7ee6de9eac1
+BLR:L409,BLR,CA,ON,Toronto,,1050 Bloor Street West,,,,,survey_location_number,75037720c8140452ae074eda
+BLR:L41,BLR,CA,ON,Toronto,,558 Bloor Street West,,,,,survey_location_number,3f657c1a10c9ed3b13d1607e
+BLR:L410,BLR,CA,ON,Toronto,,1052 Bloor Street West,,,,,survey_location_number,c649be7c4fc128f425269b93
+BLR:L412,BLR,CA,ON,Toronto,,1056 Bloor Street West,,,,,survey_location_number,4fa1d746814a26db44501a95
+BLR:L415,BLR,CA,ON,Toronto,,1062 Bloor Street West,,,,,survey_location_number,f3b303103b3be6b73b5fc665
+BLR:L42,BLR,CA,ON,Toronto,,482 Bloor Street West,,,,,survey_location_number,c29ff19c3113f514e7ded7a3
+BLR:L422,BLR,CA,ON,Toronto,,1078 Bloor Street West,,,,,survey_location_number,ce895b9c3a371188ff95b4cc
+BLR:L425,BLR,CA,ON,Toronto,,1086 Bloor Street West,,,,,survey_location_number,72170552aaa4a84c4472ac6f
+BLR:L426,BLR,CA,ON,Toronto,,1088 Bloor Street West,,,,,survey_location_number,eeff55f70359bf50c59c403f
+BLR:L427,BLR,CA,ON,Toronto,,1090 Bloor Street West,,,,,survey_location_number,faa9219d7046e18ef3145180
+BLR:L428,BLR,CA,ON,Toronto,,1094 Bloor Street West,,,,,survey_location_number,40cfb2461b5d2118f2607783
+BLR:L43,BLR,CA,ON,Toronto,,620 A Bloor Street West,,,,,survey_location_number,38a70099eac4f33d689346e9
+BLR:L430,BLR,CA,ON,Toronto,,1100 Bloor Street West,,,,,survey_location_number,0722f450caad89642ca70531
+BLR:L431,BLR,CA,ON,Toronto,,1102 - 1104 Bloor Street West,,,,,survey_location_number,d713c6fa8dd79b8feb785e6d
+BLR:L432,BLR,CA,ON,Toronto,,1106 Bloor Street West,,,,,survey_location_number,b91a93ba9534e58cf9ffc320
+BLR:L435,BLR,CA,ON,Toronto,,1110 Bloor Street West,,,,,survey_location_number,aad5b2a9320661933e29b1f9
+BLR:L437,BLR,CA,ON,Toronto,,1130 Bloor Street West,,,,,survey_location_number,ee24e2c59d4f1c920b5e7530
+BLR:L44,BLR,CA,ON,Toronto,,644 Bloor Street West,,,,,survey_location_number,9d9a71ac042779b4d6e28653
+BLR:L446,BLR,CA,ON,Toronto,,799 Bloor Street West,,,,,survey_location_number,499cbd1adc447b571548d4cf
+BLR:L45,BLR,CA,ON,Toronto,,512 - 518 Bloor Street West,,,,,survey_location_number,196118fe0c5c743a4a276838
+BLR:L451,BLR,CA,ON,Toronto,,813 Bloor Street West,,,,,survey_location_number,70239e4cc73b033b8021f4d1
+BLR:L452,BLR,CA,ON,Toronto,,815 Bloor Street West,,,,,survey_location_number,b0e4e08388398fa71755f04e
+BLR:L454,BLR,CA,ON,Toronto,,819 Bloor Street West,,,,,survey_location_number,fece3cad37c86f01e91d2a64
+BLR:L456,BLR,CA,ON,Toronto,,821 A Bloor Street West,,,,,survey_location_number,381022f4b87dc6614db74e10
+BLR:L457,BLR,CA,ON,Toronto,,823 Bloor Street West,,,,,survey_location_number,c9cfd5127cb24d660b5a2501
+BLR:L461,BLR,CA,ON,Toronto,,827 Bloor Street West,,,,,survey_location_number,837252e7995e5b2787add45a
+BLR:L465,BLR,CA,ON,Toronto,,833 Bloor Street West,,,,,survey_location_number,a21c20fc2c43390e4815307d
+BLR:L466,BLR,CA,ON,Toronto,,835 Bloor Street West,,,,,survey_location_number,2d4fcc4971a7c26227187681
+BLR:L467,BLR,CA,ON,Toronto,,839 Bloor Street West,,,,,survey_location_number,5a9c8acb2c3a4d7292e1ac9b
+BLR:L468,BLR,CA,ON,Toronto,,841 Bloor Street West,,,,,survey_location_number,aeae592224b50d498e3b3079
+BLR:L47,BLR,CA,ON,Toronto,,503 - 505 Bloor Street West,,,,,survey_location_number,81ef56cfadfba6b86b6acc6b
+BLR:L470,BLR,CA,ON,Toronto,,845 Bloor Street West,,,,,survey_location_number,5ea0b43b5d17b007198cda5f
+BLR:L472,BLR,CA,ON,Toronto,,849 Bloor Street West,,,,,survey_location_number,bfa2ff331a59c159f41dd26c
+BLR:L48,BLR,CA,ON,Toronto,,506 Bloor Street West,,,,,survey_location_number,7697ae28fd7ad599526a0400
+BLR:L481,BLR,CA,ON,Toronto,,867 Bloor Street West,,,,,survey_location_number,a32ebe1f7d4b62902aff5ea6
+BLR:L482,BLR,CA,ON,Toronto,,869 Bloor Street West,,,,,survey_location_number,14168516ff03d45b15942962
+BLR:L483,BLR,CA,ON,Toronto,,871 Bloor Street West,,,,,survey_location_number,2f03f5fef17d5c4568040aa3
+BLR:L484,BLR,CA,ON,Toronto,,873 Bloor Street West,,,,,survey_location_number,e76c776ee6299f9b38f5551d
+BLR:L487,BLR,CA,ON,Toronto,,881 Bloor Street West,,,,,survey_location_number,0d227e6369f7d2bd005d1d37
+BLR:L488,BLR,CA,ON,Toronto,,885 Bloor Street West,,,,,survey_location_number,3e4b8f82e51856d3ed25f476
+BLR:L49,BLR,CA,ON,Toronto,,360 (M) Bloor Street West,,,,,survey_location_number,04d9813c2147316dff251d04
+BLR:L491,BLR,CA,ON,Toronto,,897 Bloor Street West,,,,,survey_location_number,77b0631e9997b4ef05145517
+BLR:L492,BLR,CA,ON,Toronto,,899 Bloor Street West,,,,,survey_location_number,7b5fbc7126a36e3a71a9aee9
+BLR:L493,BLR,CA,ON,Toronto,,903 Bloor Street West,,,,,survey_location_number,d74af50b897bfe4c192c02f2
+BLR:L497,BLR,CA,ON,Toronto,,927 Bloor Street West,,,,,survey_location_number,b1c1992f2ff98348c62061b0
+BLR:L498,BLR,CA,ON,Toronto,,937 Bloor Street West,,,,,survey_location_number,6fd07b3261a654b99f5ce850
+BLR:L5,BLR,CA,ON,Toronto,,553 Bloor Street West,,,,,survey_location_number,3f7081ace453dce9de6bb934
+BLR:L50,BLR,CA,ON,Toronto,,610 Bloor Street West,,,,,survey_location_number,7384d11332d013544928d104
+BLR:L504,BLR,CA,ON,Toronto,,949 Bloor Street West,,,,,survey_location_number,2981b5e65cc843ba6c565e8f
+BLR:L505,BLR,CA,ON,Toronto,,955 Bloor Street West,,,,,survey_location_number,c1764985644494ee1a6f904a
+BLR:L509,BLR,CA,ON,Toronto,,963 Bloor Street West,,,,,survey_location_number,8c6b2634ac17fa243e4b9bc1
+BLR:L51,BLR,CA,ON,Toronto,,688 A Bloor Street West,,,,,survey_location_number,8b62a02a435d074eae5e48d5
+BLR:L510,BLR,CA,ON,Toronto,,965 Bloor Street West,,,,,survey_location_number,3607f87bc7e71895f56bd23e
+BLR:L511,BLR,CA,ON,Toronto,,969 Bloor Street West,,,,,survey_location_number,b55efdf5aa095f6be96e94cb
+BLR:L513,BLR,CA,ON,Toronto,,973 Bloor Street West,,,,,survey_location_number,646f90575df084dad0252fcc
+BLR:L514,BLR,CA,ON,Toronto,,975 Bloor Street West,,,,,survey_location_number,d4c950bc99f67e9e0020a587
+BLR:L515,BLR,CA,ON,Toronto,,977 Bloor Street West,,,,,survey_location_number,ca07e014866603a052c5b07e
+BLR:L517,BLR,CA,ON,Toronto,,983 Bloor Street West,,,,,survey_location_number,12b0dab19fe527591163a9f1
+BLR:L518,BLR,CA,ON,Toronto,,985 Bloor Street West,,,,,survey_location_number,47e3c272abd207ab7ac65e82
+BLR:L52,BLR,CA,ON,Toronto,,662 Bloor Street West,,,,,survey_location_number,a657860c4099188a28701b24
+BLR:L521,BLR,CA,ON,Toronto,,991 Bloor Street West,,,,,survey_location_number,a453b11b379c32ffb4624759
+BLR:L522,BLR,CA,ON,Toronto,,993 Bloor Street West,,,,,survey_location_number,a42d316a469ac47620a0c393
+BLR:L523,BLR,CA,ON,Toronto,,993 B Bloor Street West,,,,,survey_location_number,6c26d0182704fa495f0caa29
+BLR:L524,BLR,CA,ON,Toronto,,995 Bloor Street West,,,,,survey_location_number,b83f82e35523a0813c99e1fa
+BLR:L528,BLR,CA,ON,Toronto,,1003 Bloor Street West,,,,,survey_location_number,2c4302f1c5013dfc79401b09
+BLR:L529,BLR,CA,ON,Toronto,,1005 Bloor Street West,,,,,survey_location_number,f3eb12e3489ad304789c1b34
+BLR:L53,BLR,CA,ON,Toronto,,653 Bloor Street West,,,,,survey_location_number,e444b510f65e9b267ee1fc06
+BLR:L530,BLR,CA,ON,Toronto,,1007 Bloor Street West,,,,,survey_location_number,c0220c1c341cc019af7f542a
+BLR:L531,BLR,CA,ON,Toronto,,1009 Bloor Street West,,,,,survey_location_number,e8e94529227b8996e7b3ab31
+BLR:L532,BLR,CA,ON,Toronto,,1011 Bloor Street West,,,,,survey_location_number,47a46d2e56d38cb31eed5645
+BLR:L535,BLR,CA,ON,Toronto,,1019 Bloor Street West,,,,,survey_location_number,2a12e01171bb170836743de9
+BLR:L536,BLR,CA,ON,Toronto,,1025 Bloor Street West,,,,,survey_location_number,6ec80b294b9e2955df95ea94
+BLR:L54,BLR,CA,ON,Toronto,,598 Bloor Street West,,,,,survey_location_number,aa2641942040c3de72737bba
+BLR:L541,BLR,CA,ON,Toronto,,1049 Bloor Street West,,,,,survey_location_number,ab5eadf147184ce18fd3849d
+BLR:L542,BLR,CA,ON,Toronto,,1051 Bloor Street West,,,,,survey_location_number,0342760c3d8178a577713fcf
+BLR:L543,BLR,CA,ON,Toronto,,1053 Bloor Street West,,,,,survey_location_number,3b6acceccec39b6e1e540225
+BLR:L544,BLR,CA,ON,Toronto,,1055 Bloor Street West,,,,,survey_location_number,4698e5d5bb69510d4a52e3ac
+BLR:L545,BLR,CA,ON,Toronto,,1059 Bloor Street West,,,,,survey_location_number,cb26831660dd4214ccbe151f
+BLR:L546,BLR,CA,ON,Toronto,,1063 Bloor Street West,,,,,survey_location_number,5d6d08d535ed3cd928cb77bd
+BLR:L548,BLR,CA,ON,Toronto,,1067 Bloor Street West,,,,,survey_location_number,d209cc5e97a0aeeaee2b7151
+BLR:L549,BLR,CA,ON,Toronto,,1069 Bloor Street West,,,,,survey_location_number,7b6e2e5bd9afa0594cd60ec5
+BLR:L55,BLR,CA,ON,Toronto,,635 A Bloor Street West,,,,,survey_location_number,7ebede7f221fdcc09fc0e8c3
+BLR:L558,BLR,CA,ON,Toronto,,1089 Bloor Street West,,,,,survey_location_number,5a1df414de5165978500b006
+BLR:L56,BLR,CA,ON,Toronto,,726 (R) Bloor Street West,,,,,survey_location_number,ac5d323a5dc86cce052bce2d
+BLR:L561,BLR,CA,ON,Toronto,,1115 Bloor Street West,,,,,survey_location_number,f4322ae8547417ac25754e01
+BLR:L562,BLR,CA,ON,Toronto,,1115 #2 Bloor Street West,,,,,survey_location_number,da535b697f4ee3672e3f8132
+BLR:L564,BLR,CA,ON,Toronto,,1115 #4 Bloor Street West,,,,,survey_location_number,8474b2e71a3fa975e35f15ef
+BLR:L566,BLR,CA,ON,Toronto,,1129 Bloor Street West,,,,,survey_location_number,32262d2f701805640b6af55c
+BLR:L568,BLR,CA,ON,Toronto,,859 Bloor Street West,,,,,survey_location_number,7d42ca019c068f937b1e0247
+BLR:L57,BLR,CA,ON,Toronto,,362 (R) Bloor Street West,,,,,survey_location_number,bd99ca0bc6eb4dce56c04781
+BLR:L571,BLR,CA,ON,Toronto,,1163 Bloor Street West,,,,,survey_location_number,831e09ef9b1421b4d1973193
+BLR:L573,BLR,CA,ON,Toronto,,1165 Bloor Street West,,,,,survey_location_number,e9617e01daeec551e56fc608
+BLR:L574,BLR,CA,ON,Toronto,,1169 Bloor Street West,,,,,survey_location_number,a0a0b7be05fb3204b7c29c59
+BLR:L575,BLR,CA,ON,Toronto,,1171 Bloor Street West,,,,,survey_location_number,f2b9aedadc627e84d70d7ce1
+BLR:L579,BLR,CA,ON,Toronto,,1179 Bloor Street West,,,,,survey_location_number,93a5c7bda40c314046a4b435
+BLR:L58,BLR,CA,ON,Toronto,,384 Bloor Street West,,,,,survey_location_number,36f5c0210a7203c64f581820
+BLR:L584,BLR,CA,ON,Toronto,,1189 Bloor Street West,,,,,survey_location_number,69a5e20e7daaff7117bf5744
+BLR:L585,BLR,CA,ON,Toronto,,1193 Bloor Street West,,,,,survey_location_number,6d7feb81567af047fe63e841
+BLR:L588,BLR,CA,ON,Toronto,,1201 Bloor Street West,,,,,survey_location_number,3882308409dc90b11333f786
+BLR:L59,BLR,CA,ON,Toronto,,735 Bloor Street West,,,,,survey_location_number,c7fda1a73b461df4df67a222
+BLR:L591,BLR,CA,ON,Toronto,,1205 Bloor Street West,,,,,survey_location_number,965022b3ba0766903b5f7fac
+BLR:L595,BLR,CA,ON,Toronto,,1211 Bloor Street West,,,,,survey_location_number,04322eb572254d1d723f42a0
+BLR:L597,BLR,CA,ON,Toronto,,1219 Bloor Street West,,,,,survey_location_number,547d44637545e8f6522d3afd
+BLR:L599,BLR,CA,ON,Toronto,,1229 Bloor Street West,,,,,survey_location_number,fc3fbe8b40724bc84c9d018c
+BLR:L6,BLR,CA,ON,Toronto,,481 Bloor Street West,,,,,survey_location_number,bd7ad2d9b17ecf33f240f976
+BLR:L60,BLR,CA,ON,Toronto,,641 Bloor Street West,,,,,survey_location_number,febe20f981503407d27d7942
+BLR:L603,BLR,CA,ON,Toronto,,1251 Bloor Street West,,,,,survey_location_number,4ac89f0f5f01ecb974afc1e9
+BLR:L605,BLR,CA,ON,Toronto,,1261 Bloor Street West,,,,,survey_location_number,d809336acdecf18386a6f2e9
+BLR:L607,BLR,CA,ON,Toronto,,1265 Bloor Street West,,,,,survey_location_number,032ce9f6120d74c514791952
+BLR:L608,BLR,CA,ON,Toronto,,1267 Bloor Street West,,,,,survey_location_number,8e10983a6baddb379becb04a
+BLR:L609,BLR,CA,ON,Toronto,,1271 Bloor Street West,,,,,survey_location_number,6494c10f77864ee537c08e16
+BLR:L61,BLR,CA,ON,Toronto,,525 Bloor Street West,,,,,survey_location_number,4eafb5ce8071ae299ac2d09d
+BLR:L611,BLR,CA,ON,Toronto,,1275 Bloor Street West,,,,,survey_location_number,f49aad75c96bc67ce8ea2482
+BLR:L612,BLR,CA,ON,Toronto,,1279 - 1281 Bloor Street West,,,,,survey_location_number,6e95063365e663f7af83025e
+BLR:L614,BLR,CA,ON,Toronto,,1283 Bloor Street West,,,,,survey_location_number,1e1f9593a4b1da832057e9ea
+BLR:L615,BLR,CA,ON,Toronto,,1285 Bloor Street West,,,,,survey_location_number,c903caeb5f8835b79fabb2bb
+BLR:L617,BLR,CA,ON,Toronto,,1293 Bloor Street West,,,,,survey_location_number,ecb302691f54e89ee6f2fbfb
+BLR:L619,BLR,CA,ON,Toronto,,1303 Bloor Street West,,,,,survey_location_number,f99749e0f06066b6053a2f4b
+BLR:L626,BLR,CA,ON,Toronto,,1346 Bloor Street West,,,,,survey_location_number,746947417477e5fbb2905b17
+BLR:L627,BLR,CA,ON,Toronto,,1344 Bloor Street West,,,,,survey_location_number,6da4a847ebf165d5c71e04a3
+BLR:L628,BLR,CA,ON,Toronto,,1342 Bloor Street West,,,,,survey_location_number,6808d2bab854fee71a7f489d
+BLR:L63,BLR,CA,ON,Toronto,,667 Bloor Street West,,,,,survey_location_number,0bf1bb360f8ed56b4d43244b
+BLR:L630,BLR,CA,ON,Toronto,,1334 Bloor Street West,,,,,survey_location_number,f7c92ff88562fdb0df40d3a1
+BLR:L635,BLR,CA,ON,Toronto,,1316 Bloor Street West,,,,,survey_location_number,f904ad5b44ed1ff117d1ad6d
+BLR:L637,BLR,CA,ON,Toronto,,1310 Bloor Street West,,,,,survey_location_number,f75afb2c3a5db299b24751bc
+BLR:L638,BLR,CA,ON,Toronto,,1308 Bloor Street West,,,,,survey_location_number,eb54a5cdb1602d8dd14ab8bf
+BLR:L639,BLR,CA,ON,Toronto,,1306 Bloor Street West,,,,,survey_location_number,dfd063da5604e36520d6a36c
+BLR:L64,BLR,CA,ON,Toronto,,714 down Bloor Street West,,,,,survey_location_number,53394e8f8e1b07d891176623
+BLR:L644,BLR,CA,ON,Toronto,,1294 Bloor Street West,,,,,survey_location_number,8d70311e22da839f9f6cf26e
+BLR:L645,BLR,CA,ON,Toronto,,1292 Bloor Street West,,,,,survey_location_number,59cba0930915e3d45ca624d7
+BLR:L646,BLR,CA,ON,Toronto,,1290 Bloor Street West,,,,,survey_location_number,3741d3b258363b464d498ae1
+BLR:L648,BLR,CA,ON,Toronto,,1282 Bloor Street West,,,,,survey_location_number,fc96d6e916bb3cbca057ec3d
+BLR:L649,BLR,CA,ON,Toronto,,1280 Bloor Street West,,,,,survey_location_number,0562982f7eadb1d40d55b70a
+BLR:L652,BLR,CA,ON,Toronto,,1274 Bloor Street West,,,,,survey_location_number,65985098af36d3808a825d6c
+BLR:L654,BLR,CA,ON,Toronto,,1270 Bloor Street West,,,,,survey_location_number,1ed1acf7a29c015178baff82
+BLR:L655,BLR,CA,ON,Toronto,,1268 Bloor Street West,,,,,survey_location_number,8ba0f57ea7834ae1e15362c1
+BLR:L656,BLR,CA,ON,Toronto,,1266 Bloor Street West,,,,,survey_location_number,8f69636382bbf1eaddda2254
+BLR:L658,BLR,CA,ON,Toronto,,1262 Bloor Street West,,,,,survey_location_number,d159e9d06ab566a3152bad03
+BLR:L659,BLR,CA,ON,Toronto,,1260 Bloor Street West,,,,,survey_location_number,dd0e4247bae69fa1c0d43ad8
+BLR:L66,BLR,CA,ON,Toronto,,501 Bloor Street West,,,,,survey_location_number,c9a968aa03aefff83048cd04
+BLR:L660,BLR,CA,ON,Toronto,,1258 Bloor Street West,,,,,survey_location_number,8d2934db6ef0d26b748634d9
+BLR:L662,BLR,CA,ON,Toronto,,1254 Bloor Street West,,,,,survey_location_number,3d0307c07f5e66f0f8ff429e
+BLR:L668,BLR,CA,ON,Toronto,,1242 Bloor Street West,,,,,survey_location_number,d33b5700f93d9fa652a279c5
+BLR:L669,BLR,CA,ON,Toronto,,1238 Bloor Street West,,,,,survey_location_number,15e360ed43602c879969949a
+BLR:L67,BLR,CA,ON,Toronto,,559 Bloor Street West,,,,,survey_location_number,0830dacc2f61644429559015
+BLR:L673,BLR,CA,ON,Toronto,,1230 Bloor Street West,,,,,survey_location_number,3d33dd8f13785bd97a5b2e89
+BLR:L675,BLR,CA,ON,Toronto,,1226 Bloor Street West,,,,,survey_location_number,9d5a1602bc6a3e24db5e5b1d
+BLR:L68,BLR,CA,ON,Toronto,,691 Bloor Street West,,,,,survey_location_number,7673655cf3b3779e92556f1e
+BLR:L681,BLR,CA,ON,Toronto,,1212 R Bloor Street West,,,,,survey_location_number,7658c64044d7c9de82401ad1
+BLR:L682,BLR,CA,ON,Toronto,,1210 Bloor Street West,,,,,survey_location_number,1ed0adcdbe66782ef8f6e074
+BLR:L69,BLR,CA,ON,Toronto,,400 Bloor Street West,,,,,survey_location_number,ff654062304d1c968614f19c
+BLR:L690,BLR,CA,ON,Toronto,,1194 Bloor Street West,,,,,survey_location_number,238a0bc73b5b2d991ab2010b
+BLR:L691,BLR,CA,ON,Toronto,,1190 Bloor Street West,,,,,survey_location_number,b3b32c1c1f3c5f7280e3a5a3
+BLR:L693,BLR,CA,ON,Toronto,,1184 Bloor Street West,,,,,survey_location_number,73a7a545cec525c4a86fd956
+BLR:L695,BLR,CA,ON,Toronto,,1180 Bloor Street West,,,,,survey_location_number,96066c19d4a637d5c860e44e
+BLR:L696,BLR,CA,ON,Toronto,,1178 Bloor Street West,,,,,survey_location_number,17a2c6464158dbe6e21c7fed
+BLR:L698,BLR,CA,ON,Toronto,,1174 Bloor Street West,,,,,survey_location_number,b977b70a9142c9edc8d8b2d8
+BLR:L7,BLR,CA,ON,Toronto,,424 Bloor Street West,,,,,survey_location_number,c7a42ba49abcf8c8233ac186
+BLR:L70,BLR,CA,ON,Toronto,,"605 down, L Bloor Street West",,,,,survey_location_number,f222e57d47899d8886383287
+BLR:L703,BLR,CA,ON,Toronto,,1160 Bloor Street West,,,,,survey_location_number,6777129f586c50cb180fbc8e
+BLR:L704,BLR,CA,ON,Toronto,,1158 Bloor Street West,,,,,survey_location_number,a48f43d3e97800e3c9595146
+BLR:L706,BLR,CA,ON,Toronto,,1156 Bloor Street West,,,,,survey_location_number,fc17ba1348f39c9cc8f9e368
+BLR:L71,BLR,CA,ON,Toronto,,574 Bloor Street West,,,,,survey_location_number,648b475f3f30817290921258
+BLR:L713,BLR,CA,ON,Toronto,,575 Bloor Street West,,,,,survey_location_number,3afaac59668b4935f133298b
+BLR:L717,BLR,CA,ON,Toronto,,939 Bloor Street West,,,,,survey_location_number,dc322667f50254aebd274bc9
+BLR:L719,BLR,CA,ON,Toronto,,1104 Bloor Street West,,,,,survey_location_number,ac272c4a5e9f846ee4e42a1a
+BLR:L72,BLR,CA,ON,Toronto,,402 Bloor Street West,,,,,survey_location_number,eab54f5776ab69143f8f02e8
+BLR:L724,BLR,CA,ON,Toronto,,503 Bloor Street West,,,,,survey_location_number,e2c5564a4c9332174b3683eb
+BLR:L725,BLR,CA,ON,Toronto,,505 Bloor Street West,,,,,survey_location_number,09faeda24544d74f3139cab0
+BLR:L727,BLR,CA,ON,Toronto,,635 B Bloor Street West,,,,,survey_location_number,eeb5cef9a0ebe60e967ff735
+BLR:L728,BLR,CA,ON,Toronto,,338 Bloor Street West,,,,,survey_location_number,6c0b98fa00c2104833bd5c1b
+BLR:L73,BLR,CA,ON,Toronto,,596 Bloor Street West,,,,,survey_location_number,6305735faaf6ce65d7e54727
+BLR:L731,BLR,CA,ON,Toronto,,362 R2 Bloor Street West,,,,,survey_location_number,9680f89e87f88402c5b8f626
+BLR:L732,BLR,CA,ON,Toronto,,380 - 382 Bloor Street West,,,,,survey_location_number,f531dbfbdfad65fc6a65283d
+BLR:L735,BLR,CA,ON,Toronto,,568 Bloor Street West,,,,,survey_location_number,4a030f7d6f4833ec379b1452
+BLR:L736,BLR,CA,ON,Toronto,,658 1/2 Bloor Street West,,,,,survey_location_number,222ffb596ffa2a90b1f9ed9c
+BLR:L737,BLR,CA,ON,Toronto,,473 Bloor Street West,,,,,survey_location_number,4b6f25d90a62c7af772847d2
+BLR:L738,BLR,CA,ON,Toronto,,442 - 444 Bloor Street West,,,,,survey_location_number,7f8315555e18ff76df058f0e
+BLR:L74,BLR,CA,ON,Toronto,,612 Bloor Street West,,,,,survey_location_number,4f11f4df2736f819e43bad56
+BLR:L741,BLR,CA,ON,Toronto,,509 Bloor Street West,,,,,survey_location_number,1381fae6cedd89d560b89e7a
+BLR:L742,BLR,CA,ON,Toronto,,551 #1 Bloor Street West,,,,,survey_location_number,fada313552e88926dbccd64f
+BLR:L743,BLR,CA,ON,Toronto,,551 #2 Bloor Street West,,,,,survey_location_number,56b7214f86de516d82b50f8d
+BLR:L745,BLR,CA,ON,Toronto,,559 #2 Bloor Street West,,,,,survey_location_number,b51262fe9b70b0c633c044ae
+BLR:L747,BLR,CA,ON,Toronto,,599 #2 Bloor Street West,,,,,survey_location_number,dd276f57a9989ce894597e62
+BLR:L748,BLR,CA,ON,Toronto,,334 Bloor Street West,,,,,survey_location_number,bcf427fadaddb86fe09db2c6
+BLR:L749,BLR,CA,ON,Toronto,,336 Bloor Street West,,,,,survey_location_number,df7baaf398fc6ade700aff17
+BLR:L75,BLR,CA,ON,Toronto,,422 Bloor Street West,,,,,survey_location_number,bdcd0efdc9337a06d4910694
+BLR:L751,BLR,CA,ON,Toronto,,528 Bloor Street West,,,,,survey_location_number,5def21d764e1c75b2f4a5245
+BLR:L756,BLR,CA,ON,Toronto,,676 #2 Bloor Street West,,,,,survey_location_number,c7abcc08594e8ecd34520608
+BLR:L76,BLR,CA,ON,Toronto,,523 Bloor Street West,,,,,survey_location_number,ef98cce5a637d2ffdc1931f4
+BLR:L761,BLR,CA,ON,Toronto,,629 A Bloor Street West,,,,,survey_location_number,b95b74e0a7ecbb575c8082b5
+BLR:L763,BLR,CA,ON,Toronto,,635 #1 Bloor Street West,,,,,survey_location_number,e067248dd2cc23cd52136769
+BLR:L764,BLR,CA,ON,Toronto,,635 #2 Bloor Street West,,,,,survey_location_number,cee6b8b6dfc017ee556f98be
+BLR:L766,BLR,CA,ON,Toronto,,569 [o] Bloor Street West,,,,,survey_location_number,b806adcd35410635a98497e8
+BLR:L767,BLR,CA,ON,Toronto,,571 [o] Bloor Street West,,,,,survey_location_number,f3b7f95cf24a5463d4959c94
+BLR:L768,BLR,CA,ON,Toronto,,573 [o] Bloor Street West,,,,,survey_location_number,c48a6e999089f3b37db0ae94
+BLR:L77,BLR,CA,ON,Toronto,,394 (R) Bloor Street West,,,,,survey_location_number,775a9269982b777737f9929d
+BLR:L771,BLR,CA,ON,Toronto,,579 [o] Bloor Street West,,,,,survey_location_number,eae41cf6e5cfbaae69f61c23
+BLR:L772,BLR,CA,ON,Toronto,,577 - 579 [o] Bloor Street West,,,,,survey_location_number,2292467b2da0e266e9a84bd9
+BLR:L773,BLR,CA,ON,Toronto,,576 Bloor Street West,,,,,survey_location_number,7dcb7918b825497f33bb8633
+BLR:L776,BLR,CA,ON,Toronto,,706 #2 Bloor Street West,,,,,survey_location_number,2fe2eea2385fdf4d63f5a10b
+BLR:L777,BLR,CA,ON,Toronto,,712 up #2 Bloor Street West,,,,,survey_location_number,bc8a9317b7d423a35b9ca494
+BLR:L778,BLR,CA,ON,Toronto,,415 #1 Bloor Street West,,,,,survey_location_number,a4abcd0b9ce3ba4e98c80c86
+BLR:L779,BLR,CA,ON,Toronto,,415 #2 Bloor Street West,,,,,survey_location_number,39bc8d42e5d344c1dcd33a0b
+BLR:L78,BLR,CA,ON,Toronto,,585 Bloor Street West,,,,,survey_location_number,badfad44d0b58c54640dd121
+BLR:L780,BLR,CA,ON,Toronto,,475 A Bloor Street West,,,,,survey_location_number,c54f3982fb5f6da35cb2bd09
+BLR:L781,BLR,CA,ON,Toronto,,475 B Bloor Street West,,,,,survey_location_number,9c6c6dc299d09ec257121bed
+BLR:L783,BLR,CA,ON,Toronto,,461 #1 Bloor Street West,,,,,survey_location_number,d3fd7641ccb0d3bfed2b82d2
+BLR:L785,BLR,CA,ON,Toronto,,485 Bloor Street West,,,,,survey_location_number,d357931265a3f36cc17082b4
+BLR:L786,BLR,CA,ON,Toronto,,559 #3 Bloor Street West,,,,,survey_location_number,8900ca4075eebccbcc8ddabc
+BLR:L788,BLR,CA,ON,Toronto,,607 #2 Bloor Street West,,,,,survey_location_number,e34639c2a549eb20319e32db
+BLR:L79,BLR,CA,ON,Toronto,,585 - 587 Bloor Street West,,,,,survey_location_number,fb162045917ff4b235fd0282
+BLR:L791,BLR,CA,ON,Toronto,,701 #1 Bloor Street West,,,,,survey_location_number,5d095a115b63c98a49d4885d
+BLR:L792,BLR,CA,ON,Toronto,,701 #2 Bloor Street West,,,,,survey_location_number,c4e771497d1beceb00d2a858
+BLR:L793,BLR,CA,ON,Toronto,,350 #1 Bloor Street West,,,,,survey_location_number,37e260a6cb02067f3d2e3c45
+BLR:L794,BLR,CA,ON,Toronto,,350 #2 Bloor Street West,,,,,survey_location_number,5a3ad8a7128d4b36e7835d05
+BLR:L796,BLR,CA,ON,Toronto,,628 Bloor Street West,,,,,survey_location_number,b24c6fda139fc26ceadf3f52
+BLR:L797,BLR,CA,ON,Toronto,,360 Bloor Street West,,,,,survey_location_number,78c5c60657dc58c7bc9d43bc
+BLR:L798,BLR,CA,ON,Toronto,,360 A Bloor Street West,,,,,survey_location_number,16e38ba3c805d8a98abe042c
+BLR:L8,BLR,CA,ON,Toronto,,346 Bloor Street West,,,,,survey_location_number,75b66e43a7c297bb14acdd97
+BLR:L80,BLR,CA,ON,Toronto,,727 Bloor Street West,,,,,survey_location_number,1a604c4995566dc8e86d4a79
+BLR:L800,BLR,CA,ON,Toronto,,714 B Bloor Street West,,,,,survey_location_number,57ec0dce2b20fd7af4a48065
+BLR:L806,BLR,CA,ON,Toronto,,626 Bloor Street West,,,,,survey_location_number,50ee24829f5da60c822f8f1b
+BLR:L808,BLR,CA,ON,Toronto,,693 - 695 Bloor Street West,,,,,survey_location_number,5826936ba43b48b34fea1956
+BLR:L81,BLR,CA,ON,Toronto,,607 Bloor Street West,,,,,survey_location_number,81eb8314434da3ffa0e9847e
+BLR:L812,BLR,CA,ON,Toronto,,456 - 458 Bloor Street West,,,,,survey_location_number,64a7cba4e816fb2fb8635335
+BLR:L813,BLR,CA,ON,Toronto,,582 Bloor Street West,,,,,survey_location_number,88e466ea2d843d995c356cf5
+BLR:L814,BLR,CA,ON,Toronto,,582 - 584 Bloor Street West,,,,,survey_location_number,b6e785715150c0f3a4fa2f87
+BLR:L815,BLR,CA,ON,Toronto,,471 - 473 Bloor Street West,,,,,survey_location_number,beb596c5b0f3bb1778b43d0e
+BLR:L816,BLR,CA,ON,Toronto,,483 - 485 Bloor Street West,,,,,survey_location_number,3b4b31f7b6ca3439f48b45fd
+BLR:L82,BLR,CA,ON,Toronto,,684 Bloor Street West,,,,,survey_location_number,99958313d752bf512d1943e7
+BLR:L821,BLR,CA,ON,Toronto,,726 (L2) Bloor Street West,,,,,survey_location_number,ee15ac66deb507016dc5409e
+BLR:L822,BLR,CA,ON,Toronto,,537 A Bloor Street West,,,,,survey_location_number,6ffb19fa8163912c3e4759bd
+BLR:L823,BLR,CA,ON,Toronto,,460 #1 Bloor Street West,,,,,survey_location_number,e9f035478a06d765a63ccb2a
+BLR:L830,BLR,CA,ON,Toronto,,494 #1 Bloor Street West,,,,,survey_location_number,5ece71b3299d1badd4486ba5
+BLR:L831,BLR,CA,ON,Toronto,,494 #2 Bloor Street West,,,,,survey_location_number,87e5ec052fd95ebef93a943d
+BLR:L84,BLR,CA,ON,Toronto,,468 Bloor Street West,,,,,survey_location_number,9a315898e303a3be9afc3514
+BLR:L841,BLR,CA,ON,Toronto,,605 #7 Bloor Street West,,,,,survey_location_number,21fa5572d2e24c32ccf698ac
+BLR:L842,BLR,CA,ON,Toronto,,605 #8 Bloor Street West,,,,,survey_location_number,f3eccf5b4f6c973a4b28c65c
+BLR:L844,BLR,CA,ON,Toronto,,535 #1 Bloor Street West,,,,,survey_location_number,e1cf0562c1ddfb9834287e9d
+BLR:L845,BLR,CA,ON,Toronto,,535 #2 Bloor Street West,,,,,survey_location_number,d9176a97a40286f96a4dc5c2
+BLR:L847,BLR,CA,ON,Toronto,,496 [o] Bloor Street West,,,,,survey_location_number,35cbaeeb6357620541e5d2b0
+BLR:L849,BLR,CA,ON,Toronto,,500 [o] Bloor Street West,,,,,survey_location_number,605a9337c00cb09a52c342b1
+BLR:L85,BLR,CA,ON,Toronto,,454 Bloor Street West,,,,,survey_location_number,62648eeab47b1ceba164facb
+BLR:L850,BLR,CA,ON,Toronto,,648 #1 Bloor Street West,,,,,survey_location_number,670f9424f2998c0f8e57fe63
+BLR:L851,BLR,CA,ON,Toronto,,648 #2 Bloor Street West,,,,,survey_location_number,3a14e04627eb97955101ddba
+BLR:L852,BLR,CA,ON,Toronto,,648 A Bloor Street West,,,,,survey_location_number,956dff7ff2f6a55e07bd91e5
+BLR:L854,BLR,CA,ON,Toronto,,537 Bloor Street West,,,,,survey_location_number,43f9c721fc74567a10393bf5
+BLR:L855,BLR,CA,ON,Toronto,,559 1/2 Bloor Street West,,,,,survey_location_number,a3dcaa4a6906bc4a59f4eb43
+BLR:L858,BLR,CA,ON,Toronto,,568 #1 Bloor Street West,,,,,survey_location_number,f597322ff500e9d9f97893d6
+BLR:L86,BLR,CA,ON,Toronto,,642 Bloor Street West,,,,,survey_location_number,ed02900b1c8651d06c93d292
+BLR:L866,BLR,CA,ON,Toronto,,625 [o] Bloor Street West,,,,,survey_location_number,b25b74f7a4367b6aa3fe5cfc
+BLR:L869,BLR,CA,ON,Toronto,,422 #1 Bloor Street West,,,,,survey_location_number,93905aded122aa22005ff61f
+BLR:L87,BLR,CA,ON,Toronto,,726 (M) Bloor Street West,,,,,survey_location_number,c9f781198de098668b63b5b8
+BLR:L876,BLR,CA,ON,Toronto,,456 - 458 #2 Bloor Street West,,,,,survey_location_number,8d00a9a7b73b363aed41bba4
+BLR:L88,BLR,CA,ON,Toronto,,651 Bloor Street West,,,,,survey_location_number,3c64917f349feb5dbbfb178e
+BLR:L880,BLR,CA,ON,Toronto,,703 - 705 #2 Bloor Street West,,,,,survey_location_number,ddbe01f64518cd7f5b48f710
+BLR:L886,BLR,CA,ON,Toronto,,382 #2 Bloor Street West,,,,,survey_location_number,2951b9f581d6e8d4243afdda
+BLR:L887,BLR,CA,ON,Toronto,,402 #1 Bloor Street West,,,,,survey_location_number,1e28ac94dfc2e1d20ef9b1a4
+BLR:L89,BLR,CA,ON,Toronto,,551 Bloor Street West,,,,,survey_location_number,5c856587b4ee3f8b596fb22c
+BLR:L891,BLR,CA,ON,Toronto,,535 A Bloor Street West,,,,,survey_location_number,fa92faea3af7861938e3ecf6
+BLR:L894,BLR,CA,ON,Toronto,,336 #2 Bloor Street West,,,,,survey_location_number,8d2d0940319aed994e6f9e0b
+BLR:L895,BLR,CA,ON,Toronto,,336 #3 Bloor Street West,,,,,survey_location_number,06f926681d11b919d5632db0
+BLR:L897,BLR,CA,ON,Toronto,,370 1/2 Bloor Street West,,,,,survey_location_number,495b45abbce0f47a7f93043d
+BLR:L9,BLR,CA,ON,Toronto,,558 (L) Bloor Street West,,,,,survey_location_number,a4328d26fbe5d2ca728cdfab
+BLR:L90,BLR,CA,ON,Toronto,,334 - 336 Bloor Street West,,,,,survey_location_number,15489be2f7236d7612e8dbe6
+BLR:L901,BLR,CA,ON,Toronto,,558 1/2 Bloor Street West,,,,,survey_location_number,37895b9bd00b94c876d7ff30
+BLR:L902,BLR,CA,ON,Toronto,,604 - 606 Bloor Street West,,,,,survey_location_number,80cd36841a35628883114e78
+BLR:L903,BLR,CA,ON,Toronto,,638 Bloor Street West,,,,,survey_location_number,6d6ff8281744823f16f8c379
+BLR:L905,BLR,CA,ON,Toronto,,350 - 358 #2 Bloor Street West,,,,,survey_location_number,421cb04d3e47223f9bb6bd04
+BLR:L907,BLR,CA,ON,Toronto,,576 1/2 Bloor Street West,,,,,survey_location_number,dfec1d5108b6e34112d2b594
+BLR:L91,BLR,CA,ON,Toronto,,532 Bloor Street West,,,,,survey_location_number,c48c5566a4233de56f931aa9
+BLR:L912,BLR,CA,ON,Toronto,,528 #2 Bloor Street West,,,,,survey_location_number,ddbb9e6cb21545a97d6d1e7a
+BLR:L913,BLR,CA,ON,Toronto,,481 #2 Bloor Street West,,,,,survey_location_number,724bae76f08549edf362f688
+BLR:L917,BLR,CA,ON,Toronto,,456 #2 Bloor Street West,,,,,survey_location_number,ba0207d7d15a7f8d63cb9508
+BLR:L924,BLR,CA,ON,Toronto,,665 [o] Bloor Street West,,,,,survey_location_number,9b18912f01bb4524b1ba79ac
+BLR:L93,BLR,CA,ON,Toronto,,712 up Bloor Street West,,,,,survey_location_number,bcf3d92278ac8e487af92e18
+BLR:L934,BLR,CA,ON,Toronto,,461 1/2 - 465 Bloor Street West,,,,,survey_location_number,c9f2cbf5d1fcbca5408dc91d
+BLR:L94,BLR,CA,ON,Toronto,,721 Bloor Street West,,,,,survey_location_number,5dd45e3047bbcb0d03a61dcc
+BLR:L941,BLR,CA,ON,Toronto,,654 #1 Bloor Street West,,,,,survey_location_number,cbea4c5fe9bfc8313f5ff08d
+BLR:L942,BLR,CA,ON,Toronto,,654 #2 Bloor Street West,,,,,survey_location_number,30230254f737b0b1eea9b073
+BLR:L947,BLR,CA,ON,Toronto,,555 #1 Bloor Street West,,,,,survey_location_number,cd2c4236015f1d6267f42e2b
+BLR:L948,BLR,CA,ON,Toronto,,555 #2 Bloor Street West,,,,,survey_location_number,a67ec4715c035204ad10d612
+BLR:L95,BLR,CA,ON,Toronto,,600 Bloor Street West,,,,,survey_location_number,b54e333b48a5b26fa54a5672
+BLR:L952,BLR,CA,ON,Toronto,,358 #2 Bloor Street West,,,,,survey_location_number,98569db66f261147baa7cdd4
+BLR:L956,BLR,CA,ON,Toronto,,458 Bloor Street West,,,,,survey_location_number,1ed7768c77b79ecc2069e143
+BLR:L959,BLR,CA,ON,Toronto,,1220 L Bloor Street West,,,,,survey_location_number,da305ef7b96b713de9461584
+BLR:L96,BLR,CA,ON,Toronto,,652 Bloor Street West,,,,,survey_location_number,352f70bd35131478b19b85d3
+BLR:L961,BLR,CA,ON,Toronto,,955 - 957 Bloor Street West,,,,,survey_location_number,bcad4791269b79255d403aa9
+BLR:L963,BLR,CA,ON,Toronto,,1267 L Bloor Street West,,,,,survey_location_number,149757477386191e40e1da4d
+BLR:L964,BLR,CA,ON,Toronto,,1267 R Bloor Street West,,,,,survey_location_number,b84bce6cde56c243da86d381
+BLR:L965,BLR,CA,ON,Toronto,,706 front Bloor Street West,,,,,survey_location_number,b57c80ce9ffadb42e15b9058
+BLR:L966,BLR,CA,ON,Toronto,,706 back Bloor Street West,,,,,survey_location_number,fc33f58aeff58ecf1d26ead8
+BLR:L98,BLR,CA,ON,Toronto,,521 Bloor Street West,,,,,survey_location_number,37784a528906b286a7cf8eef
+BLR:L99,BLR,CA,ON,Toronto,,450 Bloor Street West,,,,,survey_location_number,e27df28a72e5b093cee32085

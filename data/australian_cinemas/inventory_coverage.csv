@@ -1,0 +1,31 @@
+state,venue_type,fixed_venue_included,source_rows
+ACT,Drive-In,1,2
+ACT,Indoor Cinema,1,4
+NSW,Drive-In,1,30
+NSW,Indoor Cinema,1,796
+NSW,Open Air Cinema,1,40
+NSW,Touring Circuit,0,35
+NT,Drive-In,1,2
+NT,Indoor Cinema,1,4
+NT,Open Air Cinema,1,4
+QLD,Drive-In,1,34
+QLD,Indoor Cinema,1,461
+QLD,Open Air Cinema,1,10
+QLD,Touring Circuit,0,31
+SA,Drive-In,1,36
+SA,Indoor Cinema,1,239
+SA,Open Air Cinema,1,8
+SA,Touring Circuit,0,41
+TAS,Drive-In,1,6
+TAS,Indoor Cinema,1,86
+TAS,Touring Circuit,0,71
+VIC,Drive-In,1,54
+VIC,Indoor Cinema,1,503
+VIC,Open Air Cinema,1,5
+VIC,Touring Circuit,0,169
+WA,Drive-In,1,85
+WA,Drive-in/Open Air Cinema,1,12
+WA,Indoor Cinema,1,131
+WA,Indoor/Open Air Cinema,1,84
+WA,Open Air Cinema,1,29
+WA,Touring Circuit,0,219

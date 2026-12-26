@@ -1,0 +1,476 @@
+event_id,establishment_id,location_id,event_type,event_date,date_precision,date_basis,previous_value,new_value,evidence_id,related_location_id
+BLR:Y1964:177:n,BLR:B244,BLR:L177,observed_trade_name_changed,1964,year,comparison_of_source_observations,Knob Hill Cleaners,Knob Hill Cleaners and Laundry,BLR:Y1964:177,
+BLR:Y1987:177:n,BLR:B244,BLR:L177,observed_trade_name_changed,1987,year,comparison_of_source_observations,Knob Hill Cleaners and Laundry,Knob Hill Cleaners & Laundry,BLR:Y1987:177,
+BLR:Y1995:177:n,BLR:B244,BLR:L177,observed_trade_name_changed,1995,year,comparison_of_source_observations,Knob Hill Cleaners & Laundry,Knob Hill Cleaners,BLR:Y1995:177,
+BLR:Y2022:815:n,BLR:B584,BLR:L815,observed_trade_name_changed,2022,year,comparison_of_source_observations,BMV Books,"BMV Books: Books, Music, Videos",BLR:Y2022:815,
+BLR:Y2023:308:l,BLR:B584,BLR:L308,different_survey_location,2023,year,comparison_of_source_observations,BLR:L815,BLR:L308,BLR:Y2023:308,BLR:L815
+BLR:Y2026:815:l,BLR:B584,BLR:L815,different_survey_location,2026,year,comparison_of_source_observations,BLR:L308,BLR:L815,BLR:Y2026:815,BLR:L308
+BLR:Y1994:816:n,BLR:B166,BLR:L816,observed_trade_name_changed,1994,year,comparison_of_source_observations,Future Bakery and Café,Future Bakery,BLR:Y1994:816,
+BLR:Y1995:816:n,BLR:B166,BLR:L816,observed_trade_name_changed,1995,year,comparison_of_source_observations,Future Bakery,Future Bakery and Café,BLR:Y1995:816,
+BLR:Y2018:816:n,BLR:B166,BLR:L816,observed_trade_name_changed,2018,year,comparison_of_source_observations,Future Bakery and Café,Future Bistro,BLR:Y2018:816,
+BLR:Y2018:816:c,BLR:B166,BLR:L816,observed_type_changed,2018,year,comparison_of_source_observations,5,1,BLR:Y2018:816,
+BLR:Y2026:15:n,BLR:B2632,BLR:L15,observed_trade_name_changed,2026,year,comparison_of_source_observations,M Chá Bar,M Chá Bar: Premium Tea & Coffee & Gelato,BLR:Y2026:15,
+BLR:Y2021:241:n,BLR:B907,BLR:L241,observed_trade_name_changed,2021,year,comparison_of_source_observations,Monkey Sushi,Monkey Sushi: All you can eat,BLR:Y2021:241,
+BLR:Y2026:66:n,BLR:B2633,BLR:L66,observed_trade_name_changed,2026,year,comparison_of_source_observations,Simit-Chi,Ahmetzade: Traditional taste,BLR:Y2026:66,
+BLR:Y2022:189:n,BLR:B963,BLR:L189,observed_trade_name_changed,2022,year,comparison_of_source_observations,Eat BKK,Eat BKK: Thai Bar & Restaurant,BLR:Y2022:189,
+BLR:Y2016:61:l,BLR:B390,BLR:L61,different_survey_location,2016,year,comparison_of_source_observations,BLR:L188,BLR:L61,BLR:Y2016:61,BLR:L188
+BLR:Y2022:61:n,BLR:B390,BLR:L61,observed_trade_name_changed,2022,year,comparison_of_source_observations,Sushi on Bloor,Sushi on Bloor: Japanese Restaurant,BLR:Y2022:61,
+BLR:Y2026:100:l,BLR:B869,BLR:L100,different_survey_location,2026,year,comparison_of_source_observations,BLR:L161,BLR:L100,BLR:Y2026:100,BLR:L161
+BLR:Y1995:213:n,BLR:B323,BLR:L213,observed_trade_name_changed,1995,year,comparison_of_source_observations,Pauper's Restaurant,Pauper's Pub,BLR:Y1995:213,
+BLR:Y1995:213:c,BLR:B323,BLR:L213,observed_type_changed,1995,year,comparison_of_source_observations,1,16,BLR:Y1995:213,
+BLR:Y2024:106:n,BLR:B937,BLR:L106,observed_trade_name_changed,2024,year,comparison_of_source_observations,Kibo Sushi House,Kibo Sushi House: Sushi + Sake Bar,BLR:Y2024:106,
+BLR:Y2025:89:n,BLR:B1399,BLR:L89,observed_trade_name_changed,2025,year,comparison_of_source_observations,Shelby's Shwarma: Legendary Shwarma Restaurant,Shelby's Shwarma: Legendary Shwarma,BLR:Y2025:89,
+BLR:Y2013:159:c,BLR:B215,BLR:L159,observed_type_changed,2013,year,comparison_of_source_observations,2,1,BLR:Y2013:159,
+BLR:Y2015:159:n,BLR:B215,BLR:L159,observed_trade_name_changed,2015,year,comparison_of_source_observations,Insomnia,Insomnia: Restaurant and Lounge,BLR:Y2015:159,
+BLR:Y2022:159:n,BLR:B215,BLR:L159,observed_trade_name_changed,2022,year,comparison_of_source_observations,Insomnia: Restaurant and Lounge,Insomnia: Restaurant & Lounge,BLR:Y2022:159,
+BLR:Y2024:713:l,BLR:B41,BLR:L713,different_survey_location,2024,year,comparison_of_source_observations,BLR:L39,BLR:L713,BLR:Y2024:713,BLR:L39
+BLR:Y2024:113:n,BLR:B916,BLR:L113,observed_trade_name_changed,2024,year,comparison_of_source_observations,HerChef,"HerChef: Rice Bowl, Korean Fusion",BLR:Y2024:113,
+BLR:Y2019:183:n,BLR:B880,BLR:L183,observed_trade_name_changed,2019,year,comparison_of_source_observations,Rustle & Still Cafe,"Rustle & Still Cafe: Coffee, Banh Mi, Dessert",BLR:Y2019:183,
+BLR:Y2024:183:n,BLR:B880,BLR:L183,observed_trade_name_changed,2024,year,comparison_of_source_observations,"Rustle & Still Cafe: Coffee, Banh Mi, Dessert","Rustle & Still Cafe: Coffee, Bánh mì, Dessert",BLR:Y2024:183,
+BLR:Y2026:183:n,BLR:B880,BLR:L183,observed_trade_name_changed,2026,year,comparison_of_source_observations,"Rustle & Still Cafe: Coffee, Bánh mì, Dessert","Rustle & Still Cafe: Coffee, Bánh mì, Dessert, Plants",BLR:Y2026:183,
+BLR:Y1987:180:n,BLR:B250,BLR:L180,observed_trade_name_changed,1987,year,comparison_of_source_observations,Korea Exchange Bank,Korea Exchange Bank of Canada,BLR:Y1987:180,
+BLR:Y1995:180:n,BLR:B250,BLR:L180,observed_trade_name_changed,1995,year,comparison_of_source_observations,Korea Exchange Bank of Canada,Korea Exchange Bank,BLR:Y1995:180,
+BLR:Y2007:291:l,BLR:B250,BLR:L291,different_survey_location,2007,year,comparison_of_source_observations,BLR:L180,BLR:L291,BLR:Y2007:291,BLR:L180
+BLR:Y2016:291:n,BLR:B250,BLR:L291,observed_trade_name_changed,2016,year,comparison_of_source_observations,Korea Exchange Bank,KEB Hana Bank Canada,BLR:Y2016:291,
+BLR:Y2026:291:n,BLR:B250,BLR:L291,observed_trade_name_changed,2026,year,comparison_of_source_observations,KEB Hana Bank Canada,Hana Bank Canada,BLR:Y2026:291,
+BLR:Y2019:195:n,BLR:B789,BLR:L195,observed_trade_name_changed,2019,year,comparison_of_source_observations,Ave Maria: Latin Cafe and Groceries,Ave Maria: Latin Cafe,BLR:Y2019:195,
+BLR:Y2022:32:n,BLR:B970,BLR:L32,observed_trade_name_changed,2022,year,comparison_of_source_observations,"C Bottle Shop, Crestfallen",Crestfallen,BLR:Y2022:32,
+BLR:Y2022:32:c,BLR:B970,BLR:L32,observed_type_changed,2022,year,comparison_of_source_observations,2,16,BLR:Y2022:32,
+BLR:Y2023:32:n,BLR:B970,BLR:L32,observed_trade_name_changed,2023,year,comparison_of_source_observations,Crestfallen,C: Café & Bottle Shop,BLR:Y2023:32,
+BLR:Y1995:158:n,BLR:B211,BLR:L158,observed_trade_name_changed,1995,year,comparison_of_source_observations,Imonay House Restaurant,Imonay Korean Restaurant,BLR:Y1995:158,
+BLR:Y2017:163:l,BLR:B396,BLR:L163,different_survey_location,2017,year,comparison_of_source_observations,BLR:L245,BLR:L163,BLR:Y2017:163,BLR:L245
+BLR:Y2015:68:n,BLR:B512,BLR:L68,observed_trade_name_changed,2015,year,comparison_of_source_observations,"Sun du bu dol sop bob [Korean only] (= Soft tofu, stone rice pot)",Buk Chang Dong Soon Tofu,BLR:Y2015:68,
+BLR:Y1963:786:n,BLR:B188,BLR:L786,observed_trade_name_changed,1963,year,comparison_of_source_observations,Gus's Barber Shop,Gus's Barber Shop & Cigar Store,BLR:Y1963:786,
+BLR:Y1967:129:n,BLR:B188,BLR:L129,observed_trade_name_changed,1967,year,comparison_of_source_observations,Gus's Barber Shop & Cigar Store,Gus's Barber Shop,BLR:Y1967:129,
+BLR:Y1967:129:l,BLR:B188,BLR:L129,different_survey_location,1967,year,comparison_of_source_observations,BLR:L786,BLR:L129,BLR:Y1967:129,BLR:L786
+BLR:Y1976:129:n,BLR:B188,BLR:L129,observed_trade_name_changed,1976,year,comparison_of_source_observations,Gus's Barber Shop,Gus's Barber Shoop,BLR:Y1976:129,
+BLR:Y1985:129:n,BLR:B188,BLR:L129,observed_trade_name_changed,1985,year,comparison_of_source_observations,Gus's Barber Shoop,Gus the Other Barber,BLR:Y1985:129,
+BLR:Y1999:73:l,BLR:B188,BLR:L73,different_survey_location,1999,year,comparison_of_source_observations,BLR:L129,BLR:L73,BLR:Y1999:73,BLR:L129
+BLR:Y2019:167:l,BLR:B188,BLR:L167,different_survey_location,2019,year,comparison_of_source_observations,BLR:L73,BLR:L167,BLR:Y2019:167,BLR:L73
+BLR:Y2022:149:n,BLR:B972,BLR:L149,observed_trade_name_changed,2022,year,comparison_of_source_observations,Lam Ham: Bánh Mì,Lamhan: Bánh Mì,BLR:Y2022:149,
+BLR:Y2024:59:n,BLR:B998,BLR:L59,observed_trade_name_changed,2024,year,comparison_of_source_observations,"Simple Burger: Smash Burgers, Poutine, Chicken Tenders, Fast Food","Simple Burger: Smash Burgers, Poutine, Chicken Tenders",BLR:Y2024:59,
+BLR:Y2026:466:n,BLR:B2642,BLR:L466,observed_trade_name_changed,2026,year,comparison_of_source_observations,Gluten Free by L'Artisan,"Gluten Free by L'Artisan: Coffee, sandwiches, French pastries ...",BLR:Y2026:466,
+BLR:Y2026:483:n,BLR:B1173,BLR:L483,observed_trade_name_changed,2026,year,comparison_of_source_observations,"DK Nails & Hair: Waxing, Threading, Microblading, Eyebrow, Facial, Eyelash, Haircut, ...","DK Nails & Hair: Hair styling, nail services, make up, manicure, pedicure, facial waxing",BLR:Y2026:483,
+BLR:Y2026:492:n,BLR:B1181,BLR:L492,observed_trade_name_changed,2026,year,comparison_of_source_observations,Levant: Sicilian x Levantine Pizzeria,Levant (not) pizza,BLR:Y2026:492,
+BLR:Y2026:717:n,BLR:B1408,BLR:L717,observed_trade_name_changed,2026,year,comparison_of_source_observations,[None],Ella Beauty Salon,BLR:Y2026:717,
+BLR:Y2026:961:l,BLR:B1194,BLR:L961,different_survey_location,2026,year,comparison_of_source_observations,BLR:L505,BLR:L961,BLR:Y2026:961,BLR:L505
+BLR:Y2026:530:c,BLR:B1218,BLR:L530,observed_type_changed,2026,year,comparison_of_source_observations,2,16,BLR:Y2026:530,
+BLR:Y2026:549:n,BLR:B1236,BLR:L549,observed_trade_name_changed,2026,year,comparison_of_source_observations,Wenona: Craft Beer Lodge,Wenona,BLR:Y2026:549,
+BLR:Y2026:573:n,BLR:B1385,BLR:L573,observed_trade_name_changed,2026,year,comparison_of_source_observations,Island Oysters,"Island Oysters: Restaurant, Bar",BLR:Y2026:573,
+BLR:Y2026:226:l,BLR:B932,BLR:L226,different_survey_location,2026,year,comparison_of_source_observations,BLR:L276,BLR:L226,BLR:Y2026:226,BLR:L276
+BLR:Y2023:124:n,BLR:B885,BLR:L124,observed_trade_name_changed,2023,year,comparison_of_source_observations,Zaad,Zaad: Traditions .. Reinvented,BLR:Y2023:124,
+BLR:Y1976:234:n,BLR:B370,BLR:L234,observed_trade_name_changed,1976,year,comparison_of_source_observations,Shoppers Drug Mart,"Shoppers Drug Mart, Starkman Chemists",BLR:Y1976:234,
+BLR:Y1976:234:l,BLR:B370,BLR:L234,different_survey_location,1976,year,comparison_of_source_observations,BLR:L797,BLR:L234,BLR:Y1976:234,BLR:L797
+BLR:Y1987:234:n,BLR:B370,BLR:L234,observed_trade_name_changed,1987,year,comparison_of_source_observations,"Shoppers Drug Mart, Starkman Chemists",Shoppers Drug Mart,BLR:Y1987:234,
+BLR:Y2016:304:l,BLR:B370,BLR:L304,different_survey_location,2016,year,comparison_of_source_observations,BLR:L234,BLR:L304,BLR:Y2016:304,BLR:L234
+BLR:Y2025:146:n,BLR:B793,BLR:L146,observed_trade_name_changed,2025,year,comparison_of_source_observations,Sushi Maido,Sushi Maido: Japanese Restaurant,BLR:Y2025:146,
+BLR:Y2025:38:n,BLR:B1023,BLR:L38,observed_trade_name_changed,2025,year,comparison_of_source_observations,So Famous,Tso Famous,BLR:Y2025:38,
+BLR:Y2021:132:n,BLR:B716,BLR:L132,observed_trade_name_changed,2021,year,comparison_of_source_observations,Kenzo -- Japanese Noodles House,"Kenzo: Japanese Noodle House, and Palgong Tea (bubble tea, coffee, shaved ice)",BLR:Y2021:132,
+BLR:Y2021:132:c,BLR:B716,BLR:L132,observed_type_changed,2021,year,comparison_of_source_observations,1,3,BLR:Y2021:132,
+BLR:Y2025:265:n,BLR:B599,BLR:L265,observed_trade_name_changed,2025,year,comparison_of_source_observations,St. Louis Bar and Grill,St. Louis Bar & Grill,BLR:Y2025:265,
+BLR:Y2022:233:n,BLR:B867,BLR:L233,observed_trade_name_changed,2022,year,comparison_of_source_observations,Vietnam Lovely Noodle,"Vietnam Lovely Noodle: Pho, Noodle Soup, Vermicelli, Rice Snack, Shish Kebab",BLR:Y2022:233,
+BLR:Y2023:233:n,BLR:B867,BLR:L233,observed_trade_name_changed,2023,year,comparison_of_source_observations,"Vietnam Lovely Noodle: Pho, Noodle Soup, Vermicelli, Rice Snack, Shish Kebab","Vietnam Lovely Noodle: Noodle Soup, Vermicelli, Rice Snack, Shish Kebab",BLR:Y2023:233,
+BLR:Y2023:123:n,BLR:B795,BLR:L123,observed_trade_name_changed,2023,year,comparison_of_source_observations,El Furniture Warehouse,El Furniture,BLR:Y2023:123,
+BLR:Y1995:215:l,BLR:B328,BLR:L215,different_survey_location,1995,year,comparison_of_source_observations,BLR:L780,BLR:L215,BLR:Y1995:215,BLR:L780
+BLR:Y2003:75:l,BLR:B328,BLR:L75,different_survey_location,2003,year,comparison_of_source_observations,BLR:L215,BLR:L75,BLR:Y2003:75,BLR:L215
+BLR:Y2022:197:n,BLR:B892,BLR:L197,observed_trade_name_changed,2022,year,comparison_of_source_observations,Victory cafe,Victory Cafe: Pub & Co.,BLR:Y2022:197,
+BLR:Y2023:85:n,BLR:B870,BLR:L85,observed_trade_name_changed,2023,year,comparison_of_source_observations,Eva's Original,Eva's Original: Chimney Cakes and Ice Cream,BLR:Y2023:85,
+BLR:Y2025:85:n,BLR:B870,BLR:L85,observed_trade_name_changed,2025,year,comparison_of_source_observations,Eva's Original: Chimney Cakes and Ice Cream,Eva's Original: Chimney Cakes & Ice Cream,BLR:Y2025:85,
+BLR:Y2016:89:n,BLR:B798,BLR:L89,observed_trade_name_changed,2016,year,comparison_of_source_observations,Man Cave: Barber Lounge,Man Cave: Barbers Lounge,BLR:Y2016:89,
+BLR:Y2016:89:l,BLR:B798,BLR:L89,different_survey_location,2016,year,comparison_of_source_observations,BLR:L136,BLR:L89,BLR:Y2016:89,BLR:L136
+BLR:Y2020:84:l,BLR:B798,BLR:L84,different_survey_location,2020,year,comparison_of_source_observations,BLR:L89,BLR:L84,BLR:Y2020:84,BLR:L89
+BLR:Y2021:84:n,BLR:B798,BLR:L84,observed_trade_name_changed,2021,year,comparison_of_source_observations,Man Cave: Barbers Lounge,XBow: Barbers Lounge,BLR:Y2021:84,
+BLR:Y2025:157:l,BLR:B961,BLR:L157,different_survey_location,2025,year,comparison_of_source_observations,BLR:L222,BLR:L157,BLR:Y2025:157,BLR:L222
+BLR:Y2020:212:n,BLR:B820,BLR:L212,observed_trade_name_changed,2020,year,comparison_of_source_observations,Tonkatsu,Tonkatsu: By GBM,BLR:Y2020:212,
+BLR:Y2023:122:n,BLR:B693,BLR:L122,observed_trade_name_changed,2023,year,comparison_of_source_observations,Jerk King,Jerk King: Caribbean Grill,BLR:Y2023:122,
+BLR:Y1994:91:n,BLR:B516,BLR:L91,observed_trade_name_changed,1994,year,comparison_of_source_observations,Canadian Imperial Bank of Commerce,CIBC,BLR:Y1994:91,
+BLR:Y2002:41:l,BLR:B329,BLR:L41,different_survey_location,2002,year,comparison_of_source_observations,BLR:L216,BLR:L41,BLR:Y2002:41,BLR:L216
+BLR:Y2008:3:l,BLR:B362,BLR:L3,different_survey_location,2008,year,comparison_of_source_observations,BLR:L136,BLR:L3,BLR:Y2008:3,BLR:L136
+BLR:Y2020:71:n,BLR:B826,BLR:L71,observed_trade_name_changed,2020,year,comparison_of_source_observations,TD Canada Trust,TD,BLR:Y2020:71,
+BLR:Y2019:814:n,BLR:B695,BLR:L814,observed_trade_name_changed,2019,year,comparison_of_source_observations,Arisu,Arisu: Authentic Korean and Japanese Restaurant,BLR:Y2019:814,
+BLR:Y2020:814:n,BLR:B695,BLR:L814,observed_trade_name_changed,2020,year,comparison_of_source_observations,Arisu: Authentic Korean and Japanese Restaurant,Arisu: Authentic Korean & Japanese Restaurant,BLR:Y2020:814,
+BLR:Y2024:814:n,BLR:B695,BLR:L814,observed_trade_name_changed,2024,year,comparison_of_source_observations,Arisu: Authentic Korean & Japanese Restaurant,"Arisu: Authentic Korean & Japanese Restaurant, Korean BBQ & Sushi",BLR:Y2024:814,
+BLR:Y2026:814:n,BLR:B695,BLR:L814,observed_trade_name_changed,2026,year,comparison_of_source_observations,"Arisu: Authentic Korean & Japanese Restaurant, Korean BBQ & Sushi","Arisu: Authentic Korean & Japanese Restaurant, BBQ & Sushi",BLR:Y2026:814,
+BLR:Y2022:54:n,BLR:B980,BLR:L54,observed_trade_name_changed,2022,year,comparison_of_source_observations,Trendy Laundromat,"Trendy Laundromat: Dry Cleaning, Wash & Fold, Alternations",BLR:Y2022:54,
+BLR:Y2012:297:l,BLR:B697,BLR:L297,different_survey_location,2012,year,comparison_of_source_observations,BLR:L95,BLR:L297,BLR:Y2012:297,BLR:L95
+BLR:Y2017:297:n,BLR:B697,BLR:L297,observed_trade_name_changed,2017,year,comparison_of_source_observations,Snakes and Lattes,Snakes and Lattes: Annex,BLR:Y2017:297,
+BLR:Y2020:74:n,BLR:B928,BLR:L74,observed_trade_name_changed,2020,year,comparison_of_source_observations,Yupdduk,Yupdduk: Dongdaemun Yupdduk,BLR:Y2020:74,
+BLR:Y2023:137:n,BLR:B177,BLR:L137,observed_trade_name_changed,2023,year,comparison_of_source_observations,Gig@bites,Gig@bites: Internet café,BLR:Y2023:137,
+BLR:Y2022:43:n,BLR:B755,BLR:L43,observed_trade_name_changed,2022,year,comparison_of_source_observations,Green Pharmacy,Green Pharmacy: PharmaChoice,BLR:Y2022:43,
+BLR:Y1989:185:n,BLR:B263,BLR:L185,observed_trade_name_changed,1989,year,comparison_of_source_observations,Korean Village Restaurant,Korean Village Restaurant (Han Kuk Kwan),BLR:Y1989:185,
+BLR:Y1995:185:n,BLR:B263,BLR:L185,observed_trade_name_changed,1995,year,comparison_of_source_observations,Korean Village Restaurant (Han Kuk Kwan),Korean Village Restaurant,BLR:Y1995:185,
+BLR:Y2015:141:l,BLR:B714,BLR:L141,different_survey_location,2015,year,comparison_of_source_observations,BLR:L32,BLR:L141,BLR:Y2015:141,BLR:L32
+BLR:Y2019:141:n,BLR:B714,BLR:L141,observed_trade_name_changed,2019,year,comparison_of_source_observations,Doug Miller Books,"Doug Miller Books: New, Used, Fine",BLR:Y2019:141,
+BLR:Y2024:141:n,BLR:B714,BLR:L141,observed_trade_name_changed,2024,year,comparison_of_source_observations,"Doug Miller Books: New, Used, Fine",Doug Miller Books,BLR:Y2024:141,
+BLR:Y2023:96:n,BLR:B984,BLR:L96,observed_trade_name_changed,2023,year,comparison_of_source_observations,First Kiss,First Kiss Tattoo and Vintage,BLR:Y2023:96,
+BLR:Y2025:150:n,BLR:B199,BLR:L150,observed_trade_name_changed,2025,year,comparison_of_source_observations,Hodo Kwaja (Walnut Cake),"Hodo Kwaja [Walnut Cake]: Korean Snacks: Walnut Cakes, Korean Pancakes, Red Bean Sherbet",BLR:Y2025:150,
+BLR:Y2025:21:n,BLR:B1417,BLR:L21,observed_trade_name_changed,2025,year,comparison_of_source_observations,What a Shwarma,"What a Shwarma: Sandwiches, Wraps, Pizzaz, Poutine, Felafel, Souvlaki",BLR:Y2025:21,
+BLR:Y2021:156:n,BLR:B805,BLR:L156,observed_trade_name_changed,2021,year,comparison_of_source_observations,Kinton,Kinton Yakitori,BLR:Y2021:156,
+BLR:Y2022:156:n,BLR:B805,BLR:L156,observed_trade_name_changed,2022,year,comparison_of_source_observations,Kinton Yakitori,Kinton,BLR:Y2022:156,
+BLR:Y2025:156:n,BLR:B805,BLR:L156,observed_trade_name_changed,2025,year,comparison_of_source_observations,Kinton,Kinton Ramen,BLR:Y2025:156,
+BLR:Y2022:165:n,BLR:B985,BLR:L165,observed_trade_name_changed,2022,year,comparison_of_source_observations,Mapo Pocha,Mapo Pocha Korean Pub,BLR:Y2022:165,
+BLR:Y2022:165:c,BLR:B985,BLR:L165,observed_type_changed,2022,year,comparison_of_source_observations,1,16,BLR:Y2022:165,
+BLR:Y2005:117:n,BLR:B515,BLR:L117,observed_trade_name_changed,2005,year,comparison_of_source_observations,Bu yeong-ee [Korean only] (= Owl),Booungee Booungee,BLR:Y2005:117,
+BLR:Y2010:117:n,BLR:B515,BLR:L117,observed_trade_name_changed,2010,year,comparison_of_source_observations,Booungee Booungee,Booungee Booungee/The Owl of Minerva,BLR:Y2010:117,
+BLR:Y2015:117:n,BLR:B515,BLR:L117,observed_trade_name_changed,2015,year,comparison_of_source_observations,Booungee Booungee/The Owl of Minerva,Booungee Booungee: The Owl (Boo ung ee) on Bloor,BLR:Y2015:117,
+BLR:Y2020:117:n,BLR:B515,BLR:L117,observed_trade_name_changed,2020,year,comparison_of_source_observations,Booungee Booungee: The Owl (Boo ung ee) on Bloor,Booungee Booungee: The Owl (Boo ungee) on Bloor,BLR:Y2020:117,
+BLR:Y2023:117:n,BLR:B515,BLR:L117,observed_trade_name_changed,2023,year,comparison_of_source_observations,Booungee Booungee: The Owl (Boo ungee) on Bloor,The Owl of Minerva,BLR:Y2023:117,
+BLR:Y2020:154:l,BLR:B899,BLR:L154,different_survey_location,2020,year,comparison_of_source_observations,BLR:L165,BLR:L154,BLR:Y2020:154,BLR:L165
+BLR:Y2022:154:n,BLR:B899,BLR:L154,observed_trade_name_changed,2022,year,comparison_of_source_observations,Mapo Korean BBQ Restaurant,Mapo Korean BBQ,BLR:Y2022:154,
+BLR:Y2022:251:l,BLR:B754,BLR:L251,different_survey_location,2022,year,comparison_of_source_observations,BLR:L112,BLR:L251,BLR:Y2022:251,BLR:L112
+BLR:Y2013:64:n,BLR:B179,BLR:L64,observed_trade_name_changed,2013,year,comparison_of_source_observations,Goa Hair Salon,Goa Beauty Salon,BLR:Y2013:64,
+BLR:Y2021:307:l,BLR:B179,BLR:L307,different_survey_location,2021,year,comparison_of_source_observations,BLR:L64,BLR:L307,BLR:Y2021:307,BLR:L64
+BLR:Y2023:307:n,BLR:B179,BLR:L307,observed_trade_name_changed,2023,year,comparison_of_source_observations,Goa Beauty Salon,Goa Hair Salon,BLR:Y2023:307,
+BLR:Y2026:316:n,BLR:B2664,BLR:L316,observed_trade_name_changed,2026,year,comparison_of_source_observations,Fresh Habesha: Restaurant & Bar,Fresh Habesha BBQ Restaurant & Bar,BLR:Y2026:316,
+BLR:Y2026:323:n,BLR:B1049,BLR:L323,observed_trade_name_changed,2026,year,comparison_of_source_observations,Cock-a-doodle-doo: Gluten-free bakery shop,Fave: Gluten-free,BLR:Y2026:323,
+BLR:Y2026:326:n,BLR:B1051,BLR:L326,observed_trade_name_changed,2026,year,comparison_of_source_observations,Ossington Medical Pharmacy: Dr. Luis Noronha & Associates,Ossington Medical Pharmacy: Dr. Luis Noronha,BLR:Y2026:326,
+BLR:Y2023:336:l,BLR:B679,BLR:L336,different_survey_location,2023,year,comparison_of_source_observations,BLR:L60,BLR:L336,BLR:Y2023:336,BLR:L60
+BLR:Y2026:375:n,BLR:B1090,BLR:L375,observed_trade_name_changed,2026,year,comparison_of_source_observations,Laziza,Laziza: Mediterranean Cuisine,BLR:Y2026:375,
+BLR:Y2026:405:l,BLR:B1027,BLR:L405,different_survey_location,2026,year,comparison_of_source_observations,BLR:L16,BLR:L405,BLR:Y2026:405,BLR:L16
+BLR:Y2024:412:n,BLR:B1119,BLR:L412,observed_trade_name_changed,2024,year,comparison_of_source_observations,Sarang Kitchen,Sarang Kitchen: Korean Fried Chicken & Bar,BLR:Y2024:412,
+BLR:Y2011:26:n,BLR:B208,BLR:L26,observed_trade_name_changed,2011,year,comparison_of_source_observations,IDA,IDA Hanin Drug Mart,BLR:Y2011:26,
+BLR:Y2011:26:l,BLR:B208,BLR:L26,different_survey_location,2011,year,comparison_of_source_observations,BLR:L155,BLR:L26,BLR:Y2011:26,BLR:L155
+BLR:Y2026:415:n,BLR:B208,BLR:L415,observed_trade_name_changed,2026,year,comparison_of_source_observations,IDA Hanin Drug Mart,IDA: Bloor Hopewood Pharmacy,BLR:Y2026:415,
+BLR:Y2026:415:l,BLR:B208,BLR:L415,different_survey_location,2026,year,comparison_of_source_observations,BLR:L26,BLR:L415,BLR:Y2026:415,BLR:L26
+BLR:Y2024:422:l,BLR:B1142,BLR:L422,different_survey_location,2024,year,comparison_of_source_observations,BLR:L437,BLR:L422,BLR:Y2024:422,BLR:L437
+BLR:Y2024:719:l,BLR:B1137,BLR:L719,different_survey_location,2024,year,comparison_of_source_observations,BLR:L431,BLR:L719,BLR:Y2024:719,BLR:L431
+BLR:Y2025:431:l,BLR:B1137,BLR:L431,different_survey_location,2025,year,comparison_of_source_observations,BLR:L719,BLR:L431,BLR:Y2025:431,BLR:L719
+BLR:Y2026:706:n,BLR:B971,BLR:L706,observed_trade_name_changed,2026,year,comparison_of_source_observations,"JBI La Me Icanita: salon & spa, African hair braiding on Bloor","JBI African Salon: Beauty Supplies, Salon & Spa",BLR:Y2026:706,
+BLR:Y2026:706:l,BLR:B971,BLR:L706,different_survey_location,2026,year,comparison_of_source_observations,BLR:L287,BLR:L706,BLR:Y2026:706,BLR:L287
+BLR:Y2026:704:n,BLR:B1370,BLR:L704,observed_trade_name_changed,2026,year,comparison_of_source_observations,Gino's Pizza and Wing Machine,"Gino's Pizza, Wing Machine",BLR:Y2026:704,
+BLR:Y2024:696:n,BLR:B1375,BLR:L696,observed_trade_name_changed,2024,year,comparison_of_source_observations,Vintage Retro,Odd Finds General Store: Vintage Retro,BLR:Y2024:696,
+BLR:Y2024:693:n,BLR:B1359,BLR:L693,observed_trade_name_changed,2024,year,comparison_of_source_observations,Burdock Bottle Shop,Burdock Beer Shop,BLR:Y2024:693,
+BLR:Y2024:691:n,BLR:B1358,BLR:L691,observed_trade_name_changed,2024,year,comparison_of_source_observations,"Grey Tiger: Cocktails, Etc",Grey Tiger: Boozy Slushies,BLR:Y2024:691,
+BLR:Y2026:673:n,BLR:B1377,BLR:L673,observed_trade_name_changed,2026,year,comparison_of_source_observations,"Blue Collar Bakery: Coffee, Tea, Espresso, Artisanal Bread & Pastries","Blue Collar Bakery: Coffee, Tea, Espresso, Artisan Bread & Pastries",BLR:Y2026:673,
+BLR:Y2024:635:n,BLR:B1310,BLR:L635,observed_trade_name_changed,2024,year,comparison_of_source_observations,The Burger Bros,"The Burger Bros: Burgers & Sandwiches, and The Burrito Bros: Burritos, Quesadillas & Tacos",BLR:Y2024:635,
+BLR:Y2026:627:n,BLR:B1382,BLR:L627,observed_trade_name_changed,2026,year,comparison_of_source_observations,Waybach: Vintage Clothing,Waybach,BLR:Y2026:627,
+BLR:Y2007:168:n,BLR:B613,BLR:L168,observed_trade_name_changed,2007,year,comparison_of_source_observations,Joanna's Hair Styling,Joanne & Co.,BLR:Y2007:168,
+BLR:Y2007:168:l,BLR:B613,BLR:L168,different_survey_location,2007,year,comparison_of_source_observations,BLR:L262,BLR:L168,BLR:Y2007:168,BLR:L262
+BLR:Y2014:286:n,BLR:B613,BLR:L286,observed_trade_name_changed,2014,year,comparison_of_source_observations,Joanne & Co.,Joanne & Beauty Co.,BLR:Y2014:286,
+BLR:Y2014:286:l,BLR:B613,BLR:L286,different_survey_location,2014,year,comparison_of_source_observations,BLR:L168,BLR:L286,BLR:Y2014:286,BLR:L168
+BLR:Y2019:286:n,BLR:B613,BLR:L286,observed_trade_name_changed,2019,year,comparison_of_source_observations,Joanne & Beauty Co.,"Joanne & Beauty Co.: Hair Salon, Women & Men",BLR:Y2019:286,
+BLR:Y2024:532:n,BLR:B1220,BLR:L532,observed_trade_name_changed,2024,year,comparison_of_source_observations,Lilith's Garden,"Lilith's Garden: Clothing, Accessories, Art",BLR:Y2024:532,
+BLR:Y1995:171:n,BLR:B236,BLR:L171,observed_trade_name_changed,1995,year,comparison_of_source_observations,Kensington Natural Bakery,Kensington Natural Bakery and Café,BLR:Y1995:171,
+BLR:Y2025:171:n,BLR:B236,BLR:L171,observed_trade_name_changed,2025,year,comparison_of_source_observations,Kensington Natural Bakery and Café,Kensington Natural Bakery and Café: Fresh baked organic bread. Pastries. Cakes. Muffins. Vegetarian,BLR:Y2025:171,
+BLR:Y2024:128:n,BLR:B981,BLR:L128,observed_trade_name_changed,2024,year,comparison_of_source_observations,Namaste India: Indian Cuisine,Namaste: Indian Cuisine,BLR:Y2024:128,
+BLR:Y2025:706:n,BLR:B1372,BLR:L706,observed_trade_name_changed,2025,year,comparison_of_source_observations,Virgo Beauty Salon,Virgo Beauty Salon [no sign],BLR:Y2025:706,
+BLR:Y2020:298:n,BLR:B912,BLR:L298,observed_trade_name_changed,2020,year,comparison_of_source_observations,Bombay Roti: Indian Takeout,Bombay Roti: Indian Take-out,BLR:Y2020:298,
+BLR:Y2021:8:n,BLR:B947,BLR:L8,observed_trade_name_changed,2021,year,comparison_of_source_observations,Cuppa Tea: Drinks & Pastries,"Cuppa Tea: Drinks & Pastries, Hong Kong Inspired",BLR:Y2021:8,
+BLR:Y1979:69:n,BLR:B77,BLR:L69,observed_trade_name_changed,1979,year,comparison_of_source_observations,Lick'n Chicken,By-the-Way,BLR:Y1979:69,
+BLR:Y1989:69:n,BLR:B77,BLR:L69,observed_trade_name_changed,1989,year,comparison_of_source_observations,By-The-Way,Lick'n Chicken,BLR:Y1989:69,
+BLR:Y1991:69:n,BLR:B77,BLR:L69,observed_trade_name_changed,1991,year,comparison_of_source_observations,Lick'n Chicken,By the Way known as Lick'n Chicken,BLR:Y1991:69,
+BLR:Y1992:69:n,BLR:B77,BLR:L69,observed_trade_name_changed,1992,year,comparison_of_source_observations,By the Way known as Lick'n Chicken,Lick'n Chicken,BLR:Y1992:69,
+BLR:Y1994:69:n,BLR:B77,BLR:L69,observed_trade_name_changed,1994,year,comparison_of_source_observations,Lick'n Chicken,By the Way Café/Lick'n Chicken,BLR:Y1994:69,
+BLR:Y1995:69:n,BLR:B77,BLR:L69,observed_trade_name_changed,1995,year,comparison_of_source_observations,By the Way Café/Lick'n Chicken,By the Way Café,BLR:Y1995:69,
+BLR:Y2015:69:n,BLR:B77,BLR:L69,observed_trade_name_changed,2015,year,comparison_of_source_observations,By the Way Café,By the Way: Restaurant,BLR:Y2015:69,
+BLR:Y2013:157:n,BLR:B603,BLR:L157,observed_trade_name_changed,2013,year,comparison_of_source_observations,New Generation - Grill Fusion,New Generation,BLR:Y2013:157,
+BLR:Y2022:182:l,BLR:B875,BLR:L182,different_survey_location,2022,year,comparison_of_source_observations,BLR:L200,BLR:L182,BLR:Y2022:182,BLR:L200
+BLR:Y2020:170:n,BLR:B709,BLR:L170,observed_trade_name_changed,2020,year,comparison_of_source_observations,Ali Baba's: Middle Eastern Cuisine,Ali Baba's,BLR:Y2020:170,
+BLR:Y2020:170:l,BLR:B709,BLR:L170,different_survey_location,2020,year,comparison_of_source_observations,BLR:L244,BLR:L170,BLR:Y2020:170,BLR:L244
+BLR:Y2021:170:n,BLR:B709,BLR:L170,observed_trade_name_changed,2021,year,comparison_of_source_observations,Ali Baba's,"Ali Baba's: Wraps, platters, shawarma, soups, salads, samosas, baklawa",BLR:Y2021:170,
+BLR:Y2024:395:n,BLR:B1104,BLR:L395,observed_trade_name_changed,2024,year,comparison_of_source_observations,Rialto,Osteria Rialto,BLR:Y2024:395,
+BLR:Y2020:224:n,BLR:B543,BLR:L224,observed_trade_name_changed,2020,year,comparison_of_source_observations,Thai Basil,Thai Basil: Thai chefs. Thai food. Thai taste.,BLR:Y2020:224,
+BLR:Y2012:259:n,BLR:B540,BLR:L259,observed_trade_name_changed,2012,year,comparison_of_source_observations,Pal Do Gang San,Paldogangsan: Korean Restaurant,BLR:Y2012:259,
+BLR:Y2023:259:n,BLR:B540,BLR:L259,observed_trade_name_changed,2023,year,comparison_of_source_observations,Paldogangsan: Korean Restaurant,Pal Do Gang San,BLR:Y2023:259,
+BLR:Y2014:168:l,BLR:B690,BLR:L168,different_survey_location,2014,year,comparison_of_source_observations,BLR:L227,BLR:L168,BLR:Y2014:168,BLR:L227
+BLR:Y2023:93:n,BLR:B989,BLR:L93,observed_trade_name_changed,2023,year,comparison_of_source_observations,Express Food Court/Seoul Hotdog,K-Seoul Hotdog,BLR:Y2023:93,
+BLR:Y1954:808:n,BLR:B101,BLR:L808,observed_trade_name_changed,1954,year,comparison_of_source_observations,Clinton Tavern,Clinton Hotel and Tavern,BLR:Y1954:808,
+BLR:Y1979:808:n,BLR:B101,BLR:L808,observed_trade_name_changed,1979,year,comparison_of_source_observations,Clinton Hotel and Tavern,Clinton Tavern,BLR:Y1979:808,
+BLR:Y1997:808:n,BLR:B101,BLR:L808,observed_trade_name_changed,1997,year,comparison_of_source_observations,Clinton Tavern,Clinton's/XO Karoake Box,BLR:Y1997:808,
+BLR:Y2004:808:n,BLR:B101,BLR:L808,observed_trade_name_changed,2004,year,comparison_of_source_observations,Clinton's/XO Karoake Box,Clinton's,BLR:Y2004:808,
+BLR:Y1979:99:n,BLR:B112,BLR:L99,observed_trade_name_changed,1979,year,comparison_of_source_observations,Country Style Restaurant,Country Style,BLR:Y1979:99,
+BLR:Y1987:99:n,BLR:B112,BLR:L99,observed_trade_name_changed,1987,year,comparison_of_source_observations,Country Style,Country Style Restaurant,BLR:Y1987:99,
+BLR:Y1991:99:n,BLR:B112,BLR:L99,observed_trade_name_changed,1991,year,comparison_of_source_observations,Country Style Restaurant,Country Style Hungarian Restaurant,BLR:Y1991:99,
+BLR:Y1995:99:n,BLR:B112,BLR:L99,observed_trade_name_changed,1995,year,comparison_of_source_observations,Country Style Hungarian Restaurant,Country Style,BLR:Y1995:99,
+BLR:Y2017:99:n,BLR:B112,BLR:L99,observed_trade_name_changed,2017,year,comparison_of_source_observations,Country Style,Country Style Hungarian Restaurant,BLR:Y2017:99,
+BLR:Y2021:252:n,BLR:B936,BLR:L252,observed_trade_name_changed,2021,year,comparison_of_source_observations,"Tea 18: Genuine tea store, bubble tea & bakery","Tea 18: Genuine tea store, bubble tea & sushi",BLR:Y2021:252,
+BLR:Y2021:98:n,BLR:B909,BLR:L98,observed_trade_name_changed,2021,year,comparison_of_source_observations,Mi Taco: Taqueria,Mi Taco (Taqueria) and Bubba's Chicken (Crispy fried),BLR:Y2021:98,
+BLR:Y2021:305:n,BLR:B927,BLR:L305,observed_trade_name_changed,2021,year,comparison_of_source_observations,MaMaDon,Mama Don,BLR:Y2021:305,
+BLR:Y2021:305:l,BLR:B927,BLR:L305,different_survey_location,2021,year,comparison_of_source_observations,BLR:L128,BLR:L305,BLR:Y2021:305,BLR:L128
+BLR:Y2017:182:n,BLR:B856,BLR:L182,observed_trade_name_changed,2017,year,comparison_of_source_observations,The Good Neighbour: Espresso Bar,The Good Neighbour & Loop: Raw cold pressed juice,BLR:Y2017:182,
+BLR:Y2021:182:n,BLR:B856,BLR:L182,observed_trade_name_changed,2021,year,comparison_of_source_observations,The Good Neighbour & Loop: Raw cold pressed juice,The Good Neighbour,BLR:Y2021:182,
+BLR:Y2020:226:n,BLR:B829,BLR:L226,observed_trade_name_changed,2020,year,comparison_of_source_observations,Pizzaiolo,Pizzaioli,BLR:Y2020:226,
+BLR:Y1995:223:n,BLR:B349,BLR:L223,observed_trade_name_changed,1995,year,comparison_of_source_observations,Risqué Men & Ladies Fashions,Risqué,BLR:Y1995:223,
+BLR:Y2012:223:n,BLR:B349,BLR:L223,observed_trade_name_changed,2012,year,comparison_of_source_observations,Risqué,Risqué: Clothing and Accessories,BLR:Y2012:223,
+BLR:Y2018:93:n,BLR:B877,BLR:L93,observed_trade_name_changed,2018,year,comparison_of_source_observations,Japanhako Restaurant,Japanhako: Sushi and Yakitori,BLR:Y2018:93,
+BLR:Y2018:276:n,BLR:B731,BLR:L276,observed_trade_name_changed,2018,year,comparison_of_source_observations,Crêpes à GoGo,Crêpes à GoGo: Fine French Crêpes on the Go,BLR:Y2018:276,
+BLR:Y2006:277:n,BLR:B541,BLR:L277,observed_trade_name_changed,2006,year,comparison_of_source_observations,P-TA-Q,Pita Q,BLR:Y2006:277,
+BLR:Y2019:143:n,BLR:B839,BLR:L143,observed_trade_name_changed,2019,year,comparison_of_source_observations,Sharetea,Sharetea: Est. 1992 Taiwan,BLR:Y2019:143,
+BLR:Y2014:57:n,BLR:B688,BLR:L57,observed_trade_name_changed,2014,year,comparison_of_source_observations,Puck'N Wings,The Puck Sports Bar & Grill,BLR:Y2014:57,
+BLR:Y2016:77:n,BLR:B718,BLR:L77,observed_trade_name_changed,2016,year,comparison_of_source_observations,Sakura,Sakura: Japanese cuisine,BLR:Y2016:77,
+BLR:Y2017:16:n,BLR:B15,BLR:L16,observed_trade_name_changed,2017,year,comparison_of_source_observations,Amnesia Bar and Grill,Amnesia,BLR:Y2017:16,
+BLR:Y2018:222:n,BLR:B357,BLR:L222,observed_trade_name_changed,2018,year,comparison_of_source_observations,Sarah's Shawarma & Felafel,Sarah's Shawarma,BLR:Y2018:222,
+BLR:Y2013:252:l,BLR:B402,BLR:L252,different_survey_location,2013,year,comparison_of_source_observations,BLR:L250,BLR:L252,BLR:Y2013:252,BLR:L250
+BLR:Y2014:227:l,BLR:B585,BLR:L227,different_survey_location,2014,year,comparison_of_source_observations,BLR:L126,BLR:L227,BLR:Y2014:227,BLR:L126
+BLR:Y2015:227:n,BLR:B585,BLR:L227,observed_trade_name_changed,2015,year,comparison_of_source_observations,Theodore 1922,Theodore 1922: Curated Menswear,BLR:Y2015:227,
+BLR:Y2018:227:n,BLR:B585,BLR:L227,observed_trade_name_changed,2018,year,comparison_of_source_observations,Theodore 1922: Curated Menswear,Theodore 1922,BLR:Y2018:227,
+BLR:Y2015:296:l,BLR:B342,BLR:L296,different_survey_location,2015,year,comparison_of_source_observations,BLR:L162,BLR:L296,BLR:Y2015:296,BLR:L162
+BLR:Y2016:21:n,BLR:B824,BLR:L21,observed_trade_name_changed,2016,year,comparison_of_source_observations,Greek in the Village: Mediterranean Restaurant and Bar,Greek in the Village: Mediterranean Restaurant & Bar,BLR:Y2016:21,
+BLR:Y1976:791:l,BLR:B226,BLR:L791,different_survey_location,1976,year,comparison_of_source_observations,BLR:L167,BLR:L791,BLR:Y1976:791,BLR:L167
+BLR:Y1978:167:l,BLR:B226,BLR:L167,different_survey_location,1978,year,comparison_of_source_observations,BLR:L791,BLR:L167,BLR:Y1978:167,BLR:L791
+BLR:Y2004:167:n,BLR:B226,BLR:L167,observed_trade_name_changed,2004,year,comparison_of_source_observations,John's Barber Shop,John's Barber Shop and Hair Styling,BLR:Y2004:167,
+BLR:Y2017:170:n,BLR:B846,BLR:L170,observed_trade_name_changed,2017,year,comparison_of_source_observations,Chamsine,Shmsine,BLR:Y2017:170,
+BLR:Y1994:243:n,BLR:B394,BLR:L243,observed_trade_name_changed,1994,year,comparison_of_source_observations,Swiss Chalet,Swiss Chalet Chicken & Ribs,BLR:Y1994:243,
+BLR:Y1995:243:n,BLR:B394,BLR:L243,observed_trade_name_changed,1995,year,comparison_of_source_observations,Swiss Chalet Chicken & Ribs,Swiss Chalet,BLR:Y1995:243,
+BLR:Y2009:8:l,BLR:B394,BLR:L8,different_survey_location,2009,year,comparison_of_source_observations,BLR:L243,BLR:L8,BLR:Y2009:8,BLR:L243
+BLR:Y2016:204:n,BLR:B817,BLR:L204,observed_trade_name_changed,2016,year,comparison_of_source_observations,Aka,Aka: Fusion Teppan,BLR:Y2016:204,
+BLR:Y2015:263:n,BLR:B801,BLR:L263,observed_trade_name_changed,2015,year,comparison_of_source_observations,Kimchi Tofu,Kimchi Tofu: Korean Cuisine,BLR:Y2015:263,
+BLR:Y2016:263:n,BLR:B801,BLR:L263,observed_trade_name_changed,2016,year,comparison_of_source_observations,Kimchi Tofu: Korean Cuisine,Kimchi Tofu: Korean Fine Food,BLR:Y2016:263,
+BLR:Y2016:128:n,BLR:B753,BLR:L128,observed_trade_name_changed,2016,year,comparison_of_source_observations,Bryan's B.B.Q. Real Korean,Bryan's B.B.Q.: Korean Cuisine,BLR:Y2016:128,
+BLR:Y2013:79:l,BLR:B508,BLR:L79,different_survey_location,2013,year,comparison_of_source_observations,BLR:L74,BLR:L79,BLR:Y2013:79,BLR:L74
+BLR:Y1981:31:n,BLR:B427,BLR:L31,observed_trade_name_changed,1981,year,comparison_of_source_observations,Top Notch Cleaners,Top Notch Dry Cleaners and Launderers,BLR:Y1981:31,
+BLR:Y1987:31:n,BLR:B427,BLR:L31,observed_trade_name_changed,1987,year,comparison_of_source_observations,Top Notch Dry Cleaners and Launderers,Top-Notch Dry Cleaners & Launderers,BLR:Y1987:31,
+BLR:Y1995:31:n,BLR:B427,BLR:L31,observed_trade_name_changed,1995,year,comparison_of_source_observations,Top Notch Dry Cleaners & Launderers,Top Notch Cleaners,BLR:Y1995:31,
+BLR:Y1999:145:n,BLR:B427,BLR:L145,observed_trade_name_changed,1999,year,comparison_of_source_observations,Top Notch Cleaners,Top Notch Cleaners and Alterations,BLR:Y1999:145,
+BLR:Y1999:145:l,BLR:B427,BLR:L145,different_survey_location,1999,year,comparison_of_source_observations,BLR:L31,BLR:L145,BLR:Y1999:145,BLR:L31
+BLR:Y2003:221:n,BLR:B441,BLR:L221,observed_trade_name_changed,2003,year,comparison_of_source_observations,Um Ji Bun Sik--Korean Restaurant,Umji Bunsik Thumbs-Up Korean Fast Food,BLR:Y2003:221,
+BLR:Y1994:236:n,BLR:B374,BLR:L236,observed_trade_name_changed,1994,year,comparison_of_source_observations,Six Penny Store,Six Penny Variety,BLR:Y1994:236,
+BLR:Y2010:2:n,BLR:B637,BLR:L2,observed_trade_name_changed,2010,year,comparison_of_source_observations,Anes Hair and Spa,Anes Hair and Spa/Pëlo Hair and Spa,BLR:Y2010:2,
+BLR:Y2012:2:n,BLR:B637,BLR:L2,observed_trade_name_changed,2012,year,comparison_of_source_observations,Anes Hair and Spa/Pëlo Hair and Spa,Pëlo: Hair and Spa,BLR:Y2012:2,
+BLR:Y2012:232:n,BLR:B702,BLR:L232,observed_trade_name_changed,2012,year,comparison_of_source_observations,Pho Rex,Pho Rex: Thai and Vietnamese cuisine,BLR:Y2012:232,
+BLR:Y2015:93:n,BLR:B778,BLR:L93,observed_trade_name_changed,2015,year,comparison_of_source_observations,The O Bar,[no name visible],BLR:Y2015:93,
+BLR:Y1971:6:n,BLR:B6,BLR:L6,observed_trade_name_changed,1971,year,comparison_of_source_observations,Ye Olde Brunswick Hotel,Ye Olde Brunswick Hotel (Kilgoram Hotels),BLR:Y1971:6,
+BLR:Y1976:6:n,BLR:B6,BLR:L6,observed_trade_name_changed,1976,year,comparison_of_source_observations,Ye Olde Brunswick Hotel (Kilgoram Hotels),Ye Olde Brunswick Hotel,BLR:Y1976:6,
+BLR:Y1985:6:n,BLR:B6,BLR:L6,observed_trade_name_changed,1985,year,comparison_of_source_observations,Ye Olde Brunswick Hotel,Ye Olde Brunswick House,BLR:Y1985:6,
+BLR:Y1991:6:n,BLR:B6,BLR:L6,observed_trade_name_changed,1991,year,comparison_of_source_observations,Ye Olde Brunswick House,Brunswick House,BLR:Y1991:6,
+BLR:Y1991:6:c,BLR:B6,BLR:L6,observed_type_changed,1991,year,comparison_of_source_observations,14,16,BLR:Y1991:6,
+BLR:Y1994:6:n,BLR:B6,BLR:L6,observed_trade_name_changed,1994,year,comparison_of_source_observations,Brunswick House,Albert's Hall/Ye Olde Brunswick House,BLR:Y1994:6,
+BLR:Y1999:6:n,BLR:B6,BLR:L6,observed_trade_name_changed,1999,year,comparison_of_source_observations,Albert's Hall/Ye Olde Brunswick House,Albert's Hall/Ye Olde Brunswick House and Champions Off-Track Wagering,BLR:Y1999:6,
+BLR:Y2015:6:n,BLR:B6,BLR:L6,observed_trade_name_changed,2015,year,comparison_of_source_observations,Albert's Hall/Ye Olde Brunswick House and Champions Off-Track Wagering,Albert's Hall/Ye Olde Brunswick House and Champions Off-Track Betting,BLR:Y2015:6,
+BLR:Y2013:4:c,BLR:B626,BLR:L4,observed_type_changed,2013,year,comparison_of_source_observations,1,16,BLR:Y2013:4,
+BLR:Y1995:233:n,BLR:B368,BLR:L233,observed_trade_name_changed,1995,year,comparison_of_source_observations,Serra Pizza & Pasta,Serra,BLR:Y1995:233,
+BLR:Y1989:184:l,BLR:B261,BLR:L184,different_survey_location,1989,year,comparison_of_source_observations,BLR:L68,BLR:L184,BLR:Y1989:184,BLR:L68
+BLR:Y2011:53:l,BLR:B261,BLR:L53,different_survey_location,2011,year,comparison_of_source_observations,BLR:L184,BLR:L53,BLR:Y2011:53,BLR:L184
+BLR:Y2013:212:n,BLR:B749,BLR:L212,observed_trade_name_changed,2013,year,comparison_of_source_observations,Gino's Pizza,Gino's Pizza/Wing Machine,BLR:Y2013:212,
+BLR:Y1995:164:n,BLR:B220,BLR:L164,observed_trade_name_changed,1995,year,comparison_of_source_observations,J Fashion,J. Fashions,BLR:Y1995:164,
+BLR:Y1995:164:l,BLR:B220,BLR:L164,different_survey_location,1995,year,comparison_of_source_observations,BLR:L142,BLR:L164,BLR:Y1995:164,BLR:L142
+BLR:Y2007:286:n,BLR:B548,BLR:L286,observed_trade_name_changed,2007,year,comparison_of_source_observations,Beauty Hair Studio,Beauty,BLR:Y2007:286,
+BLR:Y1995:203:n,BLR:B304,BLR:L203,observed_trade_name_changed,1995,year,comparison_of_source_observations,Markus Fashions,N. Markus Fashions,BLR:Y1995:203,
+BLR:Y2010:176:n,BLR:B591,BLR:L176,observed_trade_name_changed,2010,year,comparison_of_source_observations,Royal Mandu Plus,Plus,BLR:Y2010:176,
+BLR:Y2012:176:n,BLR:B591,BLR:L176,observed_trade_name_changed,2012,year,comparison_of_source_observations,Plus,Royal Mandu Plus: Specialized in Kimbab and Dumpling,BLR:Y2012:176,
+BLR:Y2001:178:n,BLR:B248,BLR:L178,observed_trade_name_changed,2001,year,comparison_of_source_observations,Korea Bakery,Korea Bakery and Korea Snack Bar,BLR:Y2001:178,
+BLR:Y2003:163:n,BLR:B248,BLR:L163,observed_trade_name_changed,2003,year,comparison_of_source_observations,Korea Bakery and Korea Snack Bar,Korea Bakery,BLR:Y2003:163,
+BLR:Y2003:163:c,BLR:B248,BLR:L163,observed_type_changed,2003,year,comparison_of_source_observations,1,2,BLR:Y2003:163,
+BLR:Y2003:163:l,BLR:B248,BLR:L163,different_survey_location,2003,year,comparison_of_source_observations,BLR:L178,BLR:L163,BLR:Y2003:163,BLR:L178
+BLR:Y2012:59:n,BLR:B687,BLR:L59,observed_trade_name_changed,2012,year,comparison_of_source_observations,Abyssinia Café,Abyssinia Bar & Restaurant,BLR:Y2012:59,
+BLR:Y2011:86:n,BLR:B725,BLR:L86,observed_trade_name_changed,2011,year,comparison_of_source_observations,The Rajput Restaurant & Dining Room,Rajput's Bistro,BLR:Y2011:86,
+BLR:Y2011:86:l,BLR:B725,BLR:L86,different_survey_location,2011,year,comparison_of_source_observations,BLR:L265,BLR:L86,BLR:Y2011:86,BLR:L265
+BLR:Y2012:156:n,BLR:B209,BLR:L156,observed_trade_name_changed,2012,year,comparison_of_source_observations,Il Bun Ji,Il Bun Ji: Korean and Japanese Restaurant,BLR:Y2012:156,
+BLR:Y1994:182:n,BLR:B253,BLR:L182,observed_trade_name_changed,1994,year,comparison_of_source_observations,Korean Video Centre,Korean Book and Video Centre,BLR:Y1994:182,
+BLR:Y2012:93:n,BLR:B729,BLR:L93,observed_trade_name_changed,2012,year,comparison_of_source_observations,Ding Ho Restaurant -- Korean Style Chinese Restaurant,Ding Ho,BLR:Y2012:93,
+BLR:Y2006:34:n,BLR:B491,BLR:L34,observed_trade_name_changed,2006,year,comparison_of_source_observations,Celine Hair Gallery (Hair and Spa),Céline (Hair and Spa),BLR:Y2006:34,
+BLR:Y2001:53:n,BLR:B274,BLR:L53,observed_trade_name_changed,2001,year,comparison_of_source_observations,S.K.B. Lotte Department Store,Lotte,BLR:Y2001:53,
+BLR:Y2001:53:l,BLR:B274,BLR:L53,different_survey_location,2001,year,comparison_of_source_observations,BLR:L108,BLR:L53,BLR:Y2001:53,BLR:L108
+BLR:Y1995:204:n,BLR:B306,BLR:L204,observed_trade_name_changed,1995,year,comparison_of_source_observations,Nataraj Indian Cuisine,Nataraj,BLR:Y1995:204,
+BLR:Y1994:256:n,BLR:B420,BLR:L256,observed_trade_name_changed,1994,year,comparison_of_source_observations,The Tap,Tap,BLR:Y1994:256,
+BLR:Y1995:256:n,BLR:B420,BLR:L256,observed_trade_name_changed,1995,year,comparison_of_source_observations,Tap,The Tap Bar and Grill,BLR:Y1995:256,
+BLR:Y2007:178:n,BLR:B501,BLR:L178,observed_trade_name_changed,2007,year,comparison_of_source_observations,Ko Ryo Korean Restaurant,[Korean for 'Ko Ryo'] Korean Fastfood Restaurant,BLR:Y2007:178,
+BLR:Y2009:59:n,BLR:B630,BLR:L59,observed_trade_name_changed,2009,year,comparison_of_source_observations,No Deul-Mok: Home Style Korean Restaurant,No Neul-Mok: Home Style Korean Restaurant,BLR:Y2009:59,
+BLR:Y1994:54:n,BLR:B56,BLR:L54,observed_trade_name_changed,1994,year,comparison_of_source_observations,Bloor Laundromat and Dry Cleaners,Bloor Laundromat and Dry Cleaner,BLR:Y1994:54,
+BLR:Y1995:54:n,BLR:B56,BLR:L54,observed_trade_name_changed,1995,year,comparison_of_source_observations,Bloor Laundromat and Dry Cleaner,Bloor Laundromat,BLR:Y1995:54,
+BLR:Y1995:232:n,BLR:B364,BLR:L232,observed_trade_name_changed,1995,year,comparison_of_source_observations,Korean Town Sejong Restaurant,Sejong Restaurant,BLR:Y1995:232,
+BLR:Y1995:87:n,BLR:B97,BLR:L87,observed_trade_name_changed,1995,year,comparison_of_source_observations,Chrisa Coffee and Donuts,Chrisa Coffee,BLR:Y1995:87,
+BLR:Y1981:109:n,BLR:B124,BLR:L109,observed_trade_name_changed,1981,year,comparison_of_source_observations,Dominion Store,Dominion Stores,BLR:Y1981:109,
+BLR:Y1985:109:n,BLR:B124,BLR:L109,observed_trade_name_changed,1985,year,comparison_of_source_observations,Dominion Stores,New Dominion,BLR:Y1985:109,
+BLR:Y1994:109:n,BLR:B124,BLR:L109,observed_trade_name_changed,1994,year,comparison_of_source_observations,New Dominion,Dominion,BLR:Y1994:109,
+BLR:Y1989:50:n,BLR:B52,BLR:L50,observed_trade_name_changed,1989,year,comparison_of_source_observations,Bloor Discount,Bloor Discount Variety,BLR:Y1989:50,
+BLR:Y1995:50:n,BLR:B52,BLR:L50,observed_trade_name_changed,1995,year,comparison_of_source_observations,Bloor Discount Variety,Bloor Discount Food and Variety,BLR:Y1995:50,
+BLR:Y2004:50:n,BLR:B52,BLR:L50,observed_trade_name_changed,2004,year,comparison_of_source_observations,Bloor Discount Food and Variety,Bloor Discount Food and Variety(?) [no name on store],BLR:Y2004:50,
+BLR:Y1982:258:n,BLR:B429,BLR:L258,observed_trade_name_changed,1982,year,comparison_of_source_observations,Toronto Christian Book and Gift Centre,Toronto Christian Book Store,BLR:Y1982:258,
+BLR:Y1985:258:n,BLR:B429,BLR:L258,observed_trade_name_changed,1985,year,comparison_of_source_observations,Toronto Christian Book Store,Toronto Christian Book and Gift Centre,BLR:Y1985:258,
+BLR:Y1987:258:n,BLR:B429,BLR:L258,observed_trade_name_changed,1987,year,comparison_of_source_observations,Toronto Christian Book and Gift Centre,Toronto Christian Book Store,BLR:Y1987:258,
+BLR:Y1994:258:n,BLR:B429,BLR:L258,observed_trade_name_changed,1994,year,comparison_of_source_observations,Toronto Christian Book Store,Toronto Christian Book and Gift Centre,BLR:Y1994:258,
+BLR:Y2006:36:n,BLR:B523,BLR:L36,observed_trade_name_changed,2006,year,comparison_of_source_observations,Double Click,Double Clik,BLR:Y2006:36,
+BLR:Y2007:183:c,BLR:B524,BLR:L183,observed_type_changed,2007,year,comparison_of_source_observations,1,16,BLR:Y2007:183,
+BLR:Y1995:58:n,BLR:B61,BLR:L58,observed_trade_name_changed,1995,year,comparison_of_source_observations,Bloor Super Save,Bloor Supersave,BLR:Y1995:58,
+BLR:Y1994:265:n,BLR:B454,BLR:L265,observed_trade_name_changed,1994,year,comparison_of_source_observations,Via Oliveto Italian Restaurant,Via Oliveto,BLR:Y1994:265,
+BLR:Y1995:95:n,BLR:B105,BLR:L95,observed_trade_name_changed,1995,year,comparison_of_source_observations,Coffee Time Donuts,Coffee Time,BLR:Y1995:95,
+BLR:Y2003:121:n,BLR:B344,BLR:L121,observed_trade_name_changed,2003,year,comparison_of_source_observations,Restaurant Res & Hof Mr. 7,Hof Mr. 7 ['Mister 7' in Korean],BLR:Y2003:121,
+BLR:Y2003:121:c,BLR:B344,BLR:L121,observed_type_changed,2003,year,comparison_of_source_observations,1,16,BLR:Y2003:121,
+BLR:Y2004:121:n,BLR:B344,BLR:L121,observed_trade_name_changed,2004,year,comparison_of_source_observations,Hof Mr. 7 ['Mister 7' in Korean],Mr. 7 ['Mister 7' in Korean],BLR:Y2004:121,
+BLR:Y2006:121:n,BLR:B344,BLR:L121,observed_trade_name_changed,2006,year,comparison_of_source_observations,Mr. 7 ['Mister 7' in Korean],Mr. 7 (Beer and Soju Bar),BLR:Y2006:121,
+BLR:Y1989:251:n,BLR:B403,BLR:L251,observed_trade_name_changed,1989,year,comparison_of_source_observations,Terra Trading Midopa,Terra Trading Company,BLR:Y1989:251,
+BLR:Y1992:251:n,BLR:B403,BLR:L251,observed_trade_name_changed,1992,year,comparison_of_source_observations,Terra Trading Company,Terra Midopa Trading Company,BLR:Y1992:251,
+BLR:Y1994:251:n,BLR:B403,BLR:L251,observed_trade_name_changed,1994,year,comparison_of_source_observations,Terra Midopa Trading Company,Terra Trading Company,BLR:Y1994:251,
+BLR:Y1995:251:n,BLR:B403,BLR:L251,observed_trade_name_changed,1995,year,comparison_of_source_observations,Terra Trading Company,Terra,BLR:Y1995:251,
+BLR:Y2005:138:n,BLR:B434,BLR:L138,observed_trade_name_changed,2005,year,comparison_of_source_observations,Trendwear,[No name],BLR:Y2005:138,
+BLR:Y1998:119:l,BLR:B178,BLR:L119,different_survey_location,1998,year,comparison_of_source_observations,BLR:L35,BLR:L119,BLR:Y1998:119,BLR:L35
+BLR:Y1982:248:n,BLR:B399,BLR:L248,observed_trade_name_changed,1982,year,comparison_of_source_observations,Tasty Hamburgers,Tasty Restaurant,BLR:Y1982:248,
+BLR:Y2004:4:n,BLR:B473,BLR:L4,observed_trade_name_changed,2004,year,comparison_of_source_observations,0.1 café,0.1 café: Coffee Shop--Bubble Tea,BLR:Y2004:4,
+BLR:Y2004:4:c,BLR:B473,BLR:L4,observed_type_changed,2004,year,comparison_of_source_observations,2,3,BLR:Y2004:4,
+BLR:Y2003:140:n,BLR:B311,BLR:L140,observed_trade_name_changed,2003,year,comparison_of_source_observations,[No name on storefront],[Clothes store],BLR:Y2003:140,
+BLR:Y1994:5:n,BLR:B5,BLR:L5,observed_trade_name_changed,1994,year,comparison_of_source_observations,Aida's Restaurant,Aida's Felafel & Shish-Kabab,BLR:Y1994:5,
+BLR:Y1995:5:n,BLR:B5,BLR:L5,observed_trade_name_changed,1995,year,comparison_of_source_observations,Aida's Felafel & Shish-Kabab,Aida's,BLR:Y1995:5,
+BLR:Y1995:166:n,BLR:B225,BLR:L166,observed_trade_name_changed,1995,year,comparison_of_source_observations,J.J. Muggs Gourmet Grille,J.J. Muggs,BLR:Y1995:166,
+BLR:Y1955:249:n,BLR:B400,BLR:L249,observed_trade_name_changed,1955,year,comparison_of_source_observations,Dominion Bank,Toronto-Dominion Bank,BLR:Y1955:249,
+BLR:Y1995:249:n,BLR:B400,BLR:L249,observed_trade_name_changed,1995,year,comparison_of_source_observations,Toronto Dominion Bank,TD Bank,BLR:Y1995:249,
+BLR:Y1994:68:n,BLR:B513,BLR:L68,observed_trade_name_changed,1994,year,comparison_of_source_observations,Hodori Korean Buffet Restaurant,Hodori Korean Style Buffet Restaurant,BLR:Y1994:68,
+BLR:Y1997:68:n,BLR:B513,BLR:L68,observed_trade_name_changed,1997,year,comparison_of_source_observations,Hodori Korean Style Buffet Restaurant,Hodori Korean Buffet Restaurant,BLR:Y1997:68,
+BLR:Y1985:90:l,BLR:B100,BLR:L90,different_survey_location,1985,year,comparison_of_source_observations,BLR:L748,BLR:L90,BLR:Y1985:90,BLR:L748
+BLR:Y1994:90:n,BLR:B100,BLR:L90,observed_trade_name_changed,1994,year,comparison_of_source_observations,Canadian Imperial Bank of Commerce,CIBC,BLR:Y1994:90,
+BLR:Y1995:246:n,BLR:B419,BLR:L246,observed_trade_name_changed,1995,year,comparison_of_source_observations,Felafel Plus,The Rajput/Felafel Plus,BLR:Y1995:246,
+BLR:Y1991:220:l,BLR:B81,BLR:L220,different_survey_location,1991,year,comparison_of_source_observations,BLR:L41,BLR:L220,BLR:Y1991:220,BLR:L41
+BLR:Y1992:71:l,BLR:B81,BLR:L71,different_survey_location,1992,year,comparison_of_source_observations,BLR:L220,BLR:L71,BLR:Y1992:71,BLR:L220
+BLR:Y1995:44:n,BLR:B212,BLR:L44,observed_trade_name_changed,1995,year,comparison_of_source_observations,In Seong Canada,In Seong,BLR:Y1995:44,
+BLR:Y1994:120:n,BLR:B138,BLR:L120,observed_trade_name_changed,1994,year,comparison_of_source_observations,El-Basha Restaurant,El-Basha Restaurant & Takeout,BLR:Y1994:120,
+BLR:Y1995:120:n,BLR:B138,BLR:L120,observed_trade_name_changed,1995,year,comparison_of_source_observations,El-Basha Restaurant & Takeout,El-Basha Restaurant,BLR:Y1995:120,
+BLR:Y1954:191:l,BLR:B270,BLR:L191,different_survey_location,1954,year,comparison_of_source_observations,BLR:L206,BLR:L191,BLR:Y1954:191,BLR:L206
+BLR:Y1962:191:n,BLR:B270,BLR:L191,observed_trade_name_changed,1962,year,comparison_of_source_observations,L'Europe Dining Room,L'Europe Tavern,BLR:Y1962:191,
+BLR:Y1969:191:n,BLR:B270,BLR:L191,observed_trade_name_changed,1969,year,comparison_of_source_observations,L'Europe Tavern,"L'Europe Dining Room and Tavern, Blue Cellar Room",BLR:Y1969:191,
+BLR:Y1987:191:n,BLR:B270,BLR:L191,observed_trade_name_changed,1987,year,comparison_of_source_observations,"L'Europe Dining Room and Tavern, Blue Cellar Room",L'Europe Dining Room and Tavern,BLR:Y1987:191,
+BLR:Y1994:183:n,BLR:B268,BLR:L183,observed_trade_name_changed,1994,year,comparison_of_source_observations,Le Kashmir Indian Curries,Le Kashmir,BLR:Y1994:183,
+BLR:Y1995:176:n,BLR:B242,BLR:L176,observed_trade_name_changed,1995,year,comparison_of_source_observations,Kiwi Fashions,Kiwi Fashion,BLR:Y1995:176,
+BLR:Y1999:124:l,BLR:B142,BLR:L124,different_survey_location,1999,year,comparison_of_source_observations,BLR:L273,BLR:L124,BLR:Y1999:124,BLR:L273
+BLR:Y1985:186:l,BLR:B264,BLR:L186,different_survey_location,1985,year,comparison_of_source_observations,BLR:L241,BLR:L186,BLR:Y1985:186,BLR:L241
+BLR:Y1996:79:l,BLR:B88,BLR:L79,different_survey_location,1996,year,comparison_of_source_observations,BLR:L78,BLR:L79,BLR:Y1996:79,BLR:L78
+BLR:Y1968:124:n,BLR:B350,BLR:L124,observed_trade_name_changed,1968,year,comparison_of_source_observations,Riviera Restaurant,The Alps Riviera,BLR:Y1968:124,
+BLR:Y1978:124:n,BLR:B350,BLR:L124,observed_trade_name_changed,1978,year,comparison_of_source_observations,The Alps Riviera,Riviera Restaurant,BLR:Y1978:124,
+BLR:Y1994:124:n,BLR:B350,BLR:L124,observed_trade_name_changed,1994,year,comparison_of_source_observations,Riviera Restaurant,Riviera Restaurant Tavern,BLR:Y1994:124,
+BLR:Y1995:146:n,BLR:B194,BLR:L146,observed_trade_name_changed,1995,year,comparison_of_source_observations,Hanaya Restaurant,Hanaza Restaurant,BLR:Y1995:146,
+BLR:Y1997:140:l,BLR:B173,BLR:L140,different_survey_location,1997,year,comparison_of_source_observations,BLR:L45,BLR:L140,BLR:Y1997:140,BLR:L45
+BLR:Y1994:187:n,BLR:B459,BLR:L187,observed_trade_name_changed,1994,year,comparison_of_source_observations,Walmer Hairwaves Unisex,Walmer Hairwaves,BLR:Y1994:187,
+BLR:Y1995:195:n,BLR:B280,BLR:L195,observed_trade_name_changed,1995,year,comparison_of_source_observations,Mamos Baby Wear,Mamos,BLR:Y1995:195,
+BLR:Y1995:222:n,BLR:B348,BLR:L222,observed_trade_name_changed,1995,year,comparison_of_source_observations,Rio Bravo Cantina,Rio Bravo,BLR:Y1995:222,
+BLR:Y1972:199:n,BLR:B415,BLR:L199,observed_trade_name_changed,1972,year,comparison_of_source_observations,"Moghal Restaurant, Java Shoppe Restaurant",Moghal Restaurant,BLR:Y1972:199,
+BLR:Y1973:199:n,BLR:B415,BLR:L199,observed_trade_name_changed,1973,year,comparison_of_source_observations,Moghal Restaurant,Moghal Restaurant/Moghal India Curry House,BLR:Y1973:199,
+BLR:Y1974:199:n,BLR:B415,BLR:L199,observed_trade_name_changed,1974,year,comparison_of_source_observations,Moghal Restaurant/Moghal India Curry House,Moghal Restaurant/India Curry House,BLR:Y1974:199,
+BLR:Y1985:199:n,BLR:B415,BLR:L199,observed_trade_name_changed,1985,year,comparison_of_source_observations,Moghal Restaurant/India Curry House,Moghal Restaurant/Moghal Indian Curry House,BLR:Y1985:199,
+BLR:Y1987:159:n,BLR:B415,BLR:L159,observed_trade_name_changed,1987,year,comparison_of_source_observations,Moghal Restaurant/Moghal Indian Curry House,Moghal Room Indian Curry House,BLR:Y1987:159,
+BLR:Y1987:159:l,BLR:B415,BLR:L159,different_survey_location,1987,year,comparison_of_source_observations,BLR:L199,BLR:L159,BLR:Y1987:159,BLR:L199
+BLR:Y1994:159:n,BLR:B415,BLR:L159,observed_trade_name_changed,1994,year,comparison_of_source_observations,Moghal Room Indian Curry House,Moghul Restaurant and Tavern,BLR:Y1994:159,
+BLR:Y1995:159:n,BLR:B415,BLR:L159,observed_trade_name_changed,1995,year,comparison_of_source_observations,Moghul Restaurant and Tavern,The Moghul,BLR:Y1995:159,
+BLR:Y1995:20:n,BLR:B290,BLR:L20,observed_trade_name_changed,1995,year,comparison_of_source_observations,Midtown Cleaners,Midtown 2hr Cleaners,BLR:Y1995:20,
+BLR:Y1995:38:n,BLR:B404,BLR:L38,observed_trade_name_changed,1995,year,comparison_of_source_observations,Annex Diner,The Annex Diner,BLR:Y1995:38,
+BLR:Y1995:38:c,BLR:B404,BLR:L38,observed_type_changed,1995,year,comparison_of_source_observations,1,2,BLR:Y1995:38,
+BLR:Y1995:38:l,BLR:B404,BLR:L38,different_survey_location,1995,year,comparison_of_source_observations,BLR:L725,BLR:L38,BLR:Y1995:38,BLR:L725
+BLR:Y1994:16:n,BLR:B231,BLR:L16,observed_trade_name_changed,1994,year,comparison_of_source_observations,Kali's Donuts,Kali's Donuts N Sweets,BLR:Y1994:16,
+BLR:Y1995:16:n,BLR:B231,BLR:L16,observed_trade_name_changed,1995,year,comparison_of_source_observations,Kali's Donuts N Sweets,Kali's Donuts,BLR:Y1995:16,
+BLR:Y1994:114:n,BLR:B203,BLR:L114,observed_trade_name_changed,1994,year,comparison_of_source_observations,Hot Newz Fashion,Hot Newz,BLR:Y1994:114,
+BLR:Y1995:89:n,BLR:B99,BLR:L89,observed_trade_name_changed,1995,year,comparison_of_source_observations,Ciao Café,Ciao,BLR:Y1995:89,
+BLR:Y1995:107:n,BLR:B122,BLR:L107,observed_trade_name_changed,1995,year,comparison_of_source_observations,Family Fruit Fair,Di Maria Family Food Fair,BLR:Y1995:107,
+BLR:Y1995:4:n,BLR:B147,BLR:L4,observed_trade_name_changed,1995,year,comparison_of_source_observations,Ethiopia Palace,Ethiopian Palace,BLR:Y1995:4,
+BLR:Y1995:110:n,BLR:B125,BLR:L110,observed_trade_name_changed,1995,year,comparison_of_source_observations,Dona Variety and Grocery,Dona Variety,BLR:Y1995:110,
+BLR:Y1995:73:l,BLR:B83,BLR:L73,different_survey_location,1995,year,comparison_of_source_observations,BLR:L19,BLR:L73,BLR:Y1995:73,BLR:L19
+BLR:Y1978:850:n,BLR:B136,BLR:L850,observed_trade_name_changed,1978,year,comparison_of_source_observations,El Camino Book Store,El Camino,BLR:Y1978:850,
+BLR:Y1978:850:c,BLR:B136,BLR:L850,observed_type_changed,1978,year,comparison_of_source_observations,10,2,BLR:Y1978:850,
+BLR:Y1979:118:l,BLR:B136,BLR:L118,different_survey_location,1979,year,comparison_of_source_observations,BLR:L850,BLR:L118,BLR:Y1979:118,BLR:L850
+BLR:Y1981:852:l,BLR:B136,BLR:L852,different_survey_location,1981,year,comparison_of_source_observations,BLR:L118,BLR:L852,BLR:Y1981:852,BLR:L118
+BLR:Y1994:118:l,BLR:B136,BLR:L118,different_survey_location,1994,year,comparison_of_source_observations,BLR:L852,BLR:L118,BLR:Y1994:118,BLR:L852
+BLR:Y1994:174:n,BLR:B1452,BLR:L174,observed_trade_name_changed,1994,year,comparison_of_source_observations,Renaissance Café,Renaissance Vegetarian Café,BLR:Y1994:174,
+BLR:Y1994:189:n,BLR:B1589,BLR:L189,observed_trade_name_changed,1994,year,comparison_of_source_observations,Chillies,T. C. Chili's,BLR:Y1994:189,
+BLR:Y1994:106:n,BLR:B1461,BLR:L106,observed_trade_name_changed,1994,year,comparison_of_source_observations,Foodworks,Foodworks on Bloor,BLR:Y1994:106,
+BLR:Y1953:152:n,BLR:B202,BLR:L152,observed_trade_name_changed,1953,year,comparison_of_source_observations,Famous Bargain House,Honest Ed's Famous Bargain House,BLR:Y1953:152,
+BLR:Y1968:152:n,BLR:B202,BLR:L152,observed_trade_name_changed,1968,year,comparison_of_source_observations,Honest Ed's Famous Bargain House,Honest Ed's Famous Bargain House/Honest Ed's Pharmacy,BLR:Y1968:152,
+BLR:Y1968:152:c,BLR:B202,BLR:L152,observed_type_changed,1968,year,comparison_of_source_observations,8,9,BLR:Y1968:152,
+BLR:Y1987:152:n,BLR:B202,BLR:L152,observed_trade_name_changed,1987,year,comparison_of_source_observations,Honest Ed's Famous Bargain House/Honest Ed's Pharmacy,Honest Ed's Famous Bargain House (with Pharmacy),BLR:Y1987:152,
+BLR:Y1994:152:n,BLR:B202,BLR:L152,observed_trade_name_changed,1994,year,comparison_of_source_observations,Honest Ed's Famous Bargain House (with Pharmacy),"Honest Ed's (with Dental Office, Pharmacy, Bright's Wines, and Coffee Time Donuts)",BLR:Y1994:152,
+BLR:Y1994:59:n,BLR:B1643,BLR:L59,observed_trade_name_changed,1994,year,comparison_of_source_observations,Home Arirang Restaurant,Home Arirang Korean and Japanese,BLR:Y1994:59,
+BLR:Y1994:731:n,BLR:B1502,BLR:L731,observed_trade_name_changed,1994,year,comparison_of_source_observations,Walmer Convenience,Walmer Mini Mart,BLR:Y1994:731,
+BLR:Y1994:156:n,BLR:B1634,BLR:L156,observed_trade_name_changed,1994,year,comparison_of_source_observations,Ichiban Restaurant,Ichiban Japanese & Korean,BLR:Y1994:156,
+BLR:Y1994:51:n,BLR:B1644,BLR:L51,observed_trade_name_changed,1994,year,comparison_of_source_observations,Bootee Boutique,Boo Tee,BLR:Y1994:51,
+BLR:Y1994:154:n,BLR:B1629,BLR:L154,observed_trade_name_changed,1994,year,comparison_of_source_observations,Korean Hut Restaurant,Hyang Chon-Koria Hut Restaurant,BLR:Y1994:154,
+BLR:Y1987:158:n,BLR:B1486,BLR:L158,observed_trade_name_changed,1987,year,comparison_of_source_observations,J & B Steak Burger,J & B Steak Burgers,BLR:Y1987:158,
+BLR:Y1989:738:l,BLR:B1520,BLR:L738,different_survey_location,1989,year,comparison_of_source_observations,BLR:L161,BLR:L738,BLR:Y1989:738,BLR:L161
+BLR:Y1992:253:l,BLR:B1520,BLR:L253,different_survey_location,1992,year,comparison_of_source_observations,BLR:L738,BLR:L253,BLR:Y1992:253,BLR:L738
+BLR:Y1987:212:n,BLR:B1533,BLR:L212,observed_trade_name_changed,1987,year,comparison_of_source_observations,The Original Panzerotto & Pizza,Original Panzerotto & Pizza,BLR:Y1987:212,
+BLR:Y1974:172:n,BLR:B1560,BLR:L172,observed_trade_name_changed,1974,year,comparison_of_source_observations,Scott's Villa,Scott's Chicken Villa,BLR:Y1974:172,
+BLR:Y1987:172:c,BLR:B1560,BLR:L172,observed_type_changed,1987,year,comparison_of_source_observations,1,4,BLR:Y1987:172,
+BLR:Y1987:1:l,BLR:B1688,BLR:L1,different_survey_location,1987,year,comparison_of_source_observations,BLR:L168,BLR:L1,BLR:Y1987:1,BLR:L168
+BLR:Y1989:728:n,BLR:B1494,BLR:L728,observed_trade_name_changed,1989,year,comparison_of_source_observations,Tony Bendetto Barber Shop,Tony Barber Shop,BLR:Y1989:728,
+BLR:Y1987:73:n,BLR:B1546,BLR:L73,observed_trade_name_changed,1987,year,comparison_of_source_observations,Marjuly Imported Books,Marjuly Imported Bookds,BLR:Y1987:73,
+BLR:Y1989:73:n,BLR:B1546,BLR:L73,observed_trade_name_changed,1989,year,comparison_of_source_observations,Marjuly Imported Bookds,Marjuly Imported Books,BLR:Y1989:73,
+BLR:Y1970:72:n,BLR:B1698,BLR:L72,observed_trade_name_changed,1970,year,comparison_of_source_observations,Budapest Bakery,Budapest Bakery & Delicatessen,BLR:Y1970:72,
+BLR:Y1987:264:l,BLR:B1698,BLR:L264,different_survey_location,1987,year,comparison_of_source_observations,BLR:L72,BLR:L264,BLR:Y1987:264,BLR:L72
+BLR:Y1961:223:n,BLR:B1514,BLR:L223,observed_trade_name_changed,1961,year,comparison_of_source_observations,Astoria Sportswear & Lingerie,Astoria Sportswear & Lingerie/Uniform Centre,BLR:Y1961:223,
+BLR:Y1987:102:l,BLR:B1507,BLR:L102,different_survey_location,1987,year,comparison_of_source_observations,BLR:L233,BLR:L102,BLR:Y1987:102,BLR:L233
+BLR:Y1985:273:n,BLR:B1522,BLR:L273,observed_trade_name_changed,1985,year,comparison_of_source_observations,Continental II Restaurant,Intracontinental Two Restaurant,BLR:Y1985:273,
+BLR:Y1954:216:n,BLR:B1529,BLR:L216,observed_trade_name_changed,1954,year,comparison_of_source_observations,Victory Fur Company,"Victory Fur Company, Crystal Fur Company",BLR:Y1954:216,
+BLR:Y1958:216:n,BLR:B1529,BLR:L216,observed_trade_name_changed,1958,year,comparison_of_source_observations,"Victory Fur Company, Crystal Fur Company",Victory Fur Company,BLR:Y1958:216,
+BLR:Y1964:830:l,BLR:B1529,BLR:L830,different_survey_location,1964,year,comparison_of_source_observations,BLR:L216,BLR:L830,BLR:Y1964:830,BLR:L216
+BLR:Y1981:216:l,BLR:B1529,BLR:L216,different_survey_location,1981,year,comparison_of_source_observations,BLR:L830,BLR:L216,BLR:Y1981:216,BLR:L830
+BLR:Y1987:139:n,BLR:B1531,BLR:L139,observed_trade_name_changed,1987,year,comparison_of_source_observations,Hertz Jewellers & Gift Shop/Hertz Fur Sales & Rentals,Hertz Jewellers & Gift Show/Hertz Fur Sales & Rentals,BLR:Y1987:139,
+BLR:Y1985:756:n,BLR:B1573,BLR:L756,observed_trade_name_changed,1985,year,comparison_of_source_observations,Mirage Boutique Canada,Mirage Boutique,BLR:Y1985:756,
+BLR:Y1985:756:l,BLR:B1573,BLR:L756,different_survey_location,1985,year,comparison_of_source_observations,BLR:L168,BLR:L756,BLR:Y1985:756,BLR:L168
+BLR:Y1987:209:l,BLR:B1573,BLR:L209,different_survey_location,1987,year,comparison_of_source_observations,BLR:L756,BLR:L209,BLR:Y1987:209,BLR:L756
+BLR:Y1981:264:n,BLR:B1443,BLR:L264,observed_trade_name_changed,1981,year,comparison_of_source_observations,Hungarian Castle Dining Lounge,Hungarian Castle Dining Lounge & Delicatessen,BLR:Y1981:264,
+BLR:Y1974:179:l,BLR:B1483,BLR:L179,different_survey_location,1974,year,comparison_of_source_observations,BLR:L88,BLR:L179,BLR:Y1974:179,BLR:L88
+BLR:Y1979:107:n,BLR:B1488,BLR:L107,observed_trade_name_changed,1979,year,comparison_of_source_observations,Red & White Market,Red & White Foodmaster,BLR:Y1979:107,
+BLR:Y1985:18:n,BLR:B1555,BLR:L18,observed_trade_name_changed,1985,year,comparison_of_source_observations,Victor's French Pastry,Victor's Bakery,BLR:Y1985:18,
+BLR:Y1978:135:n,BLR:B1717,BLR:L135,observed_trade_name_changed,1978,year,comparison_of_source_observations,The Other Book Store,The Other Bookstore,BLR:Y1978:135,
+BLR:Y1981:816:l,BLR:B1717,BLR:L816,different_survey_location,1981,year,comparison_of_source_observations,BLR:L135,BLR:L816,BLR:Y1981:816,BLR:L135
+BLR:Y1978:845:n,BLR:B1728,BLR:L845,observed_trade_name_changed,1978,year,comparison_of_source_observations,Olympionic Dry Cleaners,Olympionic Cleaners,BLR:Y1978:845,
+BLR:Y1979:845:n,BLR:B1728,BLR:L845,observed_trade_name_changed,1979,year,comparison_of_source_observations,Olympionic Cleaners,Olympionic Dry Cleaners,BLR:Y1979:845,
+BLR:Y1973:743:l,BLR:B1732,BLR:L743,different_survey_location,1973,year,comparison_of_source_observations,BLR:L89,BLR:L743,BLR:Y1973:743,BLR:L89
+BLR:Y1981:766:n,BLR:B1867,BLR:L766,observed_trade_name_changed,1981,year,comparison_of_source_observations,Intown Restaurant,Intown Restaurant & Dining Lounge,BLR:Y1981:766,
+BLR:Y1973:158:n,BLR:B1752,BLR:L158,observed_trade_name_changed,1973,year,comparison_of_source_observations,Ham-Burgers,Ham-Burger,BLR:Y1973:158,
+BLR:Y1982:158:n,BLR:B1752,BLR:L158,observed_trade_name_changed,1982,year,comparison_of_source_observations,Ham-Burger,Ham-Burgers (Jim Alafogiannis),BLR:Y1982:158,
+BLR:Y1982:17:n,BLR:B1753,BLR:L17,observed_trade_name_changed,1982,year,comparison_of_source_observations,Dance & Gym Wear,Angel Dance & Gym Wear,BLR:Y1982:17,
+BLR:Y1978:162:l,BLR:B1758,BLR:L162,different_survey_location,1978,year,comparison_of_source_observations,BLR:L793,BLR:L162,BLR:Y1978:162,BLR:L793
+BLR:Y1978:732:l,BLR:B1760,BLR:L732,different_survey_location,1978,year,comparison_of_source_observations,BLR:L247,BLR:L732,BLR:Y1978:732,BLR:L247
+BLR:Y1982:161:n,BLR:B1765,BLR:L161,observed_trade_name_changed,1982,year,comparison_of_source_observations,Maxi Ladies and Children's Wear,Maxi Ladies Fashions,BLR:Y1982:161,
+BLR:Y1974:23:l,BLR:B1828,BLR:L23,different_survey_location,1974,year,comparison_of_source_observations,BLR:L844,BLR:L23,BLR:Y1974:23,BLR:L844
+BLR:Y1969:855:n,BLR:B2147,BLR:L855,observed_trade_name_changed,1969,year,comparison_of_source_observations,Lorene Corset and Specialty Shoppe,Lorene Corset and Lingerie Shoppe,BLR:Y1969:855,
+BLR:Y1972:178:n,BLR:B1834,BLR:L178,observed_trade_name_changed,1972,year,comparison_of_source_observations,Seven Star Bakery,Seven Stars Bakery,BLR:Y1972:178,
+BLR:Y1978:176:n,BLR:B1834,BLR:L176,observed_trade_name_changed,1978,year,comparison_of_source_observations,Seven Stars Bakery,Seven Stars Bakery & Delicatessen,BLR:Y1978:176,
+BLR:Y1978:176:l,BLR:B1834,BLR:L176,different_survey_location,1978,year,comparison_of_source_observations,BLR:L178,BLR:L176,BLR:Y1978:176,BLR:L178
+BLR:Y1973:267:l,BLR:B1808,BLR:L267,different_survey_location,1973,year,comparison_of_source_observations,BLR:L78,BLR:L267,BLR:Y1973:267,BLR:L78
+BLR:Y1963:111:n,BLR:B1842,BLR:L111,observed_trade_name_changed,1963,year,comparison_of_source_observations,Harry L. Caplan,H. L. Caplan & Sons,BLR:Y1963:111,
+BLR:Y1978:134:l,BLR:B1501,BLR:L134,different_survey_location,1978,year,comparison_of_source_observations,BLR:L783,BLR:L134,BLR:Y1978:134,BLR:L783
+BLR:Y1974:106:n,BLR:B1898,BLR:L106,observed_trade_name_changed,1974,year,comparison_of_source_observations,Classy Formal Wear Rentals and Sales,Classy Formal Wear,BLR:Y1974:106,
+BLR:Y1964:813:n,BLR:B2073,BLR:L813,observed_trade_name_changed,1964,year,comparison_of_source_observations,Bond Clothes Shop,Bond Clothes,BLR:Y1964:813,
+BLR:Y1964:813:l,BLR:B2073,BLR:L813,different_survey_location,1964,year,comparison_of_source_observations,BLR:L219,BLR:L813,BLR:Y1964:813,BLR:L219
+BLR:Y1960:297:n,BLR:B1951,BLR:L297,observed_trade_name_changed,1960,year,comparison_of_source_observations,Carmen Fashion Shop,Carmen Fashion and Children's Wear Shop,BLR:Y1960:297,
+BLR:Y1960:297:l,BLR:B1951,BLR:L297,different_survey_location,1960,year,comparison_of_source_observations,BLR:L288,BLR:L297,BLR:Y1960:297,BLR:L288
+BLR:Y1974:297:n,BLR:B1951,BLR:L297,observed_trade_name_changed,1974,year,comparison_of_source_observations,Carmen Fashion and Children's Wear Shop,Carmen Fashion Children's Wear,BLR:Y1974:297,
+BLR:Y1976:95:l,BLR:B1951,BLR:L95,different_survey_location,1976,year,comparison_of_source_observations,BLR:L297,BLR:L95,BLR:Y1976:95,BLR:L297
+BLR:Y1969:796:l,BLR:B1955,BLR:L796,different_survey_location,1969,year,comparison_of_source_observations,BLR:L54,BLR:L796,BLR:Y1969:796,BLR:L54
+BLR:Y1975:185:l,BLR:B1955,BLR:L185,different_survey_location,1975,year,comparison_of_source_observations,BLR:L796,BLR:L185,BLR:Y1975:185,BLR:L796
+BLR:Y1974:851:l,BLR:B2047,BLR:L851,different_survey_location,1974,year,comparison_of_source_observations,BLR:L118,BLR:L851,BLR:Y1974:851,BLR:L118
+BLR:Y1969:783:n,BLR:B1964,BLR:L783,observed_trade_name_changed,1969,year,comparison_of_source_observations,Rose's Hair Styling,Rose's Hair Stylist,BLR:Y1969:783,
+BLR:Y1970:741:n,BLR:B1967,BLR:L741,observed_trade_name_changed,1970,year,comparison_of_source_observations,Lustre Cleaners & Shirt Launderers,Lustre Cleaners,BLR:Y1970:741,
+BLR:Y1955:175:l,BLR:B1975,BLR:L175,different_survey_location,1955,year,comparison_of_source_observations,BLR:L934,BLR:L175,BLR:Y1955:175,BLR:L934
+BLR:Y1970:192:n,BLR:B1976,BLR:L192,observed_trade_name_changed,1970,year,comparison_of_source_observations,C. Cole and Company,Cole's Book Store,BLR:Y1970:192,
+BLR:Y1972:190:n,BLR:B1997,BLR:L190,observed_trade_name_changed,1972,year,comparison_of_source_observations,Blue Orchard,Blue Orchard Tavern,BLR:Y1972:190,
+BLR:Y1972:190:c,BLR:B1997,BLR:L190,observed_type_changed,1972,year,comparison_of_source_observations,1,16,BLR:Y1972:190,
+BLR:Y1973:190:n,BLR:B1997,BLR:L190,observed_trade_name_changed,1973,year,comparison_of_source_observations,Blue Orchard Tavern,Blue Orchard,BLR:Y1973:190,
+BLR:Y1973:190:c,BLR:B1997,BLR:L190,observed_type_changed,1973,year,comparison_of_source_observations,16,1,BLR:Y1973:190,
+BLR:Y1974:190:c,BLR:B1997,BLR:L190,observed_type_changed,1974,year,comparison_of_source_observations,1,16,BLR:Y1974:190,
+BLR:Y1968:176:l,BLR:B2000,BLR:L176,different_survey_location,1968,year,comparison_of_source_observations,BLR:L291,BLR:L176,BLR:Y1968:176,BLR:L291
+BLR:Y1974:793:n,BLR:B2004,BLR:L793,observed_trade_name_changed,1974,year,comparison_of_source_observations,El-Castile Restaurant and Tavern,El-Castile Restaurant Tavern,BLR:Y1974:793,
+BLR:Y1961:15:n,BLR:B2020,BLR:L15,observed_trade_name_changed,1961,year,comparison_of_source_observations,Luxor Ladies' Wear,"Luxor Ladies' Wear, Ro-Ma Sportswear",BLR:Y1961:15,
+BLR:Y1962:15:n,BLR:B2020,BLR:L15,observed_trade_name_changed,1962,year,comparison_of_source_observations,"Luxor Ladies' Wear, Ro-Ma Sportswear",Luxor Ladies' Wear,BLR:Y1962:15,
+BLR:Y1956:854:n,BLR:B2021,BLR:L854,observed_trade_name_changed,1956,year,comparison_of_source_observations,Jack's,Jak's,BLR:Y1956:854,
+BLR:Y1957:854:n,BLR:B2021,BLR:L854,observed_trade_name_changed,1957,year,comparison_of_source_observations,Jak's,Jaq's,BLR:Y1957:854,
+BLR:Y1972:854:n,BLR:B2021,BLR:L854,observed_trade_name_changed,1972,year,comparison_of_source_observations,Jaq's,Jaq's Men's Wear,BLR:Y1972:854,
+BLR:Y1972:845:n,BLR:B2052,BLR:L845,observed_trade_name_changed,1972,year,comparison_of_source_observations,Betty Bright Dry Cleaner,Betty Bright Cleaners,BLR:Y1972:845,
+BLR:Y1971:291:n,BLR:B2055,BLR:L291,observed_trade_name_changed,1971,year,comparison_of_source_observations,Spain Coiffure,Spain Coiffures,BLR:Y1971:291,
+BLR:Y1964:107:l,BLR:B2060,BLR:L107,different_survey_location,1964,year,comparison_of_source_observations,BLR:L924,BLR:L107,BLR:Y1964:107,BLR:L924
+BLR:Y1972:735:l,BLR:B2070,BLR:L735,different_survey_location,1972,year,comparison_of_source_observations,BLR:L858,BLR:L735,BLR:Y1972:735,BLR:L858
+BLR:Y1961:847:n,BLR:B2141,BLR:L847,observed_trade_name_changed,1961,year,comparison_of_source_observations,Metroburgers Coffee Shop,Metro Coffee Shop,BLR:Y1961:847,
+BLR:Y1955:781:l,BLR:B2149,BLR:L781,different_survey_location,1955,year,comparison_of_source_observations,BLR:L238,BLR:L781,BLR:Y1955:781,BLR:L238
+BLR:Y1953:917:l,BLR:B2227,BLR:L917,different_survey_location,1953,year,comparison_of_source_observations,BLR:L956,BLR:L917,BLR:Y1953:917,BLR:L956
+BLR:Y1961:876:l,BLR:B2227,BLR:L876,different_survey_location,1961,year,comparison_of_source_observations,BLR:L917,BLR:L876,BLR:Y1961:876,BLR:L917
+BLR:Y1964:5:n,BLR:B2165,BLR:L5,observed_trade_name_changed,1964,year,comparison_of_source_observations,Midtown Grill,Midtown Restaurant,BLR:Y1964:5,
+BLR:Y1964:72:l,BLR:B2187,BLR:L72,different_survey_location,1964,year,comparison_of_source_observations,BLR:L887,BLR:L72,BLR:Y1964:72,BLR:L887
+BLR:Y1967:724:n,BLR:B2187,BLR:L724,observed_trade_name_changed,1967,year,comparison_of_source_observations,Jimmy's Barber Shoop,Jimmy's Barber Shop,BLR:Y1967:724,
+BLR:Y1967:724:l,BLR:B2187,BLR:L724,different_survey_location,1967,year,comparison_of_source_observations,BLR:L72,BLR:L724,BLR:Y1967:724,BLR:L72
+BLR:Y1967:866:n,BLR:B2190,BLR:L866,observed_trade_name_changed,1967,year,comparison_of_source_observations,Eddy's Motors,Eddy's Garage,BLR:Y1967:866,
+BLR:Y1953:233:n,BLR:B2215,BLR:L233,observed_trade_name_changed,1953,year,comparison_of_source_observations,Taylor Pharmacy,"Taylor Pharmacy, Post Office Sub Statin",BLR:Y1953:233,
+BLR:Y1964:869:l,BLR:B2204,BLR:L869,different_survey_location,1964,year,comparison_of_source_observations,BLR:L75,BLR:L869,BLR:Y1964:869,BLR:L75
+BLR:Y1953:130:l,BLR:B2257,BLR:L130,different_survey_location,1953,year,comparison_of_source_observations,BLR:L247,BLR:L130,BLR:Y1953:130,BLR:L247
+BLR:Y1962:69:n,BLR:B2259,BLR:L69,observed_trade_name_changed,1962,year,comparison_of_source_observations,Allen's Drug Store,Allen's Pharmacy,BLR:Y1962:69,
+BLR:Y1952:895:l,BLR:B2297,BLR:L895,different_survey_location,1952,year,comparison_of_source_observations,BLR:L749,BLR:L895,BLR:Y1952:895,BLR:L749
+BLR:Y1951:140:n,BLR:B2308,BLR:L140,observed_trade_name_changed,1951,year,comparison_of_source_observations,Mil-Jays Sportswear,Mil-Jays,BLR:Y1951:140,
+BLR:Y1959:813:n,BLR:B2310,BLR:L813,observed_trade_name_changed,1959,year,comparison_of_source_observations,Surplus Stock Liquidators,Surplus Stock Liquidators/Kredit Klothing Korner,BLR:Y1959:813,
+BLR:Y1962:813:n,BLR:B2310,BLR:L813,observed_trade_name_changed,1962,year,comparison_of_source_observations,Surplus Stock Liquidators/Kredit Klothing Korner,Surplus Stock Liquidators/Manufacturers' Discount Corner,BLR:Y1962:813,
+BLR:Y1960:902:l,BLR:B2076,BLR:L902,different_survey_location,1960,year,comparison_of_source_observations,BLR:L289,BLR:L902,BLR:Y1960:902,BLR:L289
+BLR:Y1963:128:l,BLR:B2076,BLR:L128,different_survey_location,1963,year,comparison_of_source_observations,BLR:L902,BLR:L128,BLR:Y1963:128,BLR:L902
+BLR:Y1953:905:l,BLR:B2322,BLR:L905,different_survey_location,1953,year,comparison_of_source_observations,BLR:L952,BLR:L905,BLR:Y1953:905,BLR:L952
+BLR:Y1953:39:l,BLR:B2335,BLR:L39,different_survey_location,1953,year,comparison_of_source_observations,BLR:L852,BLR:L39,BLR:Y1953:39,BLR:L852
+BLR:Y1953:76:n,BLR:B2341,BLR:L76,observed_trade_name_changed,1953,year,comparison_of_source_observations,Lewin's Ladies Wear,Lewin's Specialty Shoppe,BLR:Y1953:76,
+BLR:Y1953:76:l,BLR:B2341,BLR:L76,different_survey_location,1953,year,comparison_of_source_observations,BLR:L130,BLR:L76,BLR:Y1953:76,BLR:L130
+BLR:Y1957:128:n,BLR:B2417,BLR:L128,observed_trade_name_changed,1957,year,comparison_of_source_observations,Sam's Clothing Store,Sam's Clothing and Shoe Store,BLR:Y1957:128,
+BLR:Y1953:23:l,BLR:B2435,BLR:L23,different_survey_location,1953,year,comparison_of_source_observations,BLR:L76,BLR:L23,BLR:Y1953:23,BLR:L76
+BLR:Y1953:813:n,BLR:B2515,BLR:L813,observed_trade_name_changed,1953,year,comparison_of_source_observations,Phillip Lane,Philip Lane Men's Wear,BLR:Y1953:813,
+BLR:Y1953:224:n,BLR:B2564,BLR:L224,observed_trade_name_changed,1953,year,comparison_of_source_observations,Taylor's Service Stores,Taylor Service Stores,BLR:Y1953:224,
+BLR:Y1952:941:l,BLR:B2567,BLR:L941,different_survey_location,1952,year,comparison_of_source_observations,BLR:L119,BLR:L941,BLR:Y1952:941,BLR:L119
