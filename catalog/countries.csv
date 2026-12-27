@@ -1,219 +1,220 @@
 ﻿collection,country_code,country_name,locations
-alltheplaces,,,703
-alltheplaces,AD,Andorra,63
-alltheplaces,AE,United Arab Emirates,3130
-alltheplaces,AF,Afghanistan,3
+alltheplaces,,,845
+alltheplaces,AD,Andorra,73
+alltheplaces,AE,United Arab Emirates,3808
+alltheplaces,AF,Afghanistan,4
 alltheplaces,AG,Antigua & Barbuda,7
 alltheplaces,AI,Anguilla,3
-alltheplaces,AL,Albania,230
-alltheplaces,AM,Armenia,84
-alltheplaces,AO,Angola,139
-alltheplaces,AQ,Antarctica,15
-alltheplaces,AR,Argentina,6744
-alltheplaces,AT,Austria,11451
-alltheplaces,AU,Australia,30065
-alltheplaces,AW,Aruba,38
-alltheplaces,AX,Åland Islands,2
-alltheplaces,AZ,Azerbaijan,128
-alltheplaces,BA,Bosnia,370
-alltheplaces,BB,Barbados,19
-alltheplaces,BD,Bangladesh,37
-alltheplaces,BE,Belgium,10136
-alltheplaces,BF,Burkina Faso,11
-alltheplaces,BG,Bulgaria,3959
-alltheplaces,BH,Bahrain,206
-alltheplaces,BJ,Benin,4
-alltheplaces,BL,St. Barthélemy,26
-alltheplaces,BM,Bermuda,12
-alltheplaces,BN,Brunei,30
-alltheplaces,BO,Bolivia,125
-alltheplaces,BQ,Caribbean Netherlands,5
-alltheplaces,BR,Brazil,16035
-alltheplaces,BS,Bahamas,55
-alltheplaces,BT,Bhutan,8
-alltheplaces,BW,Botswana,468
-alltheplaces,BY,Belarus,498
-alltheplaces,BZ,Belize,13
-alltheplaces,CA,Canada,52557
-alltheplaces,CD,Congo - Kinshasa,19
-alltheplaces,CG,Congo - Brazzaville,6
-alltheplaces,CH,Switzerland,12068
-alltheplaces,CI,Côte d’Ivoire,89
-alltheplaces,CK,Cook Islands,1
-alltheplaces,CL,Chile,2190
-alltheplaces,CM,Cameroon,95
-alltheplaces,CN,China,16369
-alltheplaces,CO,Colombia,1080
-alltheplaces,CR,Costa Rica,338
+alltheplaces,AL,Albania,291
+alltheplaces,AM,Armenia,98
+alltheplaces,AO,Angola,165
+alltheplaces,AQ,Antarctica,17
+alltheplaces,AR,Argentina,8143
+alltheplaces,AT,Austria,13731
+alltheplaces,AU,Australia,36109
+alltheplaces,AW,Aruba,45
+alltheplaces,AX,Åland Islands,4
+alltheplaces,AZ,Azerbaijan,157
+alltheplaces,BA,Bosnia,432
+alltheplaces,BB,Barbados,20
+alltheplaces,BD,Bangladesh,48
+alltheplaces,BE,Belgium,12084
+alltheplaces,BF,Burkina Faso,15
+alltheplaces,BG,Bulgaria,4739
+alltheplaces,BH,Bahrain,244
+alltheplaces,BJ,Benin,5
+alltheplaces,BL,St. Barthélemy,31
+alltheplaces,BM,Bermuda,14
+alltheplaces,BN,Brunei,34
+alltheplaces,BO,Bolivia,146
+alltheplaces,BQ,Caribbean Netherlands,7
+alltheplaces,BR,Brazil,19209
+alltheplaces,BS,Bahamas,61
+alltheplaces,BT,Bhutan,9
+alltheplaces,BW,Botswana,562
+alltheplaces,BY,Belarus,582
+alltheplaces,BZ,Belize,19
+alltheplaces,CA,Canada,63135
+alltheplaces,CD,Congo - Kinshasa,23
+alltheplaces,CG,Congo - Brazzaville,10
+alltheplaces,CH,Switzerland,14501
+alltheplaces,CI,Côte d’Ivoire,114
+alltheplaces,CK,Cook Islands,2
+alltheplaces,CL,Chile,2640
+alltheplaces,CM,Cameroon,116
+alltheplaces,CN,China,19666
+alltheplaces,CO,Colombia,1305
+alltheplaces,CR,Costa Rica,398
 alltheplaces,CU,Cuba,3
-alltheplaces,CV,Cape Verde,19
-alltheplaces,CW,Curaçao,25
-alltheplaces,CY,Cyprus,555
-alltheplaces,CZ,Czechia,8789
-alltheplaces,DE,Germany,118816
+alltheplaces,CV,Cape Verde,27
+alltheplaces,CW,Curaçao,29
+alltheplaces,CY,Cyprus,655
+alltheplaces,CZ,Czechia,10605
+alltheplaces,DE,Germany,142738
 alltheplaces,DJ,Djibouti,2
-alltheplaces,DK,Denmark,4346
+alltheplaces,DK,Denmark,5244
 alltheplaces,DM,Dominica,1
-alltheplaces,DO,Dominican Republic,276
-alltheplaces,DZ,Algeria,208
-alltheplaces,EC,Ecuador,191
-alltheplaces,EE,Estonia,437
-alltheplaces,EG,Egypt,1321
-alltheplaces,ES,Spain,34844
-alltheplaces,ET,Ethiopia,87
-alltheplaces,FI,Finland,6950
-alltheplaces,FJ,Fiji,42
+alltheplaces,DO,Dominican Republic,315
+alltheplaces,DZ,Algeria,259
+alltheplaces,EC,Ecuador,238
+alltheplaces,EE,Estonia,537
+alltheplaces,EG,Egypt,1588
+alltheplaces,ES,Spain,41711
+alltheplaces,ET,Ethiopia,104
+alltheplaces,FI,Finland,8338
+alltheplaces,FJ,Fiji,51
+alltheplaces,FK,Falkland Islands,1
 alltheplaces,FO,Faroe Islands,13
-alltheplaces,FR,France,106344
+alltheplaces,FR,France,127724
 alltheplaces,GA,Gabon,5
-alltheplaces,GB,UK,105097
-alltheplaces,GD,Grenada,10
-alltheplaces,GE,Georgia,498
-alltheplaces,GF,French Guiana,76
-alltheplaces,GG,Guernsey,33
-alltheplaces,GH,Ghana,217
+alltheplaces,GB,UK,126406
+alltheplaces,GD,Grenada,11
+alltheplaces,GE,Georgia,598
+alltheplaces,GF,French Guiana,99
+alltheplaces,GG,Guernsey,37
+alltheplaces,GH,Ghana,250
 alltheplaces,GI,Gibraltar,16
-alltheplaces,GL,Greenland,18
-alltheplaces,GN,Guinea,60
-alltheplaces,GP,Guadeloupe,172
+alltheplaces,GL,Greenland,19
+alltheplaces,GN,Guinea,72
+alltheplaces,GP,Guadeloupe,205
 alltheplaces,GQ,Equatorial Guinea,4
-alltheplaces,GR,Greece,3578
-alltheplaces,GT,Guatemala,486
-alltheplaces,GU,Guam,46
+alltheplaces,GR,Greece,4320
+alltheplaces,GT,Guatemala,572
+alltheplaces,GU,Guam,55
 alltheplaces,GY,Guyana,9
-alltheplaces,HK,Hong Kong,1981
-alltheplaces,HN,Honduras,97
-alltheplaces,HR,Croatia,3824
-alltheplaces,HT,Haiti,8
-alltheplaces,HU,Hungary,4390
-alltheplaces,ID,Indonesia,2740
-alltheplaces,IE,Ireland,3929
-alltheplaces,IL,Israel,944
-alltheplaces,IM,Isle of Man,31
-alltheplaces,IN,India,61272
-alltheplaces,IQ,Iraq,64
-alltheplaces,IR,Iran,2302
-alltheplaces,IS,Iceland,113
-alltheplaces,IT,Italy,71649
-alltheplaces,JE,Jersey,51
-alltheplaces,JM,Jamaica,42
-alltheplaces,JO,Jordan,112
-alltheplaces,JP,Japan,145822
-alltheplaces,KE,Kenya,431
-alltheplaces,KG,Kyrgyzstan,37
-alltheplaces,KH,Cambodia,318
+alltheplaces,HK,Hong Kong,2386
+alltheplaces,HN,Honduras,113
+alltheplaces,HR,Croatia,4633
+alltheplaces,HT,Haiti,10
+alltheplaces,HU,Hungary,5237
+alltheplaces,ID,Indonesia,3295
+alltheplaces,IE,Ireland,4746
+alltheplaces,IL,Israel,1144
+alltheplaces,IM,Isle of Man,39
+alltheplaces,IN,India,73474
+alltheplaces,IQ,Iraq,72
+alltheplaces,IR,Iran,2776
+alltheplaces,IS,Iceland,137
+alltheplaces,IT,Italy,86032
+alltheplaces,JE,Jersey,62
+alltheplaces,JM,Jamaica,47
+alltheplaces,JO,Jordan,149
+alltheplaces,JP,Japan,175096
+alltheplaces,KE,Kenya,515
+alltheplaces,KG,Kyrgyzstan,46
+alltheplaces,KH,Cambodia,374
 alltheplaces,KI,Kiribati,3
-alltheplaces,KN,St. Kitts & Nevis,10
-alltheplaces,KR,South Korea,16784
-alltheplaces,KW,Kuwait,737
-alltheplaces,KY,Cayman Islands,25
-alltheplaces,KZ,Kazakhstan,504
-alltheplaces,LA,Laos,543
-alltheplaces,LB,Lebanon,185
-alltheplaces,LC,St. Lucia,14
-alltheplaces,LI,Liechtenstein,29
-alltheplaces,LK,Sri Lanka,53
+alltheplaces,KN,St. Kitts & Nevis,12
+alltheplaces,KR,South Korea,20186
+alltheplaces,KW,Kuwait,891
+alltheplaces,KY,Cayman Islands,29
+alltheplaces,KZ,Kazakhstan,622
+alltheplaces,LA,Laos,670
+alltheplaces,LB,Lebanon,232
+alltheplaces,LC,St. Lucia,15
+alltheplaces,LI,Liechtenstein,37
+alltheplaces,LK,Sri Lanka,63
 alltheplaces,LR,Liberia,1
-alltheplaces,LS,Lesotho,111
-alltheplaces,LT,Lithuania,806
-alltheplaces,LU,Luxembourg,648
-alltheplaces,LV,Latvia,611
-alltheplaces,LY,Libya,11
-alltheplaces,MA,Morocco,603
-alltheplaces,MC,Monaco,61
-alltheplaces,MD,Moldova,52
-alltheplaces,ME,Montenegro,89
-alltheplaces,MF,St. Martin,12
-alltheplaces,MG,Madagascar,10
-alltheplaces,MK,North Macedonia,173
-alltheplaces,ML,Mali,53
-alltheplaces,MM,Myanmar,41
-alltheplaces,MN,Mongolia,92
-alltheplaces,MO,Macao,108
-alltheplaces,MP,Northern Mariana Islands,10
-alltheplaces,MQ,Martinique,202
-alltheplaces,MR,Mauritania,32
-alltheplaces,MT,Malta,188
-alltheplaces,MU,Mauritius,103
-alltheplaces,MV,Maldives,40
-alltheplaces,MW,Malawi,55
-alltheplaces,MX,Mexico,27318
-alltheplaces,MY,Malaysia,4717
-alltheplaces,MZ,Mozambique,295
-alltheplaces,NA,Namibia,671
-alltheplaces,NC,New Caledonia,39
-alltheplaces,NG,Nigeria,505
-alltheplaces,NI,Nicaragua,69
-alltheplaces,NL,Netherlands,13195
-alltheplaces,NO,Norway,5898
-alltheplaces,NP,Nepal,34
-alltheplaces,NZ,New Zealand,3108
-alltheplaces,OM,Oman,266
-alltheplaces,PA,Panama,302
-alltheplaces,PE,Peru,581
-alltheplaces,PF,French Polynesia,38
-alltheplaces,PG,Papua New Guinea,17
-alltheplaces,PH,Philippines,9103
-alltheplaces,PK,Pakistan,322
-alltheplaces,PL,Poland,66190
-alltheplaces,PR,Puerto Rico,830
-alltheplaces,PS,Palestine,9
-alltheplaces,PT,Portugal,5238
-alltheplaces,PY,Paraguay,129
-alltheplaces,QA,Qatar,584
-alltheplaces,RE,Réunion,429
-alltheplaces,RO,Romania,5909
-alltheplaces,RS,Serbia,1042
-alltheplaces,RU,Russia,64403
-alltheplaces,RW,Rwanda,15
-alltheplaces,SA,Saudi Arabia,2955
+alltheplaces,LS,Lesotho,133
+alltheplaces,LT,Lithuania,959
+alltheplaces,LU,Luxembourg,775
+alltheplaces,LV,Latvia,728
+alltheplaces,LY,Libya,13
+alltheplaces,MA,Morocco,737
+alltheplaces,MC,Monaco,75
+alltheplaces,MD,Moldova,61
+alltheplaces,ME,Montenegro,104
+alltheplaces,MF,St. Martin,15
+alltheplaces,MG,Madagascar,11
+alltheplaces,MK,North Macedonia,197
+alltheplaces,ML,Mali,64
+alltheplaces,MM,Myanmar,46
+alltheplaces,MN,Mongolia,103
+alltheplaces,MO,Macao,129
+alltheplaces,MP,Northern Mariana Islands,13
+alltheplaces,MQ,Martinique,248
+alltheplaces,MR,Mauritania,40
+alltheplaces,MT,Malta,232
+alltheplaces,MU,Mauritius,121
+alltheplaces,MV,Maldives,46
+alltheplaces,MW,Malawi,62
+alltheplaces,MX,Mexico,32704
+alltheplaces,MY,Malaysia,5703
+alltheplaces,MZ,Mozambique,362
+alltheplaces,NA,Namibia,815
+alltheplaces,NC,New Caledonia,51
+alltheplaces,NG,Nigeria,611
+alltheplaces,NI,Nicaragua,87
+alltheplaces,NL,Netherlands,15802
+alltheplaces,NO,Norway,7126
+alltheplaces,NP,Nepal,45
+alltheplaces,NZ,New Zealand,3678
+alltheplaces,OM,Oman,309
+alltheplaces,PA,Panama,360
+alltheplaces,PE,Peru,695
+alltheplaces,PF,French Polynesia,45
+alltheplaces,PG,Papua New Guinea,24
+alltheplaces,PH,Philippines,10898
+alltheplaces,PK,Pakistan,392
+alltheplaces,PL,Poland,79515
+alltheplaces,PR,Puerto Rico,995
+alltheplaces,PS,Palestine,10
+alltheplaces,PT,Portugal,6318
+alltheplaces,PY,Paraguay,156
+alltheplaces,QA,Qatar,701
+alltheplaces,RE,Réunion,505
+alltheplaces,RO,Romania,7094
+alltheplaces,RS,Serbia,1231
+alltheplaces,RU,Russia,77382
+alltheplaces,RW,Rwanda,16
+alltheplaces,SA,Saudi Arabia,3559
 alltheplaces,SB,Solomon Islands,2
-alltheplaces,SC,Seychelles,16
+alltheplaces,SC,Seychelles,19
 alltheplaces,SD,Sudan,1
-alltheplaces,SE,Sweden,8033
-alltheplaces,SG,Singapore,1467
+alltheplaces,SE,Sweden,9654
+alltheplaces,SG,Singapore,1761
 alltheplaces,SH,St. Helena,2
-alltheplaces,SI,Slovenia,1513
-alltheplaces,SK,Slovakia,2685
+alltheplaces,SI,Slovenia,1839
+alltheplaces,SK,Slovakia,3254
 alltheplaces,SL,Sierra Leone,2
-alltheplaces,SM,San Marino,7
-alltheplaces,SN,Senegal,95
-alltheplaces,SR,Suriname,9
+alltheplaces,SM,San Marino,10
+alltheplaces,SN,Senegal,109
+alltheplaces,SR,Suriname,12
 alltheplaces,SS,South Sudan,1
 alltheplaces,ST,São Tomé & Príncipe,1
-alltheplaces,SV,El Salvador,118
-alltheplaces,SX,Sint Maarten,12
-alltheplaces,SY,Syria,2
-alltheplaces,SZ,Eswatini,184
-alltheplaces,TC,Turks & Caicos Islands,10
+alltheplaces,SV,El Salvador,152
+alltheplaces,SX,Sint Maarten,14
+alltheplaces,SY,Syria,3
+alltheplaces,SZ,Eswatini,218
+alltheplaces,TC,Turks & Caicos Islands,12
 alltheplaces,TD,Chad,1
-alltheplaces,TH,Thailand,23534
-alltheplaces,TJ,Tajikistan,11
+alltheplaces,TH,Thailand,28303
+alltheplaces,TJ,Tajikistan,16
 alltheplaces,TM,Turkmenistan,6
-alltheplaces,TN,Tunisia,135
+alltheplaces,TN,Tunisia,160
 alltheplaces,TO,Tonga,1
-alltheplaces,TR,Türkiye,42889
-alltheplaces,TT,Trinidad & Tobago,40
-alltheplaces,TW,Taiwan,15582
-alltheplaces,TZ,Tanzania,56
-alltheplaces,UA,Ukraine,3153
-alltheplaces,UG,Uganda,127
-alltheplaces,US,US,754790
-alltheplaces,UY,Uruguay,307
-alltheplaces,UZ,Uzbekistan,132
-alltheplaces,VA,Vatican City,43
-alltheplaces,VC,St. Vincent & Grenadines,4
-alltheplaces,VE,Venezuela,287
+alltheplaces,TR,Türkiye,51315
+alltheplaces,TT,Trinidad & Tobago,51
+alltheplaces,TW,Taiwan,18668
+alltheplaces,TZ,Tanzania,62
+alltheplaces,UA,Ukraine,3764
+alltheplaces,UG,Uganda,153
+alltheplaces,US,US,905388
+alltheplaces,UY,Uruguay,365
+alltheplaces,UZ,Uzbekistan,154
+alltheplaces,VA,Vatican City,49
+alltheplaces,VC,St. Vincent & Grenadines,5
+alltheplaces,VE,Venezuela,343
 alltheplaces,VG,British Virgin Islands,1
-alltheplaces,VI,U.S. Virgin Islands,14
-alltheplaces,VN,Vietnam,4388
-alltheplaces,VU,Vanuatu,1
-alltheplaces,WS,Samoa,10
-alltheplaces,XK,Kosovo,266
-alltheplaces,YT,Mayotte,31
-alltheplaces,ZA,South Africa,29948
-alltheplaces,ZM,Zambia,411
-alltheplaces,ZW,Zimbabwe,58
+alltheplaces,VI,U.S. Virgin Islands,16
+alltheplaces,VN,Vietnam,5271
+alltheplaces,VU,Vanuatu,4
+alltheplaces,WS,Samoa,11
+alltheplaces,XK,Kosovo,318
+alltheplaces,YT,Mayotte,36
+alltheplaces,ZA,South Africa,36101
+alltheplaces,ZM,Zambia,493
+alltheplaces,ZW,Zimbabwe,74
 australian_cinemas,AU,Australia,2665
 chicago_food_inspections,US,US,15571
 chicago_licences,US,US,33389
