@@ -1,0 +1,809 @@
+schedule_row,locality,reported_final_trading_day,linked_candidates
+1,Aberdare,2008-12-27,1
+2,Aberdeen,2008-12-27,1
+3,Abergavenny,2008-12-27,1
+4,Abergele,2009-01-03,1
+5,Abertillery,2009-01-03,1
+6,Aberystwyth,2008-12-27,1
+7,Abingdon,2009-01-06,1
+8,Accrington,2009-01-06,1
+9,Acocks Green,2008-12-30,1
+10,Addiscombe,2009-01-06,1
+11,Addlestone,2009-01-03,1
+12,Airdrie,2008-12-29,1
+13,Aldershot,2008-12-27,1
+14,Alfreton,2009-01-06,1
+15,Alloa,2008-12-29,1
+16,Alnwick,2008-12-30,1
+17,Alton,2009-01-03,1
+18,Altrincham,2008-12-27,1
+19,Amersham,2008-12-30,1
+20,Ammanford,2009-01-06,1
+21,Andover,2009-01-06,1
+22,Antrim,2008-12-30,1
+23,Arbroath,2008-12-27,1
+24,Armagh,2008-12-27,1
+25,Ashby De La Zouch,2008-12-27,1
+26,Ashford,2008-12-30,2
+27,Ashford,2009-01-03,2
+28,Ashington,2009-01-06,1
+29,Ashton Under Lyne,2008-12-27,1
+30,Aveley Estate,2008-12-30,1
+31,Aylesbury,2008-12-27,1
+32,Ayr,2008-12-27,1
+33,Balham,2009-01-06,1
+34,Ballymena,2008-12-27,1
+35,Banbridge,2008-12-30,1
+36,Banbury,2008-12-27,1
+37,Bangor,2008-12-30,2
+38,Bangor,2009-01-03,2
+39,Banstead,2009-01-03,1
+40,Bargoed,2009-01-03,1
+41,Barking,2008-12-30,1
+42,Barkingside,2009-01-06,1
+43,Barmouth,2008-12-30,1
+44,Barnard Castle,2008-12-27,1
+45,Barnsley,2008-12-27,1
+46,Barnstaple,2009-01-03,1
+47,Barrow In Furness,2009-01-03,1
+48,Barry,2009-01-06,1
+49,Basildon,2008-12-27,1
+50,Basingstoke,2009-01-06,1
+51,Bathgate,2008-12-29,1
+52,Batley,2009-01-03,1
+53,Beaconsfield,2009-01-06,1
+54,Bearwood,2009-01-06,1
+55,Beccles,2009-01-06,1
+56,Beckton,2009-01-03,1
+57,Bedford,2008-12-27,1
+58,Bedminster,2009-01-03,1
+59,Bedworth,2008-12-30,1
+60,Belfast,2009-01-03,1
+61,Belfast (Park Centre),2008-12-30,1
+62,Bell Green,2009-01-03,1
+63,Bellevale,2008-12-30,1
+64,Bellshill,2009-01-06,1
+65,Belper,2009-01-06,1
+66,Berwick Upon Tweed,2008-12-27,1
+67,Bethnal Green,2009-01-06,1
+68,Beverley,2009-01-03,1
+69,Bexhill On Sea,2009-01-06,1
+70,Bexleyheath,2008-12-27,1
+71,Bicester,2009-01-06,1
+72,Bideford,2009-01-06,1
+73,Biggleswade,2008-12-27,1
+74,Billericay,2009-01-03,1
+75,Billingham,2009-01-03,1
+76,Bilston,2009-01-03,1
+77,Birkenhead,2008-12-27,1
+78,Birmingham,2009-01-03,2
+79,Birmingham,2009-01-06,2
+80,Bishop Aukland,2009-01-03,1
+81,Bishops Stortford,2009-01-06,1
+82,Bitterne,2008-12-30,1
+83,Blackburn,2009-01-06,1
+84,Blackheath,2008-12-27,1
+85,Blackpool,2008-12-27,2
+86,Blackpool,2009-01-06,2
+87,Blackwood,2009-01-06,1
+88,Blairgowrie,2008-12-29,1
+89,Blandford Forum,2009-01-06,1
+90,Bloxwich,2009-01-03,1
+91,Blyth,2009-01-06,1
+92,Bodmin,2009-01-06,1
+93,Bognor Regis,2008-12-27,1
+94,Bolton,2009-01-03,1
+95,Boness,2008-12-29,1
+96,Bootle,2008-12-30,1
+97,Boreham Wood,2008-12-27,1
+98,Boscombe,2009-01-06,1
+99,Boston,2008-12-27,1
+100,Bourne,2008-12-27,1
+101,Bow,2009-01-06,1
+102,Bracknell,2009-01-06,1
+103,Bradford,2009-01-06,1
+104,Braintree,2008-12-27,1
+105,Bramhall,2008-12-27,1
+106,Brechin,2008-12-29,1
+107,Brecon,2008-12-30,1
+108,Bridgend,2009-01-06,1
+109,Bridgnorth,2009-01-06,1
+110,Bridgwater,2008-12-30,1
+111,Bridlington,2009-01-03,1
+112,Bridport,2009-01-06,1
+113,Brierley Hill,2009-01-03,1
+114,Brighouse,2009-01-06,1
+115,Brighton,2008-12-30,1
+116,Brighton (London Road),2008-12-30,1
+117,Bristol,2008-12-27,1
+118,Bristol – Filton,2009-01-03,1
+119,Bristol – Imperial Park,2009-01-03,1
+120,Brixton,2009-01-06,1
+121,Broadstairs,2008-12-30,1
+122,Broadwater,2009-01-06,1
+123,Bromley,2008-12-27,1
+124,Bromsgrove,2009-01-03,1
+125,Broughty Ferry,2008-12-29,1
+126,Buckingham,2008-12-30,1
+127,Bulwell,2009-01-03,1
+128,Burnley,2009-01-06,1
+129,Burnt Oak (Edgware),2009-01-03,1
+130,Burslem,2009-01-03,1
+131,Burton On Trent,2009-01-03,1
+132,Bury St Edmunds,2008-12-27,1
+133,Buxton,2008-12-27,1
+134,Byker,2009-01-03,1
+135,Caernarfon,2009-01-03,1
+136,Caerphilly,2008-12-27,1
+137,Camberley,2009-01-03,1
+138,Camberwell (Denmark Hill),2009-01-06,1
+139,Camborne,2009-01-06,1
+140,Camden Town,2009-01-06,1
+141,Campbeltown,2008-12-29,1
+142,Cannock,2009-01-06,1
+143,Canterbury,2008-12-27,1
+144,Canvey Island,2009-01-06,1
+145,Cardiff (Albany Road),2009-01-03,1
+146,Cardiff (Clifton Street),2009-01-03,1
+147,Cardiff (Cowbridge Rd East),2009-01-06,1
+148,Cardigan,2009-01-06,1
+149,Carlisle,2008-12-27,1
+150,Carmarthen,2009-01-03,1
+151,Castle Douglas,2009-01-03,1
+152,Castleford,2009-01-06,1
+153,Caterham,2009-01-03,1
+154,Chadwell Heath,2009-01-03,1
+155,Chard,2008-12-27,1
+156,Chatham,2009-01-03,1
+157,Cheetham Hill,2009-01-03,1
+158,Chelmsford,2009-01-03,1
+159,Chelmsley Wood,2008-12-27,1
+160,Cheltenham,2008-12-27,1
+161,Chepstow,2008-12-27,1
+162,Chertsey,2009-01-03,1
+163,Chester,2008-12-30,1
+164,Chester Le Street,2008-12-27,1
+165,Chesterfield,2008-12-27,1
+166,Chichester,2009-01-03,1
+167,Chigwell,2008-12-30,1
+168,Chingford Mount,2009-01-03,1
+169,Chippenham,2009-01-03,1
+170,Chorley,2008-12-27,1
+171,Chorlton Cum Hardy,2008-12-27,1
+172,Christchurch,2008-12-30,1
+173,Cinderford,2008-12-30,1
+174,Cirencester,2008-12-27,1
+175,Clacton On Sea,2008-12-27,1
+176,Clapham High St,2008-12-27,1
+177,Cleethorpes,2008-12-30,1
+178,Clevedon,2008-12-30,1
+179,Cleveleys,2009-01-03,1
+180,Clifton,2009-01-03,2
+181,Clifton,2009-01-06,2
+182,Cliftonville,2008-12-30,1
+183,Clitheroe,2009-01-06,1
+184,Clydebank,2008-12-27,1
+185,Coalville,2008-12-30,1
+186,Coatbridge,2008-12-29,1
+187,Colchester,2009-01-03,1
+188,Coleraine,2009-01-03,1
+189,Colwyn Bay,2009-01-06,1
+190,Congleton,2008-12-30,1
+191,Connswater,2008-12-30,1
+192,Consett,2008-12-27,1
+193,Conwy,2008-12-27,1
+194,Corby,2009-01-03,1
+195,Corstorphine,2008-12-27,1
+196,Cosham,2008-12-27,1
+197,Cotteridge,2008-12-30,1
+198,Coulsdon,2009-01-03,1
+199,Coventry,2008-12-27,2
+200,Coventry,2009-01-03,2
+201,Cowdenbeath,2009-01-06,1
+202,Cowes,2009-01-03,1
+203,Cowley,2009-01-06,1
+204,Crawley,2009-01-03,1
+205,Crewkerne,2009-01-03,1
+206,Cromer,2008-12-30,1
+207,Cross Gates,2008-12-27,1
+208,Crouch End,2008-12-27,1
+209,Crowborough,2008-12-30,1
+210,Croydon,2008-12-30,1
+211,Cumbernauld,2008-12-29,1
+212,Cupar,2009-01-06,1
+213,Cwmbran,2009-01-06,1
+214,Dagenham,2009-01-06,1
+215,Dalkeith,2008-12-29,1
+216,Darlington,2008-12-27,1
+217,Dartmouth,2009-01-03,1
+218,Dawlish,2009-01-03,1
+219,Deal,2009-01-03,1
+220,Debden Estate,2009-01-03,1
+221,Denbigh,2008-12-27,1
+222,Derby,2008-12-27,2
+223,Derby,2009-01-03,2
+224,Devizes,2009-01-06,1
+225,Dewsbury,2008-12-27,1
+226,Didcot,2009-01-03,1
+227,Dingwall,2008-12-29,1
+228,Diss,2008-12-30,1
+229,Doncaster,2008-12-27,1
+230,Dorchester,2009-01-06,1
+231,Dorking,2008-12-27,1
+232,Douglas,2008-12-29,1
+233,Dover,2008-12-30,1
+234,Dovercourt,2008-12-30,1
+235,Downham,2008-12-30,1
+236,Driffield,2009-01-06,1
+237,Dudley,2008-12-27,1
+238,Dumbarton,2009-01-06,1
+239,Dumfries,2009-01-06,1
+240,Dundee,2008-12-27,1
+241,Dungannon,2008-12-30,1
+242,Dunoon,2008-12-27,1
+243,Dunstable,2009-01-06,1
+244,Durham,2008-12-27,1
+245,Earlstown,2009-01-03,1
+246,East Dereham,2008-12-27,1
+247,East Grinstead,2008-12-27,1
+248,East Ham,2008-12-30,1
+249,East Kilbride,2009-01-06,1
+250,East Molesey,2008-12-30,1
+251,Eastleigh,2008-12-27,1
+252,Eastwood,2009-01-06,1
+253,Ebbw Vale,2008-12-30,1
+254,Edgware (Station Road),2009-01-03,1
+255,Edinburgh,2008-12-29,1
+256,Edinburgh (Big W),2009-01-06,1
+257,Egham,2009-01-03,1
+258,Elephant And Castle,2009-01-03,1
+259,Elgin,2008-12-29,1
+260,Ellesmere Port,2008-12-30,1
+261,Elm Park,2008-12-30,1
+262,Eltham,2008-12-30,1
+263,Ely,2008-12-30,1
+264,Enfield Highway,2008-12-27,1
+265,Enfield Town,2008-12-30,1
+266,Enniskillen,2008-12-27,1
+267,Epsom,2009-01-03,1
+268,Erdington,2009-01-03,1
+269,Erith,2009-01-03,1
+270,Evesham,2008-12-30,1
+271,Exeter,2009-01-03,1
+272,Exmouth,2009-01-06,1
+273,Fakenham,2008-12-27,1
+274,Falkirk,2008-12-27,1
+275,Falmouth,2008-12-30,1
+276,Fareham,2009-01-06,1
+277,Farnborough,2009-01-06,1
+278,Farnham,2009-01-06,1
+279,Farnworth,2009-01-06,1
+280,Faversham,2009-01-03,1
+281,Felixstowe,2009-01-06,1
+282,Fishponds,2008-12-30,1
+283,Fleet,2008-12-30,1
+284,Fleetwood,2009-01-06,1
+285,Flint,2008-12-30,1
+286,Folkstone,2008-12-30,1
+287,Forfar,2008-12-29,1
+288,Fort William,2008-12-29,1
+289,Fraserburgh,2008-12-27,1
+290,Frome,2008-12-27,1
+291,Gainsborough,2008-12-30,1
+292,Galashiels,2009-01-03,1
+293,Gateshead,2009-01-03,1
+294,Gillingham,2008-12-30,2
+295,Gillingham,2008-12-30,2
+296,Girvan,2008-12-29,1
+297,Glasgow,2009-01-06,2
+298,Glasgow,2009-01-06,2
+299,Glasgow (Byres Rd),2009-01-06,1
+300,Glasgow (Dunbarton Rd),2008-12-27,1
+301,Glasgow (Shawlands),2009-01-06,1
+302,Glastonbury,2009-01-03,1
+303,Glenrothes,2009-01-06,1
+304,Glossop,2008-12-30,1
+305,Gloucester,2009-01-03,1
+306,Godalming,2008-12-30,1
+307,Goole,2008-12-30,1
+308,Gosforth,2009-01-03,1
+309,Gosport,2008-12-30,1
+310,Grantham,2009-01-03,1
+311,Gravesend,2008-12-27,1
+312,Grays,2009-01-06,1
+313,Great Yarmouth,2009-01-06,1
+314,Greenford,2009-01-06,1
+315,Greenock,2008-12-27,1
+316,Grimsby,2009-01-03,1
+317,Guernsey,2008-12-30,1
+318,Guildford,2008-12-27,1
+319,Hackney,2008-12-30,1
+320,Hadleigh,2009-01-06,1
+321,Hailsham,2009-01-06,1
+322,Halesowen,2008-12-30,1
+323,Halifax,2008-12-27,1
+324,Halstead,2008-12-30,1
+325,Hamilton,2009-01-06,1
+326,Hanley,2008-12-27,1
+327,Harlow,2008-12-27,1
+328,Harold Hill,2009-01-06,1
+329,Harrogate,2009-01-06,1
+330,Harrow,2008-12-27,1
+331,Hartlepool,2008-12-27,1
+332,Haslemere,2008-12-27,1
+333,Hastings,2009-01-03,1
+334,Haverfordwest,2008-12-27,1
+335,Haverhill,2009-01-06,1
+336,Hawick,2009-01-03,1
+337,Hayes,2009-01-03,2
+338,Hayes,2009-01-03,2
+339,Haywards Heath,2008-12-27,1
+340,Heanor,2008-12-30,1
+341,Heckmondwike,2008-12-30,1
+342,Helensburgh,2009-01-06,1
+343,Helston,2009-01-03,1
+344,Hemel Hempstead,2009-01-06,1
+345,Henley On Thames,2008-12-30,1
+346,Hereford,2009-01-03,1
+347,Herne Bay,2008-12-30,1
+348,Hertford,2008-12-27,1
+349,Heswall,2009-01-06,1
+350,Hexham,2008-12-30,1
+351,High Wycombe,2009-01-06,1
+352,Highgate,2008-12-30,1
+353,Hillsborough,2008-12-30,1
+354,Hinckley,2009-01-03,1
+355,Hitchin,2008-12-30,1
+356,Hoddesdon,2008-12-30,1
+357,Holbeach,2008-12-30,1
+358,Holyhead,2008-12-27,1
+359,Holywell,2008-12-27,1
+360,Honiton,2008-12-27,1
+361,Hook (Chessington),2008-12-27,1
+362,Horncastle,2009-01-06,1
+363,Hornchurch,2009-01-03,1
+364,Houghton Le Spring,2008-12-30,1
+365,Hounslow,2008-12-30,1
+366,Hove,2008-12-27,1
+367,Huddersfield,2009-01-06,1
+368,Hull,2009-01-06,1
+369,Hunstanton,2008-12-30,1
+370,Huntingdon,2009-01-03,1
+371,Hyde,2008-12-30,1
+372,Hythe,2009-01-06,1
+373,Ilford,2009-01-03,1
+374,Ilkeston,2009-01-06,1
+375,Ilkley,2009-01-06,1
+376,Inverness,2009-01-06,1
+377,Ipswich,2008-12-27,1
+378,Irvine,2009-01-06,1
+379,Jarrow,2009-01-03,1
+380,Jersey,2008-12-30,1
+381,Johnstone,2009-01-06,1
+382,Keighley,2008-12-27,1
+383,Kendal,2009-01-03,1
+384,Kenilworth,2008-12-27,1
+385,Kentish Town,2008-12-27,1
+386,Kenton,2009-01-03,1
+387,Keswick,2008-12-29,1
+388,Kettering,2009-01-06,1
+389,Kidderminster,2008-12-27,1
+390,Kilburn High Road,2008-12-27,1
+391,Kilmarnock,2009-01-06,1
+392,Kings Heath,2009-01-06,1
+393,Kings Lynn,2008-12-27,1
+394,Kingsbridge,2008-12-27,1
+395,Kingsbury,2009-01-03,1
+396,Kingstanding,2008-12-30,1
+397,Kingston Upon Thames,2009-01-03,1
+398,Kingswinford,2009-01-06,1
+399,Kingswood,2008-12-27,1
+400,Kirkcaldy,2009-01-06,1
+401,Kirkintilloch,2008-12-27,1
+402,Kirkwall,2008-12-27,1
+403,Lanark,2008-12-27,1
+404,Lancaster,2009-01-03,1
+405,Lancing,2009-01-03,1
+406,Largs,2008-12-29,1
+407,Leamington Spa,2008-12-30,1
+408,Ledbury,2008-12-30,1
+409,Lee,2009-01-03,1
+410,Leeds,2009-01-03,1
+411,Leek,2008-12-30,1
+412,Leigh,2009-01-06,1
+413,Leigh On Sea,2009-01-06,1
+414,Leigh Park,2008-12-30,1
+415,Leighton Buzzard,2009-01-06,1
+416,Leith,2008-12-27,1
+417,Leominster,2008-12-27,1
+418,Letchworth,2009-01-03,1
+419,Leven,2008-12-29,1
+420,Lewes,2009-01-06,1
+421,Lewisham,2008-12-27,1
+422,Leyton,2009-01-03,1
+423,Leytonstone,2009-01-06,1
+424,Lichfield,2009-01-06,1
+425,Lisburn,2008-12-30,1
+426,Liskeard,2008-12-30,1
+427,Littlehampton,2008-12-27,1
+428,Liverpool,2008-12-30,2
+429,Liverpool,2008-12-30,2
+430,Liverpool,2009-01-06,2
+431,Livingston,2009-01-06,1
+432,Llandudno,2008-12-27,1
+433,Llanelli,2008-12-27,1
+434,Lochee,2008-12-29,1
+435,Londonderry,2008-12-30,1
+436,Long Eaton,2008-12-27,1
+437,Longton,2008-12-30,1
+438,Loughborough,2008-12-30,1
+439,Loughton,2009-01-06,1
+440,Louth,2009-01-06,1
+441,Lower Edmonton,2009-01-03,1
+442,Lowestoft,2009-01-06,1
+443,Ludlow,2009-01-06,1
+444,Lurgan,2008-12-27,1
+445,Lydney,2009-01-06,1
+446,Lymington,2009-01-06,1
+447,Macclesfield,2009-01-06,1
+448,Maesteg,2008-12-30,1
+449,Magherafelt,2008-12-30,1
+450,Maghull,2008-12-27,1
+451,Maidenhead,2008-12-27,1
+452,Maidstone,2008-12-27,1
+453,Maldon,2009-01-06,1
+454,Malton,2008-12-27,1
+455,Malvern,2009-01-06,1
+456,Manchester,2009-01-03,1
+457,Mansfield,2009-01-03,1
+458,March,2009-01-06,1
+459,Margate,2008-12-27,1
+460,Market Drayton,2008-12-30,1
+461,Market Harborough,2008-12-27,1
+462,Marlborough,2008-12-27,1
+463,Maryport,2009-01-03,1
+464,Mastrick,2008-12-29,1
+465,Matlock,2009-01-06,1
+466,Melksham,2009-01-06,1
+467,Melton Mowbray,2008-12-30,1
+468,Mere Green,2008-12-30,1
+469,Merthyr Tydfil,2008-12-30,1
+470,Metro Centre,2008-12-27,1
+471,Mexborough,2008-12-30,1
+472,Middlesbrough,2008-12-27,1
+473,Milford Haven,2008-12-30,1
+474,Mill Hill,2008-12-30,1
+475,Milton Keynes,2009-01-03,1
+476,Minehead,2009-01-06,1
+477,Mold,2009-01-03,1
+478,Monmouth,2008-12-30,1
+479,Montrose,2009-01-06,1
+480,Morden,2009-01-03,1
+481,Morecambe,2008-12-27,1
+482,Morpeth,2008-12-30,1
+483,Morriston,2008-12-27,1
+484,Motherwell,2009-01-06,1
+485,Musselburgh,2008-12-29,1
+486,Muswell Hill,2009-01-06,1
+487,Nailsea,2009-01-06,1
+488,Nairn,2008-12-29,1
+489,Nantwich,2008-12-27,1
+490,Neath,2009-01-06,1
+491,Nelson,2008-12-27,1
+492,New Addington,2009-01-06,1
+493,New Ferry,2008-12-27,1
+494,New Malden,2008-12-27,1
+495,New Milton,2009-01-06,1
+496,Newark,2008-12-27,1
+497,Newbury,2008-12-30,1
+498,Newcastle Under Lyme,2009-01-06,1
+499,Newcastle Upon Tyne,2008-12-27,1
+500,Newhaven,2009-01-03,1
+501,Newmarket,2008-12-27,1
+502,Newport,2008-12-27,4
+503,Newport,2008-12-30,4
+504,Newport,2008-12-30,4
+505,Newport,2009-01-06,4
+506,Newport Pagnell,2009-01-06,1
+507,Newquay,2008-12-30,1
+508,Newry,2008-12-27,1
+509,Newton Aycliffe,2009-01-03,1
+510,Newtown,2009-01-06,1
+511,Newtownards,2008-12-30,1
+512,North Berwick,2008-12-27,1
+513,North Cheam,2008-12-30,1
+514,North Finchley,2009-01-06,1
+515,North Shields,2009-01-03,1
+516,North Walsham,2009-01-06,1
+517,Northallerton,2008-12-27,1
+518,Northampton,2009-01-03,1
+519,Northenden,2009-01-06,1
+520,Northfield,2008-12-30,1
+521,Northwich,2009-01-03,1
+522,Norwich,2009-01-03,1
+523,Notting Hill,2008-12-27,1
+524,Nottingham,2008-12-27,1
+525,Nuneaton,2008-12-27,1
+526,Oban,2008-12-29,1
+527,Old Swan,2008-12-27,1
+528,Oldfield Park,2009-01-06,1
+529,Oldham,2009-01-06,1
+530,Ormskirk,2008-12-27,1
+531,Orpington,2008-12-27,1
+532,Oswestry,2008-12-30,1
+533,Otley,2008-12-30,1
+534,Oxted,2009-01-03,1
+535,Paignton,2008-12-30,1
+536,Palmers Green,2009-01-06,1
+537,Parkstone,2008-12-30,1
+538,Peckham,2008-12-30,1
+539,Pembroke Dock,2008-12-30,1
+540,Penarth,2009-01-06,1
+541,Penge,2008-12-27,1
+542,Penrith,2008-12-27,1
+543,Penzance,2008-12-27,1
+544,Perth,2009-01-06,1
+545,Peterborough,2009-01-06,1
+546,Peterhead,2008-12-29,1
+547,Peterlee,2009-01-03,1
+548,Petersfield,2009-01-06,1
+549,Petts Wood,2009-01-03,1
+550,Pinner,2008-12-27,1
+551,Pinner (Rayners Lane),2009-01-03,1
+552,Plumstead,2009-01-03,1
+553,Plymouth,2009-01-03,1
+554,Plymstock,2009-01-06,1
+555,Pontefract,2008-12-27,1
+556,Pontypool,2009-01-03,1
+557,Pontypridd,2009-01-06,1
+558,Poole,2009-01-06,1
+559,Poplar,2008-12-27,1
+560,Port Glasgow,2008-12-29,1
+561,Port Talbot,2008-12-30,1
+562,Portadown,2008-12-27,1
+563,Porth,2009-01-03,1
+564,Porthcawl,2008-12-27,1
+565,Porthmadog,2008-12-30,1
+566,Portslade,2009-01-03,1
+567,Portsmouth,2008-12-27,2
+568,Portsmouth,2009-01-03,2
+569,Potters Bar,2009-01-03,1
+570,Prescot,2009-01-03,1
+571,Prestatyn,2009-01-03,1
+572,Preston,2008-12-27,1
+573,Prestwick,2008-12-27,1
+574,Pudsey,2009-01-03,1
+575,Putney,2009-01-06,1
+576,Pwllheli,2009-01-03,1
+577,Radford,2008-12-30,1
+578,Ramsgate,2008-12-27,1
+579,Rawtenstall,2008-12-30,1
+580,Rayleigh,2009-01-06,1
+581,Reading,2009-01-06,1
+582,Redcar,2009-01-06,1
+583,Redditch,2009-01-06,1
+584,Redhill,2008-12-27,1
+585,Retford,2009-01-06,1
+586,Rhyl,2009-01-06,1
+587,Richmond,2009-01-03,1
+588,Ringwood,2008-12-27,1
+589,Ripon,2009-01-03,1
+590,Rochdale,2008-12-30,1
+591,Romford,2008-12-27,2
+592,Romford,2009-01-03,2
+593,Romsey,2009-01-06,1
+594,Rose Hill Sutton,2009-01-03,1
+595,Ross On Wye,2008-12-30,1
+596,Rotherham,2009-01-06,2
+597,Rotherham,2008-12-27,2
+598,Rothesay,2008-12-29,1
+599,Royston,2009-01-06,1
+600,Rugby,2009-01-06,1
+601,Rugeley,2008-12-27,1
+602,Ruislip,2008-12-27,1
+603,Runcorn,2009-01-06,1
+604,Rushden,2009-01-06,1
+605,Rustington,2008-12-27,1
+606,Rutherglen,2009-01-06,1
+607,Ryde,2008-12-30,1
+608,Rye,2009-01-06,1
+609,Saffron Walden,2009-01-06,1
+610,Salford,2009-01-03,1
+611,Salisbury,2008-12-30,1
+612,Saltcoats,2008-12-29,1
+613,Sandbach,2009-01-06,1
+614,Sanderstead,2008-12-30,1
+615,Sandown,2008-12-30,1
+616,Scarborough,2009-01-03,1
+617,Scunthorpe,2008-12-27,1
+618,Seaford,2008-12-30,1
+619,Seaton,2008-12-30,1
+620,Selby,2009-01-06,1
+621,Selsdon,2009-01-03,1
+622,Sevenoaks,2009-01-06,1
+623,Shaftesbury,2009-01-03,1
+624,Shanklin,2009-01-03,1
+625,Shaw,2009-01-03,1
+626,Sheerness,2009-01-06,1
+627,Sheffield,2008-12-27,1
+628,Sheldon,2009-01-03,1
+629,Shepton Mallet,2009-01-06,1
+630,Sherborne,2009-01-03,1
+631,Sheringham,2008-12-30,1
+632,Shipley,2009-01-06,1
+633,Shirehampton,2008-12-30,1
+634,Shirley,2009-01-03,2
+635,Shirley,2009-01-06,2
+636,Shoreham By Sea,2008-12-30,1
+637,Shotton,2009-01-06,1
+638,Shrewsbury,2009-01-03,1
+639,Sidcup,2009-01-03,2
+640,Sidcup,2009-01-03,2
+641,Sidmouth,2008-12-30,1
+642,Sittingbourne,2008-12-30,1
+643,Skegness,2009-01-06,1
+644,Skipton,2008-12-30,1
+645,Sleaford,2009-01-06,1
+646,Slough,2009-01-03,2
+647,Slough,2009-01-03,2
+648,Solihull,2008-12-27,1
+649,South Harrow,2009-01-03,1
+650,South Oxhey,2008-12-27,1
+651,South Shields,2008-12-27,1
+652,South Woodford,2008-12-27,1
+653,Southall,2009-01-03,1
+654,Southampton,2009-01-03,1
+655,Southbourne,2009-01-03,1
+656,Southend On Sea,2008-12-27,1
+657,Southport,2008-12-27,1
+658,Southsea,2009-01-03,1
+659,Southwark,2009-01-03,1
+660,Southwick,2009-01-03,1
+661,Spalding,2009-01-06,1
+662,Spennymoor,2009-01-03,1
+663,St Albans,2009-01-03,1
+664,St Annes On Sea,2009-01-03,1
+665,St Austell,2008-12-27,1
+666,St Helens,2008-12-27,1
+667,St Ives,2008-12-30,2
+668,St Ives,2009-01-03,2
+669,St Neots,2009-01-03,1
+670,St. Andrews,2009-01-06,1
+671,Stafford,2009-01-03,1
+672,Staines,2009-01-03,1
+673,Stamford,2009-01-03,1
+674,Stanley,2008-12-30,1
+675,Stevenage,2009-01-03,1
+676,Stirling,2009-01-06,1
+677,Stockbridge,2008-12-29,1
+678,Stockport,2009-01-03,1
+679,Stockton On Tees,2008-12-30,1
+680,Stockton On Tees (Oot),2008-12-30,1
+681,Stoke Newington,2008-12-27,1
+682,Stoke On Trent,2009-01-03,1
+683,Stone,2008-12-30,1
+684,Stornoway,2008-12-27,1
+685,Stourbridge,2008-12-30,1
+686,Stourport On Severn,2009-01-03,1
+687,Stowmarket,2008-12-30,1
+688,Strabane,2008-12-30,1
+689,Stranraer,2008-12-29,1
+690,Stratford Centre,2008-12-27,1
+691,Stratford Upon Avon,2008-12-30,1
+692,Streatham,2008-12-27,1
+693,Stretford,2008-12-27,1
+694,Strood,2009-01-06,1
+695,Stroud,2009-01-06,1
+696,Sudbury,2009-01-06,1
+697,Surbiton,2009-01-06,1
+698,Sutton,2009-01-06,1
+699,Sutton Coldfield,2008-12-27,1
+700,Sutton In Ashfield,2008-12-27,1
+701,Swadlincote,2008-12-30,1
+702,Swaffham,2009-01-06,1
+703,Swanage,2008-12-27,1
+704,Swansea,2009-01-03,1
+705,Swindon,2009-01-03,1
+706,Swinton,2009-01-03,1
+707,Swiss Cottage,2009-01-03,1
+708,Tamworth,2009-01-03,1
+709,Taunton,2009-01-06,1
+710,Tavistock,2008-12-27,1
+711,Teddington,2008-12-30,1
+712,Teignmouth,2008-12-27,1
+713,Telford,2009-01-03,1
+714,Tenby,2009-01-03,1
+715,Tenterden,2008-12-27,1
+716,Thame,2009-01-06,1
+717,Thetford,2009-01-06,1
+718,Thorne,2009-01-03,1
+719,Thurrock,2009-01-03,1
+720,Thurso,2008-12-29,1
+721,Tiverton,2008-12-27,1
+722,Tonbridge,2009-01-03,1
+723,Tonypandy,2008-12-27,1
+724,Tooting,2009-01-03,1
+725,Torquay,2008-12-27,1
+726,Totnes,2009-01-03,1
+727,Totton,2009-01-03,1
+728,Tredegar,2009-01-03,1
+729,Troon,2008-12-29,1
+730,Trowbridge,2008-12-27,1
+731,Truro,2009-01-06,1
+732,Tunbridge Wells,2009-01-03,1
+733,Twickenham,2008-12-30,1
+734,Uckfield,2008-12-27,1
+735,Ulverston,2008-12-29,1
+736,Upminster,2008-12-27,1
+737,Upper Norwood,2009-01-03,1
+738,Urmston,2008-12-30,1
+739,Uttoxeter,2008-12-27,1
+740,Uxbridge,2008-12-27,1
+741,Wakefield,2009-01-03,1
+742,Wallasey,2008-12-27,1
+743,Wallington,2008-12-30,1
+744,Wallsend,2009-01-03,1
+745,Walsall,2008-12-27,1
+746,Waltham Cross,2008-12-27,1
+747,Walthamstow,2008-12-30,1
+748,Walton On Thames,2008-12-27,1
+749,Walton On The Naze,2008-12-30,1
+750,Wanstead,2008-12-30,1
+751,Wantage,2008-12-30,1
+752,Warminster,2009-01-06,1
+753,Warrington,2009-01-06,1
+754,Warwick,2008-12-30,1
+755,Waterloo,2009-01-03,1
+756,Waterlooville,2009-01-06,1
+757,Watford,2009-01-03,2
+758,Watford,2009-01-03,2
+759,Wealdstone,2009-01-03,1
+760,Wednesbury,2008-12-27,1
+761,Wednesfield,2009-01-06,1
+762,Welling,2009-01-03,1
+763,Wellingborough,2008-12-27,1
+764,Wellington,2008-12-30,2
+765,Wellington,2009-01-03,2
+766,Wells,2009-01-06,1
+767,Welshpool,2009-01-03,1
+768,Wembley,2009-01-03,2
+769,Wembley,2009-01-03,2
+770,West Bromwich,2008-12-30,1
+771,West Byfleet,2009-01-03,1
+772,West Ealing,2008-12-30,1
+773,West Hounslow,2009-01-03,1
+774,West Norwood,2008-12-30,1
+775,West Wickham,2008-12-30,1
+776,Weston Super Mare,2008-12-27,1
+777,Weymouth,2009-01-06,1
+778,Whitby,2008-12-27,1
+779,Whitchurch,2008-12-27,1
+780,Whitehaven,2008-12-27,1
+781,Whitley Bay,2008-12-30,1
+782,Whitstable,2008-12-30,1
+783,Wick,2008-12-29,1
+784,Wickford,2009-01-03,1
+785,Widnes,2008-12-30,1
+786,Wimbledon,2008-12-27,1
+787,Wimbourne,2009-01-03,1
+788,Windsor,2008-12-30,1
+789,Winton,2008-12-27,1
+790,Wisbech,2009-01-06,1
+791,Wishaw,2008-12-29,1
+792,Witham,2008-12-27,1
+793,Withernsea,2009-01-03,1
+794,Witney,2008-12-27,1
+795,Woking,2009-01-06,1
+796,Wokingham,2008-12-27,1
+797,Wolverhampton,2009-01-03,1
+798,Woodbridge,2009-01-06,1
+799,Woolston,2008-12-30,1
+800,Worcester,2009-01-03,1
+801,Workington,2008-12-27,1
+802,Worksop,2009-01-06,1
+803,Worthing,2009-01-06,1
+804,Wrexham,2009-01-06,1
+805,Wymondham,2009-01-06,1
+806,Yardley,2008-12-30,1
+807,Yate,2008-12-27,1
+808,Yeovil,2008-12-27,1

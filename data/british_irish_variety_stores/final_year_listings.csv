@@ -1,0 +1,823 @@
+establishment_id,outlet_number,printed_branch_name,page,table_column,calendar_candidates,calendar_basis
+WBL:Y75,75,ABERDARE,1,1,1,unique_site_label
+WBL:Y1159,1159,ABERDEEN,1,1,1,unique_site_label
+WBL:Y250,250,ABERGAVENNY,1,1,1,unique_site_label
+WBL:Y973,973,ABERGELE,1,1,1,unique_site_label
+WBL:Y431,431,ABERTILLERY,1,1,1,unique_site_label
+WBL:Y475,475,ABERYSTWYTH,1,1,1,unique_site_label
+WBL:Y712,712,ABINGDON,1,1,1,unique_site_label
+WBL:Y190,190,ACCRINGTON,1,1,1,unique_site_label
+WBL:Y593,593,ACOCKS GREEN,1,1,1,unique_site_label
+WBL:Y667,667,ADDISCOMBE,1,1,1,unique_site_label
+WBL:Y951,951,ADDLESTONE,1,1,1,unique_site_label
+WBL:Y675,675,AIRDRIE,1,1,1,unique_site_label
+WBL:Y248,248,ALDERSHOT,1,1,1,unique_site_label
+WBL:Y684,684,ALFRETON,1,1,1,unique_site_label
+WBL:Y520,520,ALLOA,1,1,1,unique_site_label
+WBL:Y822,822,ALNWICK,1,1,1,unique_site_label
+WBL:Y497,497,ALTON,1,1,1,unique_site_label
+WBL:Y462,462,ALTRINCHAM,1,1,1,unique_site_label
+WBL:Y766,766,AMERSHAM,1,1,1,unique_site_label
+WBL:Y1038,1038,AMMANFORD,1,1,1,unique_site_label
+WBL:Y405,405,ANDOVER,1,2,1,unique_site_label
+WBL:Y1268,1268,ANTRIM,1,2,1,unique_site_label
+WBL:Y519,519,ARBROATH,1,2,1,unique_site_label
+WBL:Y611,611,ARMAGH,1,2,1,unique_site_label
+WBL:Y624,624,ASHBY DE LA ZOUCH,1,2,1,unique_site_label
+WBL:Y249,249,ASHFORD,1,2,2,
+WBL:Y731,731,ASHFORD,1,2,2,
+WBL:Y229,229,ASHINGTON,1,2,1,unique_site_label
+WBL:Y1190,1190,ASHTON UNDER LYNE,1,2,1,unique_site_label
+WBL:Y924,924,AVELEY ESTATE,1,2,1,unique_site_label
+WBL:Y1176,1176,AYLESBURY,1,2,1,unique_site_label
+WBL:Y1266,1266,AYR,1,2,1,unique_site_label
+WBL:Y2002,2002,BALHAM,1,2,1,unique_site_label
+WBL:Y1227,1227,BALLYMENA,1,2,1,unique_site_label
+WBL:Y1107,1107,BANBRIDGE,1,2,1,unique_site_label
+WBL:Y1203,1203,BANBURY,1,2,1,unique_site_label
+WBL:Y105,105,BANGOR,1,2,2,
+WBL:Y380,380,BANGOR,1,2,2,
+WBL:Y737,737,BANSTEAD,1,2,1,unique_site_label
+WBL:Y153,153,BARGOED,1,2,1,unique_site_label
+WBL:Y328,328,BARKING,2,1,1,unique_site_label
+WBL:Y702,702,BARKINGSIDE,2,1,1,unique_site_label
+WBL:Y803,803,BARMOUTH,2,1,1,unique_site_label
+WBL:Y534,534,BARNARD CASTLE,2,1,1,unique_site_label
+WBL:Y1182,1182,BARNSLEY,2,1,1,unique_site_label
+WBL:Y1177,1177,BARNSTAPLE,2,1,1,unique_site_label
+WBL:Y242,242,BARROW IN FURNESS,2,1,1,unique_site_label
+WBL:Y108,108,BARRY,2,1,1,unique_site_label
+WBL:Y1046,1046,BASILDON,2,1,1,unique_site_label
+WBL:Y107,107,BASINGSTOKE,2,1,1,unique_site_label
+WBL:Y753,753,BATHGATE,2,1,1,unique_site_label
+WBL:Y471,471,BATLEY,2,1,1,unique_site_label
+WBL:Y972,972,BEACONSFIELD,2,1,1,unique_site_label
+WBL:Y373,373,BEARWOOD,2,1,1,unique_site_label
+WBL:Y668,668,BECCLES,2,1,1,unique_site_label
+WBL:Y1252,1252,BECKTON,2,1,1,unique_site_label
+WBL:Y184,184,BEDFORD,2,1,1,unique_site_label
+WBL:Y195,195,BEDMINSTER,2,1,1,unique_site_label
+WBL:Y1125,1125,BEDWORTH,2,1,1,unique_site_label
+WBL:Y1248,1248,BELFAST,2,1,1,unique_site_label
+WBL:Y1274,1274,BELFAST ( PARK CENTRE),2,2,1,unique_site_label
+WBL:Y1092,1092,BELL GREEN,2,2,1,unique_site_label
+WBL:Y1029,1029,BELLSHILL,2,2,1,unique_site_label
+WBL:Y725,725,BELPER,2,2,1,unique_site_label
+WBL:Y232,232,BERWICK UPON TWEED,2,2,1,unique_site_label
+WBL:Y993,993,BETHNAL GREEN,2,2,1,unique_site_label
+WBL:Y444,444,BEVERLEY,2,2,1,unique_site_label
+WBL:Y625,625,BEXHILL ON SEA,2,2,1,unique_site_label
+WBL:Y1226,1226,BEXLEYHEATH,2,2,1,unique_site_label
+WBL:Y922,922,BICESTER,2,2,1,unique_site_label
+WBL:Y708,708,BIDEFORD,2,2,1,unique_site_label
+WBL:Y978,978,BIGGLESWADE,2,2,1,unique_site_label
+WBL:Y911,911,BILLERICAY,2,2,1,unique_site_label
+WBL:Y820,820,BILLINGHAM,2,2,1,unique_site_label
+WBL:Y349,349,BILSTON,2,2,1,unique_site_label
+WBL:Y152,152,BIRKENHEAD,2,2,1,unique_site_label
+WBL:Y1172,1172,BIRMINGHAM,2,2,2,
+WBL:Y1250,1250,BIRMINGHAM,2,2,2,
+WBL:Y116,116,BISHOP AUKLAND,2,2,1,unique_site_label
+WBL:Y316,316,BISHOPS STORTFORD,2,2,1,unique_site_label
+WBL:Y1275,1275,BITTERNE,3,1,1,unique_site_label
+WBL:Y1209,1209,BLACKBURN,3,1,1,unique_site_label
+WBL:Y724,724,BLACKHEATH,3,1,1,unique_site_label
+WBL:Y1191,1191,BLACKPOOL,3,1,2,
+WBL:Y2016,2016,BLACKPOOL,3,1,2,
+WBL:Y1057,1057,BLACKWOOD,3,1,1,unique_site_label
+WBL:Y1098,1098,BLAIRGOWRIE,3,1,1,unique_site_label
+WBL:Y1120,1120,BLANDFORD FORUM,3,1,1,unique_site_label
+WBL:Y956,956,BLOXWICH,3,1,1,unique_site_label
+WBL:Y544,544,BLYTH,3,1,1,unique_site_label
+WBL:Y569,569,BODMIN,3,1,1,unique_site_label
+WBL:Y344,344,BOGNOR REGIS,3,1,1,unique_site_label
+WBL:Y16,16,BOLTON,3,1,1,unique_site_label
+WBL:Y1015,1015,BONESS,3,1,1,unique_site_label
+WBL:Y386,386,BOOTLE,3,1,1,unique_site_label
+WBL:Y799,799,BOREHAM WOOD,3,1,1,unique_site_label
+WBL:Y179,179,BOSCOMBE,3,1,1,unique_site_label
+WBL:Y167,167,BOSTON,3,1,1,unique_site_label
+WBL:Y1127,1127,BOURNE,3,1,1,unique_site_label
+WBL:Y314,314,BOW,3,1,1,unique_site_label
+WBL:Y1040,1040,BRACKNELL,3,2,1,unique_site_label
+WBL:Y1233,1233,BRADFORD,3,2,1,unique_site_label
+WBL:Y392,392,BRAINTREE,3,2,1,unique_site_label
+WBL:Y1044,1044,BRAMHALL,3,2,1,unique_site_label
+WBL:Y1055,1055,BRECHIN,3,2,1,unique_site_label
+WBL:Y374,374,BRECON,3,2,1,unique_site_label
+WBL:Y120,120,BRIDGEND,3,2,1,unique_site_label
+WBL:Y814,814,BRIDGNORTH,3,2,1,unique_site_label
+WBL:Y115,115,BRIDGWATER,3,2,1,unique_site_label
+WBL:Y323,323,BRIDLINGTON,3,2,1,unique_site_label
+WBL:Y685,685,BRIDPORT,3,2,1,unique_site_label
+WBL:Y1271,1271,BRIERLEY HILL,3,2,1,unique_site_label
+WBL:Y509,509,BRIGHOUSE,3,2,1,unique_site_label
+WBL:Y73,73,BRIGHTON,3,2,1,unique_site_label
+WBL:Y288,288,BRIGHTON (LONDON ROAD),3,2,1,unique_site_label
+WBL:Y1174,1174,BRISTOL,3,2,1,unique_site_label
+WBL:Y1223,1223,BRISTOL - FILTON,3,2,1,unique_site_label
+WBL:Y1258,1258,BRISTOL - IMPERIAL PARK,3,2,1,unique_site_label
+WBL:Y691,691,BRIXHAM,3,2,0,
+WBL:Y2020,2020,BRIXTON,3,2,1,unique_site_label
+WBL:Y780,780,BROADSTAIRS,4,1,1,unique_site_label
+WBL:Y893,893,BROADWATER,4,1,1,unique_site_label
+WBL:Y1183,1183,BROMLEY,4,1,1,unique_site_label
+WBL:Y427,427,BROMSGROVE,4,1,1,unique_site_label
+WBL:Y1085,1085,BROUGHTY FERRY,4,1,1,unique_site_label
+WBL:Y1091,1091,BUCKINGHAM,4,1,1,unique_site_label
+WBL:Y818,818,BULWELL,4,1,1,unique_site_label
+WBL:Y160,160,BURNLEY,4,1,1,unique_site_label
+WBL:Y396,396,BURNT OAK (EDGWARE),4,1,1,unique_site_label
+WBL:Y371,371,BURSLEM,4,1,1,unique_site_label
+WBL:Y147,147,BURTON ON TRENT,4,1,1,unique_site_label
+WBL:Y325,325,BURY ST EDMUNDS,4,1,1,unique_site_label
+WBL:Y210,210,BUXTON,4,1,1,unique_site_label
+WBL:Y1256,1256,BYKER,4,1,1,unique_site_label
+WBL:Y417,417,CAERNARFON,4,1,1,unique_site_label
+WBL:Y1195,1195,CAERPHILLY,4,1,1,unique_site_label
+WBL:Y1220,1220,CAMBERLEY,4,1,1,unique_site_label
+WBL:Y310,310,CAMBERWELL (DENMARK HILL),4,1,1,unique_site_label
+WBL:Y304,304,CAMBORNE,4,1,1,unique_site_label
+WBL:Y329,329,CAMDEN TOWN,4,1,1,unique_site_label
+WBL:Y1080,1080,CAMPBELTOWN,4,2,1,unique_site_label
+WBL:Y609,609,CANNOCK,4,2,1,unique_site_label
+WBL:Y109,109,CANTERBURY,4,2,1,unique_site_label
+WBL:Y1032,1032,CANVEY ISLAND,4,2,1,unique_site_label
+WBL:Y476,476,CARDIFF (ALBANY ROAD),4,2,1,unique_site_label
+WBL:Y484,484,CARDIFF (CLIFTON STREET),4,2,1,unique_site_label
+WBL:Y440,440,CARDIFF (COWBRIDGE RD EAST),4,2,1,unique_site_label
+WBL:Y776,776,CARDIGAN,4,2,1,unique_site_label
+WBL:Y159,159,CARLISLE,4,2,1,unique_site_label
+WBL:Y402,402,CARMARTHEN,4,2,1,unique_site_label
+WBL:Y1132,1132,CASTLE DOUGLAS,4,2,1,unique_site_label
+WBL:Y223,223,CASTLEFORD,4,2,1,unique_site_label
+WBL:Y457,457,CATERHAM,4,2,1,unique_site_label
+WBL:Y912,912,CHADWELL HEATH,4,2,1,unique_site_label
+WBL:Y1106,1106,CHARD,4,2,1,unique_site_label
+WBL:Y17,17,CHATHAM,4,2,1,unique_site_label
+WBL:Y733,733,CHEETHAM HILL,4,2,1,unique_site_label
+WBL:Y355,355,CHELMSFORD,4,2,1,unique_site_label
+WBL:Y1135,1135,CHELMSLEY WOOD,4,2,1,unique_site_label
+WBL:Y1187,1187,CHELTENHAM,4,2,1,unique_site_label
+WBL:Y515,515,CHEPSTOW,5,1,1,unique_site_label
+WBL:Y599,599,CHERTSEY,5,1,1,unique_site_label
+WBL:Y1237,1237,CHESTER,5,1,1,unique_site_label
+WBL:Y267,267,CHESTER LE STREET,5,1,1,unique_site_label
+WBL:Y1212,1212,CHESTERFIELD,5,1,1,unique_site_label
+WBL:Y254,254,CHICHESTER,5,1,1,unique_site_label
+WBL:Y826,826,CHIGWELL,5,1,1,unique_site_label
+WBL:Y526,526,CHINGFORD MOUNT,5,1,1,unique_site_label
+WBL:Y493,493,CHIPPENHAM,5,1,1,unique_site_label
+WBL:Y1193,1193,CHORLEY,5,1,1,unique_site_label
+WBL:Y929,929,CHORLTON CUM HARDY,5,1,1,unique_site_label
+WBL:Y551,551,CHRISTCHURCH,5,1,1,unique_site_label
+WBL:Y1035,1035,CINDERFORD,5,1,1,unique_site_label
+WBL:Y394,394,CIRENCESTER,5,1,1,unique_site_label
+WBL:Y191,191,CLACTON ON SEA,5,1,1,unique_site_label
+WBL:Y1218,1218,CLAPHAM HIGH ST,5,1,1,unique_site_label
+WBL:Y774,774,CLEETHORPES,5,1,1,unique_site_label
+WBL:Y992,992,CLEVEDON,5,1,1,unique_site_label
+WBL:Y810,810,CLEVELEYS,5,1,1,unique_site_label
+WBL:Y757,757,CLIFTON,5,1,2,
+WBL:Y961,961,CLIFTON,5,2,2,
+WBL:Y564,564,CLIFTONVILLE,5,2,1,unique_site_label
+WBL:Y626,626,CLITHEROE,5,2,1,unique_site_label
+WBL:Y1216,1216,CLYDEBANK,5,2,1,unique_site_label
+WBL:Y474,474,COALVILLE,5,2,1,unique_site_label
+WBL:Y252,252,COATBRIDGE,5,2,1,unique_site_label
+WBL:Y1202,1202,COLCHESTER,5,2,1,unique_site_label
+WBL:Y415,415,COLERAINE,5,2,1,unique_site_label
+WBL:Y361,361,COLWYN BAY,5,2,1,unique_site_label
+WBL:Y290,290,CONGLETON,5,2,1,unique_site_label
+WBL:Y1221,1221,CONNSWATER,5,2,1,unique_site_label
+WBL:Y388,388,CONSETT,5,2,1,unique_site_label
+WBL:Y676,676,CONWY,5,2,1,unique_site_label
+WBL:Y858,858,CORBY,5,2,1,unique_site_label
+WBL:Y1100,1100,CORSTORPHINE,5,2,1,unique_site_label
+WBL:Y631,631,COSHAM,5,2,1,unique_site_label
+WBL:Y974,974,COTTERIDGE,5,2,1,unique_site_label
+WBL:Y469,469,COULSDON,5,2,1,unique_site_label
+WBL:Y123,123,COVENTRY,5,2,2,
+WBL:Y883,883,COVENTRY,5,2,2,
+WBL:Y642,642,COWDENBEATH,6,1,1,unique_site_label
+WBL:Y597,597,COWES,6,1,1,unique_site_label
+WBL:Y1070,1070,COWLEY,6,1,1,unique_site_label
+WBL:Y768,768,CRAWLEY,6,1,1,unique_site_label
+WBL:Y989,989,CREWKERNE,6,1,1,unique_site_label
+WBL:Y555,555,CROMER,6,1,1,unique_site_label
+WBL:Y1129,1129,CROSS GATES,6,1,1,unique_site_label
+WBL:Y980,980,CROUCH END,6,1,1,unique_site_label
+WBL:Y874,874,CROWBOROUGH,6,1,1,unique_site_label
+WBL:Y12,12,CROYDON,6,1,1,unique_site_label
+WBL:Y1265,1265,CUMBERNAULD,6,1,1,unique_site_label
+WBL:Y834,834,CUPAR,6,1,1,unique_site_label
+WBL:Y1246,1246,CWMBRAN,6,1,1,unique_site_label
+WBL:Y746,746,DAGENHAM,6,1,1,unique_site_label
+WBL:Y1063,1063,DALKEITH,6,1,1,unique_site_label
+WBL:Y28,28,DARLINGTON,6,1,1,unique_site_label
+WBL:Y910,910,DARTMOUTH,6,1,1,unique_site_label
+WBL:Y940,940,DAWLISH,6,1,1,unique_site_label
+WBL:Y262,262,DEAL,6,1,1,unique_site_label
+WBL:Y798,798,DEBDEN ESTATE,6,1,1,unique_site_label
+WBL:Y664,664,DENBIGH,6,2,1,unique_site_label
+WBL:Y1242,1242,DERBY,6,2,2,
+WBL:Y2028,2028,DERBY,6,2,2,
+WBL:Y503,503,DEVIZES,6,2,1,unique_site_label
+WBL:Y101,101,DEWSBURY,6,2,1,unique_site_label
+WBL:Y1261,1261,DIDCOT,6,2,1,unique_site_label
+WBL:Y1076,1076,DINGWALL,6,2,1,unique_site_label
+WBL:Y762,762,DISS,6,2,1,unique_site_label
+WBL:Y193,193,DONCASTER,6,2,1,unique_site_label
+WBL:Y403,403,DORCHESTER,6,2,1,unique_site_label
+WBL:Y453,453,DORKING,6,2,1,unique_site_label
+WBL:Y158,158,DOUGLAS,6,2,1,unique_site_label
+WBL:Y1206,1206,DOVER,6,2,1,unique_site_label
+WBL:Y535,535,DOVERCOURT,6,2,1,unique_site_label
+WBL:Y701,701,DOWNHAM,6,2,1,unique_site_label
+WBL:Y705,705,DRIFFIELD,6,2,1,unique_site_label
+WBL:Y32,32,DUDLEY,6,2,1,unique_site_label
+WBL:Y122,122,DUMBARTON,6,2,1,unique_site_label
+WBL:Y238,238,DUMFRIES,6,2,1,unique_site_label
+WBL:Y1184,1184,DUNDEE,6,2,1,unique_site_label
+WBL:Y1068,1068,DUNGANNON,7,1,1,unique_site_label
+WBL:Y1006,1006,DUNOON,7,1,1,unique_site_label
+WBL:Y571,571,DUNSTABLE,7,1,1,unique_site_label
+WBL:Y321,321,DURHAM,7,1,1,unique_site_label
+WBL:Y953,953,EARLSTOWN,7,1,1,unique_site_label
+WBL:Y638,638,EAST DEREHAM,7,1,1,unique_site_label
+WBL:Y352,352,EAST GRINSTEAD,7,1,1,unique_site_label
+WBL:Y127,127,EAST HAM,7,1,1,unique_site_label
+WBL:Y1018,1018,EAST KILBRIDE,7,1,1,unique_site_label
+WBL:Y764,764,EAST MOLESEY,7,1,1,unique_site_label
+WBL:Y460,460,EAST SHEEN,7,1,0,
+WBL:Y692,692,EASTCOTE,7,1,0,
+WBL:Y282,282,EASTLEIGH,7,1,1,unique_site_label
+WBL:Y979,979,EASTWOOD,7,1,1,unique_site_label
+WBL:Y272,272,EBBW VALE,7,1,1,unique_site_label
+WBL:Y539,539,EDGWARE (STATION ROAD),7,1,1,unique_site_label
+WBL:Y2033,2033,EDINBURGH,7,1,1,unique_site_label
+WBL:Y1208,1208,EDINBURGH (BIG W),7,1,1,unique_site_label
+WBL:Y866,866,EGHAM,7,1,1,unique_site_label
+WBL:Y1104,1104,ELEPHANT AND CASTLE,7,1,1,unique_site_label
+WBL:Y335,335,ELGIN,7,2,1,unique_site_label
+WBL:Y619,619,ELLESMERE PORT,7,2,1,unique_site_label
+WBL:Y721,721,ELM PARK,7,2,1,unique_site_label
+WBL:Y500,500,ELTHAM,7,2,1,unique_site_label
+WBL:Y1260,1260,ELY,7,2,1,unique_site_label
+WBL:Y825,825,ENFIELD HIGHWAY,7,2,1,unique_site_label
+WBL:Y205,205,ENFIELD TOWN,7,2,1,unique_site_label
+WBL:Y1126,1126,ENNISKILLEN,7,2,1,unique_site_label
+WBL:Y682,682,EPSOM,7,2,1,unique_site_label
+WBL:Y389,389,ERDINGTON,7,2,1,unique_site_label
+WBL:Y397,397,ERITH,7,2,1,unique_site_label
+WBL:Y420,420,EVESHAM,7,2,1,unique_site_label
+WBL:Y151,151,EXETER,7,2,1,unique_site_label
+WBL:Y510,510,EXMOUTH,7,2,1,unique_site_label
+WBL:Y1064,1064,FAKENHAM,7,2,1,unique_site_label
+WBL:Y365,365,FALKIRK,7,2,1,unique_site_label
+WBL:Y306,306,FALMOUTH,7,2,1,unique_site_label
+WBL:Y536,536,FAREHAM,7,2,1,unique_site_label
+WBL:Y781,781,FARNBOROUGH,7,2,1,unique_site_label
+WBL:Y372,372,FARNHAM,7,2,1,unique_site_label
+WBL:Y954,954,FARNWORTH,8,1,1,unique_site_label
+WBL:Y393,393,FAVERSHAM,8,1,1,unique_site_label
+WBL:Y432,432,FELIXSTOWE,8,1,1,unique_site_label
+WBL:Y719,719,FISHPONDS,8,1,1,unique_site_label
+WBL:Y1229,1229,FLEET,8,1,1,unique_site_label
+WBL:Y613,613,FLEETWOOD,8,1,1,unique_site_label
+WBL:Y996,996,FLINT,8,1,1,unique_site_label
+WBL:Y241,241,FOLKSTONE,8,1,1,unique_site_label
+WBL:Y1017,1017,FOREST GATE,8,1,0,
+WBL:Y783,783,FORFAR,8,1,1,unique_site_label
+WBL:Y1062,1062,FORT WILLIAM,8,1,1,unique_site_label
+WBL:Y594,594,FRASERBURGH,8,1,1,unique_site_label
+WBL:Y557,557,FROME,8,1,1,unique_site_label
+WBL:Y429,429,GAINSBOROUGH,8,1,1,unique_site_label
+WBL:Y486,486,GALASHIELS,8,1,1,unique_site_label
+WBL:Y154,154,GATESHEAD,8,1,1,unique_site_label
+WBL:Y138,138,GILLINGHAM,8,1,2,same_reported_day_all_matches
+WBL:Y1031,1031,GILLINGHAM,8,1,2,same_reported_day_all_matches
+WBL:Y732,732,GIRVAN,8,1,1,unique_site_label
+WBL:Y1188,1188,GLASGOW,8,1,2,same_reported_day_all_matches
+WBL:Y1231,1231,GLASGOW,8,2,2,same_reported_day_all_matches
+WBL:Y995,995,GLASGOW (Byres Road),8,2,1,unique_site_label
+WBL:Y944,944,GLASGOW (Dunbarton Road),8,2,1,unique_site_label
+WBL:Y665,665,GLASGOW (Shawlands),8,2,1,unique_site_label
+WBL:Y853,853,GLASTONBURY,8,2,1,unique_site_label
+WBL:Y1084,1084,GLENROTHES,8,2,1,unique_site_label
+WBL:Y485,485,GLOSSOP,8,2,1,unique_site_label
+WBL:Y837,837,GLOUCESTER,8,2,1,unique_site_label
+WBL:Y377,377,GODALMING,8,2,1,unique_site_label
+WBL:Y505,505,GOOLE,8,2,1,unique_site_label
+WBL:Y716,716,GOSFORTH,8,2,1,unique_site_label
+WBL:Y584,584,GOSPORT,8,2,1,unique_site_label
+WBL:Y157,157,GRANTHAM,8,2,1,unique_site_label
+WBL:Y67,67,GRAVESEND,8,2,1,unique_site_label
+WBL:Y2022,2022,GRAYS,8,2,1,unique_site_label
+WBL:Y134,134,GREAT YARMOUTH,8,2,1,unique_site_label
+WBL:Y2023,2023,GREENFORD,8,2,1,unique_site_label
+WBL:Y96,96,GREENOCK,8,2,1,unique_site_label
+WBL:Y981,981,GRIMSBY,8,2,1,unique_site_label
+WBL:Y270,270,GUERNSEY,8,2,1,unique_site_label
+WBL:Y1185,1185,GUILDFORD,9,1,1,unique_site_label
+WBL:Y2003,2003,HACKNEY,9,1,1,unique_site_label
+WBL:Y933,933,HADLEIGH,9,1,1,unique_site_label
+WBL:Y952,952,HAILSHAM,9,1,1,unique_site_label
+WBL:Y1012,1012,HALESOWEN,9,1,1,unique_site_label
+WBL:Y132,132,HALIFAX,9,1,1,unique_site_label
+WBL:Y601,601,HALSTEAD,9,1,1,unique_site_label
+WBL:Y146,146,HAMILTON,9,1,1,unique_site_label
+WBL:Y55,55,HANLEY,9,1,1,unique_site_label
+WBL:Y1263,1263,HARLOW,9,1,1,unique_site_label
+WBL:Y925,925,HAROLD HILL,9,1,1,unique_site_label
+WBL:Y131,131,HARROGATE,9,1,1,unique_site_label
+WBL:Y1198,1198,HARROW,9,1,1,unique_site_label
+WBL:Y322,322,HARTLEPOOL,9,1,1,unique_site_label
+WBL:Y779,779,HASLEMERE,9,1,1,unique_site_label
+WBL:Y251,251,HASTINGS,9,1,1,unique_site_label
+WBL:Y369,369,HAVERFORDWEST,9,1,1,unique_site_label
+WBL:Y1060,1060,HAVERHILL,9,1,1,unique_site_label
+WBL:Y413,413,HAWICK,9,1,1,unique_site_label
+WBL:Y541,541,HAYES,9,1,2,same_reported_day_all_matches
+WBL:Y967,967,HAYES,9,2,2,same_reported_day_all_matches
+WBL:Y552,552,HAYWARDS HEATH,9,2,1,unique_site_label
+WBL:Y549,549,HEANOR,9,2,1,unique_site_label
+WBL:Y1056,1056,HECKMONDWIKE,9,2,1,unique_site_label
+WBL:Y580,580,HELENSBURGH,9,2,1,unique_site_label
+WBL:Y920,920,HELSTON,9,2,1,unique_site_label
+WBL:Y639,639,HEMEL HEMPSTEAD,9,2,1,unique_site_label
+WBL:Y436,436,HENLEY ON THAMES,9,2,1,unique_site_label
+WBL:Y200,200,HEREFORD,9,2,1,unique_site_label
+WBL:Y133,133,HERNE BAY,9,2,1,unique_site_label
+WBL:Y590,590,HERTFORD,9,2,1,unique_site_label
+WBL:Y1033,1033,HESWALL,9,2,1,unique_site_label
+WBL:Y931,931,HEXHAM,9,2,1,unique_site_label
+WBL:Y214,214,HIGH WYCOMBE,9,2,1,unique_site_label
+WBL:Y744,744,HIGHGATE,9,2,1,unique_site_label
+WBL:Y1011,1011,HILLSBOROUGH,9,2,1,unique_site_label
+WBL:Y542,542,HINCKLEY,9,2,1,unique_site_label
+WBL:Y452,452,HITCHIN,9,2,1,unique_site_label
+WBL:Y565,565,HODDESDON,9,2,1,unique_site_label
+WBL:Y914,914,HOLBEACH,9,2,1,unique_site_label
+WBL:Y806,806,HOLYHEAD,10,1,1,unique_site_label
+WBL:Y517,517,HOLYWELL,10,1,1,unique_site_label
+WBL:Y1225,1225,HONITON,10,1,1,unique_site_label
+WBL:Y898,898,HOOK (CHESSINGTON),10,1,1,unique_site_label
+WBL:Y915,915,HORNCASTLE,10,1,1,unique_site_label
+WBL:Y550,550,HORNCHURCH,10,1,1,unique_site_label
+WBL:Y488,488,HOUGHTON LE SPRING,10,1,1,unique_site_label
+WBL:Y1186,1186,HOUNSLOW,10,1,1,unique_site_label
+WBL:Y680,680,HOVE,10,1,1,unique_site_label
+WBL:Y51,51,HUDDERSFIELD,10,1,1,unique_site_label
+WBL:Y919,919,HULL,10,1,1,unique_site_label
+WBL:Y811,811,HUNSTANTON,10,1,1,unique_site_label
+WBL:Y608,608,HUNTINGDON,10,1,1,unique_site_label
+WBL:Y528,528,HYDE,10,1,1,unique_site_label
+WBL:Y553,553,HYTHE,10,1,1,unique_site_label
+WBL:Y1241,1241,ILFORD,10,1,1,unique_site_label
+WBL:Y141,141,ILKESTON,10,1,1,unique_site_label
+WBL:Y739,739,ILKLEY,10,1,1,unique_site_label
+WBL:Y233,233,INVERNESS,10,1,1,unique_site_label
+WBL:Y148,148,IPSWICH,10,1,1,unique_site_label
+WBL:Y1230,1230,IRVINE,10,2,1,unique_site_label
+WBL:Y434,434,JARROW,10,2,1,unique_site_label
+WBL:Y95,95,JERSEY,10,2,1,unique_site_label
+WBL:Y860,860,JOHNSTONE,10,2,1,unique_site_label
+WBL:Y268,268,KEIGHLEY,10,2,1,unique_site_label
+WBL:Y438,438,KENDAL,10,2,1,unique_site_label
+WBL:Y1121,1121,KENILWORTH,10,2,1,unique_site_label
+WBL:Y176,176,KENTISH TOWN,10,2,1,unique_site_label
+WBL:Y734,734,KENTON,10,2,1,unique_site_label
+WBL:Y938,938,KESWICK,10,2,1,unique_site_label
+WBL:Y221,221,KETTERING,10,2,1,unique_site_label
+WBL:Y245,245,KIDDERMINSTER,10,2,1,unique_site_label
+WBL:Y150,150,KILBURN HIGH ROAD,10,2,1,unique_site_label
+WBL:Y198,198,KILMARNOCK,10,2,1,unique_site_label
+WBL:Y554,554,KINGS HEATH,10,2,1,unique_site_label
+WBL:Y1262,1262,KINGS LYNN,10,2,1,unique_site_label
+WBL:Y913,913,KINGSBRIDGE,10,2,1,unique_site_label
+WBL:Y538,538,KINGSBURY,10,2,1,unique_site_label
+WBL:Y906,906,KINGSTANDING,10,2,1,unique_site_label
+WBL:Y43,43,KINGSTON UPON THAMES,10,2,1,unique_site_label
+WBL:Y1134,1134,KINGSWINFORD,11,1,1,unique_site_label
+WBL:Y603,603,KINGSWOOD,11,1,1,unique_site_label
+WBL:Y1201,1201,KIRKCALDY,11,1,1,unique_site_label
+WBL:Y1215,1215,KIRKINTILLOCH,11,1,1,unique_site_label
+WBL:Y1016,1016,KIRKWALL,11,1,1,unique_site_label
+WBL:Y686,686,KNARESBOROUGH,11,1,0,
+WBL:Y1059,1059,LANARK,11,1,1,unique_site_label
+WBL:Y1178,1178,LANCASTER,11,1,1,unique_site_label
+WBL:Y928,928,LANCING,11,1,1,unique_site_label
+WBL:Y1072,1072,LARGS,11,1,1,unique_site_label
+WBL:Y114,114,LEAMINGTON SPA,11,1,1,unique_site_label
+WBL:Y696,696,LEDBURY,11,1,1,unique_site_label
+WBL:Y1110,1110,LEE,11,1,1,unique_site_label
+WBL:Y1142,1142,LEEDS,11,1,1,unique_site_label
+WBL:Y450,450,LEEK,11,1,1,unique_site_label
+WBL:Y215,215,LEIGH,11,1,1,unique_site_label
+WBL:Y491,491,LEIGH ON SEA,11,1,1,unique_site_label
+WBL:Y930,930,LEIGH PARK,11,1,1,unique_site_label
+WBL:Y695,695,LEIGHTON BUZZARD,11,1,1,unique_site_label
+WBL:Y180,180,LEITH,11,1,1,unique_site_label
+WBL:Y585,585,LEOMINSTER,11,2,1,unique_site_label
+WBL:Y1222,1222,LETCHWORTH,11,2,1,unique_site_label
+WBL:Y617,617,LEVEN,11,2,1,unique_site_label
+WBL:Y363,363,LEWES,11,2,1,unique_site_label
+WBL:Y1150,1150,LEWISHAM,11,2,1,unique_site_label
+WBL:Y2024,2024,LEYTON,11,2,1,unique_site_label
+WBL:Y530,530,LEYTONSTONE,11,2,1,unique_site_label
+WBL:Y376,376,LICHFIELD,11,2,1,unique_site_label
+WBL:Y343,343,LISBURN,11,2,1,unique_site_label
+WBL:Y623,623,LISKEARD,11,2,1,unique_site_label
+WBL:Y347,347,LITTLEHAMPTON,11,2,1,unique_site_label
+WBL:Y777,777,LIVERPOOL,11,2,3,
+WBL:Y1138,1138,LIVERPOOL,11,2,1,unique_site_label
+WBL:Y1162,1162,LIVERPOOL,11,2,3,
+WBL:Y1199,1199,LIVINGSTON,11,2,1,unique_site_label
+WBL:Y269,269,LLANDUDNO,11,2,1,unique_site_label
+WBL:Y287,287,LLANELLI,11,2,1,unique_site_label
+WBL:Y1066,1066,LOCHEE,11,2,1,unique_site_label
+WBL:Y85,85,LONDONDERRY,11,2,1,unique_site_label
+WBL:Y472,472,LONG EATON,11,2,1,unique_site_label
+WBL:Y258,258,LONGTON,12,1,1,unique_site_label
+WBL:Y1254,1254,LOUGHBOROUGH,12,1,1,unique_site_label
+WBL:Y648,648,LOUGHTON,12,1,1,unique_site_label
+WBL:Y425,425,LOUTH,12,1,1,unique_site_label
+WBL:Y516,516,LOWER EDMONTON,12,1,1,unique_site_label
+WBL:Y113,113,LOWESTOFT,12,1,1,unique_site_label
+WBL:Y524,524,LUDLOW,12,1,1,unique_site_label
+WBL:Y595,595,LURGAN,12,1,1,unique_site_label
+WBL:Y1082,1082,LYDNEY,12,1,1,unique_site_label
+WBL:Y1093,1093,LYME REGIS,12,1,0,
+WBL:Y785,785,LYMINGTON,12,1,1,unique_site_label
+WBL:Y1053,1053,LYTHAM ST ANNES,12,1,0,
+WBL:Y265,265,MACCLESFIELD,12,1,1,unique_site_label
+WBL:Y297,297,MAESTEG,12,1,1,unique_site_label
+WBL:Y1273,1273,MAGHERAFELT,12,1,1,unique_site_label
+WBL:Y1077,1077,MAGHULL,12,1,1,unique_site_label
+WBL:Y202,202,MAIDENHEAD,12,1,1,unique_site_label
+WBL:Y177,177,MAIDSTONE,12,1,1,unique_site_label
+WBL:Y473,473,MALDON,12,1,1,unique_site_label
+WBL:Y591,591,MALTON,12,1,1,unique_site_label
+WBL:Y652,652,MALVERN,12,2,1,unique_site_label
+WBL:Y1253,1253,MANCHESTER,12,2,1,unique_site_label
+WBL:Y100,100,MANSFIELD,12,2,1,unique_site_label
+WBL:Y467,467,MARCH,12,2,1,unique_site_label
+WBL:Y192,192,MARGATE,12,2,1,unique_site_label
+WBL:Y738,738,MARKET DRAYTON,12,2,1,unique_site_label
+WBL:Y301,301,MARKET HARBOROUGH,12,2,1,unique_site_label
+WBL:Y1086,1086,MARLBOROUGH,12,2,1,unique_site_label
+WBL:Y618,618,MARYPORT,12,2,1,unique_site_label
+WBL:Y1042,1042,MASTRICK,12,2,1,unique_site_label
+WBL:Y939,939,MATLOCK,12,2,1,unique_site_label
+WBL:Y1030,1030,MELKSHAM,12,2,1,unique_site_label
+WBL:Y490,490,MELTON MOWBRAY,12,2,1,unique_site_label
+WBL:Y1133,1133,MERE GREEN,12,2,1,unique_site_label
+WBL:Y140,140,MERTHYR TYDFIL,12,2,1,unique_site_label
+WBL:Y1238,1238,METRO CENTRE,12,2,1,unique_site_label
+WBL:Y332,332,MEXBOROUGH,12,2,1,unique_site_label
+WBL:Y1200,1200,MIDDLESBROUGH,12,2,1,unique_site_label
+WBL:Y726,726,MILFORD HAVEN,12,2,1,unique_site_label
+WBL:Y540,540,MILL HILL,12,2,1,unique_site_label
+WBL:Y1139,1139,MILTON KEYNES,13,1,1,unique_site_label
+WBL:Y669,669,MINEHEAD,13,1,1,unique_site_label
+WBL:Y683,683,MOLD,13,1,1,unique_site_label
+WBL:Y464,464,MONMOUTH,13,1,1,unique_site_label
+WBL:Y218,218,MONTROSE,13,1,1,unique_site_label
+WBL:Y498,498,MORDEN,13,1,1,unique_site_label
+WBL:Y751,751,MORECAMBE,13,1,1,unique_site_label
+WBL:Y439,439,MORPETH,13,1,1,unique_site_label
+WBL:Y604,604,MORRISTON,13,1,1,unique_site_label
+WBL:Y1196,1196,MOTHERWELL,13,1,1,unique_site_label
+WBL:Y2017,2017,MUSSELBURGH,13,1,1,unique_site_label
+WBL:Y2001,2001,MUSWELL HILL,13,1,1,unique_site_label
+WBL:Y1269,1269,NAILSEA,13,1,1,unique_site_label
+WBL:Y805,805,NAIRN,13,1,1,unique_site_label
+WBL:Y383,383,NANTWICH,13,1,1,unique_site_label
+WBL:Y456,456,NEATH,13,1,1,unique_site_label
+WBL:Y398,398,NELSON,13,1,1,unique_site_label
+WBL:Y827,827,NEW ADDINGTON,13,1,1,unique_site_label
+WBL:Y521,521,NEW FERRY,13,1,1,unique_site_label
+WBL:Y2019,2019,NEW MALDEN,13,2,1,unique_site_label
+WBL:Y1009,1009,NEW MILTON,13,2,1,unique_site_label
+WBL:Y1245,1245,NEWARK,13,2,1,unique_site_label
+WBL:Y307,307,NEWBURY,13,2,1,unique_site_label
+WBL:Y300,300,NEWCASTLE UNDER LYME,13,2,1,unique_site_label
+WBL:Y340,340,NEWCASTLE UPON TYNE,13,2,1,unique_site_label
+WBL:Y796,796,NEWHAVEN,13,2,1,unique_site_label
+WBL:Y357,357,NEWMARKET,13,2,1,unique_site_label
+WBL:Y303,303,NEWPORT,13,2,4,
+WBL:Y588,588,NEWPORT,13,2,4,
+WBL:Y1147,1147,NEWPORT,13,2,4,
+WBL:Y1251,1251,NEWPORT,13,2,4,
+WBL:Y688,688,NEWPORT PAGNELL,13,2,1,unique_site_label
+WBL:Y730,730,NEWQUAY,13,2,1,unique_site_label
+WBL:Y769,769,NEWRY,13,2,1,unique_site_label
+WBL:Y1007,1007,NEWTON AYCLIFFE,13,2,1,unique_site_label
+WBL:Y644,644,NEWTOWN,13,2,1,unique_site_label
+WBL:Y1023,1023,NEWTOWNARDS,13,2,1,unique_site_label
+WBL:Y804,804,NORTH BERWICK,13,2,1,unique_site_label
+WBL:Y687,687,NORTH CHEAM,13,2,1,unique_site_label
+WBL:Y280,280,NORTH FINCHLEY,14,1,1,unique_site_label
+WBL:Y426,426,NORTH SHIELDS,14,1,1,unique_site_label
+WBL:Y841,841,NORTH WALSHAM,14,1,1,unique_site_label
+WBL:Y1235,1235,NORTHALLERTON,14,1,1,unique_site_label
+WBL:Y350,350,NORTHAMPTON,14,1,1,unique_site_label
+WBL:Y917,917,NORTHENDEN,14,1,1,unique_site_label
+WBL:Y749,749,NORTHFIELD,14,1,1,unique_site_label
+WBL:Y219,219,NORTHWICH,14,1,1,unique_site_label
+WBL:Y1247,1247,NORWICH,14,1,1,unique_site_label
+WBL:Y339,339,NOTTING HILL,14,1,1,unique_site_label
+WBL:Y1175,1175,NOTTINGHAM,14,1,1,unique_site_label
+WBL:Y227,227,NUNEATON,14,1,1,unique_site_label
+WBL:Y886,886,OBAN,14,1,1,unique_site_label
+WBL:Y802,802,OLD SWAN,14,1,1,unique_site_label
+WBL:Y918,918,OLDFIELD PARK,14,1,1,unique_site_label
+WBL:Y1207,1207,OLDHAM,14,1,1,unique_site_label
+WBL:Y793,793,ORMSKIRK,14,1,1,unique_site_label
+WBL:Y532,532,ORPINGTON,14,1,1,unique_site_label
+WBL:Y487,487,OSWESTRY,14,1,1,unique_site_label
+WBL:Y754,754,OTLEY,14,1,1,unique_site_label
+WBL:Y890,890,OXTED,14,2,1,unique_site_label
+WBL:Y477,477,PAIGNTON,14,2,1,unique_site_label
+WBL:Y2000,2000,PALMERS GREEN,14,2,1,unique_site_label
+WBL:Y742,742,PARKSTONE,14,2,1,unique_site_label
+WBL:Y15,15,PECKHAM,14,2,1,unique_site_label
+WBL:Y741,741,PEMBROKE DOCK,14,2,1,unique_site_label
+WBL:Y421,421,PENARTH,14,2,1,unique_site_label
+WBL:Y260,260,PENGE,14,2,1,unique_site_label
+WBL:Y416,416,PENRITH,14,2,1,unique_site_label
+WBL:Y651,651,PENZANCE,14,2,1,unique_site_label
+WBL:Y197,197,PERTH,14,2,1,unique_site_label
+WBL:Y62,62,PETERBOROUGH,14,2,1,unique_site_label
+WBL:Y559,559,PETERHEAD,14,2,1,unique_site_label
+WBL:Y987,987,PETERLEE,14,2,1,unique_site_label
+WBL:Y562,562,PETERSFIELD,14,2,1,unique_site_label
+WBL:Y736,736,PETTS WOOD,14,2,1,unique_site_label
+WBL:Y706,706,PINNER,14,2,1,unique_site_label
+WBL:Y689,689,PINNER (RAYNER'S LANE),14,2,1,unique_site_label
+WBL:Y1058,1058,PLUMSTEAD,14,2,1,unique_site_label
+WBL:Y56,56,PLYMOUTH,14,2,1,unique_site_label
+WBL:Y1078,1078,PLYMSTOCK,15,1,1,unique_site_label
+WBL:Y237,237,PONTEFRACT,15,1,1,unique_site_label
+WBL:Y130,130,PONTYPOOL,15,1,1,unique_site_label
+WBL:Y98,98,PONTYPRIDD,15,1,1,unique_site_label
+WBL:Y84,84,POOLE,15,1,1,unique_site_label
+WBL:Y302,302,POPLAR,15,1,1,unique_site_label
+WBL:Y1081,1081,PORT GLASGOW,15,1,1,unique_site_label
+WBL:Y182,182,PORT TALBOT,15,1,1,unique_site_label
+WBL:Y93,93,PORTADOWN,15,1,1,unique_site_label
+WBL:Y506,506,PORTH,15,1,1,unique_site_label
+WBL:Y767,767,PORTHCAWL,15,1,1,unique_site_label
+WBL:Y1140,1140,PORTHMADOG,15,1,1,unique_site_label
+WBL:Y1000,1000,PORTSLADE,15,1,1,unique_site_label
+WBL:Y35,35,PORTSMOUTH,15,1,2,
+WBL:Y289,289,PORTSMOUTH,15,1,2,
+WBL:Y859,859,POTTERS BAR,15,1,1,unique_site_label
+WBL:Y610,610,PRESCOT,15,1,1,unique_site_label
+WBL:Y560,560,PRESTATYN,15,1,1,unique_site_label
+WBL:Y2,2,PRESTON,15,1,1,unique_site_label
+WBL:Y694,694,PRESTWICK,15,1,1,unique_site_label
+WBL:Y941,941,PUDSEY,15,2,1,unique_site_label
+WBL:Y1264,1264,PUTNEY,15,2,1,unique_site_label
+WBL:Y558,558,PWLLHELI,15,2,1,unique_site_label
+WBL:Y935,935,RADFORD,15,2,1,unique_site_label
+WBL:Y72,72,RAMSGATE,15,2,1,unique_site_label
+WBL:Y607,607,RAWTENSTALL,15,2,1,unique_site_label
+WBL:Y880,880,RAYLEIGH,15,2,1,unique_site_label
+WBL:Y1180,1180,READING,15,2,1,unique_site_label
+WBL:Y275,275,REDCAR,15,2,1,unique_site_label
+WBL:Y225,225,REDDITCH,15,2,1,unique_site_label
+WBL:Y164,164,REDHILL,15,2,1,unique_site_label
+WBL:Y345,345,RETFORD,15,2,1,unique_site_label
+WBL:Y308,308,RHYL,15,2,1,unique_site_label
+WBL:Y641,641,RICHMOND,15,2,1,unique_site_label
+WBL:Y717,717,RINGWOOD,15,2,1,unique_site_label
+WBL:Y492,492,RIPON,15,2,1,unique_site_label
+WBL:Y274,274,ROCHDALE,15,2,1,unique_site_label
+WBL:Y368,368,ROMFORD,15,2,2,
+WBL:Y761,761,ROMFORD,15,2,2,
+WBL:Y633,633,ROMSEY,15,2,1,unique_site_label
+WBL:Y703,703,ROSE HILL SUTTON,16,1,1,unique_site_label
+WBL:Y570,570,ROSS ON WYE,16,1,1,unique_site_label
+WBL:Y385,385,ROTHERHAM,16,1,2,
+WBL:Y1224,1224,ROTHERHAM,16,1,2,
+WBL:Y755,755,ROTHESAY,16,1,1,unique_site_label
+WBL:Y897,897,ROYSTON,16,1,1,unique_site_label
+WBL:Y117,117,RUGBY,16,1,1,unique_site_label
+WBL:Y586,586,RUGELEY,16,1,1,unique_site_label
+WBL:Y576,576,RUISLIP,16,1,1,unique_site_label
+WBL:Y395,395,RUNCORN,16,1,1,unique_site_label
+WBL:Y231,231,RUSHDEN,16,1,1,unique_site_label
+WBL:Y1111,1111,RUSTINGTON,16,1,1,unique_site_label
+WBL:Y543,543,RUTHERGLEN,16,1,1,unique_site_label
+WBL:Y244,244,RYDE,16,1,1,unique_site_label
+WBL:Y698,698,RYE,16,1,1,unique_site_label
+WBL:Y548,548,SAFFRON WALDEN,16,1,1,unique_site_label
+WBL:Y435,435,SALFORD,16,1,1,unique_site_label
+WBL:Y273,273,SALISBURY,16,1,1,unique_site_label
+WBL:Y366,366,SALTCOATS,16,1,1,unique_site_label
+WBL:Y635,635,SANDBACH,16,1,1,unique_site_label
+WBL:Y966,966,SANDERSTEAD,16,2,1,unique_site_label
+WBL:Y1045,1045,SANDOWN,16,2,1,unique_site_label
+WBL:Y165,165,SCARBOROUGH,16,2,1,unique_site_label
+WBL:Y1244,1244,SCUNTHORPE,16,2,1,unique_site_label
+WBL:Y647,647,SEAFORD,16,2,1,unique_site_label
+WBL:Y907,907,SEATON,16,2,1,unique_site_label
+WBL:Y663,663,SELBY,16,2,1,unique_site_label
+WBL:Y932,932,SELSDON,16,2,1,unique_site_label
+WBL:Y632,632,SEVENOAKS,16,2,1,unique_site_label
+WBL:Y1267,1267,SHAFTESBURY,16,2,1,unique_site_label
+WBL:Y656,656,SHANKLIN,16,2,1,unique_site_label
+WBL:Y1025,1025,SHAW,16,2,1,unique_site_label
+WBL:Y201,201,SHEERNESS,16,2,1,unique_site_label
+WBL:Y143,143,SHEFFIELD,16,2,1,unique_site_label
+WBL:Y848,848,SHELDON,16,2,1,unique_site_label
+WBL:Y1272,1272,SHEPTON MALLET,16,2,1,unique_site_label
+WBL:Y714,714,SHERBORNE,16,2,1,unique_site_label
+WBL:Y884,884,SHERINGHAM,16,2,1,unique_site_label
+WBL:Y964,964,SHIPLEY,16,2,1,unique_site_label
+WBL:Y983,983,SHIREHAMPTON,16,2,1,unique_site_label
+WBL:Y441,441,SHIRLEY,17,1,2,
+WBL:Y819,819,SHIRLEY,17,1,2,
+WBL:Y574,574,SHOREHAM BY SEA,17,1,1,unique_site_label
+WBL:Y975,975,SHOTTON,17,1,1,unique_site_label
+WBL:Y1143,1143,SHREWSBURY,17,1,1,unique_site_label
+WBL:Y531,531,SIDCUP,17,1,2,same_reported_day_all_matches
+WBL:Y748,748,SIDCUP,17,1,2,same_reported_day_all_matches
+WBL:Y729,729,SIDMOUTH,17,1,1,unique_site_label
+WBL:Y298,298,SITTINGBOURNE,17,1,1,unique_site_label
+WBL:Y330,330,SKEGNESS,17,1,1,unique_site_label
+WBL:Y579,579,SKIPTON,17,1,1,unique_site_label
+WBL:Y711,711,SLEAFORD,17,1,1,unique_site_label
+WBL:Y970,970,SLOUGH,17,1,2,same_reported_day_all_matches
+WBL:Y1243,1243,SLOUGH,17,1,2,same_reported_day_all_matches
+WBL:Y525,525,SOLIHULL,17,1,1,unique_site_label
+WBL:Y697,697,SOUTH HARROW,17,1,1,unique_site_label
+WBL:Y828,828,SOUTH OXHEY,17,1,1,unique_site_label
+WBL:Y104,104,SOUTH SHIELDS,17,1,1,unique_site_label
+WBL:Y722,722,SOUTH WOODFORD,17,1,1,unique_site_label
+WBL:Y375,375,SOUTHALL,17,1,1,unique_site_label
+WBL:Y909,909,SOUTHAMPTON,17,2,1,unique_site_label
+WBL:Y606,606,SOUTHBOURNE,17,2,1,unique_site_label
+WBL:Y33,33,SOUTHEND ON SEA,17,2,1,unique_site_label
+WBL:Y400,400,SOUTHPORT,17,2,1,unique_site_label
+WBL:Y50,50,SOUTHSEA,17,2,1,unique_site_label
+WBL:Y255,255,SOUTHWARK,17,2,1,unique_site_label
+WBL:Y1124,1124,SOUTHWICK,17,2,1,unique_site_label
+WBL:Y318,318,SPALDING,17,2,1,unique_site_label
+WBL:Y278,278,SPENNYMOOR,17,2,1,unique_site_label
+WBL:Y311,311,ST ALBANS,17,2,1,unique_site_label
+WBL:Y843,843,ST ANNES ON SEA,17,2,1,unique_site_label
+WBL:Y291,291,ST AUSTELL,17,2,1,unique_site_label
+WBL:Y142,142,ST HELENS,17,2,1,unique_site_label
+WBL:Y863,863,ST IVES,17,2,2,
+WBL:Y869,869,ST IVES,17,2,2,
+WBL:Y645,645,ST NEOTS,17,2,1,unique_site_label
+WBL:Y650,650,St. ANDREWS,17,2,1,unique_site_label
+WBL:Y320,320,STAFFORD,17,2,1,unique_site_label
+WBL:Y216,216,STAINES,17,2,1,unique_site_label
+WBL:Y653,653,STAMFORD,17,2,1,unique_site_label
+WBL:Y873,873,STANLEY,18,1,1,unique_site_label
+WBL:Y1008,1008,STEVENAGE,18,1,1,unique_site_label
+WBL:Y166,166,STIRLING,18,1,1,unique_site_label
+WBL:Y1096,1096,STOCKBRIDGE,18,1,1,unique_site_label
+WBL:Y48,48,STOCKPORT,18,1,1,unique_site_label
+WBL:Y336,336,STOCKTON ON TEES,18,1,1,unique_site_label
+WBL:Y1232,1232,STOCKTON on TEES (OOT),18,1,1,unique_site_label
+WBL:Y61,61,STOKE NEWINGTON,18,1,1,unique_site_label
+WBL:Y324,324,STOKE ON TRENT,18,1,1,unique_site_label
+WBL:Y568,568,STONE,18,1,1,unique_site_label
+WBL:Y1211,1211,STORNOWAY,18,1,1,unique_site_label
+WBL:Y209,209,STOURBRIDGE,18,1,1,unique_site_label
+WBL:Y1131,1131,STOURPORT ON SEVERN,18,1,1,unique_site_label
+WBL:Y789,789,STOWMARKET,18,1,1,unique_site_label
+WBL:Y856,856,STRABANE,18,1,1,unique_site_label
+WBL:Y1051,1051,STRANRAER,18,1,1,unique_site_label
+WBL:Y86,86,STRATFORD CENTRE,18,1,1,unique_site_label
+WBL:Y494,494,STRATFORD UPON AVON,18,1,1,unique_site_label
+WBL:Y2025,2025,STREATHAM,18,1,1,unique_site_label
+WBL:Y1034,1034,STRETFORD,18,1,1,unique_site_label
+WBL:Y256,256,STROOD,18,2,1,unique_site_label
+WBL:Y63,63,STROUD,18,2,1,unique_site_label
+WBL:Y840,840,SUDBURY,18,2,1,unique_site_label
+WBL:Y615,615,SURBITON,18,2,1,unique_site_label
+WBL:Y1192,1192,SUTTON,18,2,1,unique_site_label
+WBL:Y155,155,SUTTON COLDFIELD,18,2,1,unique_site_label
+WBL:Y640,640,SUTTON IN ASHFIELD,18,2,1,unique_site_label
+WBL:Y567,567,SWADLINCOTE,18,2,1,unique_site_label
+WBL:Y1109,1109,SWAFFHAM,18,2,1,unique_site_label
+WBL:Y784,784,SWANAGE,18,2,1,unique_site_label
+WBL:Y135,135,SWANSEA,18,2,1,unique_site_label
+WBL:Y38,38,SWINDON,18,2,1,unique_site_label
+WBL:Y1130,1130,SWINTON,18,2,1,unique_site_label
+WBL:Y1214,1214,SWISS COTTAGE,18,2,1,unique_site_label
+WBL:Y508,508,TAMWORTH,18,2,1,unique_site_label
+WBL:Y1189,1189,TAUNTON,18,2,1,unique_site_label
+WBL:Y621,621,TAVISTOCK,18,2,1,unique_site_label
+WBL:Y875,875,TEDDINGTON,18,2,1,unique_site_label
+WBL:Y466,466,TEIGNMOUTH,18,2,1,unique_site_label
+WBL:Y1181,1181,TELFORD,18,2,1,unique_site_label
+WBL:Y715,715,TENBY,19,1,1,unique_site_label
+WBL:Y927,927,TENTERDEN,19,1,1,unique_site_label
+WBL:Y1210,1210,THAME,19,1,1,unique_site_label
+WBL:Y1052,1052,THETFORD,19,1,1,unique_site_label
+WBL:Y786,786,THORNE,19,1,1,unique_site_label
+WBL:Y1167,1167,THURROCK,19,1,1,unique_site_label
+WBL:Y1036,1036,THURSO,19,1,1,unique_site_label
+WBL:Y404,404,TIVERTON,19,1,1,unique_site_label
+WBL:Y326,326,TONBRIDGE,19,1,1,unique_site_label
+WBL:Y831,831,TONYPANDY,19,1,1,unique_site_label
+WBL:Y64,64,TOOTING,19,1,1,unique_site_label
+WBL:Y88,88,TORQUAY,19,1,1,unique_site_label
+WBL:Y630,630,TOTNES,19,1,1,unique_site_label
+WBL:Y795,795,TOTTON,19,1,1,unique_site_label
+WBL:Y379,379,TREDEGAR,19,1,1,unique_site_label
+WBL:Y881,881,TROON,19,1,1,unique_site_label
+WBL:Y348,348,TROWBRIDGE,19,1,1,unique_site_label
+WBL:Y836,836,TRURO,19,1,1,unique_site_label
+WBL:Y261,261,TUNBRIDGE WELLS,19,1,1,unique_site_label
+WBL:Y2018,2018,TWICKENHAM,19,1,1,unique_site_label
+WBL:Y765,765,UCKFIELD,19,2,1,unique_site_label
+WBL:Y478,478,ULVERSTON,19,2,1,unique_site_label
+WBL:Y763,763,UPMINSTER,19,2,1,unique_site_label
+WBL:Y196,196,UPPER NORWOOD,19,2,1,unique_site_label
+WBL:Y627,627,URMSTON,19,2,1,unique_site_label
+WBL:Y465,465,UTTOXETER,19,2,1,unique_site_label
+WBL:Y370,370,UXBRIDGE,19,2,1,unique_site_label
+WBL:Y92,92,WAKEFIELD,19,2,1,unique_site_label
+WBL:Y381,381,WALLASEY,19,2,1,unique_site_label
+WBL:Y600,600,WALLINGTON,19,2,1,unique_site_label
+WBL:Y351,351,WALLSEND,19,2,1,unique_site_label
+WBL:Y1194,1194,WALSALL,19,2,1,unique_site_label
+WBL:Y643,643,WALTHAM CROSS,19,2,1,unique_site_label
+WBL:Y70,70,WALTHAMSTOW,19,2,1,unique_site_label
+WBL:Y378,378,WALTON ON THAMES,19,2,1,unique_site_label
+WBL:Y1102,1102,WALTON ON THE NAZE,19,2,1,unique_site_label
+WBL:Y889,889,WANSTEAD,19,2,1,unique_site_label
+WBL:Y1004,1004,WANTAGE,19,2,1,unique_site_label
+WBL:Y921,921,WARMINSTER,19,2,1,unique_site_label
+WBL:Y22,22,WARRINGTON,19,2,1,unique_site_label
+WBL:Y790,790,WARWICK,20,1,1,unique_site_label
+WBL:Y2026,2026,WATERLOO,20,1,1,unique_site_label
+WBL:Y971,971,WATERLOOVILLE,20,1,1,unique_site_label
+WBL:Y740,740,WATFORD,20,1,2,same_reported_day_all_matches
+WBL:Y1234,1234,WATFORD,20,1,2,same_reported_day_all_matches
+WBL:Y758,758,WEALDSTONE,20,1,1,unique_site_label
+WBL:Y342,342,WEDNESBURY,20,1,1,unique_site_label
+WBL:Y1097,1097,WEDNESFIELD,20,1,1,unique_site_label
+WBL:Y666,666,WELLING,20,1,1,unique_site_label
+WBL:Y317,317,WELLINGBOROUGH,20,1,1,unique_site_label
+WBL:Y424,424,WELLINGTON,20,1,2,
+WBL:Y605,605,WELLINGTON,20,1,2,
+WBL:Y677,677,WELLS,20,1,1,unique_site_label
+WBL:Y1099,1099,WELSHPOOL,20,1,1,unique_site_label
+WBL:Y902,902,WEMBLEY,20,1,2,same_reported_day_all_matches
+WBL:Y2027,2027,WEMBLEY,20,1,2,same_reported_day_all_matches
+WBL:Y112,112,WEST BROMWICH,20,1,1,unique_site_label
+WBL:Y1094,1094,WEST BYFLEET,20,1,1,unique_site_label
+WBL:Y239,239,WEST EALING,20,1,1,unique_site_label
+WBL:Y1002,1002,WEST HOUNSLOW,20,1,1,unique_site_label
+WBL:Y707,707,WEST NORWOOD,20,2,1,unique_site_label
+WBL:Y561,561,WEST WICKHAM,20,2,1,unique_site_label
+WBL:Y81,81,WESTON SUPER MARE,20,2,1,unique_site_label
+WBL:Y1219,1219,WEYMOUTH,20,2,1,unique_site_label
+WBL:Y384,384,WHITBY,20,2,1,unique_site_label
+WBL:Y662,662,WHITCHURCH,20,2,1,unique_site_label
+WBL:Y253,253,WHITEHAVEN,20,2,1,unique_site_label
+WBL:Y277,277,WHITLEY BAY,20,2,1,unique_site_label
+WBL:Y489,489,WHITSTABLE,20,2,1,unique_site_label
+WBL:Y495,495,WICK,20,2,1,unique_site_label
+WBL:Y862,862,WICKFORD,20,2,1,unique_site_label
+WBL:Y208,208,WIDNES,20,2,1,unique_site_label
+WBL:Y21,21,WIMBLEDON,20,2,1,unique_site_label
+WBL:Y637,637,WIMBOURNE,20,2,1,unique_site_label
+WBL:Y295,295,WINDSOR,20,2,1,unique_site_label
+WBL:Y513,513,WINTON,20,2,1,unique_site_label
+WBL:Y327,327,WISBECH,20,2,1,unique_site_label
+WBL:Y807,807,WISHAW,20,2,1,unique_site_label
+WBL:Y592,592,WITHAM,20,2,1,unique_site_label
+WBL:Y581,581,WITHERNSEA,20,2,1,unique_site_label
+WBL:Y678,678,WITNEY,21,1,1,unique_site_label
+WBL:Y1179,1179,WOKING,21,1,1,unique_site_label
+WBL:Y670,670,WOKINGHAM,21,1,1,unique_site_label
+WBL:Y186,186,WOLVERHAMPTON,21,1,1,unique_site_label
+WBL:Y772,772,WOODBRIDGE,21,1,1,unique_site_label
+WBL:Y771,771,WOOLSTON,21,1,1,unique_site_label
+WBL:Y1808,1808,"Woolworths Concession, BOSTON",21,1,0,
+WBL:Y1806,1806,"Woolworths Concession, CHELMSFORD",21,1,0,
+WBL:Y1803,1803,"Woolworths Concession, DOWNHAM MAR",21,1,0,
+WBL:Y1809,1809,"Woolworths Concession, HINCKLEY",21,1,0,
+WBL:Y1804,1804,"Woolworths Concession, NORWICH-CATT",21,1,0,
+WBL:Y1807,1807,"Woolworths Concession, SOUTH NORWO",21,1,0,
+WBL:Y1811,1811,"Woolworths Concession, WICKFORD",21,1,0,
+WBL:Y1810,1810,"Woolworths Concession,SOUTHWARK",21,1,0,
+WBL:Y1270,1270,WORCESTER,21,1,1,unique_site_label
+WBL:Y382,382,WORKINGTON,21,1,1,unique_site_label
+WBL:Y178,178,WORKSOP,21,1,1,unique_site_label
+WBL:Y89,89,WORTHING,21,1,1,unique_site_label
+WBL:Y445,445,WREXHAM,21,2,1,unique_site_label
+WBL:Y792,792,WYMONDHAM,21,2,1,unique_site_label
+WBL:Y908,908,YARDLEY,21,2,1,unique_site_label
+WBL:Y1119,1119,YATE,21,2,1,unique_site_label
+WBL:Y206,206,YEOVIL,21,2,1,unique_site_label
