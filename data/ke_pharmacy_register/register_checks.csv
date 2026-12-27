@@ -1,0 +1,3 @@
+public_query,observed_date,total_displayed,rows_returned,distinct_register_keys,matched_combined_view,missing_vs_displayed
+ppbkeretailall,2026-12-27,8342,8340,8340,8340,2
+retail,2026-12-27,8342,8340,8340,8340,2
