@@ -1,0 +1,151 @@
+observation_id,establishment_id,location_id,observed_at,observation_type,status,category_code,name_at_observation,source_id,evidence
+WCL:4/o,WCL:4,WCL:4,1995,retrospective_directory,reported_closure,0,Woolworths Manchester,4,WCL:D1995:1995_left:1
+WCL:5/o,WCL:5,WCL:5,1995,retrospective_directory,reported_closure,0,Woolworths Leeds,5,WCL:D1995:1995_left:2
+WCL:9/o,WCL:9,WCL:9,1995,retrospective_directory,reported_closure,0,Woolworths Woolwich,9,WCL:D1995:1995_left:3
+WCL:10/o,WCL:10,WCL:10,1995,retrospective_directory,reported_closure,0,Woolworths Bristol,10,WCL:D1995:1995_left:4
+WCL:11/o,WCL:11,WCL:11,1995,retrospective_directory,reported_closure,0,Woolworths Harlesden,11,WCL:D1995:1995_left:5
+WCL:14/o,WCL:14,WCL:14,1995,retrospective_directory,reported_closure,0,Woolworths Swansea,14,WCL:D1995:1995_left:6
+WCL:20/o,WCL:20,WCL:20,1995,retrospective_directory,reported_closure,0,Woolworths Lewisham,20,WCL:D1995:1995_left:7
+WCL:29/o,WCL:29,WCL:29,1995,retrospective_directory,reported_closure,0,Woolworths Derby,29,WCL:D1995:1995_left:8
+WCL:42/o,WCL:42,WCL:42,1995,retrospective_directory,reported_closure,0,Woolworths Cricklewood,42,WCL:D1995:1995_left:9
+WCL:58/o,WCL:58,WCL:58,1995,retrospective_directory,reported_closure,0,Woolworths Wandsworth,58,WCL:D1995:1995_left:10
+WCL:60/o,WCL:60,WCL:60,1995,retrospective_directory,reported_closure,0,Woolworths Cheltenham,60,WCL:D1995:1995_left:11
+WCL:68/o,WCL:68,WCL:68,1995,retrospective_directory,reported_closure,0,Woolworths Watford,68,WCL:D1995:1995_left:12
+WCL:69/o,WCL:69,WCL:69,1995,retrospective_directory,reported_closure,0,Woolworths Devonport,69,WCL:D1995:1995_left:13
+WCL:74/o,WCL:74,WCL:74,1995,retrospective_directory,reported_closure,0,Woolworths Ealing,74,WCL:D1995:1995_left:14
+WCL:82/o,WCL:82,WCL:82,1995,retrospective_directory,reported_closure,0,Woolworths Walworth,82,WCL:D1995:1995_left:15
+WCL:87/o,WCL:87,WCL:87,1995,retrospective_directory,reported_closure,0,Woolworths Acton,87,WCL:D1995:1995_left:16
+WCL:103/o,WCL:103,WCL:103,1995,retrospective_directory,reported_closure,0,Woolworths Birmingham,103,WCL:D1995:1995_left:17
+WCL:106/o,WCL:106,WCL:106,1995,retrospective_directory,reported_closure,0,Woolworths Hounslow,106,WCL:D1995:1995_left:18
+WCL:111/o,WCL:111,WCL:111,1995,retrospective_directory,reported_closure,0,Woolworths Reading,111,WCL:D1995:1995_left:19
+WCL:145/o,WCL:145,WCL:145,1995,retrospective_directory,reported_closure,0,Woolworths Kirkcaldy,145,WCL:D1995:1995_left:20
+WCL:156/o,WCL:156,WCL:156,1995,retrospective_directory,reported_closure,0,Woolworths Lincoln,156,WCL:D1995:1995_left:21
+WCL:168/o,WCL:168,WCL:168,1995,retrospective_directory,reported_closure,0,Woolworths Paisley,168,WCL:D1995:1995_left:22
+WCL:173/o,WCL:173,WCL:173,1995,retrospective_directory,reported_closure,0,Woolworths London,173,WCL:D1995:1995_left:23
+WCL:185/o,WCL:185,WCL:185,1995,retrospective_directory,reported_closure,0,Woolworths Newport,185,WCL:D1995:1995_left:24
+WCL:188/o,WCL:188,WCL:188,1995,retrospective_directory,reported_closure,0,Woolworths London,188,WCL:D1995:1995_left:25
+WCL:203/o,WCL:203,WCL:203,1995,retrospective_directory,reported_closure,0,Woolworths London,203,WCL:D1995:1995_left:26
+WCL:204/o,WCL:204,WCL:204,1995,retrospective_directory,reported_closure,0,Woolworths Barnstaple,204,WCL:D1995:1995_left:27
+WCL:207/o,WCL:207,WCL:207,1995,retrospective_directory,reported_closure,0,Woolworths Bath,207,WCL:D1995:1995_left:28
+WCL:228/o,WCL:228,WCL:228,1995,retrospective_directory,reported_closure,0,Woolworths Aberdeen,228,WCL:D1995:1995_left:29
+WCL:235/o,WCL:235,WCL:235,1995,retrospective_directory,reported_closure,0,Woolworths Blackburn,235,WCL:D1995:1995_left:30
+WCL:246/o,WCL:246,WCL:246,1995,retrospective_directory,reported_closure,0,Woolworths Ilfracombe,246,WCL:D1995:1995_left:31
+WCL:247/o,WCL:247,WCL:247,1995,retrospective_directory,reported_closure,0,Woolworths Woking,247,WCL:D1995:1995_left:32
+WCL:257/o,WCL:257,WCL:257,1995,retrospective_directory,reported_closure,0,Woolworths Tottenham,257,WCL:D1995:1995_left:33
+WCL:259/o,WCL:259,WCL:259,1995,retrospective_directory,reported_closure,0,Woolworths Westcliff-on-Sea,259,WCL:D1995:1995_left:34
+WCL:264/o,WCL:264,WCL:264,1995,retrospective_directory,reported_closure,0,Woolworths Ashton-under-Lyne,264,WCL:D1995:1995_left:35
+WCL:266/o,WCL:266,WCL:266,1995,retrospective_directory,reported_closure,0,Woolworths Birmingham,266,WCL:D1995:1995_left:36
+WCL:292/o,WCL:292,WCL:292,1995,retrospective_directory,reported_closure,0,Woolworths Brighton,292,WCL:D1995:1995_left:37
+WCL:293/o,WCL:293,WCL:293,1995,retrospective_directory,reported_closure,0,Woolworths Upton Park,293,WCL:D1995:1995_left:38
+WCL:309/o,WCL:309,WCL:309,1995,retrospective_directory,reported_closure,0,Woolworths Blackpool,309,WCL:D1995:1995_left:39
+WCL:312/o,WCL:312,WCL:312,1995,retrospective_directory,reported_closure,0,Woolworths Shrewsbury,312,WCL:D1995:1995_left:40
+WCL:319/o,WCL:319,WCL:319,1995,retrospective_directory,reported_closure,0,Woolworths Sheffield,319,WCL:D1995:1995_left:41
+WCL:341/o,WCL:341,WCL:341,1995,retrospective_directory,reported_closure,0,Woolworths Dartford,341,WCL:D1995:1995_left:42
+WCL:354/o,WCL:354,WCL:354,1995,retrospective_directory,reported_closure,0,Woolworths Lambeth,354,WCL:D1995:1995_left:43
+WCL:356/o,WCL:356,WCL:356,1995,retrospective_directory,reported_closure,0,Woolworths Letchworth,356,WCL:D1995:1995_left:44
+WCL:359/o,WCL:359,WCL:359,1995,retrospective_directory,reported_closure,0,Woolworths Winchester,359,WCL:D1995:1995_left:45
+WCL:401/o,WCL:401,WCL:401,1995,retrospective_directory,reported_closure,0,Woolworths Beckenham,401,WCL:D1995:1995_left:46
+WCL:409/o,WCL:409,WCL:409,1995,retrospective_directory,reported_closure,0,Woolworths Chorley,409,WCL:D1995:1995_left:47
+WCL:410/o,WCL:410,WCL:410,1995,retrospective_directory,reported_closure,0,Woolworths Darwen,410,WCL:D1995:1995_left:48
+WCL:411/o,WCL:411,WCL:411,1995,retrospective_directory,reported_closure,0,Woolworths Colne,411,WCL:D1995:1995_left:49
+WCL:412/o,WCL:412,WCL:412,1995,retrospective_directory,reported_closure,0,Woolworths Motherwell,412,WCL:D1995:1995_left:50
+WCL:433/o,WCL:433,WCL:433,1995,retrospective_directory,reported_closure,0,Woolworths Clerkenwell,433,WCL:D1995:1995_left:51
+WCL:442/o,WCL:442,WCL:442,1995,retrospective_directory,reported_closure,0,Woolworths Clapham,442,WCL:D1995:1995_left:52
+WCL:447/o,WCL:447,WCL:447,1995,retrospective_directory,reported_closure,0,Woolworths Saltley,447,WCL:D1995:1995_left:53
+WCL:449/o,WCL:449,WCL:449,1995,retrospective_directory,reported_closure,0,Woolworths Cradley Heath,449,WCL:D1995:1995_left:54
+WCL:468/o,WCL:468,WCL:468,1995,retrospective_directory,reported_closure,0,Woolworths Nottingham,468,WCL:D1995:1995_left:55
+WCL:470/o,WCL:470,WCL:470,1995,retrospective_directory,reported_closure,0,Woolworths Aylesbury,470,WCL:D1995:1995_left:56
+WCL:482/o,WCL:482,WCL:482,1995,retrospective_directory,reported_closure,0,Woolworths Bacup,482,WCL:D1995:1995_left:57
+WCL:483/o,WCL:483,WCL:483,1995,retrospective_directory,reported_closure,0,Woolworths Tunstall,483,WCL:D1995:1995_left:58
+WCL:507/o,WCL:507,WCL:507,1995,retrospective_directory,reported_closure,0,Woolworths Thornton Heath,507,WCL:D1995:1995_left:59
+WCL:511/o,WCL:511,WCL:511,1995,retrospective_directory,reported_closure,0,Woolworths Canning Town,511,WCL:D1995:1995_left:60
+WCL:514/o,WCL:514,WCL:514,1995,retrospective_directory,reported_closure,0,Woolworths Ripley,514,WCL:D1995:1995_left:61
+WCL:527/o,WCL:527,WCL:527,1995,retrospective_directory,reported_closure,0,Woolworths Blaenau Ffestiniog,527,WCL:D1995:1995_left:62
+WCL:547/o,WCL:547,WCL:547,1995,retrospective_directory,reported_closure,0,Woolworths Forest Hill,547,WCL:D1995:1995_left:63
+WCL:587/o,WCL:587,WCL:587,1995,retrospective_directory,reported_closure,0,Woolworths Beeston,587,WCL:D1995:1995_left:64
+WCL:602/o,WCL:602,WCL:602,1995,retrospective_directory,reported_closure,0,Woolworths Norbury,602,WCL:D1995:1995_left:65
+WCL:649/o,WCL:649,WCL:649,1995,retrospective_directory,reported_closure,0,Woolworths Seaham,649,WCL:D1995:1995_left:66
+WCL:661/o,WCL:661,WCL:661,1995,retrospective_directory,reported_closure,0,Woolworths Atherstone,661,WCL:D1995:1995_left:67
+WCL:671/o,WCL:671,WCL:671,1995,retrospective_directory,reported_closure,0,Woolworths Beacontree,671,WCL:D1995:1995_left:68
+WCL:693/o,WCL:693,WCL:693,1995,retrospective_directory,reported_closure,0,Woolworths Whitton,693,WCL:D1995:1995_left:69
+WCL:699/o,WCL:699,WCL:699,1995,retrospective_directory,reported_closure,0,Woolworths Southgate,699,WCL:D1995:1995_left:70
+WCL:710/o,WCL:710,WCL:710,1995,retrospective_directory,reported_closure,0,Woolworths Hull,710,WCL:D1995:1995_left:71
+WCL:723/o,WCL:723,WCL:723,1995,retrospective_directory,reported_closure,0,Woolworths East Acton,723,WCL:D1995:1995_left:72
+WCL:727/o,WCL:727,WCL:727,1995,retrospective_directory,reported_closure,0,Woolworths Finchley,727,WCL:D1995:1995_left:73
+WCL:750/o,WCL:750,WCL:750,1995,retrospective_directory,reported_closure,0,Woolworths Hendon,750,WCL:D1995:1995_left:74
+WCL:787/o,WCL:787,WCL:787,1995,retrospective_directory,reported_closure,0,Woolworths Bletchley,787,WCL:D1995:1995_left:75
+WCL:788/o,WCL:788,WCL:788,1995,retrospective_directory,reported_closure,0,Woolworths Southmead,788,WCL:D1995:1995_left:76
+WCL:797/o,WCL:797,WCL:797,1995,retrospective_directory,reported_closure,0,Woolworths St Paul's Cray,797,WCL:D1995:1995_right:1
+WCL:824/o,WCL:824,WCL:824,1995,retrospective_directory,reported_closure,0,Woolworths Welwyn Garden City,824,WCL:D1995:1995_right:2
+WCL:896/o,WCL:896,WCL:896,1995,retrospective_directory,reported_closure,0,Woolworths Larne,896,WCL:D1995:1995_right:3
+WCL:899/o,WCL:899,WCL:899,1995,retrospective_directory,reported_closure,0,Woolworths Crayford,899,WCL:D1995:1995_right:4
+WCL:923/o,WCL:923,WCL:923,1995,retrospective_directory,reported_closure,0,Woolworths Keynsham,923,WCL:D1995:1995_right:5
+WCL:934/o,WCL:934,WCL:934,1995,retrospective_directory,reported_closure,0,Woolworths Didcot,934,WCL:D1995:1995_right:6
+WCL:949/o,WCL:949,WCL:949,1995,retrospective_directory,reported_closure,0,Woolworths Felling,949,WCL:D1995:1995_right:7
+WCL:976/o,WCL:976,WCL:976,1995,retrospective_directory,reported_closure,0,Woolworths Biddulph,976,WCL:D1995:1995_right:8
+WCL:988/o,WCL:988,WCL:988,1995,retrospective_directory,reported_closure,0,Woolworths Quinton,988,WCL:D1995:1995_right:9
+WCL:997/o,WCL:997,WCL:997,1995,retrospective_directory,reported_closure,0,Woolworths Southall,997,WCL:D1995:1995_right:10
+WCL:1001/o,WCL:1001,WCL:1001,1995,retrospective_directory,reported_closure,0,Woolworths South Elmsall,1001,WCL:D1995:1995_right:11
+WCL:1014/o,WCL:1014,WCL:1014,1995,retrospective_directory,reported_closure,0,Woolworths New Washington,1014,WCL:D1995:1995_right:12
+WCL:1020/o,WCL:1020,WCL:1020,1995,retrospective_directory,reported_closure,0,Woolworths Cambuslang,1020,WCL:D1995:1995_right:13
+WCL:1024/o,WCL:1024,WCL:1024,1995,retrospective_directory,reported_closure,0,Woolworths Ashby,1024,WCL:D1995:1995_right:14
+WCL:1061/o,WCL:1061,WCL:1061,1995,retrospective_directory,reported_closure,0,Woolworths Headingley,1061,WCL:D1995:1995_right:15
+WCL:1069/o,WCL:1069,WCL:1069,1995,retrospective_directory,reported_closure,0,Woolworths Drumchapel,1069,WCL:D1995:1995_right:16
+WCL:1073/o,WCL:1073,WCL:1073,1995,retrospective_directory,reported_closure,0,Woolworths Netherton,1073,WCL:D1995:1995_right:17
+WCL:1075/o,WCL:1075,WCL:1075,1995,retrospective_directory,reported_closure,0,Woolworths Park South,1075,WCL:D1995:1995_right:18
+WCL:1079/o,WCL:1079,WCL:1079,1995,retrospective_directory,reported_closure,0,Woolworths Armley,1079,WCL:D1995:1995_right:19
+WCL:1114/o,WCL:1114,WCL:1114,1995,retrospective_directory,reported_closure,0,Woolworths Houghton Regis,1114,WCL:D1995:1995_right:20
+WCL:1116/o,WCL:1116,WCL:1116,1995,retrospective_directory,reported_closure,0,Woolworths Huyton,1116,WCL:D1995:1995_right:21
+WCL:1123/o,WCL:1123,WCL:1123,1995,retrospective_directory,reported_closure,0,Woolworths Mountain Ash,1123,WCL:D1995:1995_right:22
+WCL:1136/o,WCL:1136,WCL:1136,1995,retrospective_directory,reported_closure,0,Woolworths Swanley,1136,WCL:D1995:1995_right:23
+WCL:1144/o,WCL:1144,WCL:1144,1995,retrospective_directory,reported_closure,0,Woolworths Gateshead,1144,WCL:D1995:1995_right:24
+WCL:1145/o,WCL:1145,WCL:1145,1995,retrospective_directory,reported_closure,0,Woolworths Manchester,1145,WCL:D1995:1995_right:25
+WCL:1146/o,WCL:1146,WCL:1146,1995,retrospective_directory,reported_closure,0,Woolworths Derby,1146,WCL:D1995:1995_right:26
+WCL:1148/o,WCL:1148,WCL:1148,1995,retrospective_directory,reported_closure,0,Woolworths Middlesborough,1148,WCL:D1995:1995_right:27
+WCL:1149/o,WCL:1149,WCL:1149,1995,retrospective_directory,reported_closure,0,Woolworths Ealing,1149,WCL:D1995:1995_right:28
+WCL:1151/o,WCL:1151,WCL:1151,1995,retrospective_directory,reported_closure,0,Woolworths Colchester,1151,WCL:D1995:1995_right:29
+WCL:1153/o,WCL:1153,WCL:1153,1995,retrospective_directory,reported_closure,0,Woolworths Dudley,1153,WCL:D1995:1995_right:30
+WCL:1154/o,WCL:1154,WCL:1154,1995,retrospective_directory,reported_closure,0,Woolworths Lincoln,1154,WCL:D1995:1995_right:31
+WCL:1155/o,WCL:1155,WCL:1155,1995,retrospective_directory,reported_closure,0,Woolworths Manchester,1155,WCL:D1995:1995_right:32
+WCL:1156/o,WCL:1156,WCL:1156,1995,retrospective_directory,reported_closure,0,Woolworths Woolwich,1156,WCL:D1995:1995_right:33
+WCL:1157/o,WCL:1157,WCL:1157,1995,retrospective_directory,reported_closure,0,Woolworths Putney,1157,WCL:D1995:1995_right:34
+WCL:1163/o,WCL:1163,WCL:1163,1995,retrospective_directory,reported_closure,0,Woolworths Winchester,1163,WCL:D1995:1995_right:35
+WCL:1165/o,WCL:1165,WCL:1165,1995,retrospective_directory,reported_closure,0,Woolworths Eastbourne,1165,WCL:D1995:1995_right:36
+WCL:1168/o,WCL:1168,WCL:1168,1995,retrospective_directory,reported_closure,0,Woolworths Kirkcaldy,1168,WCL:D1995:1995_right:37
+WCL:1169/o,WCL:1169,WCL:1169,1995,retrospective_directory,reported_closure,0,Woolworths Manchester,1169,WCL:D1995:1995_right:38
+WCL:1170/o,WCL:1170,WCL:1170,1995,retrospective_directory,reported_closure,0,Woolworths Merryhill,1170,WCL:D1995:1995_right:39
+WCL:1/o,WCL:1,WCL:1,1985,retrospective_directory,reported_closure,0,Woolworths Liverpool,1,WCL:D1995:1985_addendum:1
+WCL:6/o,WCL:6,WCL:6,1985,retrospective_directory,reported_closure,0,Woolworths Hull,6,WCL:D1995:1985_addendum:2
+WCL:19/o,WCL:19,WCL:19,1985,retrospective_directory,reported_closure,0,Woolworths Ilford,19,WCL:D1995:1985_addendum:3
+WCL:23/o,WCL:23,WCL:23,1985,retrospective_directory,reported_closure,0,Woolworths Richmond,23,WCL:D1995:1985_addendum:4
+WCL:31/o,WCL:31,WCL:31,1985,retrospective_directory,reported_closure,0,Woolworths Dublin,31,WCL:D1995:1985_addendum:5
+WCL:37/o,WCL:37,WCL:37,1985,retrospective_directory,reported_closure,0,Woolworths Bradford,37,WCL:D1995:1985_addendum:6
+WCL:57/o,WCL:57,WCL:57,1985,retrospective_directory,reported_closure,0,Woolworths Deptford,57,WCL:D1995:1985_addendum:7
+WCL:80/o,WCL:80,WCL:80,1985,retrospective_directory,reported_closure,0,Woolworths Bromley,80,WCL:D1995:1985_addendum:8
+WCL:174/o,WCL:174,WCL:174,1985,retrospective_directory,reported_closure,0,Woolworths Dundee,174,WCL:D1995:1985_addendum:9
+WCL:181/o,WCL:181,WCL:181,1985,retrospective_directory,reported_closure,0,Woolworths Oldham,181,WCL:D1995:1985_addendum:10
+WCL:189/o,WCL:189,WCL:189,1985,retrospective_directory,reported_closure,0,Woolworths Oxford,189,WCL:D1995:1985_addendum:11
+WCL:213/o,WCL:213,WCL:213,1985,retrospective_directory,reported_closure,0,Woolworths Edinburgh,213,WCL:D1995:1985_addendum:12
+WCL:283/o,WCL:283,WCL:283,1985,retrospective_directory,reported_closure,0,Woolworths Glasgow,283,WCL:D1995:1985_addendum:13
+WCL:285/o,WCL:285,WCL:285,1985,retrospective_directory,reported_closure,0,Woolworths Guildford,285,WCL:D1995:1985_addendum:14
+WCL:299/o,WCL:299,WCL:299,1985,retrospective_directory,reported_closure,0,Woolworths Handsworth,299,WCL:D1995:1985_addendum:15
+WCL:338/o,WCL:338,WCL:338,1985,retrospective_directory,reported_closure,0,Woolworths Small Heath,338,WCL:D1995:1985_addendum:16
+WCL:360/o,WCL:360,WCL:360,1985,retrospective_directory,reported_closure,0,Woolworths Barnsley,360,WCL:D1995:1985_addendum:17
+WCL:451/o,WCL:451,WCL:451,1985,retrospective_directory,reported_closure,0,Woolworths Brentwood,451,WCL:D1995:1985_addendum:18
+WCL:583/o,WCL:583,WCL:583,1985,retrospective_directory,reported_closure,0,Woolworths Feltham,583,WCL:D1995:1985_addendum:19
+WCL:877/o,WCL:877,WCL:877,1985,retrospective_directory,reported_closure,0,Woolworths Berkhamsted,877,WCL:D1995:1985_addendum:20
+WCL:888/o,WCL:888,WCL:888,1985,retrospective_directory,reported_closure,0,Woolworths Reigate,888,WCL:D1995:1985_addendum:21
+WCL:986/o,WCL:986,WCL:986,1985,retrospective_directory,reported_closure,0,Woolworths Cambridge,986,WCL:D1995:1985_addendum:22
+WCL:1005/o,WCL:1005,WCL:1005,1985,retrospective_directory,reported_closure,0,Woolworths Southampton,1005,WCL:D1995:1985_addendum:23
+WCL:1041/o,WCL:1041,WCL:1041,1985,retrospective_directory,reported_closure,0,Woolworths London,1041,WCL:D1995:1985_addendum:24
+WCL:2001/o,WCL:2001,WCL:2001,1995,retrospective_directory,reported_sale,0,Woolco Oadby,2001,WCL:D1995:woolco_sale:1
+WCL:2002/o,WCL:2002,WCL:2002,1995,retrospective_directory,reported_sale,0,Woolco Thornaby,2002,WCL:D1995:woolco_sale:2
+WCL:2003/o,WCL:2003,WCL:2003,1995,retrospective_directory,reported_sale,0,Woolco Bournemouth,2003,WCL:D1995:woolco_sale:3
+WCL:2004/o,WCL:2004,WCL:2004,1995,retrospective_directory,reported_sale,0,Woolco Killingworth,2004,WCL:D1995:woolco_sale:4
+WCL:2005/o,WCL:2005,WCL:2005,1995,retrospective_directory,reported_sale,0,Woolco Middleton,2005,WCL:D1995:woolco_sale:5
+WCL:2006/o,WCL:2006,WCL:2006,1995,retrospective_directory,reported_sale,0,Woolco Hatfield,2006,WCL:D1995:woolco_sale:6
+WCL:2007/o,WCL:2007,WCL:2007,1995,retrospective_directory,reported_sale,0,Woolco Washington,2007,WCL:D1995:woolco_sale:7
+WCL:2008/o,WCL:2008,WCL:2008,1995,retrospective_directory,reported_sale,0,Woolco Cumbernauld,2008,WCL:D1995:woolco_sale:8
+WCL:2010/o,WCL:2010,WCL:2010,1995,retrospective_directory,reported_sale,0,Woolco Cwmbran,2010,WCL:D1995:woolco_sale:9
+WCL:2013/o,WCL:2013,WCL:2013,1995,retrospective_directory,reported_sale,0,Woolco Livingston,2013,WCL:D1995:woolco_sale:10
+WCL:2014/o,WCL:2014,WCL:2014,1995,retrospective_directory,reported_sale,0,Woolco Newtownards,2014,WCL:D1995:woolco_sale:11

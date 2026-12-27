@@ -1,0 +1,151 @@
+location_id,source,country_code,region,locality,postcode,address,unit,latitude,longitude,geometry_basis,identity_basis,address_key
+WCL:4,WCL,GB,,Manchester,,Piccadilly,,,,,address_at_reported_event,
+WCL:5,WCL,GB,,Leeds,,140/142 Briggate,,,,,address_at_reported_event,a7f85ae8590c1a05cf1b3505
+WCL:9,WCL,GB,,Woolwich,,18/28 Hare Street,,,,,address_at_reported_event,199c8d6ad28d0f216cf2e0ea
+WCL:10,WCL,GB,,Bristol,,87/91 Broadmead,,,,,address_at_reported_event,9ce294dd2035af17d27edb92
+WCL:11,WCL,GB,,Harlesden,,37/41 High Street,,,,,address_at_reported_event,e30b04cde759149488e01cd5
+WCL:14,WCL,GB,,Swansea,,239/242 High Street,,,,,address_at_reported_event,685e1fd0574e217f0e8ce674
+WCL:20,WCL,GB,,Lewisham,,142/148 High Street,,,,,address_at_reported_event,3f433c60ff69e457b51073cc
+WCL:29,WCL,GB,,Derby,,115/117 The Spot,,,,,address_at_reported_event,f47cd8b98eced21d5c9e5713
+WCL:42,WCL,GB,,Cricklewood,,154/156 The Broadway,,,,,address_at_reported_event,6d2f8f158d1a3f948fceb87d
+WCL:58,WCL,GB,,Wandsworth,,35/37 The Arndale Centre,,,,,address_at_reported_event,e1229704e28cffe7c719cbd0
+WCL:60,WCL,GB,,Cheltenham,,123/125 High Street,,,,,address_at_reported_event,bd69ab0bf721088938f3fbe2
+WCL:68,WCL,GB,,Watford,,118/128 High Street,,,,,address_at_reported_event,e6efed886f68eef1d9836e2e
+WCL:69,WCL,GB,,Devonport,,9/11 Marlborough Street,,,,,address_at_reported_event,6a7397be8b9aa818d8489d10
+WCL:74,WCL,GB,,Ealing,,43/47 New Broadway,,,,,address_at_reported_event,e5fb018c3eb643fb3a73824d
+WCL:82,WCL,GB,,Walworth,,367/369 Walworth Road,,,,,address_at_reported_event,5505d228091fbe638d7783d7
+WCL:87,WCL,GB,,Acton,,106/112 High Street,,,,,address_at_reported_event,7471f868621dc2a2a2bb1ccf
+WCL:103,WCL,GB,,Birmingham,,105/107 The Bull Ring Centre,,,,,address_at_reported_event,30eed6162e18f61bd6d7cf01
+WCL:106,WCL,GB,,Hounslow,,263/277 High Street,,,,,address_at_reported_event,646aa4d18e3941ce307a5f11
+WCL:111,WCL,GB,,Reading,,61/64 Broad Street,,,,,address_at_reported_event,bd1eaf3edb84a6b7d9ce6549
+WCL:145,WCL,GB,,Kirkcaldy,,234/242 High Street,,,,,address_at_reported_event,fafb7173a587d30ca889a7f7
+WCL:156,WCL,GB,,Lincoln,,301/302 High Street,,,,,address_at_reported_event,84af41ccc270d5586ae0224a
+WCL:168,WCL,GB,,Paisley,,14/16 High Street,,,,,address_at_reported_event,4f4e4e8ef395ac0264229d09
+WCL:173,WCL,GB,,London,,8/13 High Holborn,,,,,address_at_reported_event,89da26f636d9b0d307cce9f9
+WCL:185,WCL,GB,,Newport,,147/148 Commercial Street,,,,,address_at_reported_event,b97d4bc73a70bb65a9f38935
+WCL:188,WCL,GB,,London,,105/109 Strand,,,,,address_at_reported_event,f990ba2a6b3c16fa42ca3070
+WCL:203,WCL,GB,,London,,504/506 Harrow Road,,,,,address_at_reported_event,23120684c2df9fb19a232f91
+WCL:204,WCL,GB,,Barnstaple,,69/70 High Street,,,,,address_at_reported_event,91043840fa7ba75a83d8e1e0
+WCL:207,WCL,GB,,Bath,,19 Stall Street,,,,,address_at_reported_event,a286d78c6758ffd7c97be950
+WCL:228,WCL,GB,,Aberdeen,,111/119 Union Street,,,,,address_at_reported_event,a50b41e6e169a0f8c08401b2
+WCL:235,WCL,GB,,Blackburn,,59/63 Church Street,,,,,address_at_reported_event,e8e97063a6420be035e14f4f
+WCL:246,WCL,GB,,Ilfracombe,,25 High Street,,,,,address_at_reported_event,cccc4d6dee6a199cfdf76537
+WCL:247,WCL,GB,,Woking,,51/57 Chertsey Road,,,,,address_at_reported_event,b681f2005848d0cab6fc9645
+WCL:257,WCL,GB,,Tottenham,,456/460 High Road,,,,,address_at_reported_event,989c7c5b985cc54020da18a6
+WCL:259,WCL,GB,,Westcliff-on-Sea,,108 Hamlet Court Rd,,,,,address_at_reported_event,cc38f3ed3671414d636363bd
+WCL:264,WCL,GB,,Ashton-under-Lyne,,55 Warrington Street,,,,,address_at_reported_event,36d9916f8335b39be7d37735
+WCL:266,WCL,GB,,Birmingham,,103/104 New Road,,,,,address_at_reported_event,c303bc18dee7869ae64e8893
+WCL:292,WCL,GB,,Brighton,,26/27/28a St James Street,,,,,address_at_reported_event,8b96ac911c00bf77774d32f1
+WCL:293,WCL,GB,,Upton Park,,374/378 Green Street,,,,,address_at_reported_event,5812bd8a18c96d4449e7b48c
+WCL:309,WCL,GB,,Blackpool,,7-11 Bond Street,,,,,address_at_reported_event,58c2a9cabd27ed43e0bfc4c2
+WCL:312,WCL,GB,,Shrewsbury,,11 Castle Street,,,,,address_at_reported_event,548dc9f219a1551133f6aed2
+WCL:319,WCL,GB,,Sheffield,,34/36 Haymarket,,,,,address_at_reported_event,94c65aadad9f84a0f54a2324
+WCL:341,WCL,GB,,Dartford,,47-49 High Street,,,,,address_at_reported_event,2a45716e8f53dc5b345029bf
+WCL:354,WCL,GB,,Lambeth,,112/113 Lower Marsh,,,,,address_at_reported_event,008ad36c260c6fc44da24469
+WCL:356,WCL,GB,,Letchworth,,32 Leys Avenue,,,,,address_at_reported_event,d3a62f9bf2a0543289cf0ed4
+WCL:359,WCL,GB,,Winchester,,118/121 High Street,,,,,address_at_reported_event,e84bfa1fade9fe90cdfaa979
+WCL:401,WCL,GB,,Beckenham,,190/192 High Street,,,,,address_at_reported_event,5577e800f460b0edbbc7a359
+WCL:409,WCL,GB,,Chorley,,52/54 Market Place,,,,,address_at_reported_event,527b27df40614fae6e28d927
+WCL:410,WCL,GB,,Darwen,,36/38 Market Street,,,,,address_at_reported_event,fe30462a67dd4b4dd21c71b2
+WCL:411,WCL,GB,,Colne,,42/44 Market Street,,,,,address_at_reported_event,bf1411a2a4e21177659809a3
+WCL:412,WCL,GB,,Motherwell,,22/24 Brandon Street,,,,,address_at_reported_event,33d2657bba56ce2b19893b0d
+WCL:433,WCL,GB,,Clerkenwell,,20/22 Exmouth Market,,,,,address_at_reported_event,26b2de5d5197aa19df03be1d
+WCL:442,WCL,GB,,Clapham,,158/160 Clapham High St,,,,,address_at_reported_event,de2b1f7cd47aa406b677c966
+WCL:447,WCL,GB,,Saltley,,189/193 Alum Rock Road,,,,,address_at_reported_event,a1a0013deab77880056c36b7
+WCL:449,WCL,GB,,Cradley Heath,,74/75 High Street,,,,,address_at_reported_event,53f9c802b5e4c2e7c3eee7dd
+WCL:468,WCL,GB,,Nottingham,,79/83 Radford Road,,,,,address_at_reported_event,8481405098fbe8f1db2cdad7
+WCL:470,WCL,GB,,Aylesbury,,35 Friars Square,,,,,address_at_reported_event,34ac86136de3fc3e0cee22be
+WCL:482,WCL,GB,,Bacup,,10 St. James Square,,,,,address_at_reported_event,558803dd02492203ea0f5389
+WCL:483,WCL,GB,,Tunstall,,125/127 High Street,,,,,address_at_reported_event,5be92f1c25b00823f8767ae0
+WCL:507,WCL,GB,,Thornton Heath,,1/2 Cotford Parade,,,,,address_at_reported_event,2a42b587823df00685c95a5d
+WCL:511,WCL,GB,,Canning Town,,146/148 Barking Road,,,,,address_at_reported_event,3c621a1932e24eebb7933b5e
+WCL:514,WCL,GB,,Ripley,,22/25 Church Street,,,,,address_at_reported_event,b0b3d9f7bac18ae43932ad88
+WCL:527,WCL,GB,,Blaenau Ffestiniog,,30 High Street,,,,,address_at_reported_event,a032c11ca91acc9b38f44d09
+WCL:547,WCL,GB,,Forest Hill,,26/28 London Road,,,,,address_at_reported_event,45400ef0fe958d960d4261e4
+WCL:587,WCL,GB,,Beeston,,36 High Road,,,,,address_at_reported_event,62f24ff684a6db3194296e4f
+WCL:602,WCL,GB,,Norbury,,1491/1493 London Road,,,,,address_at_reported_event,fb334a98d2291b0079710081
+WCL:649,WCL,GB,,Seaham,,46/47 Church Street,,,,,address_at_reported_event,b7ea32ec518b9685eecaa13c
+WCL:661,WCL,GB,,Atherstone,,44/46 Long Street,,,,,address_at_reported_event,e8efe8c9750467a24659a936
+WCL:671,WCL,GB,,Beacontree,,748/752 Green Lane,,,,,address_at_reported_event,b2c4a6b1a2aaec78ccc66f3e
+WCL:693,WCL,GB,,Whitton,,86 High Street,,,,,address_at_reported_event,c5970e12883057491afc0965
+WCL:699,WCL,GB,,Southgate,,70/72 Chase Side,,,,,address_at_reported_event,efcd66f924a410c9ff314c87
+WCL:710,WCL,GB,,Hull,,272/284 Holderness Road,,,,,address_at_reported_event,59588b19b8b12448fd022404
+WCL:723,WCL,GB,,East Acton,,90-92 Old Oak Common Lane,,,,,address_at_reported_event,b509086156f8c6f4418ebef3
+WCL:727,WCL,GB,,Finchley,,105 Ballard's Lane,,,,,address_at_reported_event,273fd56e7422a0297fa8070a
+WCL:750,WCL,GB,,Hendon,,10 Varley Parade,,,,,address_at_reported_event,ec326504b9b95939f4d3269b
+WCL:787,WCL,GB,,Bletchley,,180 Queensway,,,,,address_at_reported_event,7946bad56f63a13605df4ab0
+WCL:788,WCL,GB,,Southmead,,11/13 Arnside Road,,,,,address_at_reported_event,9324cd45c1917f8b4e8374ff
+WCL:797,WCL,GB,,St Paul's Cray,,60 Cotmandene Cres,,,,,address_at_reported_event,3936f640b83ac57554f20dc6
+WCL:824,WCL,GB,,Welwyn Garden City,,61 Howards Gate,,,,,address_at_reported_event,bc49c678890d0232ab6478f5
+WCL:896,WCL,GB,,Larne,,34/36 Main Street,,,,,address_at_reported_event,a85b31fbe1023ac4455a0d7f
+WCL:899,WCL,GB,,Crayford,,144 Crayford Road,,,,,address_at_reported_event,9adc2843329b5c54ca095a28
+WCL:923,WCL,GB,,Keynsham,,13/15 High Street,,,,,address_at_reported_event,6f501eaa57e75ebbfa1dd932
+WCL:934,WCL,GB,,Didcot,,174/176 Broadway,,,,,address_at_reported_event,c0d0ddbf4bfdca7d5a1f7df1
+WCL:949,WCL,GB,,Felling,,98/104 High Street,,,,,address_at_reported_event,3a2cb0b6b9630a80116ce24f
+WCL:976,WCL,GB,,Biddulph,,77/79 High Street,,,,,address_at_reported_event,254a58003abec47266194fbe
+WCL:988,WCL,GB,,Quinton,,554 Hagley Road West,,,,,address_at_reported_event,a4192418062054e20242b36e
+WCL:997,WCL,GB,,Southall,,65/73 King Street,,,,,address_at_reported_event,4a27d9dbea1bb43423c6bfe8
+WCL:1001,WCL,GB,,South Elmsall,,41 Barnsley Road,,,,,address_at_reported_event,451fce884fbbb4eaa566d0c2
+WCL:1014,WCL,GB,,New Washington,,9 Arndale House,,,,,address_at_reported_event,7756bfb0f3c568f065f67ec0
+WCL:1020,WCL,GB,,Cambuslang,,150 Main Street,,,,,address_at_reported_event,ea5cf9c6210eb09027b9185a
+WCL:1024,WCL,GB,,Ashby,,16 Broadway,,,,,address_at_reported_event,bd8c02518b3613142e8aa841
+WCL:1061,WCL,GB,,Headingley,,20/21 Arndale Centre,,,,,address_at_reported_event,ffd3104daf0468d01974421b
+WCL:1069,WCL,GB,,Drumchapel,,61 Kinfauns Drive,,,,,address_at_reported_event,98a63ef5b79759beb3772d1b
+WCL:1073,WCL,GB,,Netherton,,6/7 The Marian Square,,,,,address_at_reported_event,ed0573f0df7998e25f8b8ea1
+WCL:1075,WCL,GB,,Park South,,42 Cavendish Square,,,,,address_at_reported_event,4d92068bc41fb85f0ea61299
+WCL:1079,WCL,GB,,Armley,,27 Town Street,,,,,address_at_reported_event,1748c725dc4df7ebcf447117
+WCL:1114,WCL,GB,,Houghton Regis,,22 Bedford Square,,,,,address_at_reported_event,2937c40e0cf11c2d4d81f9f1
+WCL:1116,WCL,GB,,Huyton,,48/50 Derby Road,,,,,address_at_reported_event,1c624c0bbec407d00c8a4cf6
+WCL:1123,WCL,GB,,Mountain Ash,,266 Oxford Street,,,,,address_at_reported_event,9d37e1f9b6714693a1b09270
+WCL:1136,WCL,GB,,Swanley,,10 Swanley Centre,,,,,address_at_reported_event,ab28f5a08026f6b9519256a6
+WCL:1144,WCL,GB,,Gateshead,,"31/33 Cameron Walk, Metro Centre",,,,,address_at_reported_event,d741c9a9045805862e49a6b0
+WCL:1145,WCL,GB,,Manchester,,Unit 50 Barbarolli Mall,,,,,address_at_reported_event,a034a288cb6b95ebd737ba81
+WCL:1146,WCL,GB,,Derby,,"1 Crown Walk, Eagle Centre",,,,,address_at_reported_event,1d308f551e933c0764f31ac4
+WCL:1148,WCL,GB,,Middlesborough,,11/12 Hill Street Centre,,,,,address_at_reported_event,dcfd46b6b34576a7989e82d2
+WCL:1149,WCL,GB,,Ealing,,43/57 New Broadway,,,,,address_at_reported_event,89c25068b8f2a8730f3cec08
+WCL:1151,WCL,GB,,Colchester,,9 Culver Centre,,,,,address_at_reported_event,e0586681fb85c84e32f32322
+WCL:1153,WCL,GB,,Dudley,,43/43a Merryhill Centre,,,,,address_at_reported_event,d054186721e064efbe889127
+WCL:1154,WCL,GB,,Lincoln,,Co-op Sincil Street,,,,,address_at_reported_event,
+WCL:1155,WCL,GB,,Manchester,,Unit 57 Barbarolli Mall,,,,,address_at_reported_event,1746604acf814a0f03d65f46
+WCL:1156,WCL,GB,,Woolwich,,52 Powis Street,,,,,address_at_reported_event,f77d9adb0b3e247195cd25cb
+WCL:1157,WCL,GB,,Putney,,Unit 27 Putney Exchange,,,,,address_at_reported_event,aa905a47a97f09246d794d6d
+WCL:1163,WCL,GB,,Winchester,,121 High Street,,,,,address_at_reported_event,c9796626d7053ec7447d1e3d
+WCL:1165,WCL,GB,,Eastbourne,,"Unit 25, 50 Arndale Centre",,,,,address_at_reported_event,f3f81e7ea0e93e6c8acac65e
+WCL:1168,WCL,GB,,Kirkcaldy,,148/150 High Street,,,,,address_at_reported_event,13900ee87e6a61622ed6de46
+WCL:1169,WCL,GB,,Manchester,,Unit 37 Barbarolli Mall,,,,,address_at_reported_event,d34754e1013a488165bb41ac
+WCL:1170,WCL,GB,,Merryhill,,Unit 51a Merryhill Centre,,,,,address_at_reported_event,47d41f72bec3937bf7d2bc58
+WCL:1,WCL,GB,,Liverpool,,22/36 Church Street,,,,,address_at_reported_event,f7f54d0c25b9efdfd33370a2
+WCL:6,WCL,GB,,Hull,,4/5 Whitefriargate,,,,,address_at_reported_event,0911fcf171feb72273d83b99
+WCL:19,WCL,GB,,Ilford,,118/122 High Road,,,,,address_at_reported_event,c44ea6e79a1259871f14280a
+WCL:23,WCL,GB,,Richmond,,1/3 Lower George Street,,,,,address_at_reported_event,55599b18a7f83455ef07f81e
+WCL:31,WCL,IE,,Dublin,,65/68 Grafton Street,,,,,address_at_reported_event,a6ccda367e0308ceb4074643
+WCL:37,WCL,GB,,Bradford,,12/14 Darley Street,,,,,address_at_reported_event,27bbe4f64ef23faf718b26dc
+WCL:57,WCL,GB,,Deptford,,110/112 High Street,,,,,address_at_reported_event,2ec24a94bc287b07c9231852
+WCL:80,WCL,GB,,Bromley,,140/142 High Street,,,,,address_at_reported_event,74170848559a2016860edaab
+WCL:174,WCL,GB,,Dundee,,48/60 Murraygate,,,,,address_at_reported_event,0e54668ba737d1d67984df5d
+WCL:181,WCL,GB,,Oldham,,12/20 High Street,,,,,address_at_reported_event,108450ab5bcd8f1e11624f7e
+WCL:189,WCL,GB,,Oxford,,52/53 Cornmarket Street,,,,,address_at_reported_event,a91905ea0c14ec3936511d36
+WCL:213,WCL,GB,,Edinburgh,,10/14 Princes Street,,,,,address_at_reported_event,ddf040749cb6ec7f7df4ab9e
+WCL:283,WCL,GB,,Glasgow,,164/168 Sauchiehall Street,,,,,address_at_reported_event,a1b3ff9e169bf680ccb3c097
+WCL:285,WCL,GB,,Guildford,,56/57 High Street,,,,,address_at_reported_event,1a3814b2aff1c953f406a526
+WCL:299,WCL,GB,,Handsworth,,210/214 Soho Road,,,,,address_at_reported_event,e95ad2c407cf58d80caa52e0
+WCL:338,WCL,GB,,Small Heath,,350/354 Coventry Road,,,,,address_at_reported_event,547d33595af822b9b194e9ae
+WCL:360,WCL,GB,,Barnsley,,9 Eldon Street,,,,,address_at_reported_event,2070b6c7c7cc76f533f26e5d
+WCL:451,WCL,GB,,Brentwood,,43/45 High Street,,,,,address_at_reported_event,e3541d41284af81466803bd3
+WCL:583,WCL,GB,,Feltham,,86 High Street,,,,,address_at_reported_event,825e6876979064424a70379e
+WCL:877,WCL,GB,,Berkhamsted,,168 High Street,,,,,address_at_reported_event,91deb11936b3b83eca5af777
+WCL:888,WCL,GB,,Reigate,,27/29 High Street,,,,,address_at_reported_event,9e3395e9064792151820c3bf
+WCL:986,WCL,GB,,Cambridge,,10 Fitzroy Street,,,,,address_at_reported_event,7a85b967348f5b19ec5bde77
+WCL:1005,WCL,GB,,Southampton,,401/403 Bitterne Road,,,,,address_at_reported_event,e7db7f1cf17901b27fe10cc3
+WCL:1041,WCL,GB,,London,,113/114 Marylebone High Street,,,,,address_at_reported_event,d4aefa36a01306790d92ac22
+WCL:2001,WCL,GB,,Oadby,,Leicester Road,,,,,address_at_reported_event,
+WCL:2002,WCL,GB,,Thornaby,,New Town Centre,,,,,address_at_reported_event,
+WCL:2003,WCL,GB,,Bournemouth,,"The Hampshire Centre, Castle Lane",,,,,address_at_reported_event,
+WCL:2004,WCL,GB,,Killingworth,,Citadel East,,,,,address_at_reported_event,
+WCL:2005,WCL,GB,,Middleton,,The Arndale Centre,,,,,address_at_reported_event,
+WCL:2006,WCL,GB,,Hatfield,,"98 Town Centre, The Commons",,,,,address_at_reported_event,7caaef039fd14e2ef75b9b54
+WCL:2007,WCL,GB,,Washington,,The Washington Centre,,,,,address_at_reported_event,
+WCL:2008,WCL,GB,,Cumbernauld,,Town Centre,,,,,address_at_reported_event,
+WCL:2010,WCL,GB,,Cwmbran,,Tudor Road,,,,,address_at_reported_event,
+WCL:2013,WCL,GB,,Livingston,,"Almondvale North, Town Centre",,,,,address_at_reported_event,
+WCL:2014,WCL,GB,,Newtownards,,"Shopping Centre, Circular Road",,,,,address_at_reported_event,

@@ -1,0 +1,151 @@
+establishment_id,location_id,source,source_id,operator_id,name,brand,brand_id,category_code,category_raw,first_observed,last_observed,identity_basis
+WCL:4,WCL:4,WCL,4,,Woolworths Manchester,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:5,WCL:5,WCL,5,,Woolworths Leeds,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:9,WCL:9,WCL,9,,Woolworths Woolwich,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:10,WCL:10,WCL,10,,Woolworths Bristol,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:11,WCL:11,WCL,11,,Woolworths Harlesden,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:14,WCL:14,WCL,14,,Woolworths Swansea,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:20,WCL:20,WCL,20,,Woolworths Lewisham,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:29,WCL:29,WCL,29,,Woolworths Derby,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:42,WCL:42,WCL,42,,Woolworths Cricklewood,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:58,WCL:58,WCL,58,,Woolworths Wandsworth,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:60,WCL:60,WCL,60,,Woolworths Cheltenham,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:68,WCL:68,WCL,68,,Woolworths Watford,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:69,WCL:69,WCL,69,,Woolworths Devonport,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:74,WCL:74,WCL,74,,Woolworths Ealing,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:82,WCL:82,WCL,82,,Woolworths Walworth,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:87,WCL:87,WCL,87,,Woolworths Acton,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:103,WCL:103,WCL,103,,Woolworths Birmingham,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:106,WCL:106,WCL,106,,Woolworths Hounslow,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:111,WCL:111,WCL,111,,Woolworths Reading,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:145,WCL:145,WCL,145,,Woolworths Kirkcaldy,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:156,WCL:156,WCL,156,,Woolworths Lincoln,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:168,WCL:168,WCL,168,,Woolworths Paisley,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:173,WCL:173,WCL,173,,Woolworths London,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:185,WCL:185,WCL,185,,Woolworths Newport,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:188,WCL:188,WCL,188,,Woolworths London,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:203,WCL:203,WCL,203,,Woolworths London,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:204,WCL:204,WCL,204,,Woolworths Barnstaple,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:207,WCL:207,WCL,207,,Woolworths Bath,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:228,WCL:228,WCL,228,,Woolworths Aberdeen,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:235,WCL:235,WCL,235,,Woolworths Blackburn,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:246,WCL:246,WCL,246,,Woolworths Ilfracombe,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:247,WCL:247,WCL,247,,Woolworths Woking,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:257,WCL:257,WCL,257,,Woolworths Tottenham,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:259,WCL:259,WCL,259,,Woolworths Westcliff-on-Sea,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:264,WCL:264,WCL,264,,Woolworths Ashton-under-Lyne,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:266,WCL:266,WCL,266,,Woolworths Birmingham,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:292,WCL:292,WCL,292,,Woolworths Brighton,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:293,WCL:293,WCL,293,,Woolworths Upton Park,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:309,WCL:309,WCL,309,,Woolworths Blackpool,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:312,WCL:312,WCL,312,,Woolworths Shrewsbury,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:319,WCL:319,WCL,319,,Woolworths Sheffield,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:341,WCL:341,WCL,341,,Woolworths Dartford,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:354,WCL:354,WCL,354,,Woolworths Lambeth,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:356,WCL:356,WCL,356,,Woolworths Letchworth,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:359,WCL:359,WCL,359,,Woolworths Winchester,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:401,WCL:401,WCL,401,,Woolworths Beckenham,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:409,WCL:409,WCL,409,,Woolworths Chorley,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:410,WCL:410,WCL,410,,Woolworths Darwen,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:411,WCL:411,WCL,411,,Woolworths Colne,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:412,WCL:412,WCL,412,,Woolworths Motherwell,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:433,WCL:433,WCL,433,,Woolworths Clerkenwell,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:442,WCL:442,WCL,442,,Woolworths Clapham,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:447,WCL:447,WCL,447,,Woolworths Saltley,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:449,WCL:449,WCL,449,,Woolworths Cradley Heath,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:468,WCL:468,WCL,468,,Woolworths Nottingham,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:470,WCL:470,WCL,470,,Woolworths Aylesbury,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:482,WCL:482,WCL,482,,Woolworths Bacup,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:483,WCL:483,WCL,483,,Woolworths Tunstall,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:507,WCL:507,WCL,507,,Woolworths Thornton Heath,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:511,WCL:511,WCL,511,,Woolworths Canning Town,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:514,WCL:514,WCL,514,,Woolworths Ripley,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:527,WCL:527,WCL,527,,Woolworths Blaenau Ffestiniog,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:547,WCL:547,WCL,547,,Woolworths Forest Hill,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:587,WCL:587,WCL,587,,Woolworths Beeston,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:602,WCL:602,WCL,602,,Woolworths Norbury,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:649,WCL:649,WCL,649,,Woolworths Seaham,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:661,WCL:661,WCL,661,,Woolworths Atherstone,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:671,WCL:671,WCL,671,,Woolworths Beacontree,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:693,WCL:693,WCL,693,,Woolworths Whitton,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:699,WCL:699,WCL,699,,Woolworths Southgate,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:710,WCL:710,WCL,710,,Woolworths Hull,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:723,WCL:723,WCL,723,,Woolworths East Acton,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:727,WCL:727,WCL,727,,Woolworths Finchley,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:750,WCL:750,WCL,750,,Woolworths Hendon,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:787,WCL:787,WCL,787,,Woolworths Bletchley,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:788,WCL:788,WCL,788,,Woolworths Southmead,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:797,WCL:797,WCL,797,,Woolworths St Paul's Cray,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:824,WCL:824,WCL,824,,Woolworths Welwyn Garden City,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:896,WCL:896,WCL,896,,Woolworths Larne,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:899,WCL:899,WCL,899,,Woolworths Crayford,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:923,WCL:923,WCL,923,,Woolworths Keynsham,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:934,WCL:934,WCL,934,,Woolworths Didcot,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:949,WCL:949,WCL,949,,Woolworths Felling,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:976,WCL:976,WCL,976,,Woolworths Biddulph,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:988,WCL:988,WCL,988,,Woolworths Quinton,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:997,WCL:997,WCL,997,,Woolworths Southall,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1001,WCL:1001,WCL,1001,,Woolworths South Elmsall,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1014,WCL:1014,WCL,1014,,Woolworths New Washington,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1020,WCL:1020,WCL,1020,,Woolworths Cambuslang,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1024,WCL:1024,WCL,1024,,Woolworths Ashby,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1061,WCL:1061,WCL,1061,,Woolworths Headingley,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1069,WCL:1069,WCL,1069,,Woolworths Drumchapel,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1073,WCL:1073,WCL,1073,,Woolworths Netherton,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1075,WCL:1075,WCL,1075,,Woolworths Park South,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1079,WCL:1079,WCL,1079,,Woolworths Armley,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1114,WCL:1114,WCL,1114,,Woolworths Houghton Regis,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1116,WCL:1116,WCL,1116,,Woolworths Huyton,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1123,WCL:1123,WCL,1123,,Woolworths Mountain Ash,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1136,WCL:1136,WCL,1136,,Woolworths Swanley,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1144,WCL:1144,WCL,1144,,Woolworths Gateshead,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1145,WCL:1145,WCL,1145,,Woolworths Manchester,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1146,WCL:1146,WCL,1146,,Woolworths Derby,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1148,WCL:1148,WCL,1148,,Woolworths Middlesborough,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1149,WCL:1149,WCL,1149,,Woolworths Ealing,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1151,WCL:1151,WCL,1151,,Woolworths Colchester,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1153,WCL:1153,WCL,1153,,Woolworths Dudley,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1154,WCL:1154,WCL,1154,,Woolworths Lincoln,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1155,WCL:1155,WCL,1155,,Woolworths Manchester,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1156,WCL:1156,WCL,1156,,Woolworths Woolwich,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1157,WCL:1157,WCL,1157,,Woolworths Putney,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1163,WCL:1163,WCL,1163,,Woolworths Winchester,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1165,WCL:1165,WCL,1165,,Woolworths Eastbourne,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1168,WCL:1168,WCL,1168,,Woolworths Kirkcaldy,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1169,WCL:1169,WCL,1169,,Woolworths Manchester,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1170,WCL:1170,WCL,1170,,Woolworths Merryhill,Woolworths,,0,variety_store,1995,1995,outlet_in_historical_directory_section
+WCL:1,WCL:1,WCL,1,,Woolworths Liverpool,Woolworths,,0,variety_store,1985,1985,outlet_in_historical_directory_section
+WCL:6,WCL:6,WCL,6,,Woolworths Hull,Woolworths,,0,variety_store,1985,1985,outlet_in_historical_directory_section
+WCL:19,WCL:19,WCL,19,,Woolworths Ilford,Woolworths,,0,variety_store,1985,1985,outlet_in_historical_directory_section
+WCL:23,WCL:23,WCL,23,,Woolworths Richmond,Woolworths,,0,variety_store,1985,1985,outlet_in_historical_directory_section
+WCL:31,WCL:31,WCL,31,,Woolworths Dublin,Woolworths,,0,variety_store,1985,1985,outlet_in_historical_directory_section
+WCL:37,WCL:37,WCL,37,,Woolworths Bradford,Woolworths,,0,variety_store,1985,1985,outlet_in_historical_directory_section
+WCL:57,WCL:57,WCL,57,,Woolworths Deptford,Woolworths,,0,variety_store,1985,1985,outlet_in_historical_directory_section
+WCL:80,WCL:80,WCL,80,,Woolworths Bromley,Woolworths,,0,variety_store,1985,1985,outlet_in_historical_directory_section
+WCL:174,WCL:174,WCL,174,,Woolworths Dundee,Woolworths,,0,variety_store,1985,1985,outlet_in_historical_directory_section
+WCL:181,WCL:181,WCL,181,,Woolworths Oldham,Woolworths,,0,variety_store,1985,1985,outlet_in_historical_directory_section
+WCL:189,WCL:189,WCL,189,,Woolworths Oxford,Woolworths,,0,variety_store,1985,1985,outlet_in_historical_directory_section
+WCL:213,WCL:213,WCL,213,,Woolworths Edinburgh,Woolworths,,0,variety_store,1985,1985,outlet_in_historical_directory_section
+WCL:283,WCL:283,WCL,283,,Woolworths Glasgow,Woolworths,,0,variety_store,1985,1985,outlet_in_historical_directory_section
+WCL:285,WCL:285,WCL,285,,Woolworths Guildford,Woolworths,,0,variety_store,1985,1985,outlet_in_historical_directory_section
+WCL:299,WCL:299,WCL,299,,Woolworths Handsworth,Woolworths,,0,variety_store,1985,1985,outlet_in_historical_directory_section
+WCL:338,WCL:338,WCL,338,,Woolworths Small Heath,Woolworths,,0,variety_store,1985,1985,outlet_in_historical_directory_section
+WCL:360,WCL:360,WCL,360,,Woolworths Barnsley,Woolworths,,0,variety_store,1985,1985,outlet_in_historical_directory_section
+WCL:451,WCL:451,WCL,451,,Woolworths Brentwood,Woolworths,,0,variety_store,1985,1985,outlet_in_historical_directory_section
+WCL:583,WCL:583,WCL,583,,Woolworths Feltham,Woolworths,,0,variety_store,1985,1985,outlet_in_historical_directory_section
+WCL:877,WCL:877,WCL,877,,Woolworths Berkhamsted,Woolworths,,0,variety_store,1985,1985,outlet_in_historical_directory_section
+WCL:888,WCL:888,WCL,888,,Woolworths Reigate,Woolworths,,0,variety_store,1985,1985,outlet_in_historical_directory_section
+WCL:986,WCL:986,WCL,986,,Woolworths Cambridge,Woolworths,,0,variety_store,1985,1985,outlet_in_historical_directory_section
+WCL:1005,WCL:1005,WCL,1005,,Woolworths Southampton,Woolworths,,0,variety_store,1985,1985,outlet_in_historical_directory_section
+WCL:1041,WCL:1041,WCL,1041,,Woolworths London,Woolworths,,0,variety_store,1985,1985,outlet_in_historical_directory_section
+WCL:2001,WCL:2001,WCL,2001,,Woolco Oadby,Woolco,,0,hypermarket,1995,1995,outlet_in_historical_directory_section
+WCL:2002,WCL:2002,WCL,2002,,Woolco Thornaby,Woolco,,0,hypermarket,1995,1995,outlet_in_historical_directory_section
+WCL:2003,WCL:2003,WCL,2003,,Woolco Bournemouth,Woolco,,0,hypermarket,1995,1995,outlet_in_historical_directory_section
+WCL:2004,WCL:2004,WCL,2004,,Woolco Killingworth,Woolco,,0,hypermarket,1995,1995,outlet_in_historical_directory_section
+WCL:2005,WCL:2005,WCL,2005,,Woolco Middleton,Woolco,,0,hypermarket,1995,1995,outlet_in_historical_directory_section
+WCL:2006,WCL:2006,WCL,2006,,Woolco Hatfield,Woolco,,0,hypermarket,1995,1995,outlet_in_historical_directory_section
+WCL:2007,WCL:2007,WCL,2007,,Woolco Washington,Woolco,,0,hypermarket,1995,1995,outlet_in_historical_directory_section
+WCL:2008,WCL:2008,WCL,2008,,Woolco Cumbernauld,Woolco,,0,hypermarket,1995,1995,outlet_in_historical_directory_section
+WCL:2010,WCL:2010,WCL,2010,,Woolco Cwmbran,Woolco,,0,hypermarket,1995,1995,outlet_in_historical_directory_section
+WCL:2013,WCL:2013,WCL,2013,,Woolco Livingston,Woolco,,0,hypermarket,1995,1995,outlet_in_historical_directory_section
+WCL:2014,WCL:2014,WCL,2014,,Woolco Newtownards,Woolco,,0,hypermarket,1995,1995,outlet_in_historical_directory_section
