@@ -1,0 +1,41 @@
+period_start,period_end,closure_reason,reported_number,measure_basis
+2000,2002,Demolished,171,GLA_aggregate_only
+2003,2007,Demolished,243,GLA_aggregate_only
+2008,2012,Demolished,187,GLA_aggregate_only
+2013,2017,Demolished,89,GLA_aggregate_only
+2018,2018,Demolished,0,GLA_aggregate_only
+2000,2002,New use: Restaurant / café (class A3),53,GLA_aggregate_only
+2003,2007,New use: Restaurant / café (class A3),117,GLA_aggregate_only
+2008,2012,New use: Restaurant / café (class A3),178,GLA_aggregate_only
+2013,2017,New use: Restaurant / café (class A3),120,GLA_aggregate_only
+2018,2018,New use: Restaurant / café (class A3),0,GLA_aggregate_only
+2000,2002,Unknown,13,GLA_aggregate_only
+2003,2007,Unknown,27,GLA_aggregate_only
+2008,2012,Unknown,82,GLA_aggregate_only
+2013,2017,Unknown,300,GLA_aggregate_only
+2018,2018,Unknown,30,GLA_aggregate_only
+2000,2002,"New use: Other (inc. housing, class C3)",98,GLA_aggregate_only
+2003,2007,"New use: Other (inc. housing, class C3)",95,GLA_aggregate_only
+2008,2012,"New use: Other (inc. housing, class C3)",106,GLA_aggregate_only
+2013,2017,"New use: Other (inc. housing, class C3)",18,GLA_aggregate_only
+2018,2018,"New use: Other (inc. housing, class C3)",0,GLA_aggregate_only
+2000,2002,New use: Shop (A1),19,GLA_aggregate_only
+2003,2007,New use: Shop (A1),64,GLA_aggregate_only
+2008,2012,New use: Shop (A1),118,GLA_aggregate_only
+2013,2017,New use: Shop (A1),40,GLA_aggregate_only
+2018,2018,New use: Shop (A1),0,GLA_aggregate_only
+2000,2002,New use: Unknown,17,GLA_aggregate_only
+2003,2007,New use: Unknown,46,GLA_aggregate_only
+2008,2012,New use: Unknown,89,GLA_aggregate_only
+2013,2017,New use: Unknown,66,GLA_aggregate_only
+2018,2018,New use: Unknown,3,GLA_aggregate_only
+2000,2002,New use: Financial / professional services (class A2),8,GLA_aggregate_only
+2003,2007,New use: Financial / professional services (class A2),31,GLA_aggregate_only
+2008,2012,New use: Financial / professional services (class A2),36,GLA_aggregate_only
+2013,2017,New use: Financial / professional services (class A2),13,GLA_aggregate_only
+2018,2018,New use: Financial / professional services (class A2),0,GLA_aggregate_only
+2000,2002,Temporary closure,0,GLA_aggregate_only
+2003,2007,Temporary closure,0,GLA_aggregate_only
+2008,2012,Temporary closure,1,GLA_aggregate_only
+2013,2017,Temporary closure,24,GLA_aggregate_only
+2018,2018,Temporary closure,8,GLA_aggregate_only
