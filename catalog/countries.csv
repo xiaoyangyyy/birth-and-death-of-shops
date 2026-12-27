@@ -1,220 +1,228 @@
 ﻿collection,country_code,country_name,locations
-alltheplaces,,,845
-alltheplaces,AD,Andorra,73
-alltheplaces,AE,United Arab Emirates,3808
-alltheplaces,AF,Afghanistan,4
-alltheplaces,AG,Antigua & Barbuda,7
-alltheplaces,AI,Anguilla,3
-alltheplaces,AL,Albania,291
-alltheplaces,AM,Armenia,98
-alltheplaces,AO,Angola,165
-alltheplaces,AQ,Antarctica,17
-alltheplaces,AR,Argentina,8143
-alltheplaces,AT,Austria,13731
-alltheplaces,AU,Australia,36109
-alltheplaces,AW,Aruba,45
-alltheplaces,AX,Åland Islands,4
-alltheplaces,AZ,Azerbaijan,157
-alltheplaces,BA,Bosnia,432
-alltheplaces,BB,Barbados,20
-alltheplaces,BD,Bangladesh,48
-alltheplaces,BE,Belgium,12084
-alltheplaces,BF,Burkina Faso,15
-alltheplaces,BG,Bulgaria,4739
-alltheplaces,BH,Bahrain,244
+alltheplaces,,,1108
+alltheplaces,AD,Andorra,91
+alltheplaces,AE,United Arab Emirates,5051
+alltheplaces,AF,Afghanistan,7
+alltheplaces,AG,Antigua & Barbuda,11
+alltheplaces,AI,Anguilla,4
+alltheplaces,AL,Albania,400
+alltheplaces,AM,Armenia,141
+alltheplaces,AO,Angola,209
+alltheplaces,AQ,Antarctica,19
+alltheplaces,AR,Argentina,10793
+alltheplaces,AT,Austria,18200
+alltheplaces,AU,Australia,48330
+alltheplaces,AW,Aruba,58
+alltheplaces,AX,Åland Islands,5
+alltheplaces,AZ,Azerbaijan,207
+alltheplaces,BA,Bosnia,607
+alltheplaces,BB,Barbados,30
+alltheplaces,BD,Bangladesh,66
+alltheplaces,BE,Belgium,16147
+alltheplaces,BF,Burkina Faso,22
+alltheplaces,BG,Bulgaria,6256
+alltheplaces,BH,Bahrain,345
 alltheplaces,BJ,Benin,5
-alltheplaces,BL,St. Barthélemy,31
-alltheplaces,BM,Bermuda,14
-alltheplaces,BN,Brunei,34
-alltheplaces,BO,Bolivia,146
-alltheplaces,BQ,Caribbean Netherlands,7
-alltheplaces,BR,Brazil,19209
-alltheplaces,BS,Bahamas,61
-alltheplaces,BT,Bhutan,9
-alltheplaces,BW,Botswana,562
-alltheplaces,BY,Belarus,582
-alltheplaces,BZ,Belize,19
-alltheplaces,CA,Canada,63135
-alltheplaces,CD,Congo - Kinshasa,23
-alltheplaces,CG,Congo - Brazzaville,10
-alltheplaces,CH,Switzerland,14501
-alltheplaces,CI,Côte d’Ivoire,114
+alltheplaces,BL,St. Barthélemy,40
+alltheplaces,BM,Bermuda,22
+alltheplaces,BN,Brunei,49
+alltheplaces,BO,Bolivia,203
+alltheplaces,BQ,Caribbean Netherlands,10
+alltheplaces,BR,Brazil,25770
+alltheplaces,BS,Bahamas,82
+alltheplaces,BT,Bhutan,10
+alltheplaces,BW,Botswana,736
+alltheplaces,BY,Belarus,784
+alltheplaces,BZ,Belize,23
+alltheplaces,CA,Canada,84387
+alltheplaces,CD,Congo - Kinshasa,28
+alltheplaces,CG,Congo - Brazzaville,13
+alltheplaces,CH,Switzerland,19297
+alltheplaces,CI,Côte d’Ivoire,143
 alltheplaces,CK,Cook Islands,2
-alltheplaces,CL,Chile,2640
-alltheplaces,CM,Cameroon,116
-alltheplaces,CN,China,19666
-alltheplaces,CO,Colombia,1305
-alltheplaces,CR,Costa Rica,398
-alltheplaces,CU,Cuba,3
-alltheplaces,CV,Cape Verde,27
-alltheplaces,CW,Curaçao,29
-alltheplaces,CY,Cyprus,655
-alltheplaces,CZ,Czechia,10605
-alltheplaces,DE,Germany,142738
-alltheplaces,DJ,Djibouti,2
-alltheplaces,DK,Denmark,5244
-alltheplaces,DM,Dominica,1
-alltheplaces,DO,Dominican Republic,315
-alltheplaces,DZ,Algeria,259
-alltheplaces,EC,Ecuador,238
-alltheplaces,EE,Estonia,537
-alltheplaces,EG,Egypt,1588
-alltheplaces,ES,Spain,41711
-alltheplaces,ET,Ethiopia,104
-alltheplaces,FI,Finland,8338
-alltheplaces,FJ,Fiji,51
+alltheplaces,CL,Chile,3540
+alltheplaces,CM,Cameroon,159
+alltheplaces,CN,China,26251
+alltheplaces,CO,Colombia,1750
+alltheplaces,CR,Costa Rica,515
+alltheplaces,CU,Cuba,5
+alltheplaces,CV,Cape Verde,35
+alltheplaces,CW,Curaçao,35
+alltheplaces,CY,Cyprus,865
+alltheplaces,CZ,Czechia,14127
+alltheplaces,DE,Germany,190574
+alltheplaces,DJ,Djibouti,3
+alltheplaces,DK,Denmark,6983
+alltheplaces,DM,Dominica,2
+alltheplaces,DO,Dominican Republic,401
+alltheplaces,DZ,Algeria,345
+alltheplaces,EC,Ecuador,310
+alltheplaces,EE,Estonia,721
+alltheplaces,EG,Egypt,2146
+alltheplaces,ER,Eritrea,2
+alltheplaces,ES,Spain,55607
+alltheplaces,ET,Ethiopia,140
+alltheplaces,FI,Finland,11047
+alltheplaces,FJ,Fiji,71
 alltheplaces,FK,Falkland Islands,1
-alltheplaces,FO,Faroe Islands,13
-alltheplaces,FR,France,127724
+alltheplaces,FO,Faroe Islands,17
+alltheplaces,FR,France,170394
 alltheplaces,GA,Gabon,5
-alltheplaces,GB,UK,126406
-alltheplaces,GD,Grenada,11
-alltheplaces,GE,Georgia,598
-alltheplaces,GF,French Guiana,99
-alltheplaces,GG,Guernsey,37
-alltheplaces,GH,Ghana,250
-alltheplaces,GI,Gibraltar,16
-alltheplaces,GL,Greenland,19
-alltheplaces,GN,Guinea,72
-alltheplaces,GP,Guadeloupe,205
-alltheplaces,GQ,Equatorial Guinea,4
-alltheplaces,GR,Greece,4320
-alltheplaces,GT,Guatemala,572
-alltheplaces,GU,Guam,55
-alltheplaces,GY,Guyana,9
-alltheplaces,HK,Hong Kong,2386
-alltheplaces,HN,Honduras,113
-alltheplaces,HR,Croatia,4633
-alltheplaces,HT,Haiti,10
-alltheplaces,HU,Hungary,5237
-alltheplaces,ID,Indonesia,3295
-alltheplaces,IE,Ireland,4746
-alltheplaces,IL,Israel,1144
-alltheplaces,IM,Isle of Man,39
-alltheplaces,IN,India,73474
-alltheplaces,IQ,Iraq,72
-alltheplaces,IR,Iran,2776
-alltheplaces,IS,Iceland,137
-alltheplaces,IT,Italy,86032
-alltheplaces,JE,Jersey,62
-alltheplaces,JM,Jamaica,47
-alltheplaces,JO,Jordan,149
-alltheplaces,JP,Japan,175096
-alltheplaces,KE,Kenya,515
-alltheplaces,KG,Kyrgyzstan,46
-alltheplaces,KH,Cambodia,374
+alltheplaces,GB,UK,168387
+alltheplaces,GD,Grenada,12
+alltheplaces,GE,Georgia,819
+alltheplaces,GF,French Guiana,119
+alltheplaces,GG,Guernsey,45
+alltheplaces,GH,Ghana,331
+alltheplaces,GI,Gibraltar,25
+alltheplaces,GL,Greenland,24
+alltheplaces,GN,Guinea,93
+alltheplaces,GP,Guadeloupe,278
+alltheplaces,GQ,Equatorial Guinea,5
+alltheplaces,GR,Greece,5741
+alltheplaces,GT,Guatemala,762
+alltheplaces,GU,Guam,76
+alltheplaces,GY,Guyana,13
+alltheplaces,HK,Hong Kong,3139
+alltheplaces,HN,Honduras,146
+alltheplaces,HR,Croatia,6134
+alltheplaces,HT,Haiti,11
+alltheplaces,HU,Hungary,6989
+alltheplaces,ID,Indonesia,4422
+alltheplaces,IE,Ireland,6345
+alltheplaces,IL,Israel,1536
+alltheplaces,IM,Isle of Man,52
+alltheplaces,IN,India,97974
+alltheplaces,IQ,Iraq,88
+alltheplaces,IR,Iran,3655
+alltheplaces,IS,Iceland,173
+alltheplaces,IT,Italy,114867
+alltheplaces,JE,Jersey,84
+alltheplaces,JM,Jamaica,66
+alltheplaces,JO,Jordan,212
+alltheplaces,JP,Japan,233654
+alltheplaces,KE,Kenya,689
+alltheplaces,KG,Kyrgyzstan,62
+alltheplaces,KH,Cambodia,489
 alltheplaces,KI,Kiribati,3
-alltheplaces,KN,St. Kitts & Nevis,12
-alltheplaces,KR,South Korea,20186
-alltheplaces,KW,Kuwait,891
-alltheplaces,KY,Cayman Islands,29
-alltheplaces,KZ,Kazakhstan,622
-alltheplaces,LA,Laos,670
-alltheplaces,LB,Lebanon,232
-alltheplaces,LC,St. Lucia,15
-alltheplaces,LI,Liechtenstein,37
-alltheplaces,LK,Sri Lanka,63
+alltheplaces,KN,St. Kitts & Nevis,15
+alltheplaces,KR,South Korea,26717
+alltheplaces,KW,Kuwait,1171
+alltheplaces,KY,Cayman Islands,38
+alltheplaces,KZ,Kazakhstan,828
+alltheplaces,LA,Laos,883
+alltheplaces,LB,Lebanon,326
+alltheplaces,LC,St. Lucia,19
+alltheplaces,LI,Liechtenstein,49
+alltheplaces,LK,Sri Lanka,90
 alltheplaces,LR,Liberia,1
-alltheplaces,LS,Lesotho,133
-alltheplaces,LT,Lithuania,959
-alltheplaces,LU,Luxembourg,775
-alltheplaces,LV,Latvia,728
-alltheplaces,LY,Libya,13
-alltheplaces,MA,Morocco,737
-alltheplaces,MC,Monaco,75
-alltheplaces,MD,Moldova,61
-alltheplaces,ME,Montenegro,104
-alltheplaces,MF,St. Martin,15
-alltheplaces,MG,Madagascar,11
-alltheplaces,MK,North Macedonia,197
-alltheplaces,ML,Mali,64
-alltheplaces,MM,Myanmar,46
-alltheplaces,MN,Mongolia,103
-alltheplaces,MO,Macao,129
-alltheplaces,MP,Northern Mariana Islands,13
-alltheplaces,MQ,Martinique,248
-alltheplaces,MR,Mauritania,40
-alltheplaces,MT,Malta,232
-alltheplaces,MU,Mauritius,121
-alltheplaces,MV,Maldives,46
-alltheplaces,MW,Malawi,62
-alltheplaces,MX,Mexico,32704
-alltheplaces,MY,Malaysia,5703
-alltheplaces,MZ,Mozambique,362
-alltheplaces,NA,Namibia,815
-alltheplaces,NC,New Caledonia,51
-alltheplaces,NG,Nigeria,611
-alltheplaces,NI,Nicaragua,87
-alltheplaces,NL,Netherlands,15802
-alltheplaces,NO,Norway,7126
-alltheplaces,NP,Nepal,45
-alltheplaces,NZ,New Zealand,3678
-alltheplaces,OM,Oman,309
-alltheplaces,PA,Panama,360
-alltheplaces,PE,Peru,695
-alltheplaces,PF,French Polynesia,45
-alltheplaces,PG,Papua New Guinea,24
-alltheplaces,PH,Philippines,10898
-alltheplaces,PK,Pakistan,392
-alltheplaces,PL,Poland,79515
-alltheplaces,PR,Puerto Rico,995
-alltheplaces,PS,Palestine,10
-alltheplaces,PT,Portugal,6318
-alltheplaces,PY,Paraguay,156
-alltheplaces,QA,Qatar,701
-alltheplaces,RE,Réunion,505
-alltheplaces,RO,Romania,7094
-alltheplaces,RS,Serbia,1231
-alltheplaces,RU,Russia,77382
-alltheplaces,RW,Rwanda,16
-alltheplaces,SA,Saudi Arabia,3559
-alltheplaces,SB,Solomon Islands,2
-alltheplaces,SC,Seychelles,19
+alltheplaces,LS,Lesotho,187
+alltheplaces,LT,Lithuania,1276
+alltheplaces,LU,Luxembourg,1034
+alltheplaces,LV,Latvia,943
+alltheplaces,LY,Libya,16
+alltheplaces,MA,Morocco,986
+alltheplaces,MC,Monaco,100
+alltheplaces,MD,Moldova,75
+alltheplaces,ME,Montenegro,146
+alltheplaces,MF,St. Martin,25
+alltheplaces,MG,Madagascar,16
+alltheplaces,MK,North Macedonia,269
+alltheplaces,ML,Mali,89
+alltheplaces,MM,Myanmar,65
+alltheplaces,MN,Mongolia,129
+alltheplaces,MO,Macao,175
+alltheplaces,MP,Northern Mariana Islands,16
+alltheplaces,MQ,Martinique,319
+alltheplaces,MR,Mauritania,54
+alltheplaces,MT,Malta,292
+alltheplaces,MU,Mauritius,164
+alltheplaces,MV,Maldives,63
+alltheplaces,MW,Malawi,77
+alltheplaces,MX,Mexico,43381
+alltheplaces,MY,Malaysia,7609
+alltheplaces,MZ,Mozambique,492
+alltheplaces,NA,Namibia,1037
+alltheplaces,NC,New Caledonia,69
+alltheplaces,NE,Niger,1
+alltheplaces,NG,Nigeria,825
+alltheplaces,NI,Nicaragua,113
+alltheplaces,NL,Netherlands,21063
+alltheplaces,NO,Norway,9501
+alltheplaces,NP,Nepal,64
+alltheplaces,NZ,New Zealand,4900
+alltheplaces,OM,Oman,401
+alltheplaces,PA,Panama,508
+alltheplaces,PE,Peru,930
+alltheplaces,PF,French Polynesia,67
+alltheplaces,PG,Papua New Guinea,32
+alltheplaces,PH,Philippines,14552
+alltheplaces,PK,Pakistan,537
+alltheplaces,PL,Poland,106001
+alltheplaces,PM,St. Pierre & Miquelon,2
+alltheplaces,PR,Puerto Rico,1316
+alltheplaces,PS,Palestine,11
+alltheplaces,PT,Portugal,8450
+alltheplaces,PW,Palau,1
+alltheplaces,PY,Paraguay,201
+alltheplaces,QA,Qatar,951
+alltheplaces,RE,Réunion,666
+alltheplaces,RO,Romania,9470
+alltheplaces,RS,Serbia,1644
+alltheplaces,RU,Russia,103259
+alltheplaces,RW,Rwanda,19
+alltheplaces,SA,Saudi Arabia,4695
+alltheplaces,SB,Solomon Islands,4
+alltheplaces,SC,Seychelles,22
 alltheplaces,SD,Sudan,1
-alltheplaces,SE,Sweden,9654
-alltheplaces,SG,Singapore,1761
+alltheplaces,SE,Sweden,12869
+alltheplaces,SG,Singapore,2294
 alltheplaces,SH,St. Helena,2
-alltheplaces,SI,Slovenia,1839
-alltheplaces,SK,Slovakia,3254
-alltheplaces,SL,Sierra Leone,2
-alltheplaces,SM,San Marino,10
-alltheplaces,SN,Senegal,109
-alltheplaces,SR,Suriname,12
+alltheplaces,SI,Slovenia,2432
+alltheplaces,SK,Slovakia,4327
+alltheplaces,SL,Sierra Leone,3
+alltheplaces,SM,San Marino,14
+alltheplaces,SN,Senegal,159
+alltheplaces,SO,Somalia,1
+alltheplaces,SR,Suriname,15
 alltheplaces,SS,South Sudan,1
 alltheplaces,ST,São Tomé & Príncipe,1
-alltheplaces,SV,El Salvador,152
-alltheplaces,SX,Sint Maarten,14
-alltheplaces,SY,Syria,3
-alltheplaces,SZ,Eswatini,218
-alltheplaces,TC,Turks & Caicos Islands,12
+alltheplaces,SV,El Salvador,183
+alltheplaces,SX,Sint Maarten,20
+alltheplaces,SY,Syria,5
+alltheplaces,SZ,Eswatini,291
+alltheplaces,TC,Turks & Caicos Islands,19
 alltheplaces,TD,Chad,1
-alltheplaces,TH,Thailand,28303
-alltheplaces,TJ,Tajikistan,16
-alltheplaces,TM,Turkmenistan,6
-alltheplaces,TN,Tunisia,160
-alltheplaces,TO,Tonga,1
-alltheplaces,TR,Türkiye,51315
-alltheplaces,TT,Trinidad & Tobago,51
-alltheplaces,TW,Taiwan,18668
-alltheplaces,TZ,Tanzania,62
-alltheplaces,UA,Ukraine,3764
-alltheplaces,UG,Uganda,153
-alltheplaces,US,US,905388
-alltheplaces,UY,Uruguay,365
-alltheplaces,UZ,Uzbekistan,154
-alltheplaces,VA,Vatican City,49
-alltheplaces,VC,St. Vincent & Grenadines,5
-alltheplaces,VE,Venezuela,343
+alltheplaces,TH,Thailand,37703
+alltheplaces,TJ,Tajikistan,24
+alltheplaces,TL,Timor-Leste,1
+alltheplaces,TM,Turkmenistan,8
+alltheplaces,TN,Tunisia,218
+alltheplaces,TO,Tonga,2
+alltheplaces,TR,Türkiye,68073
+alltheplaces,TT,Trinidad & Tobago,73
+alltheplaces,TW,Taiwan,24841
+alltheplaces,TZ,Tanzania,84
+alltheplaces,UA,Ukraine,4989
+alltheplaces,UG,Uganda,202
+alltheplaces,UM,U.S. Outlying Islands,1
+alltheplaces,US,US,1207875
+alltheplaces,UY,Uruguay,509
+alltheplaces,UZ,Uzbekistan,211
+alltheplaces,VA,Vatican City,65
+alltheplaces,VC,St. Vincent & Grenadines,6
+alltheplaces,VE,Venezuela,457
 alltheplaces,VG,British Virgin Islands,1
-alltheplaces,VI,U.S. Virgin Islands,16
-alltheplaces,VN,Vietnam,5271
-alltheplaces,VU,Vanuatu,4
-alltheplaces,WS,Samoa,11
-alltheplaces,XK,Kosovo,318
-alltheplaces,YT,Mayotte,36
-alltheplaces,ZA,South Africa,36101
-alltheplaces,ZM,Zambia,493
-alltheplaces,ZW,Zimbabwe,74
+alltheplaces,VI,U.S. Virgin Islands,24
+alltheplaces,VN,Vietnam,7035
+alltheplaces,VU,Vanuatu,5
+alltheplaces,WS,Samoa,14
+alltheplaces,XK,Kosovo,438
+alltheplaces,YE,Yemen,3
+alltheplaces,YT,Mayotte,48
+alltheplaces,ZA,South Africa,47946
+alltheplaces,ZM,Zambia,655
+alltheplaces,ZW,Zimbabwe,102
 australian_cinemas,AU,Australia,2665
 chicago_food_inspections,US,US,15571
 chicago_licences,US,US,33389
@@ -251,496 +259,556 @@ menu_archives,IE,Ireland,1
 menu_archives,IT,Italy,4
 menu_archives,JP,Japan,4
 menu_archives,US,US,414
-mexico_denue,MX,Mexico,738182
+mexico_denue,MX,Mexico,2203079
 new_york_food_inspections,US,US,23780
 new_york_premises_licences,US,US,795
-osm_history,,,244435
-osm_history,AD,Andorra,669
-osm_history,AE,United Arab Emirates,19986
-osm_history,AF,Afghanistan,1368
-osm_history,AG,Antigua & Barbuda,219
-osm_history,AI,Anguilla,76
-osm_history,AL,Albania,15343
-osm_history,AM,Armenia,11058
-osm_history,AO,Angola,4526
-osm_history,AQ,Antarctica,155
-osm_history,AR,Argentina,85153
-osm_history,AS,American Samoa,26
-osm_history,AT,Austria,84434
-osm_history,AU,Australia,95621
-osm_history,AW,Aruba,508
-osm_history,AX,Åland Islands,282
-osm_history,AZ,Azerbaijan,17635
-osm_history,BA,Bosnia,13265
-osm_history,BB,Barbados,419
-osm_history,BD,Bangladesh,20801
-osm_history,BE,Belgium,72589
-osm_history,BF,Burkina Faso,2849
-osm_history,BG,Bulgaria,30819
-osm_history,BH,Bahrain,3720
-osm_history,BI,Burundi,1151
-osm_history,BJ,Benin,3878
-osm_history,BL,St. Barthélemy,193
-osm_history,BM,Bermuda,210
-osm_history,BN,Brunei,2387
-osm_history,BO,Bolivia,22888
-osm_history,BQ,Caribbean Netherlands,6
-osm_history,BR,Brazil,171917
-osm_history,BS,Bahamas,805
-osm_history,BT,Bhutan,3055
-osm_history,BW,Botswana,1248
-osm_history,BY,Belarus,47066
-osm_history,BZ,Belize,2584
-osm_history,CA,Canada,147336
-osm_history,CD,Congo - Kinshasa,7422
-osm_history,CF,Central African Republic,103
-osm_history,CG,Congo - Brazzaville,2333
-osm_history,CH,Switzerland,74168
-osm_history,CI,Côte d’Ivoire,22232
-osm_history,CK,Cook Islands,122
-osm_history,CL,Chile,41132
-osm_history,CM,Cameroon,12364
-osm_history,CN,China,142808
-osm_history,CO,Colombia,63734
-osm_history,CR,Costa Rica,19182
-osm_history,CU,Cuba,19641
-osm_history,CV,Cape Verde,1342
-osm_history,CW,Curaçao,884
-osm_history,CY,Cyprus,7260
-osm_history,CZ,Czechia,68859
-osm_history,DE,Germany,664405
-osm_history,DJ,Djibouti,266
-osm_history,DK,Denmark,49054
-osm_history,DM,Dominica,240
-osm_history,DO,Dominican Republic,7268
-osm_history,DZ,Algeria,28252
-osm_history,EC,Ecuador,62505
-osm_history,EE,Estonia,7661
-osm_history,EG,Egypt,11824
-osm_history,EH,Western Sahara,9
-osm_history,ER,Eritrea,300
-osm_history,ES,Spain,295800
-osm_history,ET,Ethiopia,8218
-osm_history,FI,Finland,33048
-osm_history,FJ,Fiji,625
-osm_history,FK,Falkland Islands,58
-osm_history,FM,Micronesia,71
-osm_history,FO,Faroe Islands,368
-osm_history,FR,France,462371
-osm_history,GA,Gabon,1098
-osm_history,GB,UK,304697
-osm_history,GD,Grenada,199
-osm_history,GE,Georgia,30178
+osm_history,,,294965
+osm_history,AD,Andorra,807
+osm_history,AE,United Arab Emirates,22135
+osm_history,AF,Afghanistan,1736
+osm_history,AG,Antigua & Barbuda,438
+osm_history,AI,Anguilla,151
+osm_history,AL,Albania,18068
+osm_history,AM,Armenia,13023
+osm_history,AO,Angola,5771
+osm_history,AQ,Antarctica,212
+osm_history,AR,Argentina,105228
+osm_history,AS,American Samoa,30
+osm_history,AT,Austria,108640
+osm_history,AU,Australia,118381
+osm_history,AW,Aruba,1012
+osm_history,AX,Åland Islands,338
+osm_history,AZ,Azerbaijan,20074
+osm_history,BA,Bosnia,15359
+osm_history,BB,Barbados,941
+osm_history,BD,Bangladesh,25101
+osm_history,BE,Belgium,94181
+osm_history,BF,Burkina Faso,3274
+osm_history,BG,Bulgaria,36833
+osm_history,BH,Bahrain,4049
+osm_history,BI,Burundi,1228
+osm_history,BJ,Benin,4011
+osm_history,BL,St. Barthélemy,386
+osm_history,BM,Bermuda,408
+osm_history,BN,Brunei,2549
+osm_history,BO,Bolivia,25803
+osm_history,BQ,Caribbean Netherlands,7
+osm_history,BR,Brazil,244005
+osm_history,BS,Bahamas,1232
+osm_history,BT,Bhutan,3286
+osm_history,BW,Botswana,1593
+osm_history,BY,Belarus,58957
+osm_history,BZ,Belize,4137
+osm_history,CA,Canada,185685
+osm_history,CD,Congo - Kinshasa,8829
+osm_history,CF,Central African Republic,141
+osm_history,CG,Congo - Brazzaville,3042
+osm_history,CH,Switzerland,84762
+osm_history,CI,Côte d’Ivoire,22891
+osm_history,CK,Cook Islands,161
+osm_history,CL,Chile,50579
+osm_history,CM,Cameroon,14554
+osm_history,CN,China,161394
+osm_history,CO,Colombia,81300
+osm_history,CR,Costa Rica,33992
+osm_history,CU,Cuba,23366
+osm_history,CV,Cape Verde,1474
+osm_history,CW,Curaçao,1980
+osm_history,CY,Cyprus,8692
+osm_history,CZ,Czechia,75661
+osm_history,DE,Germany,796461
+osm_history,DJ,Djibouti,309
+osm_history,DK,Denmark,52827
+osm_history,DM,Dominica,436
+osm_history,DO,Dominican Republic,11319
+osm_history,DZ,Algeria,34096
+osm_history,EC,Ecuador,71886
+osm_history,EE,Estonia,8964
+osm_history,EG,Egypt,13890
+osm_history,EH,Western Sahara,11
+osm_history,ER,Eritrea,404
+osm_history,ES,Spain,329735
+osm_history,ET,Ethiopia,8724
+osm_history,FI,Finland,37503
+osm_history,FJ,Fiji,780
+osm_history,FK,Falkland Islands,86
+osm_history,FM,Micronesia,102
+osm_history,FO,Faroe Islands,408
+osm_history,FR,France,536068
+osm_history,GA,Gabon,1350
+osm_history,GB,UK,454306
+osm_history,GD,Grenada,352
+osm_history,GE,Georgia,32194
 osm_history,GF,French Guiana,6
-osm_history,GG,Guernsey,544
-osm_history,GH,Ghana,10575
-osm_history,GI,Gibraltar,65
-osm_history,GL,Greenland,124
-osm_history,GM,Gambia,483
-osm_history,GN,Guinea,3072
-osm_history,GP,Guadeloupe,4
-osm_history,GQ,Equatorial Guinea,200
-osm_history,GR,Greece,74283
-osm_history,GT,Guatemala,11403
-osm_history,GU,Guam,395
-osm_history,GW,Guinea-Bissau,180
-osm_history,GY,Guyana,1163
-osm_history,HK,Hong Kong,9875
+osm_history,GG,Guernsey,868
+osm_history,GH,Ghana,11995
+osm_history,GI,Gibraltar,79
+osm_history,GL,Greenland,223
+osm_history,GM,Gambia,609
+osm_history,GN,Guinea,3282
+osm_history,GP,Guadeloupe,5
+osm_history,GQ,Equatorial Guinea,218
+osm_history,GR,Greece,84634
+osm_history,GT,Guatemala,16875
+osm_history,GU,Guam,491
+osm_history,GW,Guinea-Bissau,216
+osm_history,GY,Guyana,1423
+osm_history,HK,Hong Kong,10557
 osm_history,HM,Heard & McDonald Islands,1
-osm_history,HN,Honduras,4218
-osm_history,HR,Croatia,25280
-osm_history,HT,Haiti,6861
-osm_history,HU,Hungary,81530
-osm_history,ID,Indonesia,67822
-osm_history,IE,Ireland,31995
-osm_history,IL,Israel,13309
-osm_history,IM,Isle of Man,716
-osm_history,IN,India,177306
-osm_history,IQ,Iraq,46524
-osm_history,IR,Iran,72082
-osm_history,IS,Iceland,3198
-osm_history,IT,Italy,336492
-osm_history,JE,Jersey,329
-osm_history,JM,Jamaica,1464
-osm_history,JO,Jordan,4540
-osm_history,JP,Japan,396498
-osm_history,KE,Kenya,10699
-osm_history,KG,Kyrgyzstan,9275
-osm_history,KH,Cambodia,12634
-osm_history,KI,Kiribati,34
-osm_history,KM,Comoros,285
-osm_history,KN,St. Kitts & Nevis,339
-osm_history,KP,North Korea,623
-osm_history,KR,South Korea,414964
-osm_history,KW,Kuwait,2727
-osm_history,KY,Cayman Islands,399
-osm_history,KZ,Kazakhstan,31446
-osm_history,LA,Laos,8784
-osm_history,LB,Lebanon,6881
-osm_history,LC,St. Lucia,974
-osm_history,LI,Liechtenstein,319
-osm_history,LK,Sri Lanka,13282
-osm_history,LR,Liberia,3174
-osm_history,LS,Lesotho,631
-osm_history,LT,Lithuania,10858
-osm_history,LU,Luxembourg,5359
-osm_history,LV,Latvia,10921
-osm_history,LY,Libya,11081
-osm_history,MA,Morocco,34499
-osm_history,MC,Monaco,482
-osm_history,MD,Moldova,16210
-osm_history,ME,Montenegro,5365
-osm_history,MF,St. Martin,384
-osm_history,MG,Madagascar,6903
-osm_history,MH,Marshall Islands,5
-osm_history,MK,North Macedonia,5156
-osm_history,ML,Mali,3835
-osm_history,MM,Myanmar,15828
-osm_history,MN,Mongolia,11675
-osm_history,MO,Macao,1135
-osm_history,MP,Northern Mariana Islands,120
-osm_history,MR,Mauritania,1405
-osm_history,MS,Montserrat,26
-osm_history,MT,Malta,4085
-osm_history,MU,Mauritius,2503
-osm_history,MV,Maldives,819
-osm_history,MW,Malawi,1265
-osm_history,MX,Mexico,112287
-osm_history,MY,Malaysia,52232
-osm_history,MZ,Mozambique,2949
-osm_history,NA,Namibia,3133
-osm_history,NC,New Caledonia,1348
-osm_history,NE,Niger,1597
-osm_history,NF,Norfolk Island,64
-osm_history,NG,Nigeria,10934
-osm_history,NI,Nicaragua,8276
-osm_history,NL,Netherlands,115837
-osm_history,NO,Norway,23198
-osm_history,NP,Nepal,36830
-osm_history,NR,Nauru,41
-osm_history,NU,Niue,18
-osm_history,NZ,New Zealand,26215
-osm_history,OM,Oman,6144
-osm_history,PA,Panama,7436
-osm_history,PE,Peru,41934
-osm_history,PF,French Polynesia,1021
-osm_history,PG,Papua New Guinea,619
-osm_history,PH,Philippines,119706
-osm_history,PK,Pakistan,22600
-osm_history,PL,Poland,186710
-osm_history,PM,St. Pierre & Miquelon,87
-osm_history,PN,Pitcairn,3
-osm_history,PR,Puerto Rico,5744
-osm_history,PS,Palestine,10272
-osm_history,PT,Portugal,72503
-osm_history,PW,Palau,58
-osm_history,PY,Paraguay,6544
-osm_history,QA,Qatar,2451
+osm_history,HN,Honduras,6868
+osm_history,HR,Croatia,29668
+osm_history,HT,Haiti,7295
+osm_history,HU,Hungary,92389
+osm_history,ID,Indonesia,101104
+osm_history,IE,Ireland,41002
+osm_history,IL,Israel,14570
+osm_history,IM,Isle of Man,1246
+osm_history,IN,India,207109
+osm_history,IO,British Indian Ocean Territory,2
+osm_history,IQ,Iraq,48724
+osm_history,IR,Iran,81764
+osm_history,IS,Iceland,3512
+osm_history,IT,Italy,384399
+osm_history,JE,Jersey,407
+osm_history,JM,Jamaica,3773
+osm_history,JO,Jordan,4968
+osm_history,JP,Japan,496515
+osm_history,KE,Kenya,12161
+osm_history,KG,Kyrgyzstan,11921
+osm_history,KH,Cambodia,13317
+osm_history,KI,Kiribati,62
+osm_history,KM,Comoros,385
+osm_history,KN,St. Kitts & Nevis,496
+osm_history,KP,North Korea,806
+osm_history,KR,South Korea,431291
+osm_history,KW,Kuwait,3315
+osm_history,KY,Cayman Islands,614
+osm_history,KZ,Kazakhstan,39428
+osm_history,LA,Laos,9413
+osm_history,LB,Lebanon,7852
+osm_history,LC,St. Lucia,1652
+osm_history,LI,Liechtenstein,438
+osm_history,LK,Sri Lanka,16948
+osm_history,LR,Liberia,3387
+osm_history,LS,Lesotho,1077
+osm_history,LT,Lithuania,13720
+osm_history,LU,Luxembourg,6941
+osm_history,LV,Latvia,13096
+osm_history,LY,Libya,11558
+osm_history,MA,Morocco,37094
+osm_history,MC,Monaco,520
+osm_history,MD,Moldova,17791
+osm_history,ME,Montenegro,6229
+osm_history,MF,St. Martin,781
+osm_history,MG,Madagascar,8158
+osm_history,MH,Marshall Islands,6
+osm_history,MK,North Macedonia,6402
+osm_history,ML,Mali,4049
+osm_history,MM,Myanmar,16867
+osm_history,MN,Mongolia,13572
+osm_history,MO,Macao,1275
+osm_history,MP,Northern Mariana Islands,145
+osm_history,MR,Mauritania,1714
+osm_history,MS,Montserrat,102
+osm_history,MT,Malta,4406
+osm_history,MU,Mauritius,3143
+osm_history,MV,Maldives,858
+osm_history,MW,Malawi,1631
+osm_history,MX,Mexico,136315
+osm_history,MY,Malaysia,58574
+osm_history,MZ,Mozambique,4044
+osm_history,NA,Namibia,3858
+osm_history,NC,New Caledonia,1652
+osm_history,NE,Niger,1713
+osm_history,NF,Norfolk Island,91
+osm_history,NG,Nigeria,12443
+osm_history,NI,Nicaragua,11585
+osm_history,NL,Netherlands,122049
+osm_history,NO,Norway,25781
+osm_history,NP,Nepal,40156
+osm_history,NR,Nauru,50
+osm_history,NU,Niue,28
+osm_history,NZ,New Zealand,31231
+osm_history,OM,Oman,6725
+osm_history,PA,Panama,11516
+osm_history,PE,Peru,50489
+osm_history,PF,French Polynesia,2030
+osm_history,PG,Papua New Guinea,1266
+osm_history,PH,Philippines,139215
+osm_history,PK,Pakistan,24825
+osm_history,PL,Poland,238927
+osm_history,PM,St. Pierre & Miquelon,97
+osm_history,PN,Pitcairn,4
+osm_history,PR,Puerto Rico,8466
+osm_history,PS,Palestine,10768
+osm_history,PT,Portugal,87227
+osm_history,PW,Palau,78
+osm_history,PY,Paraguay,12478
+osm_history,QA,Qatar,2881
 osm_history,RE,Réunion,2
-osm_history,RO,Romania,52982
-osm_history,RS,Serbia,25605
-osm_history,RU,Russia,482006
-osm_history,RW,Rwanda,2149
-osm_history,SA,Saudi Arabia,14714
-osm_history,SB,Solomon Islands,10
-osm_history,SC,Seychelles,663
-osm_history,SD,Sudan,5100
-osm_history,SE,Sweden,45966
-osm_history,SG,Singapore,14263
-osm_history,SH,St. Helena,19
-osm_history,SI,Slovenia,10236
-osm_history,SK,Slovakia,37011
-osm_history,SL,Sierra Leone,1176
-osm_history,SM,San Marino,130
-osm_history,SN,Senegal,6209
-osm_history,SO,Somalia,171
-osm_history,SR,Suriname,1027
-osm_history,SS,South Sudan,373
-osm_history,ST,São Tomé & Príncipe,226
-osm_history,SV,El Salvador,4900
-osm_history,SX,Sint Maarten,152
-osm_history,SY,Syria,8353
-osm_history,SZ,Eswatini,266
-osm_history,TC,Turks & Caicos Islands,189
-osm_history,TD,Chad,680
-osm_history,TF,French Southern Territories,7
-osm_history,TG,Togo,7503
-osm_history,TH,Thailand,72289
-osm_history,TJ,Tajikistan,5134
-osm_history,TL,Timor-Leste,351
-osm_history,TM,Turkmenistan,2645
-osm_history,TN,Tunisia,12036
-osm_history,TO,Tonga,74
-osm_history,TR,Türkiye,122414
-osm_history,TT,Trinidad & Tobago,3052
-osm_history,TW,Taiwan,92145
-osm_history,TZ,Tanzania,43440
-osm_history,UA,Ukraine,122858
-osm_history,UG,Uganda,13227
-osm_history,US,US,794426
-osm_history,UY,Uruguay,7646
-osm_history,UZ,Uzbekistan,26035
-osm_history,VC,St. Vincent & Grenadines,214
-osm_history,VE,Venezuela,27107
-osm_history,VG,British Virgin Islands,143
-osm_history,VI,U.S. Virgin Islands,191
-osm_history,VN,Vietnam,62674
-osm_history,VU,Vanuatu,386
-osm_history,WF,Wallis & Futuna,67
-osm_history,WS,Samoa,281
-osm_history,XK,Kosovo,7628
-osm_history,YE,Yemen,5786
+osm_history,RO,Romania,62330
+osm_history,RS,Serbia,30210
+osm_history,RU,Russia,576450
+osm_history,RW,Rwanda,2427
+osm_history,SA,Saudi Arabia,17227
+osm_history,SB,Solomon Islands,15
+osm_history,SC,Seychelles,851
+osm_history,SD,Sudan,5304
+osm_history,SE,Sweden,52850
+osm_history,SG,Singapore,15448
+osm_history,SH,St. Helena,32
+osm_history,SI,Slovenia,15459
+osm_history,SK,Slovakia,40642
+osm_history,SL,Sierra Leone,1550
+osm_history,SM,San Marino,140
+osm_history,SN,Senegal,6975
+osm_history,SO,Somalia,253
+osm_history,SR,Suriname,1834
+osm_history,SS,South Sudan,473
+osm_history,ST,São Tomé & Príncipe,311
+osm_history,SV,El Salvador,8843
+osm_history,SX,Sint Maarten,550
+osm_history,SY,Syria,8684
+osm_history,SZ,Eswatini,315
+osm_history,TC,Turks & Caicos Islands,317
+osm_history,TD,Chad,871
+osm_history,TF,French Southern Territories,16
+osm_history,TG,Togo,7791
+osm_history,TH,Thailand,87134
+osm_history,TJ,Tajikistan,6214
+osm_history,TL,Timor-Leste,806
+osm_history,TM,Turkmenistan,3459
+osm_history,TN,Tunisia,13952
+osm_history,TO,Tonga,216
+osm_history,TR,Türkiye,134109
+osm_history,TT,Trinidad & Tobago,4861
+osm_history,TW,Taiwan,100740
+osm_history,TZ,Tanzania,47426
+osm_history,UA,Ukraine,155581
+osm_history,UG,Uganda,14224
+osm_history,US,US,1245504
+osm_history,UY,Uruguay,8726
+osm_history,UZ,Uzbekistan,30403
+osm_history,VC,St. Vincent & Grenadines,307
+osm_history,VE,Venezuela,29904
+osm_history,VG,British Virgin Islands,253
+osm_history,VI,U.S. Virgin Islands,255
+osm_history,VN,Vietnam,68565
+osm_history,VU,Vanuatu,433
+osm_history,WF,Wallis & Futuna,76
+osm_history,WS,Samoa,564
+osm_history,XK,Kosovo,9014
+osm_history,YE,Yemen,5962
 osm_history,YT,Mayotte,3
-osm_history,ZA,South Africa,23580
-osm_history,ZM,Zambia,3828
-osm_history,ZW,Zimbabwe,1987
-overture,,,96
-overture,AD,Andorra,376
-overture,AE,United Arab Emirates,11529
-overture,AF,Afghanistan,267
-overture,AG,Antigua & Barbuda,157
-overture,AI,Anguilla,54
-overture,AL,Albania,3587
-overture,AM,Armenia,1682
-overture,AO,Angola,811
-overture,AQ,Antarctica,8
-overture,AR,Argentina,63918
-overture,AS,American Samoa,30
-overture,AT,Austria,29185
-overture,AU,Australia,79512
-overture,AW,Aruba,423
-overture,AX,Åland Islands,33
-overture,AZ,Azerbaijan,2555
-overture,BA,Bosnia,3978
-overture,BB,Barbados,404
-overture,BD,Bangladesh,12884
-overture,BE,Belgium,39819
-overture,BF,Burkina Faso,372
-overture,BG,Bulgaria,13642
-overture,BH,Bahrain,1267
-overture,BI,Burundi,102
-overture,BJ,Benin,294
-overture,BL,St. Barthélemy,42
-overture,BM,Bermuda,99
-overture,BN,Brunei,877
-overture,BO,Bolivia,6698
-overture,BQ,Caribbean Netherlands,88
-overture,BR,Brazil,383940
-overture,BS,Bahamas,638
-overture,BT,Bhutan,223
-overture,BW,Botswana,651
-overture,BY,Belarus,3074
-overture,BZ,Belize,661
-overture,CA,Canada,89165
-overture,CC,Cocos Islands,3
-overture,CD,Congo - Kinshasa,455
-overture,CF,Central African Republic,28
-overture,CG,Congo - Brazzaville,198
-overture,CH,Switzerland,28672
-overture,CI,Côte d’Ivoire,1351
-overture,CK,Cook Islands,67
-overture,CL,Chile,26736
-overture,CM,Cameroon,843
-overture,CN,China,19820
-overture,CO,Colombia,53380
-overture,CR,Costa Rica,9677
-overture,CU,Cuba,1277
-overture,CV,Cape Verde,332
-overture,CW,Curaçao,333
-overture,CX,Christmas Island,8
-overture,CY,Cyprus,4641
-overture,CZ,Czechia,24677
-overture,DE,Germany,230302
-overture,DJ,Djibouti,50
-overture,DK,Denmark,17403
-overture,DM,Dominica,81
-overture,DO,Dominican Republic,5202
-overture,DZ,Algeria,5845
-overture,EC,Ecuador,17377
-overture,EE,Estonia,2467
-overture,EG,Egypt,21545
-overture,ER,Eritrea,5
-overture,ES,Spain,191823
-overture,ET,Ethiopia,532
-overture,FI,Finland,15186
-overture,FJ,Fiji,448
-overture,FK,Falkland Islands,12
-overture,FM,Micronesia,16
-overture,FO,Faroe Islands,120
-overture,FR,France,237432
-overture,GA,Gabon,242
-overture,GB,UK,227117
-overture,GD,Grenada,131
-overture,GE,Georgia,4277
-overture,GF,French Guiana,211
-overture,GG,Guernsey,134
-overture,GH,Ghana,1583
-overture,GI,Gibraltar,104
-overture,GL,Greenland,80
-overture,GM,Gambia,123
-overture,GN,Guinea,245
-overture,GP,Guadeloupe,673
-overture,GQ,Equatorial Guinea,41
-overture,GR,Greece,43802
-overture,GT,Guatemala,7115
-overture,GU,Guam,316
-overture,GW,Guinea-Bissau,27
-overture,GY,Guyana,379
-overture,HK,Hong Kong,13916
-overture,HN,Honduras,3778
-overture,HR,Croatia,12561
-overture,HT,Haiti,351
-overture,HU,Hungary,19075
-overture,ID,Indonesia,165583
-overture,IE,Ireland,11357
-overture,IL,Israel,10757
-overture,IM,Isle of Man,210
-overture,IN,India,241491
-overture,IO,British Indian Ocean Territory,1
-overture,IQ,Iraq,3639
-overture,IR,Iran,3649
-overture,IS,Iceland,1104
-overture,IT,Italy,257744
-overture,JE,Jersey,260
-overture,JM,Jamaica,1016
-overture,JO,Jordan,4596
-overture,JP,Japan,371436
-overture,KE,Kenya,4703
-overture,KG,Kyrgyzstan,629
-overture,KH,Cambodia,8962
-overture,KI,Kiribati,8
-overture,KM,Comoros,24
-overture,KN,St. Kitts & Nevis,108
-overture,KP,North Korea,9
-overture,KR,South Korea,84385
-overture,KW,Kuwait,2564
-overture,KY,Cayman Islands,176
-overture,KZ,Kazakhstan,3948
-overture,LA,Laos,2784
-overture,LB,Lebanon,3729
-overture,LC,St. Lucia,175
-overture,LI,Liechtenstein,104
-overture,LK,Sri Lanka,8675
-overture,LR,Liberia,107
-overture,LS,Lesotho,203
-overture,LT,Lithuania,3869
-overture,LU,Luxembourg,1832
-overture,LV,Latvia,2858
-overture,LY,Libya,1782
-overture,MA,Morocco,8484
-overture,MC,Monaco,171
-overture,MD,Moldova,1522
-overture,ME,Montenegro,1683
-overture,MF,St. Martin,111
-overture,MG,Madagascar,837
-overture,MH,Marshall Islands,10
-overture,MK,North Macedonia,3099
-overture,ML,Mali,161
-overture,MM,Myanmar,5151
-overture,MN,Mongolia,1229
-overture,MO,Macao,1458
-overture,MP,Northern Mariana Islands,96
-overture,MQ,Martinique,626
-overture,MR,Mauritania,90
-overture,MS,Montserrat,8
-overture,MT,Malta,1749
-overture,MU,Mauritius,1306
-overture,MV,Maldives,781
-overture,MW,Malawi,325
-overture,MX,Mexico,263916
-overture,MY,Malaysia,80398
-overture,MZ,Mozambique,953
-overture,NA,Namibia,678
-overture,NC,New Caledonia,333
-overture,NE,Niger,69
-overture,NF,Norfolk Island,14
-overture,NG,Nigeria,5936
-overture,NI,Nicaragua,3558
-overture,NL,Netherlands,46544
-overture,NO,Norway,15451
-overture,NP,Nepal,5572
-overture,NR,Nauru,3
-overture,NU,Niue,4
-overture,NZ,New Zealand,12601
-overture,OM,Oman,1187
-overture,PA,Panama,2306
-overture,PE,Peru,33637
-overture,PF,French Polynesia,318
-overture,PG,Papua New Guinea,219
-overture,PH,Philippines,92887
-overture,PK,Pakistan,11429
-overture,PL,Poland,68368
-overture,PM,St. Pierre & Miquelon,14
-overture,PR,Puerto Rico,8020
-overture,PS,Palestine,1649
-overture,PT,Portugal,35909
-overture,PW,Palau,36
-overture,PY,Paraguay,6982
-overture,QA,Qatar,2205
-overture,RE,Réunion,1536
-overture,RO,Romania,21156
-overture,RS,Serbia,8882
-overture,RU,Russia,54501
-overture,RW,Rwanda,241
-overture,SA,Saudi Arabia,17307
-overture,SB,Solomon Islands,43
-overture,SC,Seychelles,148
-overture,SD,Sudan,525
-overture,SE,Sweden,28521
-overture,SG,Singapore,11997
-overture,SH,St. Helena,5
-overture,SI,Slovenia,3724
-overture,SJ,Svalbard & Jan Mayen,14
-overture,SK,Slovakia,8826
-overture,SL,Sierra Leone,123
-overture,SM,San Marino,127
-overture,SN,Senegal,666
-overture,SO,Somalia,234
-overture,SR,Suriname,502
-overture,SS,South Sudan,99
-overture,ST,São Tomé & Príncipe,42
-overture,SV,El Salvador,4445
-overture,SX,Sint Maarten,147
-overture,SY,Syria,1332
-overture,SZ,Eswatini,190
-overture,TC,Turks & Caicos Islands,141
-overture,TD,Chad,43
-overture,TG,Togo,272
-overture,TH,Thailand,212234
-overture,TJ,Tajikistan,174
-overture,TL,Timor-Leste,93
-overture,TM,Turkmenistan,51
-overture,TN,Tunisia,4636
-overture,TO,Tonga,52
-overture,TR,Türkiye,139680
-overture,TT,Trinidad & Tobago,1678
-overture,TV,Tuvalu,4
-overture,TW,Taiwan,84926
-overture,TZ,Tanzania,1438
-overture,UA,Ukraine,21702
-overture,UG,Uganda,1496
-overture,US,US,875322
-overture,UY,Uruguay,4220
-overture,UZ,Uzbekistan,1631
-overture,VC,St. Vincent & Grenadines,89
-overture,VE,Venezuela,4797
-overture,VG,British Virgin Islands,90
-overture,VI,U.S. Virgin Islands,281
-overture,VN,Vietnam,131556
-overture,VU,Vanuatu,108
-overture,WF,Wallis & Futuna,6
-overture,WS,Samoa,75
-overture,XK,Kosovo,2091
-overture,YE,Yemen,319
-overture,YT,Mayotte,155
-overture,ZA,South Africa,35953
-overture,ZM,Zambia,945
-overture,ZW,Zimbabwe,914
+osm_history,ZA,South Africa,27453
+osm_history,ZM,Zambia,4649
+osm_history,ZW,Zimbabwe,2525
+overture,,,154
+overture,AD,Andorra,635
+overture,AE,United Arab Emirates,20229
+overture,AF,Afghanistan,462
+overture,AG,Antigua & Barbuda,311
+overture,AI,Anguilla,101
+overture,AL,Albania,6363
+overture,AM,Armenia,2993
+overture,AO,Angola,1364
+overture,AQ,Antarctica,20
+overture,AR,Argentina,112113
+overture,AS,American Samoa,50
+overture,AT,Austria,50906
+overture,AU,Australia,139578
+overture,AW,Aruba,758
+overture,AX,Åland Islands,62
+overture,AZ,Azerbaijan,4538
+overture,BA,Bosnia,6902
+overture,BB,Barbados,687
+overture,BD,Bangladesh,22466
+overture,BE,Belgium,69552
+overture,BF,Burkina Faso,634
+overture,BG,Bulgaria,24009
+overture,BH,Bahrain,2236
+overture,BI,Burundi,163
+overture,BJ,Benin,534
+overture,BL,St. Barthélemy,88
+overture,BM,Bermuda,196
+overture,BN,Brunei,1495
+overture,BO,Bolivia,11685
+overture,BQ,Caribbean Netherlands,164
+overture,BR,Brazil,672175
+overture,BS,Bahamas,1120
+overture,BT,Bhutan,361
+overture,BW,Botswana,1097
+overture,BY,Belarus,5366
+overture,BZ,Belize,1149
+overture,CA,Canada,156407
+overture,CC,Cocos Islands,5
+overture,CD,Congo - Kinshasa,806
+overture,CF,Central African Republic,40
+overture,CG,Congo - Brazzaville,359
+overture,CH,Switzerland,50730
+overture,CI,Côte d’Ivoire,2322
+overture,CK,Cook Islands,118
+overture,CL,Chile,46687
+overture,CM,Cameroon,1484
+overture,CN,China,34546
+overture,CO,Colombia,93279
+overture,CR,Costa Rica,17034
+overture,CU,Cuba,2250
+overture,CV,Cape Verde,585
+overture,CW,Curaçao,610
+overture,CX,Christmas Island,14
+overture,CY,Cyprus,8136
+overture,CZ,Czechia,42907
+overture,DE,Germany,403099
+overture,DJ,Djibouti,88
+overture,DK,Denmark,30410
+overture,DM,Dominica,151
+overture,DO,Dominican Republic,9114
+overture,DZ,Algeria,10155
+overture,EC,Ecuador,30407
+overture,EE,Estonia,4375
+overture,EG,Egypt,37692
+overture,ER,Eritrea,11
+overture,ES,Spain,335166
+overture,ET,Ethiopia,921
+overture,FI,Finland,26586
+overture,FJ,Fiji,771
+overture,FK,Falkland Islands,15
+overture,FM,Micronesia,26
+overture,FO,Faroe Islands,205
+overture,FR,France,415458
+overture,GA,Gabon,418
+overture,GB,UK,398038
+overture,GD,Grenada,221
+overture,GE,Georgia,7416
+overture,GF,French Guiana,351
+overture,GG,Guernsey,240
+overture,GH,Ghana,2752
+overture,GI,Gibraltar,191
+overture,GL,Greenland,142
+overture,GM,Gambia,218
+overture,GN,Guinea,405
+overture,GP,Guadeloupe,1228
+overture,GQ,Equatorial Guinea,74
+overture,GR,Greece,76748
+overture,GT,Guatemala,12370
+overture,GU,Guam,528
+overture,GW,Guinea-Bissau,51
+overture,GY,Guyana,634
+overture,HK,Hong Kong,24369
+overture,HN,Honduras,6618
+overture,HR,Croatia,22121
+overture,HT,Haiti,641
+overture,HU,Hungary,33275
+overture,ID,Indonesia,289443
+overture,IE,Ireland,19766
+overture,IL,Israel,18884
+overture,IM,Isle of Man,399
+overture,IN,India,421659
+overture,IO,British Indian Ocean Territory,2
+overture,IQ,Iraq,6479
+overture,IR,Iran,6410
+overture,IS,Iceland,1908
+overture,IT,Italy,451227
+overture,JE,Jersey,453
+overture,JM,Jamaica,1805
+overture,JO,Jordan,8170
+overture,JP,Japan,649912
+overture,KE,Kenya,8169
+overture,KG,Kyrgyzstan,1096
+overture,KH,Cambodia,15958
+overture,KI,Kiribati,13
+overture,KM,Comoros,43
+overture,KN,St. Kitts & Nevis,201
+overture,KP,North Korea,19
+overture,KR,South Korea,147259
+overture,KW,Kuwait,4562
+overture,KY,Cayman Islands,307
+overture,KZ,Kazakhstan,6841
+overture,LA,Laos,4794
+overture,LB,Lebanon,6439
+overture,LC,St. Lucia,329
+overture,LI,Liechtenstein,175
+overture,LK,Sri Lanka,15179
+overture,LR,Liberia,203
+overture,LS,Lesotho,317
+overture,LT,Lithuania,6785
+overture,LU,Luxembourg,3265
+overture,LV,Latvia,5157
+overture,LY,Libya,3093
+overture,MA,Morocco,14857
+overture,MC,Monaco,264
+overture,MD,Moldova,2563
+overture,ME,Montenegro,2938
+overture,MF,St. Martin,185
+overture,MG,Madagascar,1434
+overture,MH,Marshall Islands,23
+overture,MK,North Macedonia,5296
+overture,ML,Mali,276
+overture,MM,Myanmar,9151
+overture,MN,Mongolia,2085
+overture,MO,Macao,2512
+overture,MP,Northern Mariana Islands,171
+overture,MQ,Martinique,1103
+overture,MR,Mauritania,167
+overture,MS,Montserrat,15
+overture,MT,Malta,2982
+overture,MU,Mauritius,2228
+overture,MV,Maldives,1381
+overture,MW,Malawi,522
+overture,MX,Mexico,461010
+overture,MY,Malaysia,140433
+overture,MZ,Mozambique,1635
+overture,NA,Namibia,1219
+overture,NC,New Caledonia,583
+overture,NE,Niger,117
+overture,NF,Norfolk Island,25
+overture,NG,Nigeria,10415
+overture,NI,Nicaragua,6246
+overture,NL,Netherlands,81476
+overture,NO,Norway,27047
+overture,NP,Nepal,9616
+overture,NR,Nauru,5
+overture,NU,Niue,8
+overture,NZ,New Zealand,21985
+overture,OM,Oman,2128
+overture,PA,Panama,3964
+overture,PE,Peru,58673
+overture,PF,French Polynesia,532
+overture,PG,Papua New Guinea,357
+overture,PH,Philippines,162287
+overture,PK,Pakistan,20043
+overture,PL,Poland,118817
+overture,PM,St. Pierre & Miquelon,28
+overture,PR,Puerto Rico,13943
+overture,PS,Palestine,2839
+overture,PT,Portugal,62601
+overture,PW,Palau,65
+overture,PY,Paraguay,12205
+overture,QA,Qatar,3913
+overture,RE,Réunion,2620
+overture,RO,Romania,37087
+overture,RS,Serbia,15665
+overture,RU,Russia,95420
+overture,RW,Rwanda,416
+overture,SA,Saudi Arabia,30318
+overture,SB,Solomon Islands,72
+overture,SC,Seychelles,274
+overture,SD,Sudan,931
+overture,SE,Sweden,49920
+overture,SG,Singapore,21119
+overture,SH,St. Helena,7
+overture,SI,Slovenia,6637
+overture,SJ,Svalbard & Jan Mayen,25
+overture,SK,Slovakia,15531
+overture,SL,Sierra Leone,212
+overture,SM,San Marino,216
+overture,SN,Senegal,1158
+overture,SO,Somalia,419
+overture,SR,Suriname,891
+overture,SS,South Sudan,158
+overture,ST,São Tomé & Príncipe,68
+overture,SV,El Salvador,7773
+overture,SX,Sint Maarten,272
+overture,SY,Syria,2352
+overture,SZ,Eswatini,290
+overture,TC,Turks & Caicos Islands,245
+overture,TD,Chad,83
+overture,TG,Togo,465
+overture,TH,Thailand,371726
+overture,TJ,Tajikistan,310
+overture,TL,Timor-Leste,167
+overture,TM,Turkmenistan,113
+overture,TN,Tunisia,8151
+overture,TO,Tonga,83
+overture,TR,Türkiye,244701
+overture,TT,Trinidad & Tobago,2914
+overture,TV,Tuvalu,8
+overture,TW,Taiwan,149575
+overture,TZ,Tanzania,2503
+overture,UA,Ukraine,37849
+overture,UG,Uganda,2674
+overture,US,US,1532360
+overture,UY,Uruguay,7364
+overture,UZ,Uzbekistan,2861
+overture,VC,St. Vincent & Grenadines,145
+overture,VE,Venezuela,8238
+overture,VG,British Virgin Islands,139
+overture,VI,U.S. Virgin Islands,486
+overture,VN,Vietnam,230565
+overture,VU,Vanuatu,193
+overture,WF,Wallis & Futuna,8
+overture,WS,Samoa,138
+overture,XK,Kosovo,3557
+overture,YE,Yemen,547
+overture,YT,Mayotte,276
+overture,ZA,South Africa,63099
+overture,ZM,Zambia,1716
+overture,ZW,Zimbabwe,1582
 san_francisco_register,US,US,9513
 seoul_permits,KR,South Korea,565131
 shanghai_hong_list,CN,China,542
 toronto_bloor,CA,Canada,569
 toronto_licences,CA,Canada,32375
+travel_guide_listings,,,302
+travel_guide_listings,AR,Argentina,2
+travel_guide_listings,AT,Austria,6
+travel_guide_listings,BB,Barbados,22
+travel_guide_listings,BE,Belgium,11
+travel_guide_listings,BM,Bermuda,89
+travel_guide_listings,BR,Brazil,1
+travel_guide_listings,BS,Bahamas,3
+travel_guide_listings,CA,Canada,303
+travel_guide_listings,CF,Central African Republic,1
+travel_guide_listings,CH,Switzerland,41
+travel_guide_listings,CL,Chile,1
+travel_guide_listings,CO,Colombia,2
+travel_guide_listings,CR,Costa Rica,67
+travel_guide_listings,CU,Cuba,21
+travel_guide_listings,DE,Germany,28
+travel_guide_listings,DK,Denmark,7
+travel_guide_listings,DM,Dominica,2
+travel_guide_listings,DO,Dominican Republic,11
+travel_guide_listings,DZ,Algeria,2
+travel_guide_listings,ES,Spain,20
+travel_guide_listings,FR,France,52
+travel_guide_listings,GB,UK,84
+travel_guide_listings,GD,Grenada,2
+travel_guide_listings,GH,Ghana,7
+travel_guide_listings,GR,Greece,10
+travel_guide_listings,HN,Honduras,2
+travel_guide_listings,HT,Haiti,56
+travel_guide_listings,IE,Ireland,8
+travel_guide_listings,IT,Italy,36
+travel_guide_listings,JM,Jamaica,44
+travel_guide_listings,LR,Liberia,5
+travel_guide_listings,MQ,Martinique,4
+travel_guide_listings,MX,Mexico,178
+travel_guide_listings,NG,Nigeria,3
+travel_guide_listings,NI,Nicaragua,1
+travel_guide_listings,NL,Netherlands,18
+travel_guide_listings,NO,Norway,10
+travel_guide_listings,PA,Panama,6
+travel_guide_listings,PE,Peru,1
+travel_guide_listings,PH,Philippines,5
+travel_guide_listings,PR,Puerto Rico,27
+travel_guide_listings,PT,Portugal,6
+travel_guide_listings,SD,Sudan,3
+travel_guide_listings,SE,Sweden,8
+travel_guide_listings,SL,Sierra Leone,5
+travel_guide_listings,SN,Senegal,1
+travel_guide_listings,TD,Chad,2
+travel_guide_listings,US,US,18266
+travel_guide_listings,VC,St. Vincent & Grenadines,4
+us_branch_surveys,AS,American Samoa,14
+us_branch_surveys,FM,Micronesia,47
+us_branch_surveys,GU,Guam,172
+us_branch_surveys,MH,Marshall Islands,9
+us_branch_surveys,MP,Northern Mariana Islands,48
+us_branch_surveys,PR,Puerto Rico,1650
+us_branch_surveys,PW,Palau,22
+us_branch_surveys,US,US,407392
+us_branch_surveys,VI,U.S. Virgin Islands,81
 vancouver_licences,CA,Canada,12570
 wikidata,,,120
 wikidata,AD,Andorra,5
