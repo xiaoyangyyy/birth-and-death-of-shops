@@ -2206,6 +2206,15 @@ mexico_denue,scian,2,part
 mexico_denue,scian,3,scian_code
 mexico_denue,scian,4,activity_as_published
 mexico_denue,scian,5,class_code
+mexico_denue,shared_edition_csv,1,state_code
+mexico_denue,shared_edition_csv,2,source_edition
+mexico_denue,shared_edition_csv,3,alternate_edition
+mexico_denue,shared_edition_csv,4,retained_archive_label
+mexico_denue,shared_edition_csv,5,input_archive_url
+mexico_denue,shared_edition_csv,6,uncompressed_csv_sha256
+mexico_denue,shared_edition_csv,7,input_records
+mexico_denue,shared_edition_csv,8,selected_in_scope
+mexico_denue,shared_edition_csv,9,counted_as_observations
 new_york_food_inspections,establishments,1,establishment_id
 new_york_food_inspections,establishments,2,location_id
 new_york_food_inspections,establishments,3,source
