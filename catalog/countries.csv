@@ -1188,6 +1188,9 @@ us_occ_branch_actions,GU,Guam,3
 us_occ_branch_actions,PR,Puerto Rico,46
 us_occ_branch_actions,US,US,82405
 us_occ_branch_actions,VI,U.S. Virgin Islands,2
+us_snap_retailers,GU,Guam,619
+us_snap_retailers,US,US,636320
+us_snap_retailers,VI,U.S. Virgin Islands,375
 vancouver_licences,CA,Canada,12570
 wikidata,,,120
 wikidata,AD,Andorra,5

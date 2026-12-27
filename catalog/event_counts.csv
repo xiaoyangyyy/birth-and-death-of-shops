@@ -105,6 +105,8 @@ us_branch_surveys,reported_service_changed,12579
 us_occ_branch_actions,bank_relocation_effective,11296
 us_occ_branch_actions,branch_closing_effective,55288
 us_occ_branch_actions,branch_establishment_effective,49602
+us_snap_retailers,snap_authorization_end,491998
+us_snap_retailers,snap_authorization_start,549378
 vancouver_licences,licence_issued,183785
 wikidata,dissolution_or_demolition_recorded,2242
 wikidata,inception_recorded,13220

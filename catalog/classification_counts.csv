@@ -506,6 +506,11 @@ travel_guide_listings,16,bar,酒吧,2094
 uk_open_pubs,16,bar,酒吧,206707
 us_branch_surveys,11,bank,银行,271574
 us_occ_branch_actions,11,bank,银行,95866
+us_snap_retailers,0,unresolved_shop,业态待分,5792
+us_snap_retailers,1,restaurant,餐馆,8565
+us_snap_retailers,5,bakery,面包店,15345
+us_snap_retailers,6,supermarket,超市,94902
+us_snap_retailers,7,convenience_store,便利店,512710
 vancouver_licences,0,unresolved_shop,业态待分,4
 vancouver_licences,1,restaurant,餐馆,7521
 vancouver_licences,2,cafe,咖啡店,2712
