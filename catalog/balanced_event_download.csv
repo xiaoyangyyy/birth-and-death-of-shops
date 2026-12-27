@@ -1,0 +1,2 @@
+﻿archive,download_url,bytes,sha256,member,first_year,last_year,events_in_merged_data,events_with_country_and_sector,sample_rows,equal_sample_rows,equal_rows_per_year,equal_sample_filter,adds_to_primary_counts
+shops_balanced_sample.zip,https://github.com/xiaoyangyyy/birth-and-death-of-shops/releases/download/v2026.12.26/shops_balanced_sample.zip,201015392,e0551157988204d8dd3740ec25e003017f4d29eec68fbfcc50bbb0a9e78d052f,balanced_sample/balanced_events.csv,1900,2026,57553347,57233340,776944,41402,326,equal_annual_events = 1,0

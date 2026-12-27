@@ -223,8 +223,122 @@ alltheplaces,YT,Mayotte,48
 alltheplaces,ZA,South Africa,47946
 alltheplaces,ZM,Zambia,655
 alltheplaces,ZW,Zimbabwe,102
+american_trade_directories,AR,Argentina,160
+american_trade_directories,BM,Bermuda,10
+american_trade_directories,BO,Bolivia,20
+american_trade_directories,BR,Brazil,94
+american_trade_directories,CL,Chile,36
+american_trade_directories,CO,Colombia,9
+american_trade_directories,CR,Costa Rica,15
+american_trade_directories,CU,Cuba,37
+american_trade_directories,DO,Dominican Republic,12
+american_trade_directories,EC,Ecuador,17
+american_trade_directories,GD,Grenada,2
+american_trade_directories,GP,Guadeloupe,3
+american_trade_directories,GY,Guyana,7
+american_trade_directories,HN,Honduras,11
+american_trade_directories,JM,Jamaica,10
+american_trade_directories,MQ,Martinique,4
+american_trade_directories,NI,Nicaragua,11
+american_trade_directories,PA,Panama,14
+american_trade_directories,PE,Peru,35
+american_trade_directories,SV,El Salvador,8
+american_trade_directories,TT,Trinidad & Tobago,13
+american_trade_directories,UY,Uruguay,39
+american_trade_directories,VE,Venezuela,7
+amsterdam_address_books,NL,Netherlands,1532
+asia_chronicle_directory,CN,China,258
+asia_chronicle_directory,HK,Hong Kong,41
+asia_chronicle_directory,ID,Indonesia,43
+asia_chronicle_directory,JP,Japan,174
+asia_chronicle_directory,KH,Cambodia,2
+asia_chronicle_directory,KP,North Korea,2
+asia_chronicle_directory,KR,South Korea,27
+asia_chronicle_directory,MO,Macao,4
+asia_chronicle_directory,MY,Malaysia,69
+asia_chronicle_directory,PH,Philippines,40
+asia_chronicle_directory,RU,Russia,16
+asia_chronicle_directory,SG,Singapore,75
+asia_chronicle_directory,TH,Thailand,20
+asia_chronicle_directory,VN,Vietnam,15
+asia_trade_1904_1949,CN,China,25
+asia_trade_1904_1949,IN,India,20
+asia_trade_1904_1949,PK,Pakistan,10
 australian_cinemas,AU,Australia,2665
+bank_international_directories,AG,Antigua & Barbuda,1
+bank_international_directories,AR,Argentina,3
+bank_international_directories,BB,Barbados,5
+bank_international_directories,BE,Belgium,1
+bank_international_directories,BR,Brazil,3
+bank_international_directories,BS,Bahamas,7
+bank_international_directories,BZ,Belize,1
+bank_international_directories,CL,Chile,1
+bank_international_directories,CO,Colombia,2
+bank_international_directories,CR,Costa Rica,1
+bank_international_directories,CU,Cuba,36
+bank_international_directories,DE,Germany,5
+bank_international_directories,DM,Dominica,1
+bank_international_directories,DO,Dominican Republic,9
+bank_international_directories,ES,Spain,1
+bank_international_directories,FR,France,4
+bank_international_directories,GB,UK,15
+bank_international_directories,GD,Grenada,3
+bank_international_directories,GP,Guadeloupe,2
+bank_international_directories,GR,Greece,2
+bank_international_directories,GY,Guyana,3
+bank_international_directories,HT,Haiti,1
+bank_international_directories,IE,Ireland,1
+bank_international_directories,JM,Jamaica,30
+bank_international_directories,KN,St. Kitts & Nevis,1
+bank_international_directories,KR,South Korea,1
+bank_international_directories,KY,Cayman Islands,1
+bank_international_directories,LB,Lebanon,1
+bank_international_directories,LC,St. Lucia,2
+bank_international_directories,MQ,Martinique,1
+bank_international_directories,MS,Montserrat,1
+bank_international_directories,NL,Netherlands,1
+bank_international_directories,PR,Puerto Rico,7
+bank_international_directories,TT,Trinidad & Tobago,7
+bank_international_directories,US,US,2
+bank_international_directories,UY,Uruguay,1
+bank_international_directories,VE,Venezuela,3
+bank_international_directories,VG,British Virgin Islands,1
+bank_international_directories,VI,U.S. Virgin Islands,4
+branch_reports_caribbean_global,AE,United Arab Emirates,1
+branch_reports_caribbean_global,AG,Antigua & Barbuda,1
+branch_reports_caribbean_global,BB,Barbados,7
+branch_reports_caribbean_global,BE,Belgium,1
+branch_reports_caribbean_global,BH,Bahrain,1
+branch_reports_caribbean_global,BS,Bahamas,14
+branch_reports_caribbean_global,BZ,Belize,4
+branch_reports_caribbean_global,CU,Cuba,14
+branch_reports_caribbean_global,DE,Germany,1
+branch_reports_caribbean_global,DO,Dominican Republic,11
+branch_reports_caribbean_global,EG,Egypt,1
+branch_reports_caribbean_global,GB,UK,14
+branch_reports_caribbean_global,GD,Grenada,2
+branch_reports_caribbean_global,GR,Greece,4
+branch_reports_caribbean_global,GY,Guyana,1
+branch_reports_caribbean_global,HK,Hong Kong,1
+branch_reports_caribbean_global,HT,Haiti,1
+branch_reports_caribbean_global,IE,Ireland,2
+branch_reports_caribbean_global,JM,Jamaica,3
+branch_reports_caribbean_global,KR,South Korea,1
+branch_reports_caribbean_global,KY,Cayman Islands,1
+branch_reports_caribbean_global,LB,Lebanon,1
+branch_reports_caribbean_global,LC,St. Lucia,2
+branch_reports_caribbean_global,MY,Malaysia,1
+branch_reports_caribbean_global,NL,Netherlands,1
+branch_reports_caribbean_global,PH,Philippines,1
+branch_reports_caribbean_global,PR,Puerto Rico,7
+branch_reports_caribbean_global,SG,Singapore,1
+branch_reports_caribbean_global,TT,Trinidad & Tobago,2
+branch_reports_caribbean_global,US,US,4
+branch_reports_caribbean_global,VC,St. Vincent & Grenadines,1
+branch_reports_caribbean_global,VG,British Virgin Islands,1
+branch_reports_caribbean_global,VI,U.S. Virgin Islands,6
 brazil_cnpj,BR,Brazil,3237489
+brazilian_cinema_dates,BR,Brazil,2108
 brewery_directory_waves,AT,Austria,3
 brewery_directory_waves,BE,Belgium,6
 brewery_directory_waves,CA,Canada,73
@@ -240,21 +354,163 @@ brewery_directory_waves,PT,Portugal,29
 brewery_directory_waves,SG,Singapore,32
 brewery_directory_waves,US,US,4915
 brewery_directory_waves,ZA,South Africa,44
+british_and_irish_kinemas,GB,UK,6231
+british_and_irish_kinemas,GG,Guernsey,6
+british_and_irish_kinemas,IE,Ireland,326
+british_and_irish_kinemas,IM,Isle of Man,21
+british_and_irish_kinemas,JE,Jersey,6
 british_irish_variety_stores,GB,UK,1885
 british_irish_variety_stores,GG,Guernsey,2
 british_irish_variety_stores,IE,Ireland,22
 british_irish_variety_stores,IM,Isle of Man,2
 british_irish_variety_stores,JE,Jersey,2
 buenos_aires_land_use,AR,Argentina,79972
+canada_scotland_early_trades,CA,Canada,1752
+canada_scotland_early_trades,GB,UK,515
 cape_town_licences,ZA,South Africa,10258
+ceylon_handbook,LK,Sri Lanka,58
+chain_grocery_snapshots,CA,Canada,5552
+chain_grocery_snapshots,US,US,54068
 chicago_food_inspections,US,US,15571
 chicago_licences,US,US,33389
 chile_environmental_units,CL,Chile,2525
 cinema_belgica,BE,Belgium,2799
 cinema_context,NL,Netherlands,1233
+commercial_bank_calls,AS,American Samoa,1
+commercial_bank_calls,GU,Guam,2
+commercial_bank_calls,PR,Puerto Rico,29
+commercial_bank_calls,US,US,22666
+commercial_bank_calls,VI,U.S. Virgin Islands,3
 cordoba_authorizations,AR,Argentina,17091
+durban_screen_history,ZA,South Africa,56
+early_fast_food_outlets,AD,Andorra,1
+early_fast_food_outlets,AE,United Arab Emirates,1
+early_fast_food_outlets,AR,Argentina,1
+early_fast_food_outlets,AT,Austria,1
+early_fast_food_outlets,AU,Australia,2
+early_fast_food_outlets,AW,Aruba,1
+early_fast_food_outlets,AZ,Azerbaijan,1
+early_fast_food_outlets,BE,Belgium,1
+early_fast_food_outlets,BG,Bulgaria,2
+early_fast_food_outlets,BH,Bahrain,1
+early_fast_food_outlets,BM,Bermuda,1
+early_fast_food_outlets,BN,Brunei,2
+early_fast_food_outlets,BR,Brazil,1
+early_fast_food_outlets,BS,Bahamas,1
+early_fast_food_outlets,BW,Botswana,1
+early_fast_food_outlets,CA,Canada,2
+early_fast_food_outlets,CH,Switzerland,2
+early_fast_food_outlets,CL,Chile,2
+early_fast_food_outlets,CN,China,2
+early_fast_food_outlets,CO,Colombia,1
+early_fast_food_outlets,CR,Costa Rica,1
+early_fast_food_outlets,CW,Curaçao,1
+early_fast_food_outlets,CY,Cyprus,1
+early_fast_food_outlets,CZ,Czechia,1
+early_fast_food_outlets,DE,Germany,2
+early_fast_food_outlets,DK,Denmark,1
+early_fast_food_outlets,DO,Dominican Republic,1
+early_fast_food_outlets,EC,Ecuador,2
+early_fast_food_outlets,EE,Estonia,1
+early_fast_food_outlets,EG,Egypt,2
+early_fast_food_outlets,ES,Spain,2
+early_fast_food_outlets,FI,Finland,3
+early_fast_food_outlets,FJ,Fiji,1
+early_fast_food_outlets,FR,France,1
+early_fast_food_outlets,GB,UK,3
+early_fast_food_outlets,GE,Georgia,1
+early_fast_food_outlets,GI,Gibraltar,2
+early_fast_food_outlets,GR,Greece,3
+early_fast_food_outlets,GT,Guatemala,1
+early_fast_food_outlets,GU,Guam,2
+early_fast_food_outlets,HK,Hong Kong,2
+early_fast_food_outlets,HN,Honduras,1
+early_fast_food_outlets,HR,Croatia,1
+early_fast_food_outlets,HT,Haiti,1
+early_fast_food_outlets,HU,Hungary,3
+early_fast_food_outlets,ID,Indonesia,2
+early_fast_food_outlets,IE,Ireland,2
+early_fast_food_outlets,IL,Israel,1
+early_fast_food_outlets,IM,Isle of Man,1
+early_fast_food_outlets,IN,India,2
+early_fast_food_outlets,IR,Iran,1
+early_fast_food_outlets,IS,Iceland,1
+early_fast_food_outlets,IT,Italy,3
+early_fast_food_outlets,JE,Jersey,1
+early_fast_food_outlets,JM,Jamaica,2
+early_fast_food_outlets,JO,Jordan,1
+early_fast_food_outlets,JP,Japan,2
+early_fast_food_outlets,KR,South Korea,1
+early_fast_food_outlets,KW,Kuwait,1
+early_fast_food_outlets,LB,Lebanon,1
+early_fast_food_outlets,LI,Liechtenstein,1
+early_fast_food_outlets,LK,Sri Lanka,1
+early_fast_food_outlets,LT,Lithuania,1
+early_fast_food_outlets,LU,Luxembourg,1
+early_fast_food_outlets,LV,Latvia,1
+early_fast_food_outlets,MA,Morocco,1
+early_fast_food_outlets,MC,Monaco,1
+early_fast_food_outlets,MD,Moldova,1
+early_fast_food_outlets,MO,Macao,1
+early_fast_food_outlets,MP,Northern Mariana Islands,2
+early_fast_food_outlets,MQ,Martinique,1
+early_fast_food_outlets,MT,Malta,2
+early_fast_food_outlets,MU,Mauritius,1
+early_fast_food_outlets,MX,Mexico,2
+early_fast_food_outlets,MY,Malaysia,2
+early_fast_food_outlets,NC,New Caledonia,1
+early_fast_food_outlets,NL,Netherlands,2
+early_fast_food_outlets,NO,Norway,1
+early_fast_food_outlets,NZ,New Zealand,2
+early_fast_food_outlets,OM,Oman,1
+early_fast_food_outlets,PA,Panama,1
+early_fast_food_outlets,PE,Peru,2
+early_fast_food_outlets,PF,French Polynesia,1
+early_fast_food_outlets,PH,Philippines,2
+early_fast_food_outlets,PK,Pakistan,2
+early_fast_food_outlets,PL,Poland,1
+early_fast_food_outlets,PR,Puerto Rico,2
+early_fast_food_outlets,PT,Portugal,1
+early_fast_food_outlets,PY,Paraguay,1
+early_fast_food_outlets,QA,Qatar,1
+early_fast_food_outlets,RE,Réunion,1
+early_fast_food_outlets,RO,Romania,2
+early_fast_food_outlets,RS,Serbia,1
+early_fast_food_outlets,SA,Saudi Arabia,1
+early_fast_food_outlets,SE,Sweden,3
+early_fast_food_outlets,SG,Singapore,2
+early_fast_food_outlets,SI,Slovenia,1
+early_fast_food_outlets,SK,Slovakia,1
+early_fast_food_outlets,SR,Suriname,1
+early_fast_food_outlets,SV,El Salvador,1
+early_fast_food_outlets,SX,Sint Maarten,1
+early_fast_food_outlets,SZ,Eswatini,1
+early_fast_food_outlets,TH,Thailand,1
+early_fast_food_outlets,TR,Türkiye,2
+early_fast_food_outlets,TT,Trinidad & Tobago,1
+early_fast_food_outlets,TW,Taiwan,2
+early_fast_food_outlets,UA,Ukraine,1
+early_fast_food_outlets,US,US,1
+early_fast_food_outlets,UY,Uruguay,1
+early_fast_food_outlets,VC,St. Vincent & Grenadines,1
+early_fast_food_outlets,VE,Venezuela,1
+early_fast_food_outlets,VI,U.S. Virgin Islands,1
+early_fast_food_outlets,VN,Vietnam,1
+early_fast_food_outlets,WS,Samoa,1
+early_fast_food_outlets,ZA,South Africa,1
+east_africa_trade_lists,KE,Kenya,11
+east_africa_trade_lists,TZ,Tanzania,7
+east_africa_trade_lists,UG,Uganda,122
+east_asian_directories,CN,China,578
+east_asian_directories,JP,Japan,378
+east_asian_directories,KP,North Korea,4
+east_asian_directories,KR,South Korea,67
+east_asian_directories,TW,Taiwan,1
 edinburgh_shop_surveys,GB,UK,7297
+egyptian_trade_directories,EG,Egypt,305
 england_designations,GB,UK,12015
+film_daily_cinemas,CA,Canada,1085
+film_daily_cinemas,US,US,24341
 foursquare,,,2903
 foursquare,AD,Andorra,1858
 foursquare,AE,United Arab Emirates,61701
@@ -521,13 +777,42 @@ france_sirene,WF,Wallis & Futuna,14
 france_sirene,YT,Mayotte,1471
 gb_food_ratings,GB,UK,277610
 historic_british_map_labels,GB,UK,24981
+hong_kong_classified_trades,HK,Hong Kong,211
 hong_kong_directory,HK,Hong Kong,504
+india_1953_cinema_list,IN,India,322
+india_interwar_trade,BD,Bangladesh,9
+india_interwar_trade,IN,India,119
+india_interwar_trade,LK,Sri Lanka,4
+india_interwar_trade,MM,Myanmar,3
+india_interwar_trade,PK,Pakistan,6
+jamaica_accommodation,JM,Jamaica,49
+japan_book_companies,AU,Australia,1
+japan_book_companies,CN,China,19
+japan_book_companies,FR,France,1
+japan_book_companies,GB,UK,1
+japan_book_companies,HK,Hong Kong,1
+japan_book_companies,IN,India,2
+japan_book_companies,JP,Japan,62
+japan_book_companies,KR,South Korea,1
+japan_book_companies,TW,Taiwan,1
+japan_book_companies,US,US,4
 japan_food_permits,JP,Japan,695249
+japanese_cinema_yearbooks,CN,China,17
+japanese_cinema_yearbooks,JP,Japan,34849
+japanese_cinema_yearbooks,KP,North Korea,11
+japanese_cinema_yearbooks,KR,South Korea,18
+japanese_cinema_yearbooks,RU,Russia,6
+japanese_cinema_yearbooks,TW,Taiwan,8
+japanese_convenience_milestones,JP,Japan,10
 ke_pharmacy_register,KE,Kenya,8340
 leipzig_1912,DE,Germany,524
 lombardy_screening_venues,IT,Italy,1423
 london_pub_history,GB,UK,2015
 madrid_premises,ES,Spain,52542
+manila_classified_1903,PH,Philippines,441
+manila_trade_directories,CN,China,44
+manila_trade_directories,PH,Philippines,837
+massey_gilbert_mexico_shops,MX,Mexico,194
 melbourne_clue,AU,Australia,17015
 melbourne_hotels,AU,Australia,727
 menu_archives,,,4478
@@ -545,6 +830,9 @@ menu_archives,IT,Italy,4
 menu_archives,JP,Japan,4
 menu_archives,US,US,414
 mexico_denue,MX,Mexico,9183325
+national_bank_calls,PR,Puerto Rico,1
+national_bank_calls,US,US,12850
+national_bank_calls,VI,U.S. Virgin Islands,1
 new_york_food_inspections,US,US,23780
 new_york_premises_licences,US,US,795
 openhistoricalmap,,,752
@@ -1118,12 +1406,68 @@ overture,YT,Mayotte,578
 overture,ZA,South Africa,143650
 overture,ZM,Zambia,3882
 overture,ZW,Zimbabwe,3563
+panam_hotel_mentions,AT,Austria,3
+panam_hotel_mentions,AU,Australia,1
+panam_hotel_mentions,BD,Bangladesh,1
+panam_hotel_mentions,BE,Belgium,2
+panam_hotel_mentions,CH,Switzerland,1
+panam_hotel_mentions,CI,Côte d’Ivoire,1
+panam_hotel_mentions,DE,Germany,6
+panam_hotel_mentions,DK,Denmark,1
+panam_hotel_mentions,DO,Dominican Republic,1
+panam_hotel_mentions,ES,Spain,10
+panam_hotel_mentions,FR,France,4
+panam_hotel_mentions,GB,UK,6
+panam_hotel_mentions,GR,Greece,1
+panam_hotel_mentions,HK,Hong Kong,1
+panam_hotel_mentions,HR,Croatia,1
+panam_hotel_mentions,IE,Ireland,3
+panam_hotel_mentions,IL,Israel,1
+panam_hotel_mentions,IT,Italy,15
+panam_hotel_mentions,JO,Jordan,1
+panam_hotel_mentions,JP,Japan,1
+panam_hotel_mentions,MA,Morocco,1
+panam_hotel_mentions,MC,Monaco,1
+panam_hotel_mentions,MX,Mexico,1
+panam_hotel_mentions,NL,Netherlands,1
+panam_hotel_mentions,PK,Pakistan,3
+panam_hotel_mentions,PT,Portugal,5
+panam_hotel_mentions,SG,Singapore,1
+panam_hotel_mentions,SV,El Salvador,1
+panam_hotel_mentions,TH,Thailand,1
+panam_hotel_mentions,UY,Uruguay,1
+panam_hotel_mentions,VE,Venezuela,1
+paris_trade_directories,FR,France,7522
+rio_commercial_almanak,BR,Brazil,506
+san_antonio_hotels,US,US,296
+san_francisco_1902,US,US,1384
 san_francisco_register,US,US,9513
+sands_mcdougall,AU,Australia,89048
+scots_shops_1900_04,GB,UK,576
 seoul_permits,KR,South Korea,565131
 shanghai_hong_list,CN,China,542
+south_american_handbook,AR,Argentina,22
+south_american_handbook,BO,Bolivia,19
+south_american_handbook,BR,Brazil,66
+south_american_handbook,BS,Bahamas,10
+south_american_handbook,CL,Chile,30
+south_american_handbook,DO,Dominican Republic,13
+south_american_handbook,ES,Spain,21
+south_american_handbook,MX,Mexico,12
+south_american_handbook,PE,Peru,24
+south_american_handbook,PT,Portugal,29
+south_american_handbook,TT,Trinidad & Tobago,12
+south_american_handbook,UY,Uruguay,33
+south_asia_trade_lists,BD,Bangladesh,23
+south_asia_trade_lists,IN,India,225
+south_asia_trade_lists,MM,Myanmar,3
+south_asia_trade_lists,PK,Pakistan,5
 taiwan_registered_trades,TW,Taiwan,484317
 toronto_bloor,CA,Canada,569
+toronto_business_editions,CA,Canada,9008
 toronto_licences,CA,Canada,32375
+toronto_midcentury_trades,CA,Canada,5765
+toronto_wartime_directory,CA,Canada,5152
 travel_guide_listings,,,302
 travel_guide_listings,AR,Argentina,2
 travel_guide_listings,AT,Austria,6
@@ -1192,6 +1536,7 @@ us_snap_retailers,GU,Guam,619
 us_snap_retailers,US,US,636320
 us_snap_retailers,VI,U.S. Virgin Islands,375
 vancouver_licences,CA,Canada,12570
+vernon_kitchener,CA,Canada,2368
 wikidata,,,120
 wikidata,AD,Andorra,5
 wikidata,AE,United Arab Emirates,61
@@ -1366,5 +1711,6 @@ wikidata,XK,Kosovo,3
 wikidata,YE,Yemen,1
 wikidata,ZA,South Africa,21
 wikidata,ZM,Zambia,3
+windsor_business_directories,CA,Canada,1141
 woolco_and_variety_closures,GB,UK,149
 woolco_and_variety_closures,IE,Ireland,1

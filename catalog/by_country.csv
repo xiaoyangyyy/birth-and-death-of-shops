@@ -1,252 +1,252 @@
 ﻿country_code,country_name,locations,collections,archives
 ,,304994,8,208
-AD,Andorra,4198,5,207
-AE,United Arab Emirates,135240,5,208
+AD,Andorra,4199,6,208
+AE,United Arab Emirates,135242,7,210
 AF,Afghanistan,3568,5,204
-AG,Antigua & Barbuda,2395,4,202
+AG,Antigua & Barbuda,2397,6,204
 AI,Anguilla,643,4,174
 AL,Albania,40710,5,207
 AM,Armenia,25836,5,207
 AO,Angola,11508,5,206
 AQ,Antarctica,397,4,127
-AR,Argentina,592107,9,212
-AS,American Samoa,233,4,118
-AT,Austria,408360,11,214
-AU,Australia,841877,12,215
-AW,Aruba,5294,5,204
+AR,Argentina,592293,13,216
+AS,American Samoa,234,5,119
+AT,Austria,408364,13,216
+AU,Australia,930929,16,219
+AW,Aruba,5295,6,205
 AX,Åland Islands,849,4,182
-AZ,Azerbaijan,45354,5,207
+AZ,Azerbaijan,45355,6,208
 BA,Bosnia,41157,5,207
-BB,Barbados,5069,6,205
-BD,Bangladesh,83651,5,207
-BE,Belgium,544968,9,212
+BB,Barbados,5081,8,207
+BD,Bangladesh,83684,8,210
+BE,Belgium,544973,13,216
 BF,Burkina Faso,5267,4,204
-BG,Bulgaria,154772,6,209
-BH,Bahrain,23309,5,206
+BG,Bulgaria,154774,7,210
+BH,Bahrain,23311,7,208
 BI,Burundi,1895,4,187
 BJ,Benin,6388,5,202
 BL,St. Barthélemy,1778,5,185
-BM,Bermuda,1812,5,202
-BN,Brunei,14457,5,204
-BO,Bolivia,65226,5,207
+BM,Bermuda,1823,7,204
+BN,Brunei,14459,6,205
+BO,Bolivia,65265,7,209
 BQ,Caribbean Netherlands,658,4,179
-BR,Brazil,6509122,8,226
-BS,Bahamas,8145,7,208
+BR,Brazil,6511900,14,232
+BS,Bahamas,8177,11,212
 BT,Bhutan,4834,5,201
 BV,Bouvet Island,1,1,1
-BW,Botswana,6308,5,206
+BW,Botswana,6309,6,207
 BY,Belarus,99412,6,208
-BZ,Belize,9440,6,206
-CA,Canada,1144933,12,214
+BZ,Belize,9445,8,208
+CA,Canada,1176758,21,223
 CC,Cocos Islands,15,2,14
 CD,Congo - Kinshasa,12184,5,207
 CF,Central African Republic,361,4,135
 CG,Congo - Brazzaville,4221,5,199
-CH,Switzerland,335108,9,212
-CI,Côte d’Ivoire,30512,5,207
+CH,Switzerland,335111,11,214
+CI,Côte d’Ivoire,30513,6,208
 CK,Cook Islands,625,4,182
-CL,Chile,296082,8,211
+CL,Chile,296151,12,215
 CM,Cameroon,20750,5,207
-CN,China,720167,7,210
-CO,Colombia,422022,7,210
-CR,Costa Rica,130101,7,209
-CU,Cuba,30767,6,203
+CN,China,721110,14,217
+CO,Colombia,422034,10,213
+CR,Costa Rica,130118,10,212
+CU,Cuba,30854,9,206
 CV,Cape Verde,3903,5,205
-CW,Curaçao,5275,5,206
+CW,Curaçao,5276,6,207
 CX,Christmas Island,45,2,35
-CY,Cyprus,58685,4,207
-CZ,Czechia,305903,6,209
-DE,Germany,2861584,11,213
+CY,Cyprus,58686,5,208
+CZ,Czechia,305904,7,210
+DE,Germany,2861598,15,217
 DJ,Djibouti,689,4,171
-DK,Denmark,196326,7,209
-DM,Dominica,1197,6,196
-DO,Dominican Republic,59623,6,209
+DK,Denmark,196328,9,211
+DM,Dominica,1198,7,197
+DO,Dominican Republic,59670,12,215
 DZ,Algeria,60984,7,209
-EC,Ecuador,174941,5,208
-EE,Estonia,35457,5,208
-EG,Egypt,148248,6,209
+EC,Ecuador,174960,7,210
+EE,Estonia,35458,6,209
+EG,Egypt,148556,9,212
 EH,Western Sahara,167,2,87
 ER,Eritrea,491,6,83
-ES,Spain,1826263,10,220
+ES,Spain,1826297,14,224
 ET,Ethiopia,12994,5,207
-FI,Finland,203547,7,210
-FJ,Fiji,4178,5,206
+FI,Finland,203550,8,211
+FJ,Fiji,4179,6,207
 FK,Falkland Islands,149,4,66
 FM,Micronesia,281,4,106
 FO,Faroe Islands,1190,5,203
-FR,France,3772663,10,213
+FR,France,3780195,15,218
 GA,Gabon,2743,5,197
-GB,UK,2957912,18,220
-GD,Grenada,1384,5,200
-GE,Georgia,63322,5,208
+GB,UK,2965273,26,228
+GD,Grenada,1391,8,203
+GE,Georgia,63323,6,209
 GF,French Guiana,4133,5,185
-GG,Guernsey,2049,6,206
+GG,Guernsey,2055,7,207
 GH,Ghana,26575,6,209
-GI,Gibraltar,1012,5,201
+GI,Gibraltar,1014,6,202
 GL,Greenland,773,6,189
 GM,Gambia,1500,3,193
 GN,Guinea,4498,5,193
-GP,Guadeloupe,15819,5,186
+GP,Guadeloupe,15824,7,188
 GQ,Equatorial Guinea,574,6,174
-GR,Greece,455510,7,210
+GR,Greece,455520,11,214
 GS,South Georgia & South Sandwich Islands,10,1,10
-GT,Guatemala,62898,5,207
-GU,Guam,4873,7,212
+GT,Guatemala,62899,6,208
+GU,Guam,4877,9,214
 GW,Guinea-Bissau,437,4,141
-GY,Guyana,3307,4,203
-HK,Hong Kong,133867,7,209
+GY,Guyana,3318,7,206
+HK,Hong Kong,134124,13,215
 HM,Heard & McDonald Islands,3,2,3
-HN,Honduras,34482,5,206
-HR,Croatia,160202,6,209
-HT,Haiti,10758,6,206
-HU,Hungary,271912,6,209
-ID,Indonesia,2011350,6,209
-IE,Ireland,133074,11,214
-IL,Israel,94079,6,208
-IM,Isle of Man,3291,6,209
-IN,India,1601575,6,209
+HN,Honduras,34494,7,208
+HR,Croatia,160204,8,211
+HT,Haiti,10761,9,209
+HU,Hungary,271915,7,210
+ID,Indonesia,2011395,8,211
+IE,Ireland,133408,16,219
+IL,Israel,94081,8,210
+IM,Isle of Man,3313,8,211
+IN,India,1602265,12,215
 IO,British Indian Ocean Territory,22,3,19
 IQ,Iraq,70008,5,208
-IR,Iran,244987,5,208
-IS,Iceland,13690,6,208
-IT,Italy,2403697,9,212
-JE,Jersey,2354,5,203
-JM,Jamaica,15171,6,208
-JO,Jordan,36406,5,208
-JP,Japan,4739956,10,213
-KE,Kenya,58539,6,208
+IR,Iran,244988,6,209
+IS,Iceland,13691,7,209
+IT,Italy,2403715,11,214
+JE,Jersey,2361,7,205
+JM,Jamaica,15265,11,213
+JO,Jordan,36408,7,210
+JP,Japan,4775432,17,220
+KE,Kenya,58550,7,209
 KG,Kyrgyzstan,20320,6,209
-KH,Cambodia,63413,5,208
+KH,Cambodia,63415,6,209
 KI,Kiribati,139,5,72
 KM,Comoros,521,3,100
-KN,St. Kitts & Nevis,1336,4,196
-KP,North Korea,951,4,115
-KR,South Korea,2256944,8,211
-KW,Kuwait,60041,5,206
-KY,Cayman Islands,2452,4,206
+KN,St. Kitts & Nevis,1337,5,197
+KP,North Korea,968,7,118
+KR,South Korea,2257060,15,218
+KW,Kuwait,60042,6,207
+KY,Cayman Islands,2454,6,208
 KZ,Kazakhstan,80239,6,209
 LA,Laos,28763,6,208
-LB,Lebanon,39154,5,207
-LC,St. Lucia,3358,4,205
-LI,Liechtenstein,1264,5,205
-LK,Sri Lanka,76559,5,207
+LB,Lebanon,39157,8,210
+LC,St. Lucia,3362,6,207
+LI,Liechtenstein,1265,6,206
+LK,Sri Lanka,76622,8,210
 LR,Liberia,4101,6,186
 LS,Lesotho,2129,4,187
-LT,Lithuania,44712,5,208
-LU,Luxembourg,24297,5,208
-LV,Latvia,74323,6,209
+LT,Lithuania,44713,6,209
+LU,Luxembourg,24298,6,209
+LV,Latvia,74324,7,210
 LY,Libya,20493,6,206
-MA,Morocco,96976,5,207
-MC,Monaco,1948,5,207
-MD,Moldova,30369,5,208
+MA,Morocco,96978,7,209
+MC,Monaco,1950,7,209
+MD,Moldova,30370,6,209
 ME,Montenegro,21723,5,206
 MF,St. Martin,3796,5,200
 MG,Madagascar,13743,5,205
 MH,Marshall Islands,110,4,74
 MK,North Macedonia,40768,6,209
 ML,Mali,5324,5,205
-MM,Myanmar,47682,5,208
+MM,Myanmar,47688,7,210
 MN,Mongolia,23431,5,206
-MO,Macao,7855,4,201
-MP,Northern Mariana Islands,1212,5,203
-MQ,Martinique,14255,5,184
+MO,Macao,7860,6,203
+MP,Northern Mariana Islands,1214,6,204
+MQ,Martinique,14261,8,187
 MR,Mauritania,2526,4,200
-MS,Montserrat,208,3,88
-MT,Malta,17589,5,208
-MU,Mauritius,12456,5,207
+MS,Montserrat,209,4,89
+MT,Malta,17591,6,209
+MU,Mauritius,12457,6,208
 MV,Maldives,15729,5,204
 MW,Malawi,3918,4,205
-MX,Mexico,11270264,8,242
-MY,Malaysia,1053818,6,209
+MX,Mexico,11270473,12,246
+MY,Malaysia,1053890,9,212
 MZ,Mozambique,10882,5,207
 NA,Namibia,9436,4,206
-NC,New Caledonia,3775,5,207
+NC,New Caledonia,3776,6,208
 NE,Niger,2372,5,194
 NF,Norfolk Island,190,3,78
 NG,Nigeria,47781,6,209
-NI,Nicaragua,37026,6,209
-NL,Netherlands,537807,9,212
-NO,Norway,156176,7,209
+NI,Nicaragua,37037,7,210
+NL,Netherlands,539344,14,217
+NO,Norway,156177,8,210
 NP,Nepal,69608,5,207
 NR,Nauru,89,4,47
 NU,Niue,59,3,33
-NZ,New Zealand,134864,6,209
-OM,Oman,25139,5,207
-PA,Panama,38558,7,209
-PE,Peru,262429,7,209
-PF,French Polynesia,4749,5,207
+NZ,New Zealand,134866,7,210
+OM,Oman,25140,6,208
+PA,Panama,38573,9,211
+PE,Peru,262490,10,212
+PF,French Polynesia,4750,6,208
 PG,Papua New Guinea,2670,5,206
-PH,Philippines,809574,7,210
-PK,Pakistan,87874,5,207
-PL,Poland,974161,7,210
+PH,Philippines,810895,12,215
+PK,Pakistan,87900,10,212
+PL,Poland,974162,8,211
 PM,St. Pierre & Miquelon,358,5,99
 PN,Pitcairn,7,2,6
-PR,Puerto Rico,73693,7,211
+PR,Puerto Rico,73739,12,216
 PS,Palestine,19346,5,204
-PT,Portugal,374169,9,212
+PT,Portugal,374204,12,215
 PW,Palau,510,6,174
-PY,Paraguay,96871,4,206
-QA,Qatar,26674,5,206
-RE,Réunion,22588,5,185
-RO,Romania,233974,7,210
-RS,Serbia,106307,5,208
-RU,Russia,1533966,6,209
+PY,Paraguay,96872,5,207
+QA,Qatar,26675,6,207
+RE,Réunion,22589,6,186
+RO,Romania,233976,8,211
+RS,Serbia,106308,6,209
+RU,Russia,1533988,8,211
 RW,Rwanda,4656,6,208
-SA,Saudi Arabia,275421,5,207
+SA,Saudi Arabia,275422,6,208
 SB,Solomon Islands,334,5,150
 SC,Seychelles,2329,5,206
 SD,Sudan,12895,6,200
-SE,Sweden,327719,7,210
-SG,Singapore,170489,7,210
+SE,Sweden,327722,8,211
+SG,Singapore,170568,11,214
 SH,St. Helena,98,4,57
-SI,Slovenia,48578,6,209
+SI,Slovenia,48579,7,210
 SJ,Svalbard & Jan Mayen,149,2,92
-SK,Slovakia,112744,7,210
+SK,Slovakia,112745,8,211
 SL,Sierra Leone,2248,5,187
 SM,San Marino,1093,4,198
 SN,Senegal,11225,6,208
 SO,Somalia,1612,5,197
-SR,Suriname,5068,4,200
+SR,Suriname,5069,5,201
 SS,South Sudan,1121,4,188
 ST,São Tomé & Príncipe,654,4,153
-SV,El Salvador,39768,4,206
-SX,Sint Maarten,1943,4,200
+SV,El Salvador,39778,7,209
+SX,Sint Maarten,1944,5,201
 SY,Syria,16309,5,204
-SZ,Eswatini,1608,5,205
+SZ,Eswatini,1609,6,206
 TC,Turks & Caicos Islands,1936,5,200
 TD,Chad,1275,6,179
 TF,French Southern Territories,28,2,15
 TG,Togo,9318,4,195
-TH,Thailand,1801231,6,209
+TH,Thailand,1801253,9,212
 TJ,Tajikistan,7720,5,206
 TK,Tokelau,3,1,3
 TL,Timor-Leste,1681,5,194
 TM,Turkmenistan,4744,5,197
 TN,Tunisia,55776,5,208
 TO,Tonga,538,5,155
-TR,Türkiye,2528379,6,209
-TT,Trinidad & Tobago,19994,4,205
+TR,Türkiye,2528381,7,210
+TT,Trinidad & Tobago,20029,9,210
 TV,Tuvalu,28,3,25
-TW,Taiwan,1150064,7,210
-TZ,Tanzania,59326,5,208
-UA,Ukraine,413188,7,210
-UG,Uganda,26437,5,207
+TW,Taiwan,1150076,11,214
+TZ,Tanzania,59333,6,209
+UA,Ukraine,413189,8,211
+UG,Uganda,26559,6,208
 UM,U.S. Outlying Islands,5,2,5
-US,US,12129741,18,222
-UY,Uruguay,39519,5,207
+US,US,12245357,28,232
+UY,Uruguay,39594,10,212
 UZ,Uzbekistan,46254,5,208
 VA,Vatican City,81,3,23
-VC,St. Vincent & Grenadines,1352,5,188
-VE,Venezuela,93823,5,208
-VG,British Virgin Islands,1058,4,190
-VI,U.S. Virgin Islands,3794,7,211
-VN,Vietnam,739666,6,209
+VC,St. Vincent & Grenadines,1354,7,190
+VE,Venezuela,93835,9,212
+VG,British Virgin Islands,1060,6,192
+VI,U.S. Virgin Islands,3809,12,216
+VN,Vietnam,739682,8,211
 VU,Vanuatu,1034,5,187
 WF,Wallis & Futuna,112,4,30
-WS,Samoa,1313,4,197
+WS,Samoa,1314,5,198
 XK,Kosovo,23847,5,207
 YE,Yemen,7510,5,199
 YT,Mayotte,2258,5,164
-ZA,South Africa,304281,9,212
+ZA,South Africa,304338,11,214
 ZM,Zambia,11094,5,207
 ZW,Zimbabwe,7475,4,206
